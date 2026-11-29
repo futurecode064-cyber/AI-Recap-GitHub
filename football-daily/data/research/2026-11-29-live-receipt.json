@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-29",
+  "publishedCommit": "c75026eafd91c307105df3b8715c56dc7235e91e",
+  "rollbackCommit": "593c07be3f2f57667f06e96268ff1a1dc11ab53b",
+  "cloudflareDeployment": "f786c493-8020-441b-b91b-011eb262528a",
+  "cloudflareStatus": "success",
+  "status": "LIVE VERIFIED; PARTIAL extended media/export QA",
+  "counts": {
+    "previews": 21,
+    "morningOdds": 21,
+    "vipInternetOwnerPDF": 21,
+    "complete1X2": 21,
+    "specialChoice": 1,
+    "yesterdayFT": 30,
+    "news": 10
+  },
+  "browserRoutesVerified": [
+    "/",
+    "/ykz-family/",
+    "/bw-sport/",
+    "/ko-thet-family/",
+    "/future-code-journal/",
+    "/kmm-sport-hub/",
+    "/goal-zone-english/",
+    "/goal-zone-english/odds.html"
+  ],
+  "checks": {
+    "packageGuard": "STRUCTURAL_PASS",
+    "previewV2Guard": "PASS with missing-photo warnings",
+    "newsFreshness": "PASS against six previous editions",
+    "englishSyntax": "PASS",
+    "englishArticles": "21 rendered; no Burmese in match list",
+    "mainTeamLogos": "No completed broken images in live DOM; offscreen lazy images excluded",
+    "tips": "21 live independent VIP/Bookies/AI rows",
+    "news": "10 current articles; first three photo loads verified in live DOM; all ten local archive photos visually reviewed",
+    "mainPreviewPNG": "Downloaded and visually inspected; 1200x1003",
+    "englishOddsPNG": "Downloaded and visually inspected; 2160x3467; 11 selected fixtures",
+    "newsPNG": "Downloaded and visually inspected; 2400x3460",
+    "videoResults": "Live studio displays 30 completed previous-night fixtures",
+    "timeFormatTests": "4 pass; 2 pre-existing failures involving cache-version literal and BCF suspension",
+    "legacyIntegrityWorkflow": "Fails outdated minimum two Special Choices; current owner contract requires one"
+  },
+  "limitations": [
+    "21 V2 fixture photographs unavailable; correct club crests retained.",
+    "All ZIP modes, mobile and generated video export not exhaustively exercised.",
+    "BCF suspension preserved."
+  ],
+  "correction": "English Barcelona scoring total is 18 and Hoffenheim conceded in all five; verified current branch correction preserved."
+}
