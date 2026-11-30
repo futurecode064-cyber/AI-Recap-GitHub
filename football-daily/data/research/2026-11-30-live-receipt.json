@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Yangon",
+  "editionCommit": "4e2318fce2dec20a6fd1beb0825c88a5583cdd7d",
+  "rollbackCommit": "f7440522f685f904ba183e4805e7e3055955b16e",
+  "status": "LIVE_VERIFIED_WITH_LIMITATIONS",
+  "counts": {
+    "fixtures": 12,
+    "previews": 12,
+    "odds": 12,
+    "vipInternet": 12,
+    "bookies": 12,
+    "aiTips": 12,
+    "specialChoice": 1,
+    "news": 10,
+    "yesterdayResults": 21
+  },
+  "verifiedRoutes": [
+    "/",
+    "/ykz-family/",
+    "/bw-sport/",
+    "/ko-thet-family/",
+    "/future-code-journal/",
+    "/kmm-sport-hub/",
+    "/goal-zone-english/",
+    "/goal-zone-english/odds.html"
+  ],
+  "checks": {
+    "structuralGuard": "PASS",
+    "previewV2": "PASS_WITH_12_PHOTO_WARNINGS",
+    "exportAssets": "PASS",
+    "englishSyntax": "PASS",
+    "liveDataReadback": "PASS",
+    "downloadedPreviewPNG": [
+      1200,
+      1049
+    ],
+    "downloadedNewsPNG": [
+      2400,
+      3664
+    ],
+    "downloadedOddsPNG": [
+      2160,
+      540
+    ],
+    "downloadedEnglishOddsPNG": [
+      2160,
+      3336
+    ],
+    "frameZip": {
+      "integrity": "PASS",
+      "entries": 3,
+      "allFixtures": 12
+    },
+    "visualInspection": "Representative downloaded preview, news, English odds and AI frame inspected"
+  },
+  "limitations": [
+    "Twelve fixture-specific photos unavailable; authentic team crests used.",
+    "Afternoon current-odds columns remain blank pending an afternoon source.",
+    "Exhaustive mobile, video export and every ZIP mode not tested.",
+    "Two preexisting odds-clock-all-brands tests reference an old cache literal and suspended BCF route."
+  ]
+}
