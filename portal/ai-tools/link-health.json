@@ -823,12 +823,6 @@
       "checkedAt": "2026-11-28T02:46:22+00:00",
       "source": "github-api"
     },
-    "oss-asyncfuncai-deepwiki-open": {
-      "status": "ok",
-      "http": 200,
-      "checkedAt": "2026-11-28T02:46:22+00:00",
-      "source": "github-api"
-    },
     "oss-llmware-ai-llmware": {
       "status": "ok",
       "http": 200,
@@ -965,18 +959,6 @@
       "status": "ok",
       "http": 200,
       "checkedAt": "2026-11-28T02:46:20+00:00",
-      "source": "github-api"
-    },
-    "oss-ryze-ai-adgent-open-seo-mcp-skills": {
-      "status": "ok",
-      "http": 200,
-      "checkedAt": "2026-11-28T02:46:22+00:00",
-      "source": "github-api"
-    },
-    "oss-modelscope-funclip": {
-      "status": "ok",
-      "http": 200,
-      "checkedAt": "2026-11-27T02:55:45+00:00",
       "source": "github-api"
     },
     "oss-microsoft-agent-governance-toolkit": {
@@ -2188,727 +2170,727 @@
     "litmaps": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "humata": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "scholarcy": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "scispace": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "pdfgear": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "ifttt": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "activepieces": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "gumloop": {
       "status": "unknown",
       "http": 406,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "relevance": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "pipedream": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "langflow": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "dify": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "relay": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "botpress": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "manychat": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "tidio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "hubspot": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "lindy": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:48+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "crewai": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "voiceflow": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "pitch": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "flowise": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "presentationsai": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "decktopus": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "plusai": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "visme": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "piktochart": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "reverso": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "magicslides": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "googletranslate": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "slidesai": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "prezi": {
       "status": "unknown",
       "http": 406,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:52+00:00",
       "source": "external-https"
     },
     "meshy": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "weglot": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "rask": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "spline": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "scenario": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "julius": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:49+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "tripo": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "lokalise": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "hex": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "smartcat": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "papago": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "h2o": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "datarobot": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "frase": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "surfer": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "akkio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "ahrefs": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "semrush": {
       "status": "unknown",
       "http": 405,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "clearscope": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "hootsuite": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "buffer": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "predis": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "publer": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "metricool": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:53+00:00",
       "source": "external-https"
     },
     "ocoya": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "marketmuse": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "rows": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "fathomvideo": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "later": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "socialbee": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "shortwave": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "teal": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "textio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "rezi": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "harvey": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:50+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "superhuman": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:51+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "luminance": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:51+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "robinai": {
       "status": "unknown",
       "http": null,
-      "checkedAt": "2026-11-20T01:47:51+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "sanebox": {
       "status": "unknown",
       "http": 406,
-      "checkedAt": "2026-11-20T01:47:51+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "spellbook": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:51+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "fortinet": {
-      "status": "ok",
-      "http": 200,
-      "checkedAt": "2026-11-20T01:47:51+00:00",
+      "status": "unknown",
+      "http": 403,
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "crowdstrike": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:51+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "kickresume": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-20T01:47:52+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "external-https"
     },
     "screamingfrog": {
-      "status": "ok",
-      "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "status": "unknown",
+      "http": 403,
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "oss-debpalash-voicestudio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "github-api"
     },
     "oss-ai-job-search-dev-ai-job-search": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "github-api"
     },
     "oss-career-ops-hq-career-ops": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "github-api"
     },
     "snyk": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "external-https"
     },
     "oss-hugohe3-ppt-master": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "github-api"
     },
     "oss-vectorize-io-hindsight": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "github-api"
     },
     "oss-huggingface-transformers": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-zhulinsen-daily-stock-analysis": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:54+00:00",
       "source": "github-api"
     },
     "oss-significant-gravitas-autogpt": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-tinyhumansai-openhuman": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-ultralytics-ultralytics": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-ruvnet-ruview": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:53+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-modelcontextprotocol-servers": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-huggingface-pytorch-image-models": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-bytedance-deer-flow": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-blakeblackshear-frigate": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-garrytan-gbrain": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-pytorch-pytorch": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-nexu-io-open-design": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-cherryhq-cherry-studio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-keygraphhq-shannon": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-cjpais-handy": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-lfnovo-open-notebook": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-hkuds-lightrag": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-copilotkit-copilotkit": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-openai-openai-agents-python": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-opendataloader-project-opendataloader-pdf": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-srbhr-resume-matcher": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-mastra-ai-mastra": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-screenpipe-screenpipe": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-openclaw-openclaw": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-headroomlabs-ai-headroom": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-docling-project-docling": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-rohitg00-ai-engineering-from-scratch": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:54+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-roboflow-supervision": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-moeru-ai-airi": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:55+00:00",
       "source": "github-api"
     },
     "oss-anywhere-labs-dsh-desktop": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-labring-fastgpt": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-1panel-dev-maxkb": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-opendatalab-mineru": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-mempalace-mempalace": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-quantumnous-new-api": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-ggml-org-whisper-cpp": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-supermemoryai-supermemory": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-simstudioai-sim": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-deepset-ai-haystack": {
@@ -2926,13 +2908,13 @@
     "oss-kornia-kornia": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-homeassistant-ai-ha-mcp": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:55+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-browser-use-browser-use": {
@@ -2980,16 +2962,10 @@
     "oss-genesis-embodied-ai-genesis-world": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:56+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-apify-apify-mcp-server": {
-      "status": "ok",
-      "http": 200,
-      "checkedAt": "2026-11-21T01:35:56+00:00",
-      "source": "github-api"
-    },
-    "oss-modsetter-surfsense": {
       "status": "ok",
       "http": 200,
       "checkedAt": "2026-11-21T01:35:56+00:00",
@@ -3004,7 +2980,7 @@
     "oss-dataelement-bisheng": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-21T01:35:56+00:00",
+      "checkedAt": "2026-11-30T01:59:56+00:00",
       "source": "github-api"
     },
     "oss-open-webui-open-webui": {
@@ -3512,12 +3488,6 @@
       "source": "github-api"
     },
     "oss-librechat-ai-librechat": {
-      "status": "ok",
-      "http": 200,
-      "checkedAt": "2026-11-22T00:25:22+00:00",
-      "source": "github-api"
-    },
-    "oss-p-e-w-heretic": {
       "status": "ok",
       "http": 200,
       "checkedAt": "2026-11-22T00:25:22+00:00",
@@ -6549,11 +6519,11 @@
     }
   },
   "batchSize": 125,
-  "checkedAt": "2026-11-29T01:23:42+00:00",
+  "checkedAt": "2026-11-30T01:59:56+00:00",
   "summary": {
-    "ok": 1055,
+    "ok": 1048,
     "broken": 2,
-    "unknown": 34
+    "unknown": 36
   },
-  "remainingUnverified": 109
+  "remainingUnverified": 114
 }
