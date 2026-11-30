@@ -31,7 +31,7 @@
       "internetPrediction": "1-2",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401879229",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879229",
@@ -188,7 +188,7 @@
       },
       "homeOdds": 4.5,
       "awayOdds": 1.7407,
-      "drawOdds": 4.0,
+      "drawOdds": 4,
       "oddsVerifiedDate": "2026-11-29",
       "oddsSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879229",
       "oddsProvider": "DraftKings",
@@ -240,7 +240,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "1-1",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-02",
@@ -269,7 +272,7 @@
       "internetPrediction": "2-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401879231",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879231",
@@ -477,7 +480,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "0-1",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-03",
@@ -506,7 +512,7 @@
       "internetPrediction": "2-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401879230",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879230",
@@ -714,7 +720,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "2-3",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-04",
@@ -743,7 +752,7 @@
       "internetPrediction": "1-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401879228",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879228",
@@ -951,7 +960,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "1-2",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-05",
@@ -980,7 +992,7 @@
       "internetPrediction": "0-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401879224",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879224",
@@ -1135,7 +1147,7 @@
         "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
         "season": "2026-27"
       },
-      "homeOdds": 4.0,
+      "homeOdds": 4,
       "awayOdds": 1.9524,
       "drawOdds": 3.45,
       "oddsVerifiedDate": "2026-11-29",
@@ -1188,7 +1200,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "0-2",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-06",
@@ -1217,7 +1232,7 @@
       "internetPrediction": "2-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": true,
       "espnEventId": "401878753",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878753",
@@ -1372,7 +1387,7 @@
         "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
         "season": "2026-27"
       },
-      "homeOdds": 2.0,
+      "homeOdds": 2,
       "awayOdds": 3.55,
       "drawOdds": 3.75,
       "oddsVerifiedDate": "2026-11-29",
@@ -1428,7 +1443,10 @@
       },
       "specialAnalysisParagraphs": [
         "အာဆင်နယ်–မန်စီးတီးပွဲကို အထူးရွေးချယ်ရာမှာ အသင်းနာမည်ထက် လက်ရှိပွဲကို ထိန်းနိုင်စွမ်းကို အဓိကထားပါတယ်။ အမှတ်ပေးဇယားထိပ်က အာဆင်နယ်အတွက် ဒီပွဲဟာ ၂၈ မှတ်နဲ့ ရယူထားတဲ့ အသာစီးကို အိမ်ကွင်းမှာ ဆက်ထိန်းရမယ့် စမ်းသပ်ချက်ပါ။ နောက်ဆုံးနှစ်ပွဲ သရေကျထားပေမယ့် ပြိုင်ပွဲစုံ ငါးပွဲမှာ ရှုံးပွဲမရှိဘဲ ခံစစ်ကလည်း ဂိုးနည်းနည်းသာ ပေးထားပါတယ်။ မန်စီးတီးက ၂၂ မှတ်နဲ့ အဆင့် ၃ မှာရှိပေမယ့် နောက်ဆုံးငါးပွဲမှာ တစ်ပွဲသာနိုင်ပြီး ဘောလုံးဆုံးရှုံးပြီးနောက် ခံစစ်ပြန်ယူမှုက မတည်ငြိမ်ပါဘူး။ ဧည့်သည်မှာ ပွဲကို ပြောင်းလဲနိုင်တဲ့အင်အားရှိလို့ အာဆင်နယ်က ဘောလုံးကိုင်ထားရုံနဲ့ မလုံလောက်ပါဘူး။ အခွင့်အရေးပေးတာနည်းပြီး လက်ရှိခြေစွမ်းကို ပိုမိုတည်ငြိမ်စွာ ထိန်းထားနိုင်တဲ့ အိမ်ရှင်ဘက်ကနေ  အာဆင်နယ်ရဲ့ နောက်ဆုံးငါးပွဲမှာ သုံးပွဲနိုင်ပြီး နှစ်ပွဲသရေဖြစ်ထားတာက အခက်အခဲရှိတဲ့ညတွေမှာတောင် ရလဒ်မပျက်အောင် ထိန်းနိုင်မှုကို ပြပါတယ်။ မန်စီးတီးက နောက်ဆုံးငါးပွဲလုံး ဂိုးပေးထားလို့ အိမ်ရှင်အတွက် အခွင့်အရေးရှာနိုင်မယ့် အခြေအနေရှိပါတယ်။ ဒီပွဲမှာ ပထမအကြိမ်ဖိအားကို ခံစစ်စည်းကမ်းနဲ့ ဖြေရှင်းပြီး ဘောလုံးပြန်ရချိန်မှာ ရှေ့တန်းထိ အမှားနည်းနည်းနဲ့ ပို့နိုင်ခြင်းက အဆုံးအဖြတ်ဖြစ်လာနိုင်ပါတယ်။ အိမ်ကွင်းအားကို စိတ်လှုပ်ရှားမှုထက် ပွဲထိန်းနိုင်မှုနဲ့ ပေါင်းစပ်နိုင်မယ့် အာဆင်နယ်ကို ရွေးချယ်ပါတယ်။"
-      ]
+      ],
+      "finalScore": "2-2",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-07",
@@ -1457,7 +1475,7 @@
       "internetPrediction": "1-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401875031",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875031",
@@ -1612,7 +1630,7 @@
         "sourceUrl": "https://www.espn.com/soccer/table/_/league/ita.1",
         "season": "2026-27"
       },
-      "homeOdds": 3.0,
+      "homeOdds": 3,
       "awayOdds": 2.2,
       "drawOdds": 3.4,
       "oddsVerifiedDate": "2026-11-29",
@@ -1665,7 +1683,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "1-0",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-08",
@@ -1694,7 +1715,7 @@
       "internetPrediction": "1-2",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401874992",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874992",
@@ -1902,7 +1923,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "0-0",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-09",
@@ -1931,7 +1955,7 @@
       "internetPrediction": "3-0",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401874769",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874769",
@@ -2087,8 +2111,8 @@
         "season": "2026-27"
       },
       "homeOdds": 1.1818,
-      "awayOdds": 11.0,
-      "drawOdds": 7.0,
+      "awayOdds": 11,
+      "drawOdds": 7,
       "oddsVerifiedDate": "2026-11-29",
       "oddsSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874769",
       "oddsProvider": "DraftKings",
@@ -2139,7 +2163,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "4-0",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-10",
@@ -2168,7 +2195,7 @@
       "internetPrediction": "1-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401874994",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874994",
@@ -2376,7 +2403,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "3-0",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-11",
@@ -2405,7 +2435,7 @@
       "internetPrediction": "1-0",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401882787",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882787",
@@ -2613,7 +2643,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "1-1",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-12",
@@ -2642,7 +2675,7 @@
       "internetPrediction": "0-4",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401882794",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882794",
@@ -2799,7 +2832,7 @@
       },
       "homeOdds": 10.5,
       "awayOdds": 1.2105,
-      "drawOdds": 8.0,
+      "drawOdds": 8,
       "oddsVerifiedDate": "2026-11-29",
       "oddsSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882794",
       "oddsProvider": "DraftKings",
@@ -2850,7 +2883,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "1-5",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-13",
@@ -2879,7 +2915,7 @@
       "internetPrediction": "1-2",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401882795",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882795",
@@ -3087,7 +3123,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "1-2",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-14",
@@ -3116,7 +3155,7 @@
       "internetPrediction": "1-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401882788",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882788",
@@ -3324,7 +3363,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "2-4",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-15",
@@ -3353,7 +3395,7 @@
       "internetPrediction": "2-2",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401884724",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401884724",
@@ -3561,7 +3603,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "2-2",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-16",
@@ -3590,7 +3635,7 @@
       "internetPrediction": "2-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401884725",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401884725",
@@ -3798,7 +3843,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "0-4",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-17",
@@ -3827,7 +3875,7 @@
       "internetPrediction": "2-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401884727",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401884727",
@@ -3983,7 +4031,7 @@
         "season": "2026-27"
       },
       "homeOdds": 2.05,
-      "awayOdds": 3.0,
+      "awayOdds": 3,
       "drawOdds": 3.8,
       "oddsVerifiedDate": "2026-11-29",
       "oddsSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401884727",
@@ -4035,7 +4083,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "1-2",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-18",
@@ -4064,7 +4115,7 @@
       "internetPrediction": "1-2",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401876393",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401876393",
@@ -4220,7 +4271,7 @@
         "season": "2026-27"
       },
       "homeOdds": 3.5,
-      "awayOdds": 2.0,
+      "awayOdds": 2,
       "drawOdds": 3.8,
       "oddsVerifiedDate": "2026-11-29",
       "oddsSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401876393",
@@ -4272,7 +4323,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "0-2",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-19",
@@ -4301,7 +4355,7 @@
       "internetPrediction": "1-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401876386",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401876386",
@@ -4457,7 +4511,7 @@
         "season": "2026-27"
       },
       "homeOdds": 2.25,
-      "awayOdds": 3.0,
+      "awayOdds": 3,
       "drawOdds": 3.65,
       "oddsVerifiedDate": "2026-11-29",
       "oddsSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401876386",
@@ -4509,7 +4563,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "3-2",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-20",
@@ -4538,7 +4595,7 @@
       "internetPrediction": "2-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401876389",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401876389",
@@ -4747,7 +4804,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "1-3",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     },
     {
       "fixtureId": "fc-20261129-21",
@@ -4776,7 +4836,7 @@
       "internetPrediction": "2-1",
       "sourcePDF": "29(2).pdf",
       "eligibleForPreview": true,
-      "status": "scheduled",
+      "status": "finished",
       "specialChoice": false,
       "espnEventId": "401880128",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401880128",
@@ -4984,7 +5044,10 @@
           "checkedDate": "2026-11-29",
           "sourceUrl": "https://future-code-football-daily.pages.dev/data/source-pdfs/29-2026-11.pdf"
         }
-      }
+      },
+      "finalScore": "3-0",
+      "resultSourceUrl": "https://www.livesoccertv.com/schedules/2026-11-29/",
+      "resultVerifiedDate": "2026-11-30"
     }
   ],
   "currentPricesAvailable": false,
