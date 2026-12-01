@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01",
+  "fix": "All seven absent club crests restored as same-origin PNG assets",
+  "teamIds": [
+    "131470",
+    "132998",
+    "17570",
+    "21290",
+    "22430",
+    "8609",
+    "9449"
+  ],
+  "sources": {
+    "9449": "https://antequeraclubdefutbol.com/wp-content/uploads/2024/08/logo-antequera-cf.png",
+    "131470": "https://reusfcreddis.com/wp-content/uploads/2025/09/escudo-reus-fc-reddis-150x150.webp",
+    "22430": "https://cdextremadura.es/wp-content/uploads/2022/08/cropped-Escudo-CD-Extremadura_Mesa-de-trabajo-1-300x300.png",
+    "17570": "https://rsgimnastica.com/wp-content/uploads/2020/10/logo.png",
+    "8609": "https://www.vvsb.nl/bestanden//vvsb_logo_02_white_border.svg",
+    "132998": "https://r2.thesportsdb.com/images/media/team/badge/5e7c2x1786294774.png",
+    "21290": "https://www.ceeuropa.cat/wp-content/uploads/2026/01/CEEuropa_2000x2000px.png"
+  },
+  "frameFilesChanged": false,
+  "downloadCenterFilesChanged": false,
+  "namesAndPricesChanged": false,
+  "gimnasticaTransform": "Cropped only the authentic badge from the official club header wordmark"
+}

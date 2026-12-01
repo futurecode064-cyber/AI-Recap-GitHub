@@ -1720,7 +1720,7 @@
       "home": "Antequera CF",
       "canonicalHome": "Antequera CF",
       "homeTeamId": "9449",
-      "homeCrestUrl": "",
+      "homeCrestUrl": "https://future-code-football-daily.pages.dev/assets/team-logos/2026-12-01/9449.png",
       "homeLastFive": [
         {
           "date": "2026-10-29",
@@ -1847,8 +1847,7 @@
       "oddsProvider": "DraftKings",
       "overUnder": 2.5,
       "researchGaps": {
-        "fixturePhoto": "unavailable: no verified reusable fixture photograph",
-        "homeCrest": "Verified image unavailable from the fixture provider; no unrelated substitute used."
+        "fixturePhoto": "unavailable: no verified reusable fixture photograph"
       },
       "previewV2MediaStatus": "unavailable: no verified reusable fixture photograph",
       "aiModelDataStatus": "verified",
@@ -1897,6 +1896,13 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
+      },
+      "crestSources": {
+        "home": {
+          "url": "https://antequeraclubdefutbol.com/wp-content/uploads/2024/08/logo-antequera-cf.png",
+          "checkedDate": "2026-12-01",
+          "teamId": "9449"
+        }
       }
     },
     {
@@ -1942,7 +1948,7 @@
       "home": "Reus FC Reddis",
       "canonicalHome": "Reus FC Reddis",
       "homeTeamId": "131470",
-      "homeCrestUrl": "",
+      "homeCrestUrl": "https://future-code-football-daily.pages.dev/assets/team-logos/2026-12-01/131470.png",
       "homeLastFive": [
         {
           "date": "2026-11-18",
@@ -2069,8 +2075,7 @@
       "oddsProvider": "DraftKings",
       "overUnder": 3.5,
       "researchGaps": {
-        "fixturePhoto": "unavailable: no verified reusable fixture photograph",
-        "homeCrest": "Verified image unavailable from the fixture provider; no unrelated substitute used."
+        "fixturePhoto": "unavailable: no verified reusable fixture photograph"
       },
       "previewV2MediaStatus": "unavailable: no verified reusable fixture photograph",
       "aiModelDataStatus": "verified",
@@ -2118,6 +2123,13 @@
           "sourceDateKind": "fixture-date; current page checked on checkedDate",
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
+        }
+      },
+      "crestSources": {
+        "home": {
+          "url": "https://reusfcreddis.com/wp-content/uploads/2025/09/escudo-reus-fc-reddis-150x150.webp",
+          "checkedDate": "2026-12-01",
+          "teamId": "131470"
         }
       }
     },
@@ -2837,7 +2849,7 @@
       "home": "CD Extremadura",
       "canonicalHome": "CD Extremadura",
       "homeTeamId": "22430",
-      "homeCrestUrl": "",
+      "homeCrestUrl": "https://future-code-football-daily.pages.dev/assets/team-logos/2026-12-01/22430.png",
       "homeLastFive": [
         {
           "date": "2026-10-27",
@@ -2964,8 +2976,7 @@
       "oddsProvider": "DraftKings",
       "overUnder": 3.5,
       "researchGaps": {
-        "fixturePhoto": "unavailable: no verified reusable fixture photograph",
-        "homeCrest": "Verified image unavailable from the fixture provider; no unrelated substitute used."
+        "fixturePhoto": "unavailable: no verified reusable fixture photograph"
       },
       "previewV2MediaStatus": "unavailable: no verified reusable fixture photograph",
       "aiModelDataStatus": "verified",
@@ -3014,6 +3025,13 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
+      },
+      "crestSources": {
+        "home": {
+          "url": "https://cdextremadura.es/wp-content/uploads/2022/08/cropped-Escudo-CD-Extremadura_Mesa-de-trabajo-1-300x300.png",
+          "checkedDate": "2026-12-01",
+          "teamId": "22430"
+        }
       }
     },
     {
@@ -3059,7 +3077,7 @@
       "home": "CE Europa",
       "canonicalHome": "CE Europa",
       "homeTeamId": "21290",
-      "homeCrestUrl": "",
+      "homeCrestUrl": "https://future-code-football-daily.pages.dev/assets/team-logos/2026-12-01/21290.png",
       "homeLastFive": [
         {
           "date": "2026-10-27",
@@ -3184,8 +3202,7 @@
       "drawOdds": null,
       "oddsUnavailableReason": "ESPN fixture snapshot did not provide a complete numeric 1X2 quote.",
       "researchGaps": {
-        "fixturePhoto": "unavailable: no verified reusable fixture photograph",
-        "homeCrest": "Verified image unavailable from the fixture provider; no unrelated substitute used."
+        "fixturePhoto": "unavailable: no verified reusable fixture photograph"
       },
       "previewV2MediaStatus": "unavailable: no verified reusable fixture photograph",
       "aiModelDataStatus": "verified",
@@ -3233,6 +3250,13 @@
           "sourceDateKind": "fixture-date; current page checked on checkedDate",
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
+        }
+      },
+      "crestSources": {
+        "home": {
+          "url": "https://www.ceeuropa.cat/wp-content/uploads/2026/01/CEEuropa_2000x2000px.png",
+          "checkedDate": "2026-12-01",
+          "teamId": "21290"
         }
       }
     },
@@ -3721,7 +3745,7 @@
       "home": "Gimnástica Torrelavega",
       "canonicalHome": "Gimnástica Torrelavega",
       "homeTeamId": "17570",
-      "homeCrestUrl": "",
+      "homeCrestUrl": "https://future-code-football-daily.pages.dev/assets/team-logos/2026-12-01/17570.png",
       "homeLastFive": [
         {
           "date": "2026-10-29",
@@ -3848,8 +3872,7 @@
       "oddsProvider": "DraftKings",
       "overUnder": 2.5,
       "researchGaps": {
-        "fixturePhoto": "unavailable: no verified reusable fixture photograph",
-        "homeCrest": "Verified image unavailable from the fixture provider; no unrelated substitute used."
+        "fixturePhoto": "unavailable: no verified reusable fixture photograph"
       },
       "previewV2MediaStatus": "unavailable: no verified reusable fixture photograph",
       "aiModelDataStatus": "verified",
@@ -3897,6 +3920,13 @@
           "sourceDateKind": "fixture-date; current page checked on checkedDate",
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
+        }
+      },
+      "crestSources": {
+        "home": {
+          "url": "https://rsgimnastica.com/wp-content/uploads/2020/10/logo.png",
+          "checkedDate": "2026-12-01",
+          "teamId": "17570"
         }
       }
     },
@@ -4237,7 +4267,7 @@
       "away": "VVSB",
       "canonicalAway": "VVSB",
       "awayTeamId": "8609",
-      "awayCrestUrl": "",
+      "awayCrestUrl": "https://future-code-football-daily.pages.dev/assets/team-logos/2026-12-01/8609.png",
       "awayLastFive": [
         {
           "date": "2026-10-28",
@@ -4303,8 +4333,7 @@
       "oddsProvider": "DraftKings",
       "overUnder": 4.5,
       "researchGaps": {
-        "fixturePhoto": "unavailable: no verified reusable fixture photograph",
-        "awayCrest": "Verified image unavailable from the fixture provider; no unrelated substitute used."
+        "fixturePhoto": "unavailable: no verified reusable fixture photograph"
       },
       "previewV2MediaStatus": "unavailable: no verified reusable fixture photograph",
       "aiModelDataStatus": "verified",
@@ -4352,6 +4381,13 @@
           "sourceDateKind": "fixture-date; current page checked on checkedDate",
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
+        }
+      },
+      "crestSources": {
+        "away": {
+          "url": "https://www.vvsb.nl/bestanden//vvsb_logo_02_white_border.svg",
+          "checkedDate": "2026-12-01",
+          "teamId": "8609"
         }
       }
     },
@@ -4460,7 +4496,7 @@
       "away": "Purmersteijn",
       "canonicalAway": "Purmersteijn",
       "awayTeamId": "132998",
-      "awayCrestUrl": "",
+      "awayCrestUrl": "https://future-code-football-daily.pages.dev/assets/team-logos/2026-12-01/132998.png",
       "awayLastFive": [
         {
           "date": "2026-10-29",
@@ -4505,8 +4541,7 @@
       "overUnder": 3.5,
       "researchGaps": {
         "fixturePhoto": "unavailable: no verified reusable fixture photograph",
-        "awayLastFive": "Public source has fewer than five verified completed official games; not padded.",
-        "awayCrest": "Verified image unavailable from the fixture provider; no unrelated substitute used."
+        "awayLastFive": "Public source has fewer than five verified completed official games; not padded."
       },
       "previewV2MediaStatus": "unavailable: no verified reusable fixture photograph",
       "aiModelDataStatus": "unavailable",
@@ -4543,6 +4578,13 @@
           "sourceDateKind": "fixture-date; current page checked on checkedDate",
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
+        }
+      },
+      "crestSources": {
+        "away": {
+          "url": "https://r2.thesportsdb.com/images/media/team/badge/5e7c2x1786294774.png",
+          "checkedDate": "2026-12-01",
+          "teamId": "132998"
         }
       }
     },
