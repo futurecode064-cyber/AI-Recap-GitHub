@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-01",
+  "status": "PARTIAL",
+  "counts": {
+    "odds": 24,
+    "previews": 24,
+    "special": 1,
+    "VIP": 24,
+    "verifiedFT": 11
+  },
+  "gaps": [
+    "7 team crests unavailable from ESPN",
+    "4 fixtures lack a complete last-five source",
+    "24 reusable fixture photographs unavailable",
+    "10 fresh fully illustrated news stories not prepared",
+    "1 prior-night result unverified"
+  ],
+  "qa": {
+    "nameAndMarketMapping": "PASS 24/24",
+    "browserExport": "BLOCKED: runtime Chromium executable unavailable",
+    "legacyBrandClockTest": "FAIL: unchanged suspended BCF route does not load the historical clock script"
+  },
+  "rollbackCommit": "629280bc807adb948f038209e265c0b4cb1557ab"
+}
