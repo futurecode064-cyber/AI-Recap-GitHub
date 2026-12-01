@@ -11,13 +11,15 @@ on:
       - 'football-daily/frame-editor.html'
       - 'football-daily/frame-workspace.js'
       - 'football-daily/frame-export-engine.js'
-      - 'football-daily/data/today.json'
       - 'football-daily/config/preview-v2-format.json'
       - 'football-daily/scripts/validate_preview_v2.cjs'
       - 'football-daily/tests/preview-v2-daily-contract.test.cjs'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   browser:
     runs-on: ubuntu-latest

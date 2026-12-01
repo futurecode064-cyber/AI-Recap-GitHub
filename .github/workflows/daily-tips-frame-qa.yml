@@ -4,9 +4,6 @@ on:
     branches: [football-daily-render]
     paths:
       - '.github/workflows/daily-tips-frame-qa.yml'
-      - 'football-daily/data/today.json'
-      - 'football-daily/data/tips/**'
-      - 'football-daily/data/news/latest.json'
       - 'football-daily/main-ai-score.js'
       - 'football-daily/main-ai-bulk-export.js'
       - 'football-daily/main-tip-scores.js'
