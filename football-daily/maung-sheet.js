@@ -140,7 +140,7 @@ function initGridControls(){
  });
  $("msGridColor").addEventListener("input",e=>{gridStyle.color=e.target.value;updateGridReadouts();saveGridStyle();});
  $("msGridWeight").addEventListener("input",e=>{gridStyle.border=boundNumber(e.target.value,1,6,1);updateGridReadouts();saveGridStyle();});
- $("msRowHeight").addEventListener("input",e=>{gridStyle.rowHeight=boundNumber(e.target.value,52,100,64);updateGridReadouts();saveGridStyle();});
+ $("msRowHeight").addEventListener("input",e=>{gridStyle.rowHeight=boundNumber(e.target.value,44,100,46);updateGridReadouts();saveGridStyle();});
  $("msStyleReset").addEventListener("click",()=>{gridStyle=defaultGridStyle();updateGridReadouts();saveGridStyle();});
  updateGridReadouts();applyGridStyle();
 }
