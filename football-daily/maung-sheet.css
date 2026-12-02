@@ -135,3 +135,13 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-deco
 
 .ms-color-save{display:block;width:min(100%,390px);margin:17px 0 0;padding:12px 15px;border:1px solid #ffe2a2;border-radius:8px;background:#ebbd62;color:#152b43;font:850 14px "FC Myanmar","Myanmar Text",sans-serif;cursor:pointer}
 .ms-color-save:hover,.ms-color-save:focus-visible{background:#ffe1a0}
+
+/* Closed odds retain their distinct green status, even with saved palette colors. */
+.ms-paper .ms-table tbody tr td.closed {
+  color: #00802b !important;
+  font-family: "FC Myanmar", "Myanmar Text", sans-serif !important;
+  font-size: 21px !important;
+  font-weight: 850 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
