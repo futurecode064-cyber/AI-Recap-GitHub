@@ -193,7 +193,7 @@ const formatOdds=value=>{
  const raw=String(value??"").trim();
  if(isClosed(raw))return "CLOSE";
  return raw.replace(/([+-])(\d+)$/,(_,sign,digits)=>{
-  const n=Number(digits);return sign+String(n%10===5?(n===5?10:n-5):n);
+  const n=Number(digits);if(n%10!==5)return sign+String(n);const rounded=sign==="-"?n+5:n-5;return rounded===0?"=":sign+String(rounded);
  });
 };
 const leagueLabels={
