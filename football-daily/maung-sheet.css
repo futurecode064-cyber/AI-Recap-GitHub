@@ -145,3 +145,12 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-deco
   text-align: center !important;
   white-space: nowrap !important;
 }
+
+/* Match the owner's sample: two score boxes within the existing result column. */
+.ms-paper .ms-table tbody tr td.ms-score-cell{padding:0!important;}
+.ms-paper .ms-table tbody tr td.ms-score-cell .ms-score-pair{display:flex;align-items:stretch;width:100%;min-height:calc(var(--ms-row-height,64px) - 2px);font:800 21px Arial,sans-serif;color:#d41421;text-align:center;}
+.ms-score-pair>span{display:flex;flex:1 1 50%;min-width:0;align-items:center;justify-content:center;}
+.ms-score-pair>span+span{border-left:var(--ms-grid-weight,1px) solid var(--ms-grid-color,#a2aaba);}
+.ms-paper .ms-table tbody tr td:nth-child(3),.ms-paper .ms-table tbody tr td:nth-child(7){font:800 21px Arial,"FC Myanmar",sans-serif!important;white-space:nowrap!important;text-align:center!important;}
+.ms-paper .ms-table tbody tr td.closed{color:#00802b!important;font:800 21px Arial,"FC Myanmar",sans-serif!important;}
+.ms-paper .ms-table tbody tr td:nth-child(2){font:800 16px Arial,sans-serif!important;white-space:nowrap!important;padding-left:1px!important;padding-right:1px!important;}
