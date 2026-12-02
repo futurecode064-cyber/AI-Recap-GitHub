@@ -170,3 +170,7 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-deco
 .ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(8){font:400 18px Arial,sans-serif!important;}
 .ms-paper .ms-table tbody tr:not(.ms-edit-row) td.ms-score-cell{padding:0!important;}
 .ms-paper .ms-table tbody tr td.ms-score-cell .ms-score-pair{font:600 19px Arial,sans-serif;min-height:calc(var(--ms-row-height,46px) - 2px);}
+
+/* Owner typography refinement: odds +10.5%, bold serials and league labels. */
+.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(3),.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(7){font-size:21px!important;}
+.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(1),.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(8),.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(8) .ms-fit-label{font-weight:700!important;}
