@@ -188,9 +188,27 @@ function timeFrom24(s){let m=String(s||"").match(/^(\d{1,2}):(\d{2})/);if(!m)ret
 const sortRows=rs=>rs.slice().sort((a,b)=>clockToMin(a.time)-clockToMin(b.time));
 const draftKey=date=>"fc-main-maung-draft-v1:"+date;
 const isDitto=x=>x==="〃"||x==="Ⅱ"||x==="II";
-const isClosed=x=>/^(CLOSE|ပိတ်)$/i.test(String(x||""));
+const isClosed=x=>/^(CLOSE|ပိတ်)$/i.test(String(x||"").trim());
+const formatOdds=value=>{
+ const raw=String(value??"").trim();
+ if(isClosed(raw))return "CLOSE";
+ return raw.replace(/([+-])(\d+)$/,(_,sign,digits)=>{
+  const n=Number(digits);return sign+String(n%10===5?(n===5?10:n-5):n);
+ });
+};
+const leagueLabels={
+ "အင်္ဂလန် ပရီးမီးယားလိဂ်":"Premier",
+ "အီတလီ ကိုပါဖလား":"Coppa Italia",
+ "စပိန် လာလီဂါ":"La Liga 1",
+ "ဂျာမန်ပိုကယ် ဖလား":"DFB Pokal",
+ "စကော့တလန် ပရီးမီးယားရှစ်":"Scottish Premiership",
+ "ပေါ်တူဂီ လိဂ် 2":"Portugal 2",
+ "ဆိုက်ပရပ်လိဂ် 1":"Cyprus 1"
+};
+const formatLeague=value=>leagueLabels[String(value||"").trim()]||String(value||"");
+const formatClock=value=>String(value||"").trim().replace(/^(\d{1,2}):(\d{1,2})\s*(am|pm)$/i,(_,h,m,p)=>h+":"+m.padStart(2,"0")+" "+p.toUpperCase());
 function options(){
- const leagues=[...new Set(rows.map(r=>r.league).filter(x=>x&&!isDitto(x)))].sort();
+ const leagues=[...new Set(rows.map(r=>formatLeague(r.league)).filter(x=>x&&!isDitto(x)))].sort();
  const val=$("msLeague").value;$("msLeague").replaceChildren(new Option("လိဂ်အားလုံး",""),...leagues.map(x=>new Option(x,x)));
  if(leagues.includes(val))$("msLeague").value=val;
 }
@@ -198,7 +216,7 @@ function visible(){
  const q=$("msSearch").value.trim().toLowerCase(),league=$("msLeague").value,market=$("msMarket").value;
  // The sample uses ditto marks for repeated league labels. Filtering must include every row in the same league.
  const actualLeague=new Map();let previousLeague="";
- for(const r of rows){if(r.league&&!isDitto(r.league))previousLeague=r.league;actualLeague.set(r,previousLeague);}
+ for(const r of rows){if(r.league&&!isDitto(r.league))previousLeague=formatLeague(r.league);actualLeague.set(r,previousLeague);}
  return sortRows(rows).filter(r=>(!league||actualLeague.get(r)===league)&&(!q||[r.upper,r.lower,r.body,r.total,r.league,actualLeague.get(r)].some(x=>String(x||"").toLowerCase().includes(q)))&&(market==="all"||(market==="close")===(isClosed(r.total))));
 }
 function make(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n;}
@@ -216,15 +234,21 @@ function render(){
  for(let i=0;i<view.length;i++){
   const r=view[i],tr=make("tr",editing?"ms-edit-row":"");tr.append(make("td","",i+1));
   if(editing){
-   for(const field of ["time","body","upper","result","lower","total","league"])addEditorCell(tr,r,field);
+   for(const field of ["time","body","upper","result","lower","total","league"]){if(field==="result"){tr.append(make("td","ms-score-cell"));}else addEditorCell(tr,r,field);}
    const side=tr.children[5],lab=make("label","", "(H) → ညာဘက်");const check=make("input");check.type="checkbox";check.checked=r.upperIsAway;check.addEventListener("change",()=>{updateField(r,"upperIsAway",check.checked);});lab.prepend(check);side.append(lab);
    const btn=make("button","ms-delete","×");btn.type="button";btn.title="ဤပွဲကို ဖယ်ရန်";btn.addEventListener("click",()=>{if(confirm("ဤပွဲကို ဖယ်မည်လား?")){rows=rows.filter(x=>x!==r);draft();options();render();}});tr.children[0].append(btn);
   }else{
-   const ordered=[r.time,r.body,r.upper,r.result,r.lower,r.total,r.league];
+   const ordered=[formatClock(r.time),formatOdds(r.body),r.upper,resultMode?r.result:"",r.lower,formatOdds(r.total),formatLeague(r.league)];
    ordered.forEach((v,k)=>{
-    let display=v;if(k===0&&i&&r.time===view[i-1].time)display="〃";
+    let display=v;
     if(k===4&&r.upperIsAway)display=v+" ( H )";
-    const td=make("td",k===5&&isClosed(v)?"closed":"");
+    const td=make("td",(k===1||k===5)&&isClosed(v)?"closed":k===3?"ms-score-cell":"");
+    if(k===3){
+      const pair=String(display||"").match(/^(\d{1,2})\s*[-:]\s*(\d{1,2})$/);
+      const scores=make("div","ms-score-pair");
+      scores.append(make("span","",resultMode?(pair?pair[1]:"—"):""),make("span","",resultMode?(pair?pair[2]:"—"):""));
+      td.append(scores);tr.append(td);return;
+    }
     if(k===2||k===4||k===6){
       const span=make("span","ms-fit-label",display);
       td.append(span);td.title=String(display||"");
