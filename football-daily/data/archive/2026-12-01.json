@@ -16,8 +16,8 @@
       "upperTeam": "ကိုဗင်ထရီ",
       "bodyOdds": "-35",
       "goalTotalOdds": "3+40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-25",
+      "currentGoalTotalOdds": "3+45",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:30",
@@ -28,14 +28,14 @@
       "kickoffUtc": "2026-12-01T20:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ကိုဗင်ထရီ",
         "bodyOdds": "-35",
         "goalTotalOdds": "3+40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-25",
+        "currentGoalTotalOdds": "3+45"
       },
       "espnEventId": "401879221",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879221",
@@ -237,7 +237,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "2-0",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879221",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-02",
@@ -251,8 +255,8 @@
       "upperTeam": "အင်တာမီလန်",
       "bodyOdds": "2+40",
       "goalTotalOdds": "3-40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+45",
+      "currentGoalTotalOdds": "3-5",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "02:30",
@@ -263,14 +267,14 @@
       "kickoffUtc": "2026-12-01T20:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "အင်တာမီလန်",
         "bodyOdds": "2+40",
         "goalTotalOdds": "3-40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+45",
+        "currentGoalTotalOdds": "3-5"
       },
       "espnEventId": "401912257",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401912257",
@@ -472,7 +476,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "1-0",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401912257",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-03",
@@ -486,8 +494,8 @@
       "upperTeam": "ကိုလုံး",
       "bodyOdds": "1+80",
       "goalTotalOdds": "3-10",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+80",
+      "currentGoalTotalOdds": "3+5",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "23:30",
@@ -498,14 +506,14 @@
       "kickoffUtc": "2026-12-01T17:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ကိုလုံး",
         "bodyOdds": "1+80",
         "goalTotalOdds": "3-10",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+80",
+        "currentGoalTotalOdds": "3+5"
       },
       "espnEventId": "401932919",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932919",
@@ -705,7 +713,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "5-2",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932919",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-04",
@@ -719,8 +731,8 @@
       "upperTeam": "စတုဂတ်",
       "bodyOdds": "2+40",
       "goalTotalOdds": "4+35",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+35",
+      "currentGoalTotalOdds": "4+35",
       "internetPrediction": "3-1",
       "pdfLastColumn": "3-1",
       "sourceKickoff": "23:30",
@@ -731,14 +743,14 @@
       "kickoffUtc": "2026-12-01T17:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "စတုဂတ်",
         "bodyOdds": "2+40",
         "goalTotalOdds": "4+35",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+35",
+        "currentGoalTotalOdds": "4+35"
       },
       "espnEventId": "401932937",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932937",
@@ -938,7 +950,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "2-1",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932937",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-05",
@@ -952,8 +968,8 @@
       "upperTeam": "ဘိုင်ယန်",
       "bodyOdds": "2+45",
       "goalTotalOdds": "4+45",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+70",
+      "currentGoalTotalOdds": "4+90",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "02:15",
@@ -964,14 +980,14 @@
       "kickoffUtc": "2026-12-01T19:45:00Z",
       "eligibleForPreview": true,
       "specialChoice": true,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ဘိုင်ယန်",
         "bodyOdds": "2+45",
         "goalTotalOdds": "4+45",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+70",
+        "currentGoalTotalOdds": "4+90"
       },
       "espnEventId": "401932935",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932935",
@@ -1176,7 +1192,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "6-1",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932935",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-06",
@@ -1190,8 +1210,8 @@
       "upperTeam": "ဂလာဘတ်",
       "bodyOdds": "1-50",
       "goalTotalOdds": "3-55",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-25",
+      "currentGoalTotalOdds": "3-15",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:15",
@@ -1202,14 +1222,14 @@
       "kickoffUtc": "2026-12-01T19:45:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ဂလာဘတ်",
         "bodyOdds": "1-50",
         "goalTotalOdds": "3-55",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-25",
+        "currentGoalTotalOdds": "3-15"
       },
       "espnEventId": "401932915",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932915",
@@ -1409,7 +1429,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "1-2",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932915",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-07",
@@ -1423,8 +1447,8 @@
       "upperTeam": "လီဗန်တေး",
       "bodyOdds": "1+50",
       "goalTotalOdds": "3+20",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+55",
+      "currentGoalTotalOdds": "3+20",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "00:30",
@@ -1435,14 +1459,14 @@
       "kickoffUtc": "2026-12-01T18:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "လီဗန်တေး",
         "bodyOdds": "1+50",
         "goalTotalOdds": "3+20",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+55",
+        "currentGoalTotalOdds": "3+20"
       },
       "espnEventId": "401936411",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936411",
@@ -1637,7 +1661,11 @@
           "checkedDate": "2026-12-01",
           "teamId": "9449"
         }
-      }
+      },
+      "finalScore": "2-0",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936411",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-08",
@@ -1651,8 +1679,8 @@
       "upperTeam": "ရေဆင်း",
       "bodyOdds": "1-70",
       "goalTotalOdds": "3-20",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-60",
+      "currentGoalTotalOdds": "3=",
       "internetPrediction": "1-3",
       "pdfLastColumn": "1-3",
       "sourceKickoff": "00:30",
@@ -1663,14 +1691,14 @@
       "kickoffUtc": "2026-12-01T18:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ရေဆင်း",
         "bodyOdds": "1-70",
         "goalTotalOdds": "3-20",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-60",
+        "currentGoalTotalOdds": "3="
       },
       "espnEventId": "401936401",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936401",
@@ -1865,7 +1893,11 @@
           "checkedDate": "2026-12-01",
           "teamId": "131470"
         }
-      }
+      },
+      "finalScore": "3-1",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936401",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-09",
@@ -1879,8 +1911,8 @@
       "upperTeam": "ဂီရိုနာ",
       "bodyOdds": "-90",
       "goalTotalOdds": "2-100",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-90",
+      "currentGoalTotalOdds": "2-75",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "01:00",
@@ -1891,14 +1923,14 @@
       "kickoffUtc": "2026-12-01T18:30:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ဂီရိုနာ",
         "bodyOdds": "-90",
         "goalTotalOdds": "2-100",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-90",
+        "currentGoalTotalOdds": "2-75"
       },
       "espnEventId": "401936417",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936417",
@@ -2086,7 +2118,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "2-3",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936417",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-10",
@@ -2100,8 +2136,8 @@
       "upperTeam": "ဘလုံပီး",
       "bodyOdds": "-70",
       "goalTotalOdds": "3+40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-60",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "01:30",
@@ -2112,14 +2148,14 @@
       "kickoffUtc": "2026-12-01T19:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ဘလုံပီး",
         "bodyOdds": "-70",
         "goalTotalOdds": "3+40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-60",
+        "currentGoalTotalOdds": "3+30"
       },
       "espnEventId": "401936424",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936424",
@@ -2319,7 +2355,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "2-1",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936424",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-11",
@@ -2333,8 +2373,8 @@
       "upperTeam": "ပွန်းဖာရာဒီးနား",
       "bodyOdds": "-25",
       "goalTotalOdds": "2-100",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-25",
+      "currentGoalTotalOdds": "2-80",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "01:30",
@@ -2345,14 +2385,14 @@
       "kickoffUtc": "2026-12-01T19:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ပွန်းဖာရာဒီးနား",
         "bodyOdds": "-25",
         "goalTotalOdds": "2-100",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-25",
+        "currentGoalTotalOdds": "2-80"
       },
       "espnEventId": "401936422",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936422",
@@ -2538,7 +2578,12 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "1-2",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936422",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Final Score - After Extra Time",
+      "resultDecision": "after-extra-time"
     },
     {
       "fixtureId": "fc-20261201-12",
@@ -2552,8 +2597,8 @@
       "upperTeam": "ဘက်တစ်",
       "bodyOdds": "2+80",
       "goalTotalOdds": "3-25",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+80",
+      "currentGoalTotalOdds": "3-20",
       "internetPrediction": "0-3",
       "pdfLastColumn": "0-3",
       "sourceKickoff": "02:30",
@@ -2564,14 +2609,14 @@
       "kickoffUtc": "2026-12-01T20:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ဘက်တစ်",
         "bodyOdds": "2+80",
         "goalTotalOdds": "3-25",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+80",
+        "currentGoalTotalOdds": "3-20"
       },
       "espnEventId": "401936406",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936406",
@@ -2766,7 +2811,11 @@
           "checkedDate": "2026-12-01",
           "teamId": "22430"
         }
-      }
+      },
+      "finalScore": "1-3",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936406",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-13",
@@ -2780,8 +2829,8 @@
       "upperTeam": "ဗယ်လီကာနို",
       "bodyOdds": "1+30",
       "goalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+30",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "02:30",
@@ -2792,14 +2841,14 @@
       "kickoffUtc": "2026-12-01T20:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ဗယ်လီကာနို",
         "bodyOdds": "1+30",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+30",
+        "currentGoalTotalOdds": "3+30"
       },
       "espnEventId": "401936400",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936400",
@@ -2992,7 +3041,14 @@
           "checkedDate": "2026-12-01",
           "teamId": "21290"
         }
-      }
+      },
+      "finalScore": "4-4",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936400",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Final Score - After Penalties",
+      "resultDecision": "penalties",
+      "homeShootoutScore": 4,
+      "awayShootoutScore": 3
     },
     {
       "fixtureId": "fc-20261201-14",
@@ -3006,8 +3062,8 @@
       "upperTeam": "အဲလ်ချီ",
       "bodyOdds": "-80",
       "goalTotalOdds": "3+30",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-85",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "02:30",
@@ -3018,14 +3074,14 @@
       "kickoffUtc": "2026-12-01T20:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "အဲလ်ချီ",
         "bodyOdds": "-80",
         "goalTotalOdds": "3+30",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-85",
+        "currentGoalTotalOdds": "3+30"
       },
       "espnEventId": "401936408",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936408",
@@ -3213,7 +3269,12 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "4-3",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936408",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Final Score - After Extra Time",
+      "resultDecision": "after-extra-time"
     },
     {
       "fixtureId": "fc-20261201-15",
@@ -3227,8 +3288,8 @@
       "upperTeam": "ဘီဘာအို",
       "bodyOdds": "2+95",
       "goalTotalOdds": "3+30",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+100",
+      "currentGoalTotalOdds": "3+70",
       "internetPrediction": "0-3",
       "pdfLastColumn": "0-3",
       "sourceKickoff": "02:30",
@@ -3239,14 +3300,14 @@
       "kickoffUtc": "2026-12-01T20:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ဘီဘာအို",
         "bodyOdds": "2+95",
         "goalTotalOdds": "3+30",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+100",
+        "currentGoalTotalOdds": "3+70"
       },
       "espnEventId": "401936399",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936399",
@@ -3434,7 +3495,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "0-2",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936399",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-16",
@@ -3448,8 +3513,8 @@
       "upperTeam": "အလာဗက်စ်",
       "bodyOdds": "1-80",
       "goalTotalOdds": "3+30",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+90",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "0-2",
       "pdfLastColumn": "0-2",
       "sourceKickoff": "02:30",
@@ -3460,14 +3525,14 @@
       "kickoffUtc": "2026-12-01T20:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "အလာဗက်စ်",
         "bodyOdds": "1-80",
         "goalTotalOdds": "3+30",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+90",
+        "currentGoalTotalOdds": "3+30"
       },
       "espnEventId": "401936397",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936397",
@@ -3662,7 +3727,11 @@
           "checkedDate": "2026-12-01",
           "teamId": "17570"
         }
-      }
+      },
+      "finalScore": "0-2",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936397",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-17",
@@ -3676,8 +3745,8 @@
       "upperTeam": "လီးဝါဒန်း",
       "bodyOdds": "-65",
       "goalTotalOdds": "3-90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-30",
+      "currentGoalTotalOdds": "3-100",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "00:15",
@@ -3688,14 +3757,14 @@
       "kickoffUtc": "2026-12-01T17:45:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "လီးဝါဒန်း",
         "bodyOdds": "-65",
         "goalTotalOdds": "3-90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-30",
+        "currentGoalTotalOdds": "3-100"
       },
       "espnEventId": "401932564",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932564",
@@ -3895,7 +3964,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "1-2",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932564",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-18",
@@ -3909,8 +3982,8 @@
       "upperTeam": "အယ်မာစီးတီး",
       "bodyOdds": "3-30",
       "goalTotalOdds": "5+80",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "3-20",
+      "currentGoalTotalOdds": "5+75",
       "internetPrediction": "4-0",
       "pdfLastColumn": "4-0",
       "sourceKickoff": "01:30",
@@ -3921,14 +3994,14 @@
       "kickoffUtc": "2026-12-01T19:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "အယ်မာစီးတီး",
         "bodyOdds": "3-30",
         "goalTotalOdds": "5+80",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "3-20",
+        "currentGoalTotalOdds": "5+75"
       },
       "espnEventId": "401932629",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932629",
@@ -4123,7 +4196,11 @@
           "checkedDate": "2026-12-01",
           "teamId": "8609"
         }
-      }
+      },
+      "finalScore": "3-0",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932629",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-19",
@@ -4137,8 +4214,8 @@
       "upperTeam": "အမ်စတာဒန်း",
       "bodyOdds": "1-35",
       "goalTotalOdds": "3-30",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-40",
+      "currentGoalTotalOdds": "3-30",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "01:30",
@@ -4149,14 +4226,14 @@
       "kickoffUtc": "2026-12-01T19:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "အမ်စတာဒန်း",
         "bodyOdds": "1-35",
         "goalTotalOdds": "3-30",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-40",
+        "currentGoalTotalOdds": "3-30"
       },
       "espnEventId": "401932560",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932560",
@@ -4320,7 +4397,14 @@
           "checkedDate": "2026-12-01",
           "teamId": "132998"
         }
-      }
+      },
+      "finalScore": "2-2",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932560",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Final Score - After Penalties",
+      "resultDecision": "penalties",
+      "homeShootoutScore": 7.0,
+      "awayShootoutScore": 8.0
     },
     {
       "fixtureId": "fc-20261201-20",
@@ -4334,8 +4418,8 @@
       "upperTeam": "အိတ်ဇဲစီးယား",
       "bodyOdds": "-90",
       "goalTotalOdds": "3+35",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-80",
+      "currentGoalTotalOdds": "3-55",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "01:30",
@@ -4346,14 +4430,14 @@
       "kickoffUtc": "2026-12-01T19:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "အိတ်ဇဲစီးယား",
         "bodyOdds": "-90",
         "goalTotalOdds": "3+35",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-80",
+        "currentGoalTotalOdds": "3-55"
       },
       "espnEventId": "401932628",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932628",
@@ -4553,7 +4637,14 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "1-1",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932628",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Final Score - After Penalties",
+      "resultDecision": "penalties",
+      "homeShootoutScore": 11.0,
+      "awayShootoutScore": 10.0
     },
     {
       "fixtureId": "fc-20261201-21",
@@ -4567,8 +4658,8 @@
       "upperTeam": "အက်ဂလက်စ်",
       "bodyOdds": "2-30",
       "goalTotalOdds": "4+90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2-40",
+      "currentGoalTotalOdds": "4+85",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "01:30",
@@ -4579,14 +4670,14 @@
       "kickoffUtc": "2026-12-01T20:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "အက်ဂလက်စ်",
         "bodyOdds": "2-30",
         "goalTotalOdds": "4+90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2-40",
+        "currentGoalTotalOdds": "4+85"
       },
       "espnEventId": "401932566",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932566",
@@ -4790,7 +4881,11 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "3-0",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932566",
+      "resultVerifiedDate": "2026-12-02",
+      "resultStatusDetail": "Full Time"
     },
     {
       "fixtureId": "fc-20261201-22",
@@ -4804,8 +4899,8 @@
       "upperTeam": "အာရာယူ",
       "bodyOdds": "1+100",
       "goalTotalOdds": "3+45",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-90",
+      "currentGoalTotalOdds": "3+15",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "00:30",
@@ -4816,14 +4911,14 @@
       "kickoffUtc": "2026-12-01T18:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "အာရာယူ",
         "bodyOdds": "1+100",
         "goalTotalOdds": "3+45",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-90",
+        "currentGoalTotalOdds": "3+15"
       },
       "home": "SC Brühl",
       "away": "FC Aarau",
@@ -4879,7 +4974,10 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "1-0",
+      "resultSourceUrl": "https://www.regiosport.ch/articles/423074-sc-bruehl-schafft-die-cup-sensation-gegen-aarau",
+      "resultVerifiedDate": "2026-12-02"
     },
     {
       "fixtureId": "fc-20261201-23",
@@ -4893,8 +4991,8 @@
       "upperTeam": "လူစိန်းစပေါ့",
       "bodyOdds": "-50",
       "goalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-65",
+      "currentGoalTotalOdds": "3+45",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "00:30",
@@ -4905,14 +5003,14 @@
       "kickoffUtc": "2026-12-01T19:30:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "လူစိန်းစပေါ့",
         "bodyOdds": "-50",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-65",
+        "currentGoalTotalOdds": "3+45"
       },
       "home": "Lausanne-Sport",
       "away": "Grasshoppers",
@@ -4972,7 +5070,10 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "5-1",
+      "resultSourceUrl": "https://www.radiolac.ch/sport/lausanne-gagne-enfin-et-se-qualifie-pour-les-quarts-de-la-coupe/",
+      "resultVerifiedDate": "2026-12-02"
     },
     {
       "fixtureId": "fc-20261201-24",
@@ -4986,8 +5087,8 @@
       "upperTeam": "ဘရွန်းဘိုင်",
       "bodyOdds": "1-95",
       "goalTotalOdds": "3-50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+80",
+      "currentGoalTotalOdds": "4+75",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "01:30",
@@ -4998,14 +5099,14 @@
       "kickoffUtc": "2026-12-01T19:00:00Z",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-01",
       "myanmarOdds": {
         "upperTeam": "ဘရွန်းဘိုင်",
         "bodyOdds": "1-95",
         "goalTotalOdds": "3-50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+80",
+        "currentGoalTotalOdds": "4+75"
       },
       "home": "Nykøbing FC",
       "away": "Brøndby IF",
@@ -5061,15 +5162,26 @@
           "checkedDate": "2026-12-01",
           "retrievalMethod": "Web search followed by successful current source-page read"
         }
-      }
+      },
+      "finalScore": "1-6",
+      "resultSourceUrl": "https://ni.dk/ni-news/id/adb3314b-2b97-4b8d-976c-26862761fec7/Br%C3%B8ndby-rundbarberer-Nyk%C3%B8bing-6-1-i-pokalkvartfinale",
+      "resultVerifiedDate": "2026-12-02"
     }
   ],
-  "currentPricesAvailable": false,
+  "currentPricesAvailable": true,
   "publicationStatus": "PARTIAL",
   "publicationNotes": [
     "All 24 source-PDF names preserved from exact positioned legacy-font spans.",
-    "Morning quotes only; current-price cells remain empty.",
+    "Current handicap and goal-total quotes for all 24 fixtures verified against owner PDF 1 စျေး.pdf (page 1, 2026-12-01).",
     "Fresh ten-story news and reusable fixture photographs remain unavailable; edition is not COMPLETE.",
     "Verified official clocks differ from the PDF for Go Ahead Eagles and Lausanne-Sport; sourceKickoff is retained."
-  ]
+  ],
+  "currentPriceSourcePDF": "1 စျေး.pdf",
+  "currentPriceSourceSha256": "cbda9d4f0ae65f9c565166801fc1dc45552769a6f8c56bed71976f6274eeacd1",
+  "currentPriceSourceRows": 24,
+  "resultsVerifiedDate": "2026-12-02",
+  "resultsCoverage": {
+    "confirmed": 24,
+    "pending": 0
+  }
 }
