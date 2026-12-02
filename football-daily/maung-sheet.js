@@ -188,6 +188,7 @@ function timeFrom24(s){let m=String(s||"").match(/^(\d{1,2}):(\d{2})/);if(!m)ret
 const sortRows=rs=>rs.slice().sort((a,b)=>clockToMin(a.time)-clockToMin(b.time));
 const draftKey=date=>"fc-main-maung-draft-v1:"+date;
 const isDitto=x=>x==="〃"||x==="Ⅱ"||x==="II";
+const isClosed=x=>/^(CLOSE|ပိတ်)$/i.test(String(x||""));
 function options(){
  const leagues=[...new Set(rows.map(r=>r.league).filter(x=>x&&!isDitto(x)))].sort();
  const val=$("msLeague").value;$("msLeague").replaceChildren(new Option("လိဂ်အားလုံး",""),...leagues.map(x=>new Option(x,x)));
@@ -198,7 +199,7 @@ function visible(){
  // The sample uses ditto marks for repeated league labels. Filtering must include every row in the same league.
  const actualLeague=new Map();let previousLeague="";
  for(const r of rows){if(r.league&&!isDitto(r.league))previousLeague=r.league;actualLeague.set(r,previousLeague);}
- return sortRows(rows).filter(r=>(!league||actualLeague.get(r)===league)&&(!q||[r.upper,r.lower,r.body,r.total,r.league,actualLeague.get(r)].some(x=>String(x||"").toLowerCase().includes(q)))&&(market==="all"||(market==="close")===(/^CLOSE$/i.test(r.total))));
+ return sortRows(rows).filter(r=>(!league||actualLeague.get(r)===league)&&(!q||[r.upper,r.lower,r.body,r.total,r.league,actualLeague.get(r)].some(x=>String(x||"").toLowerCase().includes(q)))&&(market==="all"||(market==="close")===(isClosed(r.total))));
 }
 function make(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n;}
 function draft(){if(!editing)return;try{localStorage.setItem(draftKey(loadedDate),JSON.stringify({date:loadedDate,rows,savedAt:new Date().toISOString()}));}catch{}}
@@ -223,7 +224,7 @@ function render(){
    ordered.forEach((v,k)=>{
     let display=v;if(k===0&&i&&r.time===view[i-1].time)display="〃";
     if(k===4&&r.upperIsAway)display=v+" ( H )";
-    const td=make("td",k===5&&/^CLOSE$/i.test(v)?"closed":"");
+    const td=make("td",k===5&&isClosed(v)?"closed":"");
     if(k===2||k===4||k===6){
       const span=make("span","ms-fit-label",display);
       td.append(span);td.title=String(display||"");
@@ -294,16 +295,20 @@ function findVerifiedMatch(row,archive){
 async function populateVerifiedResults(date){
  verifiedCount=0;
  if(!rows.length)return status("ဤရက်စွဲအတွက် Website ပေါ် သိမ်းထားသော မောင်းစာရွက် မရှိသေးပါ။ မူရင်း မောင်းစာရွက်ကို အရင် Save လုပ်ပါ။",true);
- let archive;
- try{
-  const response=await fetch("./data/archive/"+encodeURIComponent(date)+".json",{cache:"no-store"});
-  if(!response.ok)throw Error("အတည်ပြု ဂိုးရလဒ်ဖိုင် မရသေးပါ");
-  archive=await response.json();
-  if(archive.reportDate!==date||archive.published!==true||!Array.isArray(archive.matches))throw Error("ဤရက်စွဲအတွက် အတည်ပြုပြီး Archive မရှိသေးပါ");
- }catch(e){
-  rows=rows.map(r=>({...r,result:"—"}));
-  return status("မောင်းစာရွက်၏ ပွဲ/ကြေး/အစီအစဉ်ကို သိမ်းထားသည့်အတိုင်း ပြထားပါတယ်။ "+e.message+"။ FT ဂိုးရလဒ်ကို မခန့်မှန်းပါ။",true);
- }
+ const resultFiles=await Promise.all(["./data/archive/","./data/maung-results/"].map(async base=>{
+  try{
+   const response=await fetch(base+encodeURIComponent(date)+".json",{cache:"no-store"});
+   if(!response.ok)return [];
+   const archive=await response.json();
+   if(archive.reportDate!==date||archive.published!==true||!Array.isArray(archive.matches))return [];
+   return archive.matches.filter(m=>reliableFT(m));
+  }catch{return [];}
+ }));
+ // Dedicated Maung results fill rows absent from the normal morning archive.
+ // A verified supplemental record replaces an identical fixture ID, never a different fixture.
+ const merged=new Map();
+ for(const m of resultFiles.flat())if(m.fixtureId)merged.set(m.fixtureId,m);
+ const archive={matches:[...merged.values()]};
  rows=rows.map(r=>{
   const m=findVerifiedMatch(r,archive.matches),score=reliableFT(m);
   if(!score)return {...r,result:"—"};
@@ -325,11 +330,17 @@ async function load(){
  try{const r=await fetch("/api/maung-sheet?date="+encodeURIComponent(date),{cache:"no-store",credentials:"same-origin"});const j=await r.json();if(!r.ok)throw Error(j.error||"Server မရပါ");server=j.sheet;canEdit=Boolean(j.canEdit);if(j.warning)warning=j.warning;}
  catch(e){warning=e.message;}
  if(server?.rows){rows=clone(server.rows);status("Website ပေါ်တွင် သိမ်းထားသော မောင်းစာရွက်ကို ဖွင့်ပြီးပါပြီ။");}
- else if(resultMode){rows=[];status("မူရင်း မောင်းစာရွက်ကို Website ပေါ် အရင် Save လုပ်ရန်လိုပါသည်။",true);}
- else if(date===firstDate){rows=clone(sample);status("၁၃.၁၁.၂၀၂၆ နမူနာ ၂၉ ပွဲ ဖွင့်ပြီးပါပြီ။"+(warning?" Database: "+warning:""));}
  else{
-  try{const res=await fetch("./data/odds/"+date+".json",{cache:"no-store"});if(!res.ok)throw Error("စာရင်းမရှိ");rows=importOdds(await res.json());status("လက်ရှိ ပေါက်ကြေးဖိုင်မှ စတင်ဖွင့်ထားပါသည်။ သိမ်းပြီးမှ သီးခြား မောင်းစာရွက် ဖြစ်ပါမည်။"+(warning?" Server: "+warning:""));}
-  catch{rows=[];status("ဤရက်စွဲအတွက် မောင်းစာရွက် မရှိသေးပါ။"+(warning?" "+warning:""));}
+  // Dedicated PDFs are published only on the owner's explicit request.
+  // Never populate this page from ordinary daily odds or sample fixtures.
+  try{
+   const response=await fetch("./data/maung-manual/"+encodeURIComponent(date)+".json",{cache:"no-store"});
+   if(!response.ok)throw Error("သီးသန့် မောင်းစာရွက် မရှိသေးပါ");
+   const sheet=await response.json();
+   if(sheet.date!==date||sheet.published!==true||sheet.sourceType!=="dedicated-maung-pdf"||!Array.isArray(sheet.rows))throw Error("သီးသန့် မောင်းစာရွက် အတည်မပြုရသေးပါ");
+   rows=clone(sheet.rows);
+   status("✓ သီးသန့် PDF မှ တင်ထားသော မောင်းစာရွက် · "+rows.length+" ပွဲ");
+  }catch(e){rows=[];status("ဤရက်စွဲအတွက် သီးသန့် မောင်းစာရွက် မရှိသေးပါ။"+(warning?" "+warning:""),true);}
  }
  savedRows=clone(rows);showingDraft=false;
  if(server?.gridStyle){gridStyle=cleanGridStyle(server.gridStyle);updateGridReadouts();applyGridStyle();try{localStorage.setItem(gridStorageKey,JSON.stringify(gridStyle));}catch{}}
