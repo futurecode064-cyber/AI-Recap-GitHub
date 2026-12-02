@@ -294,7 +294,7 @@ function findVerifiedMatch(row,archive){
 }
 async function populateVerifiedResults(date){
  verifiedCount=0;
- if(!rows.length)return status("ဤရက်စွဲအတွက် Website ပေါ် သိမ်းထားသော မောင်းစာရွက် မရှိသေးပါ။ မူရင်း မောင်းစာရွက်ကို အရင် Save လုပ်ပါ။",true);
+ if(!rows.length)return status("ဤရက်စွဲအတွက် သိမ်းထားသော မောင်းစာရွက် မတွေ့ပါ။ ပွဲစာရင်းတင်ထားသည့် ရက်စွဲကို ရွေးပါ။",true);
  const resultFiles=await Promise.all(["./data/archive/","./data/maung-results/"].map(async base=>{
   try{
    const response=await fetch(base+encodeURIComponent(date)+".json",{cache:"no-store"});
@@ -323,13 +323,13 @@ async function populateVerifiedResults(date){
  status("✓ "+verifiedCount+"/"+rows.length+" ပွဲ · အတည်ပြုထားသော မိနစ် ၉၀ FT ရလဒ်များ ဖြည့်ထားပါသည်။ မပြီးသေး/အတည်မပြုရသေးသောပွဲ = —");
 }
 
-async function load(){
+async function load({fallbackToToday=false}={}){
  const date=$("msDate").value;if(!/^\d{4}-\d{2}-\d{2}$/.test(date))return;
  loadedDate=date;editing=false;canEdit=false;status("စာရင်းဖွင့်နေသည်…");
  let server=null,warning="";
  try{const r=await fetch("/api/maung-sheet?date="+encodeURIComponent(date),{cache:"no-store",credentials:"same-origin"});const j=await r.json();if(!r.ok)throw Error(j.error||"Server မရပါ");server=j.sheet;canEdit=Boolean(j.canEdit);if(j.warning)warning=j.warning;}
  catch(e){warning=e.message;}
- if(server?.rows){rows=clone(server.rows);status("Website ပေါ်တွင် သိမ်းထားသော မောင်းစာရွက်ကို ဖွင့်ပြီးပါပြီ။");}
+ if(Array.isArray(server?.rows)&&server.rows.length){rows=clone(server.rows);status("Website ပေါ်တွင် သိမ်းထားသော မောင်းစာရွက်ကို ဖွင့်ပြီးပါပြီ။");}
  else{
   // Dedicated PDFs are published only on the owner's explicit request.
   // Never populate this page from ordinary daily odds or sample fixtures.
@@ -341,6 +341,13 @@ async function load(){
    rows=clone(sheet.rows);
    status("✓ သီးသန့် PDF မှ တင်ထားသော မောင်းစာရွက် · "+rows.length+" ပွဲ");
   }catch(e){rows=[];status("ဤရက်စွဲအတွက် သီးသန့် မောင်းစာရွက် မရှိသေးပါ။"+(warning?" "+warning:""),true);}
+ }
+ if(resultMode&&fallbackToToday&&!rows.length&&date!==day()){
+  $("msDate").value=day();
+  await load();
+  if(rows.length){status("မနေ့က သိမ်းထားသော မောင်းစာရွက် မတွေ့ပါ။ ယနေ့ "+rows.length+" ပွဲကို ပြထားပါသည်။ FT အတည်ပြုပြီးမှ ရလဒ်ဖြည့်ပါမည်။");return;}
+  $("msDate").value=date;
+  return load();
  }
  savedRows=clone(rows);showingDraft=false;
  if(server?.gridStyle){gridStyle=cleanGridStyle(server.gridStyle);updateGridReadouts();applyGridStyle();try{localStorage.setItem(gridStorageKey,JSON.stringify(gridStyle));}catch{}}
@@ -465,5 +472,5 @@ $("msDownload").addEventListener("click",()=>exportSheet("all"));
 $("msPart1").addEventListener("click",()=>exportSheet("first"));
 $("msPart2").addEventListener("click",()=>exportSheet("second"));
 
-load();
+load({fallbackToToday:resultMode&&!/^\d{4}-\d{2}-\d{2}$/.test(requestedDate||"")});
 })();
