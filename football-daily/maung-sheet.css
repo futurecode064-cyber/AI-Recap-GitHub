@@ -158,3 +158,15 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-deco
 /* Sample format: league labels use regular weight; team names remain unchanged. */
 .ms-paper .ms-table tbody tr td:nth-child(8),.ms-paper .ms-table tbody tr td:nth-child(8) .ms-fit-label{font-weight:400!important;font-family:Arial,"FC Myanmar",sans-serif!important;}
 .ms-paper .ms-table tr.ms-edit-row td:nth-child(8) input{font-weight:400!important;}
+
+/* Compact sample proportions, regular English league names, fixed score boxes. */
+.ms-paper .ms-paper-heading{font-size:21px!important;line-height:1.5!important;padding:8px 4px!important;font-weight:650!important;}
+.ms-paper .ms-table thead tr,.ms-paper .ms-table thead th{height:49px!important;min-height:49px!important;max-height:49px!important;font-size:18px!important;font-weight:650!important;}
+.ms-paper .ms-table tbody tr:not(.ms-edit-row) td{padding:3px 4px!important;line-height:1.45!important;}
+.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(1){font:500 17px Arial,sans-serif!important;}
+.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(2){font:600 18px Arial,sans-serif!important;}
+.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(4),.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(6){font-size:21px!important;font-weight:700!important;}
+.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(3),.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(7){font:600 19px Arial,"FC Myanmar",sans-serif!important;}
+.ms-paper .ms-table tbody tr:not(.ms-edit-row) td:nth-child(8){font:400 18px Arial,sans-serif!important;}
+.ms-paper .ms-table tbody tr:not(.ms-edit-row) td.ms-score-cell{padding:0!important;}
+.ms-paper .ms-table tbody tr td.ms-score-cell .ms-score-pair{font:600 19px Arial,sans-serif;min-height:calc(var(--ms-row-height,46px) - 2px);}
