@@ -154,3 +154,7 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-deco
 .ms-paper .ms-table tbody tr td:nth-child(3),.ms-paper .ms-table tbody tr td:nth-child(7){font:800 21px Arial,"FC Myanmar",sans-serif!important;white-space:nowrap!important;text-align:center!important;}
 .ms-paper .ms-table tbody tr td.closed{color:#00802b!important;font:800 21px Arial,"FC Myanmar",sans-serif!important;}
 .ms-paper .ms-table tbody tr td:nth-child(2){font:800 16px Arial,sans-serif!important;white-space:nowrap!important;padding-left:1px!important;padding-right:1px!important;}
+
+/* Sample format: league labels use regular weight; team names remain unchanged. */
+.ms-paper .ms-table tbody tr td:nth-child(8),.ms-paper .ms-table tbody tr td:nth-child(8) .ms-fit-label{font-weight:400!important;font-family:Arial,"FC Myanmar",sans-serif!important;}
+.ms-paper .ms-table tr.ms-edit-row td:nth-child(8) input{font-weight:400!important;}
