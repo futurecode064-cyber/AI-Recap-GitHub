@@ -7,14 +7,14 @@ let verifiedCount=0;
 
 // Per-browser visual settings. Do not change the secure server-side edit permission.
 const gridColumns=[
- {name:"No.",cls:"ms-no",min:38,max:90,defaultWidth:49},
- {name:"အချိန်",cls:"ms-time",min:80,max:170,defaultWidth:100},
- {name:"ဘော်ဒီ",cls:"ms-body",min:80,max:190,defaultWidth:104},
- {name:"အပေါ်အသင်း",cls:"ms-upper",min:180,max:480,defaultWidth:300},
- {name:"ရလဒ်",cls:"ms-result",min:65,max:150,defaultWidth:78},
- {name:"အောက်အသင်း",cls:"ms-lower",min:180,max:480,defaultWidth:300},
- {name:"ဂိုးပေါင်း",cls:"ms-total",min:85,max:200,defaultWidth:109},
- {name:"လိဂ်",cls:"ms-league",min:140,max:380,defaultWidth:200}
+ {name:"No.",cls:"ms-no",min:38,max:90,defaultWidth:48},
+ {name:"အချိန်",cls:"ms-time",min:80,max:170,defaultWidth:80},
+ {name:"ဘော်ဒီ",cls:"ms-body",min:80,max:190,defaultWidth:90},
+ {name:"အပေါ်အသင်း",cls:"ms-upper",min:180,max:480,defaultWidth:220},
+ {name:"ရလဒ်",cls:"ms-result",min:65,max:150,defaultWidth:96},
+ {name:"အောက်အသင်း",cls:"ms-lower",min:180,max:480,defaultWidth:220},
+ {name:"ဂိုးပေါင်း",cls:"ms-total",min:85,max:200,defaultWidth:90},
+ {name:"လိဂ်",cls:"ms-league",min:140,max:380,defaultWidth:140}
 ];
 const headBgDefaults=["#062979","#e6171e","#062979","#062979","#e6171e","#062979","#e6171e","#062979"];
 const headFgDefaults=Array(8).fill("#ffffff");
@@ -31,13 +31,13 @@ const paletteLabels=[
 ];
 const originalPalette={
  paper:"#ffffff",titleBackground:"#ffffff",titleText:"#101010",
- oddRow:"#ffffff",evenRow:"#f8f9fc",bodyText:"#111111",
+ oddRow:"#ffffff",evenRow:"#fafafa",bodyText:"#111111",
  timeText:"#124d7b",oddsText:"#d41421",resultText:"#111111"
 };
 const isHex=v=>typeof v==="string"&&/^#[0-9a-f]{6}$/i.test(v);
 const gridStorageKey="fc-main-maung-grid-style-v1";
 const defaultGridStyle=()=>({
- color:"#a2aaba",border:1,rowHeight:64,widths:gridColumns.map(x=>x.defaultWidth),
+ layoutVersion:2,color:"#c2c2c2",border:1,rowHeight:46,widths:gridColumns.map(x=>x.defaultWidth),
  headerBackgrounds:headBgDefaults.slice(),headerTextColors:headFgDefaults.slice(),
  palette:{...originalPalette}
 });
@@ -47,8 +47,8 @@ function cleanGridStyle(input){
  if(!input||typeof input!=="object")return s;
  if(/^#[0-9a-f]{6}$/i.test(String(input.color||"")))s.color=input.color;
  s.border=boundNumber(input.border,1,6,1);
- s.rowHeight=boundNumber(input.rowHeight,52,100,64);
- if(Array.isArray(input.widths))s.widths=gridColumns.map((x,i)=>boundNumber(input.widths[i],x.min,x.max,x.defaultWidth));
+ if(input.layoutVersion===2)s.rowHeight=boundNumber(input.rowHeight,44,100,46);
+ if(input.layoutVersion===2&&Array.isArray(input.widths))s.widths=gridColumns.map((x,i)=>boundNumber(input.widths[i],x.min,x.max,x.defaultWidth));
  if(Array.isArray(input.headerBackgrounds))s.headerBackgrounds=headBgDefaults.map((def,i)=>isHex(input.headerBackgrounds[i])?input.headerBackgrounds[i]:def);
  if(Array.isArray(input.headerTextColors))s.headerTextColors=headFgDefaults.map((def,i)=>isHex(input.headerTextColors[i])?input.headerTextColors[i]:def);
  if(input.palette&&typeof input.palette==="object"&&!Array.isArray(input.palette))
@@ -212,11 +212,13 @@ function options(){
  const val=$("msLeague").value;$("msLeague").replaceChildren(new Option("လိဂ်အားလုံး",""),...leagues.map(x=>new Option(x,x)));
  if(leagues.includes(val))$("msLeague").value=val;
 }
+function resolvedLeagueMap(){
+ const map=new Map();let previous="";for(const r of rows){if(r.league&&!isDitto(r.league))previous=formatLeague(r.league);map.set(r,previous);}return map;
+}
 function visible(){
  const q=$("msSearch").value.trim().toLowerCase(),league=$("msLeague").value,market=$("msMarket").value;
  // The sample uses ditto marks for repeated league labels. Filtering must include every row in the same league.
- const actualLeague=new Map();let previousLeague="";
- for(const r of rows){if(r.league&&!isDitto(r.league))previousLeague=formatLeague(r.league);actualLeague.set(r,previousLeague);}
+ const actualLeague=resolvedLeagueMap();
  return sortRows(rows).filter(r=>(!league||actualLeague.get(r)===league)&&(!q||[r.upper,r.lower,r.body,r.total,r.league,actualLeague.get(r)].some(x=>String(x||"").toLowerCase().includes(q)))&&(market==="all"||(market==="close")===(isClosed(r.total))));
 }
 function make(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n;}
@@ -229,7 +231,7 @@ function addEditorCell(tr,r,key,type){const td=make("td"),inp=make(type==="selec
 function render(){
  document.getElementById("msExport").classList.toggle("ms-editing",editing);
  $("msTitle").textContent=resultMode?titleDate(loadedDate).replace("နေ့ပွဲစဉ်များ","နေ့ မောင်းရလဒ် (FT 90′)"):titleDate(loadedDate);
- const view=visible();$("msCount").textContent=view.length+" ပွဲ";$("msRows").replaceChildren();
+ const view=visible(),leagueMap=resolvedLeagueMap();$("msCount").textContent=view.length+" ပွဲ";$("msRows").replaceChildren();
  if(!view.length){const tr=make("tr"),td=make("td","ms-empty","ရွေးထားသည့် Filter နှင့် ကိုက်ညီသော ပွဲမရှိပါ");td.colSpan=8;tr.append(td);$("msRows").append(tr);}
  for(let i=0;i<view.length;i++){
   const r=view[i],tr=make("tr",editing?"ms-edit-row":"");tr.append(make("td","",i+1));
@@ -238,9 +240,11 @@ function render(){
    const side=tr.children[5],lab=make("label","", "(H) → ညာဘက်");const check=make("input");check.type="checkbox";check.checked=r.upperIsAway;check.addEventListener("change",()=>{updateField(r,"upperIsAway",check.checked);});lab.prepend(check);side.append(lab);
    const btn=make("button","ms-delete","×");btn.type="button";btn.title="ဤပွဲကို ဖယ်ရန်";btn.addEventListener("click",()=>{if(confirm("ဤပွဲကို ဖယ်မည်လား?")){rows=rows.filter(x=>x!==r);draft();options();render();}});tr.children[0].append(btn);
   }else{
-   const ordered=[formatClock(r.time),formatOdds(r.body),r.upper,resultMode?r.result:"",r.lower,formatOdds(r.total),formatLeague(r.league)];
+   const ordered=[formatClock(r.time),formatOdds(r.body),r.upper,resultMode?r.result:"",r.lower,formatOdds(r.total),leagueMap.get(r)||formatLeague(r.league)];
    ordered.forEach((v,k)=>{
     let display=v;
+    if(k===0&&i>0&&r.time===view[i-1].time)display="〃";
+    if(k===6&&i>0&&v&&v===leagueMap.get(view[i-1]))display="〃";
     if(k===4&&r.upperIsAway)display=v+" ( H )";
     const td=make("td",(k===1||k===5)&&isClosed(v)?"closed":k===3?"ms-score-cell":"");
     if(k===3){
@@ -479,6 +483,7 @@ async function exportSheet(part="all"){
      trs.forEach((tr,i)=>{if(i<start||i>=end)tr.remove();});
      const first=doc.querySelector("#msRows tr");
      if(first&&first.children[1])first.children[1].textContent=formatClock(selected[start].time);
+     if(first&&first.children[7])first.children[7].textContent=resolvedLeagueMap().get(selected[start])||formatLeague(selected[start].league);
     }
    }
   });
