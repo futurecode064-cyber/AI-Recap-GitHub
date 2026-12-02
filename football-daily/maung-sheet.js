@@ -206,7 +206,7 @@ const leagueLabels={
  "ဆိုက်ပရပ်လိဂ် 1":"Cyprus 1"
 };
 const formatLeague=value=>leagueLabels[String(value||"").trim()]||String(value||"");
-const formatClock=value=>String(value||"").trim().replace(/^(\d{1,2}):(\d{1,2})\s*(am|pm)$/i,(_,h,m,p)=>h+":"+m.padStart(2,"0")+" "+p.toUpperCase());
+const formatClock=value=>String(value||"").trim().replace(/^(\d{1,2}):(\d{1,2})\s*(am|pm)$/i,(_,h,m)=>h+":"+m.padStart(2,"0"));
 function options(){
  const leagues=[...new Set(rows.map(r=>formatLeague(r.league)).filter(x=>x&&!isDitto(x)))].sort();
  const val=$("msLeague").value;$("msLeague").replaceChildren(new Option("လိဂ်အားလုံး",""),...leagues.map(x=>new Option(x,x)));
@@ -478,7 +478,7 @@ async function exportSheet(part="all"){
      const trs=Array.from(doc.querySelectorAll("#msRows tr"));
      trs.forEach((tr,i)=>{if(i<start||i>=end)tr.remove();});
      const first=doc.querySelector("#msRows tr");
-     if(first&&first.children[1])first.children[1].textContent=selected[start].time;
+     if(first&&first.children[1])first.children[1].textContent=formatClock(selected[start].time);
     }
    }
   });
