@@ -503,14 +503,17 @@
       "total": "3+50",
       "league": "ပေါ်တူဂီ လိဂ် 2",
       "upperIsAway": false,
-      "result": "",
+      "result": "2-0",
       "sourceHome": "ဘင်ဖီကာ ဘီ",
       "sourceAway": "အေဗီအက်စ်",
       "sourceLegacy": {
         "home": "bifzDum bD",
         "away": "atADtufpf",
         "upper": "bifzDum bD"
-      }
+      },
+      "resultSourceUrl": "https://www.thesportsdb.com/event/2513016",
+      "resultVerifiedDate": "2026-12-03",
+      "resultPeriod": "FT"
     },
     {
       "id": "maung-20261202-23",
@@ -523,14 +526,17 @@
       "total": "3+80",
       "league": "ပေါ်တူဂီ လိဂ် 2",
       "upperIsAway": false,
-      "result": "",
+      "result": "1-1",
       "sourceHome": "လိုင်ရီရာ",
       "sourceAway": "စပို့တင်း ဘီ",
       "sourceLegacy": {
         "home": "vdkif&dD&m",
         "away": "pydk hwif; bD",
         "upper": "vdkif&D&m"
-      }
+      },
+      "resultSourceUrl": "https://www.thesportsdb.com/event/2513021",
+      "resultVerifiedDate": "2026-12-03",
+      "resultPeriod": "FT"
     },
     {
       "id": "maung-20261202-24",
@@ -604,7 +610,7 @@
   ],
   "resultsVerifiedDate": "2026-12-03",
   "resultCoverage": {
-    "verified": 24,
-    "pending": 2
+    "verified": 26,
+    "pending": 0
   }
 }

@@ -218,11 +218,11 @@
    fill(ctx,M,y,W-M*2,54,C.head,10);
    const leagueLogo=brandData?.leagueCrest(league);
    if(leagueLogo)crest(ctx,leagueLogo,M+10,y+8,38,"");
-   text(ctx,matches[0]?.leagueDisplay||window.FutureCodeBrandExportData?.leagueName(league)||leagues[league]||league,M+(leagueLogo?60:19),y+27,23,C.orange,true);y+=66;
+   text(ctx,items[0]?.leagueDisplay||window.FutureCodeBrandExportData?.leagueName(league)||leagues[league]||league,M+(leagueLogo?60:19),y+27,23,C.orange,true);y+=66;
    for(const m of items){
     fill(ctx,M,y,W-M*2,200,C.panel,12);
     fill(ctx,M,y,W-M*2,44,C.head,10);
-    text(ctx,"◈ "+(matches[0]?.leagueDisplay||window.FutureCodeBrandExportData?.leagueName(league)||leagues[league]||league),M+18,y+23,17,C.orange,true);
+    text(ctx,"◈ "+(m.leagueDisplay||window.FutureCodeBrandExportData?.leagueName(league)||leagues[league]||league),M+18,y+23,17,C.orange,true);
     text(ctx,window.FutureCodeTime?.clock(m)||m.kickoffYangon||"",W-M-19,y+23,15,C.muted,false,"right");
     crest(ctx,m.homeCrestUrl,M+62,y+59,78,m.homeDisplay||m.home);
     crest(ctx,m.awayCrestUrl,W-M-140,y+59,78,m.awayDisplay||m.away);
@@ -231,7 +231,7 @@
     text(ctx,an,W-300,y+104,fit(ctx,an,190,25,17),C.white,true,"center",190);
     fill(ctx,W/2-89,y+65,178,82,C.panelAlt,14);
     text(ctx,String(m.finalScore).replace(":", "-"),W/2,y+106,47,C.orange,true,"center");
-    text(ctx,"ပွဲပြီး",W/2,y+173,17,C.muted,true,"center");
+    text(ctx,m.resultPeriod==="AET"?"အချိန်ပို · မိနစ် ၉၀ "+(m.regulationScore||"—"):m.resultPeriod==="PEN"?"ပင်နယ်တီ "+(m.penaltyScore||"—")+" · မိနစ် ၉၀ "+(m.regulationScore||"—"):"ပွဲပြီး",W/2,y+173,17,C.muted,true,"center");
     y+=215;
    }
    y+=18;
