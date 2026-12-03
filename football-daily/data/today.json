@@ -4,7 +4,7 @@
   "matchDateTimezone": "Asia/Yangon",
   "sourcePDF": "3.pdf",
   "sourceRows": 15,
-  "currentPricesAvailable": false,
+  "currentPricesAvailable": true,
   "matches": [
     {
       "fixtureId": "fc-20261203-01",
@@ -18,8 +18,8 @@
       "upperTeam": "စပါး",
       "bodyOdds": "1+55",
       "goalTotalOdds": "3+90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+70",
+      "currentGoalTotalOdds": "2-100",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:30",
@@ -38,8 +38,8 @@
         "upperTeam": "စပါး",
         "bodyOdds": "1+55",
         "goalTotalOdds": "3+90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+70",
+        "currentGoalTotalOdds": "2-100"
       },
       "espnEventId": "401878749",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878749",
@@ -269,8 +269,8 @@
       "upperTeam": "ဂျူဗင်တပ်",
       "bodyOdds": "2+90",
       "goalTotalOdds": "3-10",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-100",
+      "currentGoalTotalOdds": "3-5",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "02:30",
@@ -289,8 +289,8 @@
         "upperTeam": "ဂျူဗင်တပ်",
         "bodyOdds": "2+90",
         "goalTotalOdds": "3-10",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-100",
+        "currentGoalTotalOdds": "3-5"
       },
       "espnEventId": "401912261",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401912261",
@@ -514,8 +514,8 @@
       "upperTeam": "ဆီးဗီးလား",
       "bodyOdds": "2+70",
       "goalTotalOdds": "3-40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+90",
+      "currentGoalTotalOdds": "3-60",
       "internetPrediction": "1-3",
       "pdfLastColumn": "1-3",
       "sourceKickoff": "00:30",
@@ -540,8 +540,8 @@
         "upperTeam": "ဆီးဗီးလား",
         "bodyOdds": "2+70",
         "goalTotalOdds": "3-40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+90",
+        "currentGoalTotalOdds": "3-60"
       },
       "espnEventId": "401936409",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936409",
@@ -754,8 +754,8 @@
       "upperTeam": "ဂီတာဖေး",
       "bodyOdds": "1+15",
       "goalTotalOdds": "2-70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+15",
+      "currentGoalTotalOdds": "2-85",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "00:30",
@@ -778,8 +778,8 @@
         "upperTeam": "ဂီတာဖေး",
         "bodyOdds": "1+15",
         "goalTotalOdds": "2-70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+15",
+        "currentGoalTotalOdds": "2-85"
       },
       "espnEventId": "401936420",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936420",
@@ -993,8 +993,8 @@
       "upperTeam": "မာလာဂါ",
       "bodyOdds": "-100",
       "goalTotalOdds": "3+80",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+95",
+      "currentGoalTotalOdds": "3+75",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "02:30",
@@ -1016,8 +1016,8 @@
         "upperTeam": "မာလာဂါ",
         "bodyOdds": "-100",
         "goalTotalOdds": "3+80",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+95",
+        "currentGoalTotalOdds": "3+75"
       },
       "espnEventId": "401936407",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936407",
@@ -1231,8 +1231,8 @@
       "upperTeam": "ဗလင်စီယာ",
       "bodyOdds": "1+30",
       "goalTotalOdds": "3+45",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+90",
+      "currentGoalTotalOdds": "3+50",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "02:30",
@@ -1254,8 +1254,8 @@
         "upperTeam": "ဗလင်စီယာ",
         "bodyOdds": "1+30",
         "goalTotalOdds": "3+45",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+90",
+        "currentGoalTotalOdds": "3+50"
       },
       "espnEventId": "401936410",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936410",
@@ -1469,8 +1469,8 @@
       "upperTeam": "ဇာရာဂိုဇာ",
       "bodyOdds": "-30",
       "goalTotalOdds": "2-55",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-20",
+      "currentGoalTotalOdds": "2-55",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "02:30",
@@ -1494,8 +1494,8 @@
         "upperTeam": "ဇာရာဂိုဇာ",
         "bodyOdds": "-30",
         "goalTotalOdds": "2-55",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-20",
+        "currentGoalTotalOdds": "2-55"
       },
       "espnEventId": "401936419",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936419",
@@ -1709,8 +1709,8 @@
       "upperTeam": "အိုဆာစူနာ",
       "bodyOdds": "1-30",
       "goalTotalOdds": "3+30",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-20",
+      "currentGoalTotalOdds": "3+20",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "02:30",
@@ -1732,8 +1732,8 @@
         "upperTeam": "အိုဆာစူနာ",
         "bodyOdds": "1-30",
         "goalTotalOdds": "3+30",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-20",
+        "currentGoalTotalOdds": "3+20"
       },
       "espnEventId": "401936418",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936418",
@@ -2183,7 +2183,8 @@
     "c",
     "e",
     ".",
-    "2026-12-03 tips correction: 15 fixture-matched external VIP predictions, complete 1X2 inputs and verified recent competitive form; missing season standings use existing model fallback. Original PDF columns and editorial selection unchanged."
+    "2026-12-03 tips correction: 15 fixture-matched external VIP predictions, complete 1X2 inputs and verified recent competitive form; missing season standings use existing model fallback. Original PDF columns and editorial selection unchanged.",
+    "Current handicap and goal-total quotes matched for all 15 fixtures by teams, upper team, printed kickoff, opening prices and PDF forecast against owner PDF 3 စျေး(1).pdf (page 1)."
   ],
   "previewScope": {
     "ownerInstructionDate": "2026-12-03",
@@ -2195,5 +2196,8 @@
     "previewRows": 8,
     "oddsRows": 15,
     "specialCount": 2
-  }
+  },
+  "currentPriceSourcePDF": "3 စျေး(1).pdf",
+  "currentPriceSourceSha256": "44b850fde72803a45901cc35cd5b6b1938079a42b54b89f4d67eebe2905d8ae2",
+  "currentPriceSourceRows": 15
 }
