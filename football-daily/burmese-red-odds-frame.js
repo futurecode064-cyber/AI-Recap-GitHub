@@ -39,11 +39,22 @@
  function time(m){return window.FutureCodeOddsClock?.short?.(m)||clean(m.kickoff||m.sourceKickoff).match(/\d\d:\d\d/)?.[0]||"—";}
  function league(m){const v=clean(m.leagueDisplay);return /[\u1000-\u109f]/.test(v)&&!/[A-Za-z]/.test(v)?v:names[m.league]||"မြန်မာလို လိဂ်အမည် မသတ်မှတ်ရသေး";}
  function market(m,mode){return mode==="current"?{body:m.currentBodyOdds,goal:m.currentGoalTotalOdds}:{body:m.bodyOdds,goal:m.goalTotalOdds};}
+ function upperSide(m){
+  const upper=clean(m.upperTeam);
+  if(upper&&upper===clean(m.home))return "home";
+  if(upper&&upper===clean(m.away))return "away";
+  // A source abbreviation may differ from its full PDF fixture name.
+  // Resolve only the explicit, verified canonical identity; never guess by substring.
+  const canonical=clean(m.upperTeamCanonical);
+  if(canonical&&canonical===clean(m.canonicalHome)&&canonical!==clean(m.canonicalAway))return "home";
+  if(canonical&&canonical===clean(m.canonicalAway)&&canonical!==clean(m.canonicalHome))return "away";
+  throw Error("ကြေးပေးအသင်း စစ်ဆေးပါ — "+m.home+"/"+m.away);
+ }
  async function draw(rows,settings={}){
   if(!Array.isArray(rows)||!rows.length)throw Error("မြန်မာကြေး ပွဲစာရင်း မရှိပါ");
   const date=clean(settings.date),mode=settings.mode==="current"?"current":"original",red=colorOK(settings.color)?settings.color:"#b71624";
   const grouped=new Map();for(const m of rows){if(!grouped.has(m.league))grouped.set(m.league,[]);grouped.get(m.league).push(m);}
-  for(const m of rows)if(m.upperTeam!==m.home&&m.upperTeam!==m.away)throw Error("ကြေးပေးအသင်း စစ်ဆေးပါ — "+m.home+"/"+m.away);
+  for(const m of rows)upperSide(m);
   // A blocked third-party crest must not cancel every fixture's PNG export.
   // Preserve verified crests that load; show an honest neutral mark otherwise.
   const settled=await Promise.all(rows.map(m=>Promise.allSettled([load(m.homeCrestUrl,m.home),load(m.awayCrestUrl,m.away)])));
@@ -66,7 +77,7 @@
    label(g,league(group[0]),W/2,y+30,28,"#fff",W-65);
    y+=72;
    for(const m of group){
-    const mid=y+42,p=market(m,mode),upperAway=m.upperTeam===m.away;
+    const mid=y+42,p=market(m,mode),upperAway=upperSide(m)==="away";
     // Trapezoidal cream strip, like the supplied sample poster.
     g.fillStyle="#f6f3ed";g.beginPath();g.moveTo(24,y);g.lineTo(W-24,y);
     g.lineTo(W-42,y+86);g.lineTo(42,y+86);g.closePath();g.fill();
@@ -82,5 +93,5 @@
   }
   return c;
  }
- window.FutureCodeBurmeseRedOddsFrame=Object.freeze({draw,leagueName:league});
+ window.FutureCodeBurmeseRedOddsFrame=Object.freeze({draw,leagueName:league,upperSide});
 })();

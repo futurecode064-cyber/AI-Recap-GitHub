@@ -2766,7 +2766,15 @@
           "unavailableReason": "Independent web verification unavailable; score is attributed only to the owner PDF Internet column."
         }
       },
-      "previewExclusionReason": "Owner 2026-12-03: previews limited to England Premier League, Italy and Spain."
+      "previewExclusionReason": "Owner 2026-12-03: previews limited to England Premier League, Italy and Spain.",
+      "upperTeamCanonical": "Al Shabab",
+      "upperTeamIdentitySource": {
+        "sourcePDF": "3.pdf",
+        "sourcePage": 1,
+        "pdfRow": 13,
+        "verifiedDate": "2026-12-03",
+        "sourceFixtureId": "fc-20261203-13"
+      }
     },
     {
       "fixtureId": "fc-20261203-14",
