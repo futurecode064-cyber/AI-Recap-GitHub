@@ -145,7 +145,9 @@
     const odds=await priceResponse.json();
     if(odds.reportDate!==day||!Array.isArray(odds.matches)||!odds.matches.length)throw Error("Price date mismatch");
     const byId=new Map(odds.matches.filter(x=>x.fixtureId).map(x=>[x.fixtureId,x]));
-    entries=report.matches.filter(m=>m&&m.home&&m.away&&m.status!=="cancelled").map(match=>({match,prob:analyze(match,byId.get(match.fixtureId),day)}));
+    const previewsById=new Map(report.matches.map(m=>[m.fixtureId,m]));
+    const fixtures=odds.matches.map(m=>previewsById.get(m.fixtureId)||{...m,home:m.canonicalHome||m.home,away:m.canonicalAway||m.away});
+    entries=fixtures.filter(m=>m&&m.home&&m.away&&m.status!=="cancelled").map(match=>({match,prob:analyze(match,byId.get(match.fixtureId),day)}));
     const leagues=new Map(entries.map(x=>[x.match.league||"Other",x.match.leagueDisplay||x.match.league||"အခြားလိဂ်"]));
     filter.replaceChildren();const all=mk("option","","လိဂ်အားလုံး");all.value="all";filter.append(all);
     for(const [key,value] of leagues){const opt=mk("option","",value);opt.value=key;filter.append(opt);}

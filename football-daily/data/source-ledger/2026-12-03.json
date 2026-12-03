@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-03",
+  "sourcePDF": "3.pdf",
+  "sourceSHA256": "bb9743e18aa6742df7347273139fb6b42b75de40ad3ac834ecdaa9f1c3fc8091",
+  "sourcePages": 1,
+  "sourceRows": 15,
+  "rows": [
+    {
+      "fixtureId": "fc-20261203-01",
+      "pdfRow": 1,
+      "homeDisplay": "စပါး",
+      "awayDisplay": "ဖူလ်ဟမ်",
+      "leagueDisplay": "အင်္ဂလန် ပရီးမီးယားလိဂ်",
+      "sourceKickoff": "02:30",
+      "kickoff": "02:30",
+      "kickoffUtc": "2026-12-03T20:00Z",
+      "upperTeam": "စပါး",
+      "bodyOdds": "1+55",
+      "goalTotalOdds": "3+90",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401878749",
+        "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-fulham-prediction-team-news-lineups_610267.html"
+      ],
+      "researchGaps": [],
+      "aiModelDataStatus": "verified-current-competitive-form"
+    },
+    {
+      "fixtureId": "fc-20261203-02",
+      "pdfRow": 2,
+      "homeDisplay": "ဂျူဗင်တပ်",
+      "awayDisplay": "ဆက်စူအိုလို",
+      "leagueDisplay": "အီတလီ ကိုပါဖလား",
+      "sourceKickoff": "02:30",
+      "kickoff": "02:30",
+      "kickoffUtc": "2026-12-03T20:00Z",
+      "upperTeam": "ဂျူဗင်တပ်",
+      "bodyOdds": "2+90",
+      "goalTotalOdds": "3-10",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401912261",
+        "https://www.sportsmole.co.uk/football/juventus/coppa-italia/preview/juventus-vs-sassuolo-prediction-team-news-lineups_610293.html"
+      ],
+      "researchGaps": [],
+      "aiModelDataStatus": "verified-current-competitive-form"
+    },
+    {
+      "fixtureId": "fc-20261203-03",
+      "pdfRow": 3,
+      "homeDisplay": "ပါစို",
+      "awayDisplay": "ဆီးဗီးလား",
+      "leagueDisplay": "စပိန် ဘုရင့်ဖလား",
+      "sourceKickoff": "00:30",
+      "kickoff": "00:30",
+      "kickoffUtc": "2026-12-03T18:00Z",
+      "upperTeam": "ဆီးဗီးလား",
+      "bodyOdds": "2+70",
+      "goalTotalOdds": "3-40",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401936409"
+      ],
+      "researchGaps": [
+        "home: current competitive last-five incomplete (1/5); no friendlies or obsolete season substituted"
+      ],
+      "aiModelDataStatus": "unavailable"
+    },
+    {
+      "fixtureId": "fc-20261203-04",
+      "pdfRow": 4,
+      "homeDisplay": "အဗီလာ",
+      "awayDisplay": "ဂီတာဖေး",
+      "leagueDisplay": "စပိန် ဘုရင့်ဖလား",
+      "sourceKickoff": "00:30",
+      "kickoff": "00:30",
+      "kickoffUtc": "2026-12-03T18:00Z",
+      "upperTeam": "ဂီတာဖေး",
+      "bodyOdds": "1+15",
+      "goalTotalOdds": "2-70",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401936420",
+        "https://www.getafecf.com/partidos/temporada-2026-2027-copa-del-rey-4-real-avila-vs-getafe-cf-5247",
+        "https://www.getafecf.com/partidos/temporada-2026-2027-copa-del-rey-4-real-avila-vs-getafe-cf-5247",
+        "https://www.getafecf.com/partidos/temporada-2026-2027-copa-del-rey-4-real-avila-vs-getafe-cf-5247"
+      ],
+      "researchGaps": [
+        "home: current competitive last-five incomplete (1/5); no friendlies or obsolete season substituted"
+      ],
+      "aiModelDataStatus": "unavailable"
+    },
+    {
+      "fixtureId": "fc-20261203-05",
+      "pdfRow": 5,
+      "homeDisplay": "ကိုရီယာ",
+      "awayDisplay": "မာလာဂါ",
+      "leagueDisplay": "စပိန် ဘုရင့်ဖလား",
+      "sourceKickoff": "02:30",
+      "kickoff": "02:30",
+      "kickoffUtc": "2026-12-03T20:00Z",
+      "upperTeam": "မာလာဂါ",
+      "bodyOdds": "-100",
+      "goalTotalOdds": "3+80",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401936407"
+      ],
+      "researchGaps": [
+        "home: current competitive last-five incomplete (1/5); no friendlies or obsolete season substituted"
+      ],
+      "aiModelDataStatus": "unavailable"
+    },
+    {
+      "fixtureId": "fc-20261203-06",
+      "pdfRow": 6,
+      "homeDisplay": "ဂျီရန်",
+      "awayDisplay": "ဗလင်စီယာ",
+      "leagueDisplay": "စပိန် ဘုရင့်ဖလား",
+      "sourceKickoff": "02:30",
+      "kickoff": "02:30",
+      "kickoffUtc": "2026-12-03T20:00Z",
+      "upperTeam": "ဗလင်စီယာ",
+      "bodyOdds": "1+30",
+      "goalTotalOdds": "3+45",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401936410"
+      ],
+      "researchGaps": [
+        "home: current competitive last-five incomplete (1/5); no friendlies or obsolete season substituted"
+      ],
+      "aiModelDataStatus": "unavailable"
+    },
+    {
+      "fixtureId": "fc-20261203-07",
+      "pdfRow": 7,
+      "homeDisplay": "ဇာရာဂိုဇာ",
+      "awayDisplay": "ဘားဂိုစ့်",
+      "leagueDisplay": "စပိန် ဘုရင့်ဖလား",
+      "sourceKickoff": "02:30",
+      "kickoff": "02:30",
+      "kickoffUtc": "2026-12-03T20:00Z",
+      "upperTeam": "ဇာရာဂိုဇာ",
+      "bodyOdds": "-30",
+      "goalTotalOdds": "2-55",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401936419"
+      ],
+      "researchGaps": [
+        "home: current competitive last-five incomplete (1/5); no friendlies or obsolete season substituted"
+      ],
+      "aiModelDataStatus": "unavailable"
+    },
+    {
+      "fixtureId": "fc-20261203-08",
+      "pdfRow": 8,
+      "homeDisplay": "အမော်ရီဘိုင်တာ",
+      "awayDisplay": "အိုဆာစူနာ",
+      "leagueDisplay": "စပိန် ဘုရင့်ဖလား",
+      "sourceKickoff": "02:30",
+      "kickoff": "02:30",
+      "kickoffUtc": "2026-12-03T20:00Z",
+      "upperTeam": "အိုဆာစူနာ",
+      "bodyOdds": "1-30",
+      "goalTotalOdds": "3+30",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401936418"
+      ],
+      "researchGaps": [
+        "home: current competitive last-five incomplete (1/5); no friendlies or obsolete season substituted"
+      ],
+      "aiModelDataStatus": "unavailable"
+    },
+    {
+      "fixtureId": "fc-20261203-09",
+      "pdfRow": 9,
+      "homeDisplay": "အမ်မန်း",
+      "awayDisplay": "ယူထရက်",
+      "leagueDisplay": "နယ်သာလန် ဖလား",
+      "sourceKickoff": "00:15",
+      "kickoff": "00:15",
+      "kickoffUtc": "2026-12-03T17:45Z",
+      "upperTeam": "ယူထရက်",
+      "bodyOdds": "1-10",
+      "goalTotalOdds": "3-60",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401932561"
+      ],
+      "researchGaps": [],
+      "aiModelDataStatus": "verified-current-competitive-form"
+    },
+    {
+      "fixtureId": "fc-20261203-10",
+      "pdfRow": 10,
+      "homeDisplay": "ရိုဒါ",
+      "awayDisplay": "ဗိုလန်ဒမ်",
+      "leagueDisplay": "နယ်သာလန် ဖလား",
+      "sourceKickoff": "01:30",
+      "kickoff": "01:30",
+      "kickoffUtc": "2026-12-03T19:00Z",
+      "upperTeam": "ရိုဒါ",
+      "bodyOdds": "1-60",
+      "goalTotalOdds": "3-80",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401932630"
+      ],
+      "researchGaps": [
+        "away: current competitive last-five incomplete (2/5); no friendlies or obsolete season substituted"
+      ],
+      "aiModelDataStatus": "unavailable"
+    },
+    {
+      "fixtureId": "fc-20261203-11",
+      "pdfRow": 11,
+      "homeDisplay": "ဗားဘတ်",
+      "awayDisplay": "အော်ဂရီတီ",
+      "leagueDisplay": "ဆွီဒင် စူပါတန် ပလေးအော့",
+      "sourceKickoff": "00:30",
+      "kickoff": "00:30",
+      "kickoffUtc": "2026-12-03T18:00Z",
+      "upperTeam": "ဗားဘတ်",
+      "bodyOdds": "-10",
+      "goalTotalOdds": "3+70",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401933915"
+      ],
+      "researchGaps": [
+        "home: current competitive last-five incomplete (2/5); no friendlies or obsolete season substituted"
+      ],
+      "aiModelDataStatus": "unavailable"
+    },
+    {
+      "fixtureId": "fc-20261203-12",
+      "pdfRow": 12,
+      "homeDisplay": "လင်းဘိုင်",
+      "awayDisplay": "နော့ဂျေးလန်",
+      "leagueDisplay": "ဒိန်းမတ် ဖလား",
+      "sourceKickoff": "01:30",
+      "kickoff": "01:30",
+      "kickoffUtc": "2026-12-03T19:00:00Z",
+      "upperTeam": "နော့ဂျေးလန်",
+      "bodyOdds": "1+30",
+      "goalTotalOdds": "3-20",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.dbusjaelland.dk/resultater/stadium/252/kampprogram",
+        "https://fodboldstat.dk/kamp/lyngby-fc-nordsjaelland-2026-12-03/"
+      ],
+      "researchGaps": [
+        "Matchday injuries and complete same-date 1X2 snapshot unavailable."
+      ],
+      "aiModelDataStatus": "verified-current-competitive-form"
+    },
+    {
+      "fixtureId": "fc-20261203-13",
+      "pdfRow": 13,
+      "homeDisplay": "ရှဘတ်ရီယတ်",
+      "awayDisplay": "အီတီဖတ်",
+      "leagueDisplay": "ဆော်ဒီ ပရိုလိဂ်",
+      "sourceKickoff": "21:10",
+      "kickoff": "21:10",
+      "kickoffUtc": "2026-12-03T14:40Z",
+      "upperTeam": "ရီယတ်",
+      "bodyOdds": "1+75",
+      "goalTotalOdds": "3+10",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401900440"
+      ],
+      "researchGaps": [],
+      "aiModelDataStatus": "verified-current-competitive-form"
+    },
+    {
+      "fixtureId": "fc-20261203-14",
+      "pdfRow": 14,
+      "homeDisplay": "ဘူရိုင်ဒက်",
+      "awayDisplay": "အာဘာ",
+      "leagueDisplay": "ဆော်ဒီ ပရိုလိဂ်",
+      "sourceKickoff": "21:15",
+      "kickoff": "21:15",
+      "kickoffUtc": "2026-12-03T14:45Z",
+      "upperTeam": "ဘူရိုင်ဒက်",
+      "bodyOdds": "1+60",
+      "goalTotalOdds": "2-100",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401900864"
+      ],
+      "researchGaps": [],
+      "aiModelDataStatus": "verified-current-competitive-form"
+    },
+    {
+      "fixtureId": "fc-20261203-15",
+      "pdfRow": 15,
+      "homeDisplay": "ဟီလယ်ရီယတ်",
+      "awayDisplay": "ဒီရီယတ်",
+      "leagueDisplay": "ဆော်ဒီ ပရိုလိဂ်",
+      "sourceKickoff": "00:00",
+      "kickoff": "00:00",
+      "kickoffUtc": "2026-12-03T17:30Z",
+      "upperTeam": "ဟီလယ်ရီယတ်",
+      "bodyOdds": "2+30",
+      "goalTotalOdds": "4+90",
+      "sourceTimeCorrection": null,
+      "researchSources": [
+        "https://www.espn.com/soccer/match/_/gameId/401900867"
+      ],
+      "researchGaps": [],
+      "aiModelDataStatus": "verified-current-competitive-form"
+    }
+  ],
+  "vipInternet": {
+    "independentWebVerified": 2,
+    "ownerPDFInternet": 13
+  },
+  "yesterday": {
+    "confirmed": 30,
+    "pending": 0,
+    "pendingIds": []
+  },
+  "maungResults": {
+    "verified": 26,
+    "pending": 0
+  },
+  "releaseStatus": "Source limitations explicitly retained; live browser QA pending",
+  "resultsPublishedCommit": "41162403e04acc89f5f52bd0909150a1b72fcb6a",
+  "previewScope": {
+    "ownerInstructionDate": "2026-12-03",
+    "leagues": [
+      "England Premier League",
+      "Italy",
+      "Spain"
+    ],
+    "previewRows": 8,
+    "oddsRows": 15,
+    "specialCount": 2
+  },
+  "specialChoices": [
+    "fc-20261203-01",
+    "fc-20261203-02"
+  ]
+}
