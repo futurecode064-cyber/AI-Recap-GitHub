@@ -531,5 +531,6 @@
     "fc-20261204-02",
     "fc-20261204-05"
   ],
-  "releaseStatus": "candidate-source-and-structure-audit"
+  "releaseStatus": "Published; desktop live and real-file checks passed; mobile QA not performed",
+  "publicationCommit": "52cee9719a0b7c74f0793b2632d6611609ecd5a7"
 }

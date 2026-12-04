@@ -24,6 +24,327 @@
     "failed": 2,
     "reason": "Existing obsolete version pins and tests expecting the suspended BCF site; time helper tests pass and clock implementation unchanged."
   },
-  "live": "pending production deployment",
-  "downloads": "pending live PNG/ZIP inspection"
+  "live": {
+    "routes": [
+      "/",
+      "/ykz-family/",
+      "/bw-sport/",
+      "/ko-thet-family/",
+      "/kmm-sport-hub/",
+      "/future-code-journal/",
+      "/goal-zone-english/"
+    ],
+    "previewsPerRoute": 7,
+    "specialChoices": 2,
+    "mainTips": 15,
+    "mainProbabilities": 15,
+    "odds": 15,
+    "yesterdayFinished": 15,
+    "mainAndEnglishNews": 10,
+    "englishArticleAndOddsMyanmarText": false,
+    "GoalZoneMM": "PASS desktop publication and PNG",
+    "GoalZoneEN": "PASS desktop publication, odds, news, PNG and all-section ZIP"
+  },
+  "downloads": {
+    "v2two": {
+      "bytes": 363987,
+      "size": [
+        1200,
+        1038
+      ]
+    },
+    "v2three": {
+      "bytes": 549196,
+      "size": [
+        1200,
+        1559
+      ]
+    },
+    "v2zip": {
+      "bytes": 1287012,
+      "files": [
+        [
+          "ပွဲကြိုသုံးသပ်ချက် Version 2/Preview-V2-01.png",
+          [
+            1200,
+            1559
+          ]
+        ],
+        [
+          "ပွဲကြိုသုံးသပ်ချက် Version 2/Preview-V2-02.png",
+          [
+            1200,
+            1559
+          ]
+        ],
+        [
+          "ပွဲကြိုသုံးသပ်ချက် Version 2/Preview-V2-03.png",
+          [
+            1200,
+            517
+          ]
+        ]
+      ],
+      "exportNotes": null
+    },
+    "belgianOdds": {
+      "bytes": 363761,
+      "size": [
+        2160,
+        540
+      ]
+    },
+    "allOddsV2": {
+      "bytes": 722739,
+      "size": [
+        2040,
+        2558
+      ]
+    },
+    "englishPreview": {
+      "bytes": 1331185,
+      "size": [
+        1200,
+        1275
+      ]
+    },
+    "englishNews": {
+      "bytes": 5057716,
+      "size": [
+        2400,
+        3562
+      ]
+    },
+    "englishZip": {
+      "bytes": 106442362,
+      "files": [
+        [
+          "preview/GOAL-ZONE-2026-12-04-preview-each-01-of-07.png",
+          [
+            1200,
+            1275
+          ]
+        ],
+        [
+          "preview/GOAL-ZONE-2026-12-04-preview-each-02-of-07.png",
+          [
+            1200,
+            1229
+          ]
+        ],
+        [
+          "preview/GOAL-ZONE-2026-12-04-preview-each-03-of-07.png",
+          [
+            1200,
+            1275
+          ]
+        ],
+        [
+          "preview/GOAL-ZONE-2026-12-04-preview-each-04-of-07.png",
+          [
+            1200,
+            1275
+          ]
+        ],
+        [
+          "preview/GOAL-ZONE-2026-12-04-preview-each-05-of-07.png",
+          [
+            1200,
+            1229
+          ]
+        ],
+        [
+          "preview/GOAL-ZONE-2026-12-04-preview-each-06-of-07.png",
+          [
+            1200,
+            1275
+          ]
+        ],
+        [
+          "preview/GOAL-ZONE-2026-12-04-preview-each-07-of-07.png",
+          [
+            1200,
+            1275
+          ]
+        ],
+        [
+          "special/GOAL-ZONE-2026-12-04-special-each-01-of-02.png",
+          [
+            1200,
+            1505
+          ]
+        ],
+        [
+          "special/GOAL-ZONE-2026-12-04-special-each-02-of-02.png",
+          [
+            1200,
+            1551
+          ]
+        ],
+        [
+          "odds/GOAL-ZONE-2026-12-04-odds-single-01-of-01.png",
+          [
+            1200,
+            3162
+          ]
+        ],
+        [
+          "results/GOAL-ZONE-2026-12-04-results-two-01-of-02.png",
+          [
+            1200,
+            2591
+          ]
+        ],
+        [
+          "results/GOAL-ZONE-2026-12-04-results-two-02-of-02.png",
+          [
+            1200,
+            2461
+          ]
+        ],
+        [
+          "ai/GOAL-ZONE-2026-12-04-ai-two-01-of-02.png",
+          [
+            4368,
+            1669
+          ]
+        ],
+        [
+          "ai/GOAL-ZONE-2026-12-04-ai-two-02-of-02.png",
+          [
+            3272,
+            1369
+          ]
+        ],
+        [
+          "probability/GOAL-ZONE-2026-12-04-probability-single-01-of-01.png",
+          [
+            7656,
+            2572
+          ]
+        ],
+        [
+          "news/GOAL-ZONE-2026-12-04-news-each-01-of-10.png",
+          [
+            2400,
+            4218
+          ]
+        ],
+        [
+          "news/GOAL-ZONE-2026-12-04-news-each-02-of-10.png",
+          [
+            2400,
+            4472
+          ]
+        ],
+        [
+          "news/GOAL-ZONE-2026-12-04-news-each-03-of-10.png",
+          [
+            2400,
+            4218
+          ]
+        ],
+        [
+          "news/GOAL-ZONE-2026-12-04-news-each-04-of-10.png",
+          [
+            2400,
+            4218
+          ]
+        ],
+        [
+          "news/GOAL-ZONE-2026-12-04-news-each-05-of-10.png",
+          [
+            2400,
+            4218
+          ]
+        ],
+        [
+          "news/GOAL-ZONE-2026-12-04-news-each-06-of-10.png",
+          [
+            2400,
+            4116
+          ]
+        ],
+        [
+          "news/GOAL-ZONE-2026-12-04-news-each-07-of-10.png",
+          [
+            2400,
+            4218
+          ]
+        ],
+        [
+          "news/GOAL-ZONE-2026-12-04-news-each-08-of-10.png",
+          [
+            2400,
+            4218
+          ]
+        ],
+        [
+          "news/GOAL-ZONE-2026-12-04-news-each-09-of-10.png",
+          [
+            2400,
+            4116
+          ]
+        ],
+        [
+          "news/GOAL-ZONE-2026-12-04-news-each-10-of-10.png",
+          [
+            2400,
+            4320
+          ]
+        ]
+      ],
+      "exportNotes": null
+    },
+    "myanmarNews": {
+      "bytes": 5538537,
+      "size": [
+        2400,
+        3702
+      ]
+    },
+    "ykz": {
+      "bytes": 966438,
+      "size": [
+        1200,
+        1229
+      ]
+    },
+    "bw": {
+      "bytes": 938093,
+      "size": [
+        1200,
+        1229
+      ]
+    },
+    "ko-thet": {
+      "bytes": 995014,
+      "size": [
+        1200,
+        1229
+      ]
+    },
+    "kmm": {
+      "bytes": 971494,
+      "size": [
+        1200,
+        1229
+      ]
+    },
+    "goalmm": {
+      "bytes": 1966281,
+      "size": [
+        1200,
+        1439
+      ]
+    }
+  },
+  "publicationCommit": "52cee9719a0b7c74f0793b2632d6611609ecd5a7",
+  "cloudflareDeployment": "3b26cc58-4492-4829-9d8f-6527f9ed9424",
+  "cloudflareStatus": "success",
+  "limitations": [
+    "Dedicated mobile viewport not exercised in the available browser interface.",
+    "Historical automated suites still contain obsolete hardcoded cache versions, expected logo counts and suspended BCF requirements; current-source asset/structure/V2 checks passed."
+  ],
+  "releaseStatus": "Published; desktop live and real-file checks passed; mobile QA not performed"
 }
