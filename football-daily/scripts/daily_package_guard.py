@@ -65,9 +65,9 @@ for m in choices:
 for m in ms:
     check(m.get('oddsVerifiedDate')==str(day) or bool(m.get('oddsUnavailableReason')),f"{m.get('fixtureId')}: 1X2 not reverified for today's probability section")
 tids={x.get('fixtureId') for x in t.get('items',[])}
-for ident in byid:check(ident in tids,f'{ident}: VIP source or explicit unavailable record missing')
+for ident in {x.get('fixtureId') for x in rows}:check(ident in tids,f'{ident}: VIP source or explicit unavailable record missing')
 for item in t.get('items',[]):
-    check(item.get('fixtureId') in byid,'Tips contain unknown fixture')
+    check(item.get('fixtureId') in {x.get('fixtureId') for x in rows},'Tips contain unknown fixture')
     check(bool(item.get('unavailableReason')) or all(item.get(f) for f in ['score','sourceUrl','sourceName','sourceDate']),'VIP tip lacks provenance')
 check(n.get('date')==str(day),'News is stale');check(len(n.get('items',[]))==10,'News must contain ten items')
 # Goal Zone English mirror: owner's required seventh daily publication route (2026-11-16).

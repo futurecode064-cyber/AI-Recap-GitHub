@@ -1,3 +1,7 @@
+## Owner correction — 2026-12-04: standing preview scope
+
+Include current PDF fixtures from Premier League, Championship, LaLiga, Serie A, Bundesliga, Ligue 1, Champions League, Europa League, Conference League and domestic cups in England, Spain, Italy, Germany and France whenever played. The three-league limit on 2026-12-03 was a one-day exception only. It must never silently replace the standing format. All other PDF rows remain in odds and the three independent tips columns. Special Choices: two. New same-day exceptions expire with that edition unless the owner explicitly says otherwise. This owner correction takes priority over older conflicting scope/count instructions below.
+
 ## Owner clarification — 2026-11-26: football-only published prose
 
 Evaluate handicap and total-goals prices privately when deciding between teams, Over or Under. NEVER include odds/prices, required goal margins, partial settlements, profit/loss percentages, or price/value arguments in published preview prose, V2/V3/V4 summaries, Special Choice or their English translations. Public reasoning must explain verified form, attacking/defensive performance, availability and tactics. Keep the final selected team/Over/Under consistent. Existing separate odds tables and market fields remain intact. This overrides the earlier instruction to explain price requirements inside the article.

@@ -1,3 +1,7 @@
+## Owner correction — 2026-12-04: permanent preview competition scope
+
+The owner clarified that the 2026-12-03 restriction to Premier League, Serie A and LaLiga applied to that edition only. It is NOT a permanent format change. On every invoked daily edition include every available fixture in the current owner PDF from: Premier League, Championship, LaLiga, Serie A, Bundesliga, Ligue 1, UEFA Champions League, Europa League, Conference League, and domestic cup competitions in England, Spain, Italy, Germany and France. Retain ALL PDF fixtures in odds, probabilities and VIP Internet / Bookies / AI Tips, even when outside the preview competition list. Explicit same-day exclusions apply only to that day unless the owner expressly makes them permanent. Special Choice count is two under the current owner instruction. Preserve existing article/card/export formats.
+
 ## Owner clarification — 2026-11-26: football-only published prose
 
 Evaluate handicap and total-goals prices privately when deciding between teams, Over or Under. NEVER include odds/prices, required goal margins, partial settlements, profit/loss percentages, or price/value arguments in published preview prose, V2/V3/V4 summaries, Special Choice or their English translations. Public reasoning must explain verified form, attacking/defensive performance, availability and tactics. Keep the final selected team/Over/Under consistent. Existing separate odds tables and market fields remain intact. This overrides the earlier instruction to explain price requirements inside the article.

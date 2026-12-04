@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "candidate": {
+    "previews": 7,
+    "odds": 15,
+    "tips": 15,
+    "news": 10,
+    "special": 2
+  },
+  "structural": "PASS",
+  "previewV2": "PASS",
+  "assetCoverage": {
+    "fixtures": 15,
+    "leagues": 12,
+    "localCrests": 42,
+    "status": "PASS"
+  },
+  "focusedTests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "legacyClockSuite": {
+    "passed": 1,
+    "failed": 2,
+    "reason": "Existing obsolete version pins and tests expecting the suspended BCF site; time helper tests pass and clock implementation unchanged."
+  },
+  "live": "pending production deployment",
+  "downloads": "pending live PNG/ZIP inspection"
+}

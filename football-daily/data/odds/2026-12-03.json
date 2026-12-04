@@ -26,7 +26,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": true,
       "specialChoice": true,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401878749",
@@ -255,7 +255,11 @@
           "sourceDateKind": "verified-snapshot-date"
         }
       },
-      "specialChoiceRank": 1
+      "specialChoiceRank": 1,
+      "finalScore": "1-1",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878749",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-02",
@@ -277,7 +281,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": true,
       "specialChoice": true,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401912261",
@@ -500,7 +504,11 @@
       "specialChoiceRank": 2,
       "specialAnalysisParagraphs": [
         "ဂျူဗင်တပ်နဲ့ ဆက်စူအိုလိုပွဲအတွက် အထူးရွေးချယ်မှုကို အသင်းနာမည်နဲ့ အိမ်ကွင်းအားသာချက်တစ်ခုတည်းအပေါ် မတည်ဆောက်ထားပါဘူး။ ဂျူဗင်တပ်က အိုမိုနီယာနဲ့ ဗင်နီဇီယာကို အိမ်ကွင်းမှာ ဂိုးပြတ်နိုင်ခဲ့ပေမယ့် ကိုမိုကွင်းမှာ ဂိုးမသွင်းနိုင်ဘဲ ရှုံးခဲ့တာက တိုက်စစ်အရှိန်ဟာ ပွဲတိုင်းတူညီမနေကြောင်း ပြထားပါတယ်။ ကွင်းလယ်မှာ လိုကာတယ်လီနဲ့ သူရမ်၊ ဖန်တီးမှုပိုင်းမှာ ယီလ်ဒစ်တို့ မပါနိုင်သေးတာကြောင့် ဘောလုံးကို ရှေ့တန်းဆီ ပို့ပေးမယ့်လမ်းကြောင်းနဲ့ လူချင်းချိတ်ဆက်မှုကို ပြန်ညှိဖို့ လိုပါတယ်။ ကိုလိုမူအာနီက လိဂ်ပွဲပယ်ဖြစ်လို့ ဖလားပွဲမှာ ကစားခွင့်ရှိပေမယ့် တိုက်စစ်မှူးတစ်ဦး ရရှိနိုင်တာနဲ့ အခွင့်အရေးဖန်တီးမှု အလိုအလျောက်တိုးလာမယ်လို့ မတွက်ထားပါဘူး။ ဆက်စူအိုလိုဘက်မှာ လိဂ်ပေးဂိုးများနေတဲ့ ခံစစ်ကို လျှော့တွက်လို့မရသလို တည်ငြိမ်သွားပြီလို့လည်း မဆိုနိုင်သေးပါဘူး။ သို့သော် ဒါဗာဆာလက်အောက် နာပိုလီကို ဂိုးမရှိသရေထိန်းခဲ့တဲ့ နောက်ဆုံးပွဲက ဒီဖလားပွဲမှာလည်း နေရာကျဉ်းကျဉ်းထားပြီး ဂျူဗင်တပ်ကို အလယ်လမ်းက ဖြတ်သန်းရခက်အောင် ကစားနိုင်မယ့် အခြေခံဖြစ်ပါတယ်။ ဧည့်သည်က နောက်ဆုံးသုံးပွဲဆက် ဂိုးမသွင်းနိုင်တာကြောင့် တန်ပြန်တိုက်စစ်ရဲ့ အဆုံးသတ်ပိုင်းကိုလည်း ယုံကြည်စိတ်ချဖို့ ခက်နေပါတယ်။ ဂျူဗင်တပ်ရဲ့ အိမ်ကွင်းဂိုးသွင်းနိုင်စွမ်းက ဒီရွေးချယ်မှုအတွက် အဓိကစိန်ခေါ်မှုဖြစ်ပေမယ့် ကွင်းလယ်လူမစုံမှုနဲ့ ဆက်စူအိုလိုရဲ့ လတ်တလော ခံစစ်ကိုဦးစားပေးလာနိုင်မှု၊ တိုက်စစ်အဆုံးသတ်အားနည်းမှုတို့ကို ပေါင်းသုံးသပ်ပြီး ဂိုးအောက်ကို ရွေးချယ်ပါတယ်။"
-      ]
+      ],
+      "finalScore": "2-1",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401912261",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-03",
@@ -522,7 +530,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401936409",
@@ -740,7 +748,11 @@
       "drawOdds": 4.95,
       "awayOdds": 1.25,
       "oddsVerifiedDate": "2026-12-03",
-      "oddsProvider": "StevenHills (via Rezilta)"
+      "oddsProvider": "StevenHills (via Rezilta)",
+      "finalScore": "1-8",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936409",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-04",
@@ -762,7 +774,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401936420",
@@ -979,7 +991,11 @@
           "independentWebVerification": "verified",
           "sourceUrl": "https://www.bettingtips1x2.com/tips/2026-12-03.html"
         }
-      }
+      },
+      "finalScore": "1-0",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936420",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-05",
@@ -1001,7 +1017,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401936407",
@@ -1217,7 +1233,11 @@
           "independentWebVerification": "verified",
           "sourceUrl": "https://www.bettingtips1x2.com/tips/2026-12-03.html"
         }
-      }
+      },
+      "finalScore": "0-2",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936407",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-06",
@@ -1239,7 +1259,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401936410",
@@ -1455,7 +1475,11 @@
           "independentWebVerification": "verified",
           "sourceUrl": "https://www.bettingtips1x2.com/tips/2026-12-03.html"
         }
-      }
+      },
+      "finalScore": "0-2",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936410",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-07",
@@ -1477,7 +1501,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401936419",
@@ -1695,7 +1719,11 @@
           "independentWebVerification": "verified",
           "sourceUrl": "https://www.bettingtips1x2.com/tips/2026-12-03.html"
         }
-      }
+      },
+      "finalScore": "5-0",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936419",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-08",
@@ -1717,7 +1745,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401936418",
@@ -1933,7 +1961,11 @@
           "independentWebVerification": "verified",
           "sourceUrl": "https://www.bettingtips1x2.com/tips/2026-12-03.html"
         }
-      }
+      },
+      "finalScore": "0-3",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401936418",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-09",
@@ -1955,7 +1987,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": false,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401932561",
@@ -2167,7 +2199,11 @@
           "sourceUrl": "https://www.accuratestakes.com/match/1648193-emmen-vs-utrecht"
         }
       },
-      "previewExclusionReason": "Owner 2026-12-03: previews limited to England Premier League, Italy and Spain."
+      "previewExclusionReason": "Owner 2026-12-03: previews limited to England Premier League, Italy and Spain.",
+      "finalScore": "2-5",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932561",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-10",
@@ -2189,7 +2225,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": false,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401932630",
@@ -2404,7 +2440,12 @@
           "sourceUrl": "https://www.accurena.com/match/1648199-roda-vs-rkav-volendam"
         }
       },
-      "previewExclusionReason": "Owner 2026-12-03: previews limited to England Premier League, Italy and Spain."
+      "previewExclusionReason": "Owner 2026-12-03: previews limited to England Premier League, Italy and Spain.",
+      "finalScore": "2-2",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932630",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes",
+      "shootoutScore": "4-5"
     },
     {
       "fixtureId": "fc-20261203-11",
@@ -2426,7 +2467,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": false,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401933915",
@@ -2628,7 +2669,11 @@
       "drawOdds": 3.21,
       "awayOdds": 2.55,
       "oddsVerifiedDate": "2026-12-03",
-      "oddsProvider": "StevenHills (via Rezilta)"
+      "oddsProvider": "StevenHills (via Rezilta)",
+      "finalScore": "1-1",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401933915",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-12",
@@ -2650,7 +2695,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": false,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.dbusjaelland.dk/resultater/stadium/252/kampprogram",
@@ -2836,7 +2881,11 @@
       "drawOdds": 3.7,
       "awayOdds": 1.65,
       "oddsVerifiedDate": "2026-12-03",
-      "oddsProvider": "StevenHills (via Rezilta)"
+      "oddsProvider": "StevenHills (via Rezilta)",
+      "finalScore": "4-0",
+      "resultSourceUrl": "https://www.footlive.com/score/lyngby-bk-vs-fc-nordsjaelland-2026-12-03/",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-13",
@@ -2858,7 +2907,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": false,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401900440",
@@ -3091,7 +3140,11 @@
         "pdfRow": 13,
         "verifiedDate": "2026-12-03",
         "sourceFixtureId": "fc-20261203-13"
-      }
+      },
+      "finalScore": "1-0",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401900440",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-14",
@@ -3113,7 +3166,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": false,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401900864",
@@ -3338,7 +3391,11 @@
           "sourceUrl": "https://www.bettingtips1x2.com/tips/2026-12-03.html"
         }
       },
-      "previewExclusionReason": "Owner 2026-12-03: previews limited to England Premier League, Italy and Spain."
+      "previewExclusionReason": "Owner 2026-12-03: previews limited to England Premier League, Italy and Spain.",
+      "finalScore": "2-1",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401900864",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     },
     {
       "fixtureId": "fc-20261203-15",
@@ -3360,7 +3417,7 @@
       "nightEditorialDate": "2026-12-03",
       "eligibleForPreview": false,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-03",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401900867",
@@ -3585,7 +3642,11 @@
       "drawOdds": 5.69,
       "awayOdds": 9,
       "oddsVerifiedDate": "2026-12-03",
-      "oddsProvider": "StevenHills (via Rezilta)"
+      "oddsProvider": "StevenHills (via Rezilta)",
+      "finalScore": "3-0",
+      "resultSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401900867",
+      "resultVerifiedDate": "2026-12-04",
+      "resultScope": "90-minutes"
     }
   ],
   "publicationStatus": "PARTIAL",
