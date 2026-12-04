@@ -3,11 +3,11 @@
   "reportDate": "2026-12-04",
   "published": true,
   "sourceType": "dedicated-maung-pdf",
-  "sourcePDF": "4 မောင်း.pdf",
-  "sourceSHA256": "b50b54a72479387beb5f5e84d0ee55debad81381156db82fbbd680b6f084ba21",
-  "sourceRows": 18,
+  "sourcePDF": "4 မောင်း(1).pdf",
+  "sourceSHA256": "5a2b9197048b09df63cf92e356a7d0df2ded66123cb1def216491b4933a4f5f7",
+  "sourceRows": 23,
   "sourceFont": "W49ArtHouse-2009",
-  "transcription": "Manual transcription of source legacy font codes; original time and odds retained, league labels in English; source league classifications retained. Source team labels are phonetic transcriptions, not independent fixture verification.",
+  "transcription": "Revised dedicated source PDF: manual phonetic transcription of legacy font codes; original source odds retained; ပိတ် represented as CLOSE; source league classifications retained. Source labels are not independent fixture verification.",
   "rows": [
     {
       "id": "maung-20261204-01",
@@ -157,7 +157,7 @@
       "body": "-45",
       "upper": "ဂရိုနင်ဂမ်",
       "lower": "တယ်စတာ",
-      "total": "3=",
+      "total": "CLOSE",
       "league": "Netherlands League",
       "upperIsAway": true,
       "result": "",
@@ -170,9 +170,89 @@
       }
     },
     {
+      "id": "maung-20261204-19",
+      "fixtureId": "maung-20261204-19",
+      "time": "1:30 AM",
+      "body": "-55",
+      "upper": "မက်ထရစ်",
+      "lower": "ဒေါ့ဒရီးချက်",
+      "total": "3+35",
+      "league": "Netherlands League",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "မက်ထရစ်",
+      "sourceAway": "ဒေါ့ဒရီးချက်",
+      "sourceLegacy": {
+        "home": "rufx&pf",
+        "away": "a'gh'&Dcsuf",
+        "upper": "rufx&pf"
+      },
+      "sourceRow": 9
+    },
+    {
+      "id": "maung-20261204-20",
+      "fixtureId": "maung-20261204-20",
+      "time": "1:30 AM",
+      "body": "1+5",
+      "upper": "အယ်မ်မန်",
+      "lower": "ဝဲဝစ်ရှ်",
+      "total": "CLOSE",
+      "league": "Netherlands League",
+      "upperIsAway": true,
+      "result": "",
+      "sourceHome": "ဝဲဝစ်ရှ်",
+      "sourceAway": "အယ်မ်မန်",
+      "sourceLegacy": {
+        "home": "0J0pS f",
+        "away": "t,fcrm",
+        "upper": "t,fcrm"
+      },
+      "sourceRow": 10
+    },
+    {
+      "id": "maung-20261204-21",
+      "fixtureId": "maung-20261204-21",
+      "time": "1:30 AM",
+      "body": "1+5",
+      "upper": "အဲမာစီးတီး",
+      "lower": "တော့အော့စ်",
+      "total": "CLOSE",
+      "league": "Netherlands League",
+      "upperIsAway": true,
+      "result": "",
+      "sourceHome": "တော့အော့စ်",
+      "sourceAway": "အဲမာစီးတီး",
+      "sourceLegacy": {
+        "home": "awmhatmh",
+        "away": "tJrmpD;wD;",
+        "upper": "tJrmpD;wD;"
+      },
+      "sourceRow": 11
+    },
+    {
+      "id": "maung-20261204-22",
+      "fixtureId": "maung-20261204-22",
+      "time": "1:30 AM",
+      "body": "-45",
+      "upper": "ဗစ်တက်စ်",
+      "lower": "ဗန်လို",
+      "total": "3+45",
+      "league": "Netherlands League",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဗစ်တက်စ်",
+      "sourceAway": "ဗန်လို",
+      "sourceLegacy": {
+        "home": "Apfwufpf",
+        "away": "Aefvkd",
+        "upper": "Apfwufpf"
+      },
+      "sourceRow": 12
+    },
+    {
       "id": "maung-20261204-09",
       "fixtureId": "maung-20261204-09",
-      "sourceRow": 9,
+      "sourceRow": 13,
       "time": "2:00 AM",
       "body": "1+85",
       "upper": "ပီဆာ",
@@ -192,7 +272,7 @@
     {
       "id": "maung-20261204-10",
       "fixtureId": "maung-20261204-10",
-      "sourceRow": 10,
+      "sourceRow": 14,
       "time": "1:30 AM",
       "body": "-40",
       "upper": "အန်နန်စီ",
@@ -212,7 +292,7 @@
     {
       "id": "maung-20261204-11",
       "fixtureId": "maung-20261204-11",
-      "sourceRow": 11,
+      "sourceRow": 15,
       "time": "1:30 AM",
       "body": "-35",
       "upper": "ဘိုလော့နီ",
@@ -232,7 +312,7 @@
     {
       "id": "maung-20261204-12",
       "fixtureId": "maung-20261204-12",
-      "sourceRow": 12,
+      "sourceRow": 16,
       "time": "1:30 AM",
       "body": "-35",
       "upper": "မက်ဇ်",
@@ -252,7 +332,7 @@
     {
       "id": "maung-20261204-13",
       "fixtureId": "maung-20261204-13",
-      "sourceRow": 13,
+      "sourceRow": 17,
       "time": "1:30 AM",
       "body": "1+95",
       "upper": "ဒီဂျွန်",
@@ -272,7 +352,7 @@
     {
       "id": "maung-20261204-14",
       "fixtureId": "maung-20261204-14",
-      "sourceRow": 14,
+      "sourceRow": 18,
       "time": "1:30 AM",
       "body": "-65",
       "upper": "ဂွိုင်းဂမ့်",
@@ -292,7 +372,7 @@
     {
       "id": "maung-20261204-15",
       "fixtureId": "maung-20261204-15",
-      "sourceRow": 15,
+      "sourceRow": 19,
       "time": "1:30 AM",
       "body": "-10",
       "upper": "မောင့်ပယ်လီယာ",
@@ -312,12 +392,12 @@
     {
       "id": "maung-20261204-16",
       "fixtureId": "maung-20261204-16",
-      "sourceRow": 16,
+      "sourceRow": 20,
       "time": "11:30 PM",
       "body": "-10",
       "upper": "ကရာကော့",
       "lower": "ကိုရိုနာ",
-      "total": "3=",
+      "total": "CLOSE",
       "league": "Poland League",
       "upperIsAway": false,
       "result": "",
@@ -332,27 +412,47 @@
     {
       "id": "maung-20261204-17",
       "fixtureId": "maung-20261204-17",
-      "sourceRow": 17,
+      "sourceRow": 21,
       "time": "11:30 PM",
       "body": "-50",
-      "upper": "လူဘင်",
-      "lower": "ဝစ္စလာ",
+      "upper": "ဝစ္စလာ",
+      "lower": "လူဘင်",
       "total": "2-60",
       "league": "Poland League",
-      "upperIsAway": false,
+      "upperIsAway": true,
       "result": "",
       "sourceHome": "လူဘင်",
       "sourceAway": "ဝစ္စလာ",
       "sourceLegacy": {
         "home": "vlbif",
         "away": "0pfpvm",
-        "upper": "vlbif"
+        "upper": "0pfpvm"
       }
+    },
+    {
+      "id": "maung-20261204-23",
+      "fixtureId": "maung-20261204-23",
+      "time": "11:30 PM",
+      "body": "-70",
+      "upper": "လက်နီကာ",
+      "lower": "ပိုဂွန်",
+      "total": "CLOSE",
+      "league": "Poland League 1",
+      "upperIsAway": true,
+      "result": "",
+      "sourceHome": "ပိုဂွန်",
+      "sourceAway": "လက်နီကာ",
+      "sourceLegacy": {
+        "home": "yd*k Gef",
+        "away": "vufeDum",
+        "upper": "vufeDum"
+      },
+      "sourceRow": 22
     },
     {
       "id": "maung-20261204-18",
       "fixtureId": "maung-20261204-18",
-      "sourceRow": 18,
+      "sourceRow": 23,
       "time": "12:30 AM",
       "body": "-70",
       "upper": "ဖာရန်စီဗာရိုစ့်",
