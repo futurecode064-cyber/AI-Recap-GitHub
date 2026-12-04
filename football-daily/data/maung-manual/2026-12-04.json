@@ -194,18 +194,18 @@
       "fixtureId": "maung-20261204-20",
       "time": "1:30 AM",
       "body": "1+5",
-      "upper": "အယ်ခမာ",
-      "lower": "ဝဲဝှစ်",
+      "upper": "ဝဲဝှစ်",
+      "lower": "အယ်ခမာ",
       "total": "CLOSE",
       "league": "Netherlands League",
-      "upperIsAway": true,
+      "upperIsAway": false,
       "result": "",
       "sourceHome": "ဝဲဝှစ်",
       "sourceAway": "အယ်ခမာ",
       "sourceLegacy": {
         "home": "0J0Spf",
         "away": "t,fcrm",
-        "upper": "t,fcrm"
+        "upper": "0J0Spf"
       },
       "sourceRow": 10
     },
