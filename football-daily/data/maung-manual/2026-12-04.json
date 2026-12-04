@@ -7,7 +7,7 @@
   "sourceSHA256": "5a2b9197048b09df63cf92e356a7d0df2ded66123cb1def216491b4933a4f5f7",
   "sourceRows": 23,
   "sourceFont": "W49ArtHouse-2009",
-  "transcription": "Revised dedicated source PDF: manual phonetic transcription of legacy font codes; original source odds retained; ပိတ် represented as CLOSE; source league classifications retained. Source labels are not independent fixture verification.",
+  "transcription": "Team labels transcribed character-by-character from W49ArtHouse-2009 legacy glyph codes in revised dedicated PDF, preserving original spelling rather than standardized football names. Source raw labels retained. Odds and source league classifications retained; not independent fixture verification.",
   "rows": [
     {
       "id": "maung-20261204-01",
@@ -24,9 +24,9 @@
       "sourceHome": "ဘိုလော့နာ",
       "sourceAway": "ရိုးမား",
       "sourceLegacy": {
-        "home": "bdak vmhem",
-        "away": "&d;k rm;",
-        "upper": "&d;k rm;"
+        "home": "bdkavmhem",
+        "away": "&dk;rm;",
+        "upper": "&dk;rm;"
       }
     },
     {
@@ -45,7 +45,7 @@
       "sourceAway": "အက်စ်ပန်ညို",
       "sourceLegacy": {
         "home": "tvmAufpf",
-        "away": "tufpfyefnKd",
+        "away": "tufpfyefndK",
         "upper": "tvmAufpf"
       }
     },
@@ -64,9 +64,9 @@
       "sourceHome": "ဘိုင်ယန်",
       "sourceAway": "ပတ်ဒါဘွန်း",
       "sourceLegacy": {
-        "home": "bdik f,ef",
+        "home": "bdkif,ef",
         "away": "ywf'gbGef;",
-        "upper": "bdik f,ef"
+        "upper": "bdkif,ef"
       }
     },
     {
@@ -104,9 +104,9 @@
       "sourceHome": "ရှက်ဖီးလ်ယူ",
       "sourceAway": "ဝက်စ်ဟမ်း",
       "sourceLegacy": {
-        "home": "&Suzf D;vf,l",
-        "away": "0uffpf[rf;",
-        "upper": "0uffpf[rf;"
+        "home": "&SufzD;vf,l",
+        "away": "0ufpf[rf;",
+        "upper": "0ufpf[rf;"
       }
     },
     {
@@ -116,16 +116,16 @@
       "time": "12:00 AM",
       "body": "1+85",
       "upper": "ဘီလီဖီးလ်",
-      "lower": "ဒိုင်နမို ဒရက်စ်ဒန်",
+      "lower": "ဒိုင်နမိုဒရက်စ်ဒန်",
       "total": "3+50",
       "league": "Bundesliga 2",
       "upperIsAway": false,
       "result": "",
       "sourceHome": "ဘီလီဖီးလ်",
-      "sourceAway": "ဒိုင်နမို ဒရက်စ်ဒန်",
+      "sourceAway": "ဒိုင်နမိုဒရက်စ်ဒန်",
       "sourceLegacy": {
         "home": "bDvDzD;vf",
-        "away": "'dik ferd'k &ufpf'ef",
+        "away": "'dkiferdk'&ufpf'ef",
         "upper": "bDvDzD;vf"
       }
     },
@@ -135,18 +135,18 @@
       "sourceRow": 7,
       "time": "12:00 AM",
       "body": "-10",
-      "upper": "အိုစွန်းနာဘရက်",
+      "upper": "အိုစ့်နာဘရက်",
       "lower": "ကော့ဘတ်",
       "total": "3+5",
       "league": "Bundesliga 2",
       "upperIsAway": true,
       "result": "",
       "sourceHome": "ကော့ဘတ်",
-      "sourceAway": "အိုစွန်းနာဘရက်",
+      "sourceAway": "အိုစ့်နာဘရက်",
       "sourceLegacy": {
         "home": "aumhbwf",
-        "away": "tdpk efh mb&uf",
-        "upper": "tdpk efh mb&uf"
+        "away": "tdkpfhemb&uf",
+        "upper": "tdkpfhemb&uf"
       }
     },
     {
@@ -165,8 +165,8 @@
       "sourceAway": "ဂရိုနင်ဂမ်",
       "sourceLegacy": {
         "home": "w,fpwm",
-        "away": "*&dek if*rf",
-        "upper": "*&dek if*rf"
+        "away": "*&dkeif*rf",
+        "upper": "*&dkeif*rf"
       }
     },
     {
@@ -175,13 +175,13 @@
       "time": "1:30 AM",
       "body": "-55",
       "upper": "မက်ထရစ်",
-      "lower": "ဒေါ့ဒရီးချက်",
+      "lower": "ဒေါ့ဒရီချက်",
       "total": "3+35",
       "league": "Netherlands League",
       "upperIsAway": false,
       "result": "",
       "sourceHome": "မက်ထရစ်",
-      "sourceAway": "ဒေါ့ဒရီးချက်",
+      "sourceAway": "ဒေါ့ဒရီချက်",
       "sourceLegacy": {
         "home": "rufx&pf",
         "away": "a'gh'&Dcsuf",
@@ -194,16 +194,16 @@
       "fixtureId": "maung-20261204-20",
       "time": "1:30 AM",
       "body": "1+5",
-      "upper": "အယ်မ်မန်",
-      "lower": "ဝဲဝစ်ရှ်",
+      "upper": "အယ်ခမာ",
+      "lower": "ဝဲဝှစ်",
       "total": "CLOSE",
       "league": "Netherlands League",
       "upperIsAway": true,
       "result": "",
-      "sourceHome": "ဝဲဝစ်ရှ်",
-      "sourceAway": "အယ်မ်မန်",
+      "sourceHome": "ဝဲဝှစ်",
+      "sourceAway": "အယ်ခမာ",
       "sourceLegacy": {
-        "home": "0J0pS f",
+        "home": "0J0Spf",
         "away": "t,fcrm",
         "upper": "t,fcrm"
       },
@@ -215,12 +215,12 @@
       "time": "1:30 AM",
       "body": "1+5",
       "upper": "အဲမာစီးတီး",
-      "lower": "တော့အော့စ်",
+      "lower": "တော့အော့",
       "total": "CLOSE",
       "league": "Netherlands League",
       "upperIsAway": true,
       "result": "",
-      "sourceHome": "တော့အော့စ်",
+      "sourceHome": "တော့အော့",
       "sourceAway": "အဲမာစီးတီး",
       "sourceLegacy": {
         "home": "awmhatmh",
@@ -244,7 +244,7 @@
       "sourceAway": "ဗန်လို",
       "sourceLegacy": {
         "home": "Apfwufpf",
-        "away": "Aefvkd",
+        "away": "Aefvdk",
         "upper": "Apfwufpf"
       },
       "sourceRow": 12
@@ -265,7 +265,7 @@
       "sourceAway": "ဆမ်ဒိုးရီးယား",
       "sourceLegacy": {
         "home": "yDqm",
-        "away": "qrf';dk &D;,m;",
+        "away": "qrf'dk;&D;,m;",
         "upper": "yDqm"
       }
     },
@@ -285,7 +285,7 @@
       "sourceAway": "လာဗယ်လွိုက်",
       "sourceLegacy": {
         "home": "tefeefpD",
-        "away": "vmA,fvKGd uf",
+        "away": "vmA,fvGdKuf",
         "upper": "tefeefpD"
       }
     },
@@ -304,9 +304,9 @@
       "sourceHome": "ဘိုလော့နီ",
       "sourceAway": "ပီရူး",
       "sourceLegacy": {
-        "home": "bdak vmheD",
+        "home": "bdkavmheD",
         "away": "yD&l;",
-        "upper": "bdak vmheD"
+        "upper": "bdkavmheD"
       }
     },
     {
@@ -315,14 +315,14 @@
       "sourceRow": 16,
       "time": "1:30 AM",
       "body": "-35",
-      "upper": "မက်ဇ်",
+      "upper": "မတ်ဇ်",
       "lower": "ကလဲယားမောင့်",
       "total": "3+90",
       "league": "Ligue 2",
       "upperIsAway": true,
       "result": "",
       "sourceHome": "ကလဲယားမောင့်",
-      "sourceAway": "မက်ဇ်",
+      "sourceAway": "မတ်ဇ်",
       "sourceLegacy": {
         "home": "uvJ,m;armifh",
         "away": "rwfZf",
@@ -336,16 +336,16 @@
       "time": "1:30 AM",
       "body": "1+95",
       "upper": "ဒီဂျွန်",
-      "lower": "ဆိုရှော့",
+      "lower": "ဆိုးရှော့",
       "total": "3+65",
       "league": "Ligue 2",
       "upperIsAway": false,
       "result": "",
       "sourceHome": "ဒီဂျွန်",
-      "sourceAway": "ဆိုရှော့",
+      "sourceAway": "ဆိုးရှော့",
       "sourceLegacy": {
         "home": "'D*Gsef",
-        "away": "qd;k a&Smh",
+        "away": "qdk;a&Smh",
         "upper": "'D*Gsef"
       }
     },
@@ -355,18 +355,18 @@
       "sourceRow": 18,
       "time": "1:30 AM",
       "body": "-65",
-      "upper": "ဂွိုင်းဂမ့်",
+      "upper": "ဂွိုင်ဂမ့်",
       "lower": "ဂရင်းနိုဘယ်",
       "total": "2-80",
       "league": "Ligue 2",
       "upperIsAway": true,
       "result": "",
       "sourceHome": "ဂရင်းနိုဘယ်",
-      "sourceAway": "ဂွိုင်းဂမ့်",
+      "sourceAway": "ဂွိုင်ဂမ့်",
       "sourceLegacy": {
-        "home": "*&if;edb k,f",
-        "away": "*GKd if*rfh",
-        "upper": "*GKd if*rfh"
+        "home": "*&if;edkb,f",
+        "away": "*GdKif*rfh",
+        "upper": "*dGKif*rfh"
       }
     },
     {
@@ -376,17 +376,17 @@
       "time": "1:30 AM",
       "body": "-10",
       "upper": "မောင့်ပယ်လီယာ",
-      "lower": "နန်တက်",
+      "lower": "နန့်တက်",
       "total": "2-75",
       "league": "Ligue 2",
       "upperIsAway": false,
       "result": "",
       "sourceHome": "မောင့်ပယ်လီယာ",
-      "sourceAway": "နန်တက်",
+      "sourceAway": "နန့်တက်",
       "sourceLegacy": {
-        "home": "armifyh ,fvD,m",
-        "away": "eef hwuf",
-        "upper": "armifyh ,fvD,m"
+        "home": "armifhy,fvD,m",
+        "away": "eefhwuf",
+        "upper": "armifhy,fvD,m"
       }
     },
     {
@@ -396,16 +396,16 @@
       "time": "11:30 PM",
       "body": "-10",
       "upper": "ကရာကော့",
-      "lower": "ကိုရိုနာ",
+      "lower": "ကိုရွန်နာ",
       "total": "CLOSE",
       "league": "Poland League",
       "upperIsAway": false,
       "result": "",
       "sourceHome": "ကရာကော့",
-      "sourceAway": "ကိုရိုနာ",
+      "sourceAway": "ကိုရွန်နာ",
       "sourceLegacy": {
         "home": "u&maumh",
-        "away": "ud&k Gefem",
+        "away": "udk&Gefem",
         "upper": "u&maumh"
       }
     },
@@ -415,14 +415,14 @@
       "sourceRow": 21,
       "time": "11:30 PM",
       "body": "-50",
-      "upper": "ဝစ္စလာ",
+      "upper": "ဝစ်စလာ",
       "lower": "လူဘင်",
       "total": "2-60",
       "league": "Poland League",
       "upperIsAway": true,
       "result": "",
       "sourceHome": "လူဘင်",
-      "sourceAway": "ဝစ္စလာ",
+      "sourceAway": "ဝစ်စလာ",
       "sourceLegacy": {
         "home": "vlbif",
         "away": "0pfpvm",
@@ -443,7 +443,7 @@
       "sourceHome": "ပိုဂွန်",
       "sourceAway": "လက်နီကာ",
       "sourceLegacy": {
-        "home": "yd*k Gef",
+        "home": "ydk*Gef",
         "away": "vufeDum",
         "upper": "vufeDum"
       },
@@ -465,8 +465,8 @@
       "sourceAway": "ဖာရန်စီဗာရိုစ့်",
       "sourceLegacy": {
         "home": "uGefpwefwm",
-        "away": "zm&efpDAm&dpk fh",
-        "upper": "zm&efpDAm&dpk fh"
+        "away": "zm&efpDAm&dkpfh",
+        "upper": "zm&efpDAm&dkpfh"
       }
     }
   ]
