@@ -175,6 +175,7 @@
     const current=[...document.querySelectorAll("#oddsList .odds-group")];
     if (!sheet?.matches?.length||!current.length)
       throw Error("Website ပေါက်ကြေးဇယား မရသေးပါ။");
+    if(sheet.reportDate!==date)throw Error("ပေါက်ကြေးဇယား ရက်စွဲ မကိုက်ညီပါ။");
     const leagues=[...new Set(sheet.matches.map(m=>m.league))];
     if (leagues.length!==current.length)
       throw Error("Website ပေါက်ကြေးဇယား မပြည့်စုံပါ။ Refresh လုပ်ကြည့်ပါ။");
@@ -210,7 +211,11 @@
       const source=live.get(league);
       if (!source) throw Error("လိဂ်ဇယား မတွေ့ပါ — "+league);
       const originals=sheet.matches.filter(m=>m.league===league);
-      const wanted=new Set(included.map(m=>originals.indexOf(m)));
+      // The workspace and iframe can fetch independent JSON objects for the same fixture.
+      // Match stable fixture identity, never JS object reference.
+      const fixtureKey=m=>String(m.fixtureId||[m.league,m.pdfRow||m.number||"",m.home,m.away].join("|"));
+      const positions=new Map(originals.map((m,i)=>[fixtureKey(m),i]));
+      const wanted=new Set(included.map(m=>positions.get(fixtureKey(m))??-1));
       if(wanted.has(-1)) throw Error("ပွဲစဉ်အချက်အလက် မကိုက်ညီပါ။");
       const group=source.cloneNode(true);
       if(goalZone()){
