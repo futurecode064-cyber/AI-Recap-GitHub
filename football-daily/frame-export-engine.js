@@ -186,20 +186,22 @@ async function exportAll(previewOnly){
    const rows=assignments[i].rows,label=studio.SECTION[section]+" · "+f.name;
    $("progressBar").style.width=Math.round((i/assignments.length)*100)+"%";
    studio.status("Frame "+(i+1)+"/"+assignments.length+" — "+label+" PNG ထုတ်နေသည်…");
-   if(!rows.length){warnings.push(label+" (ပွဲ/သတင်း မရှိ)");continue;}
+   if(!rows.length){warnings.push(label+" (ရွေးထားသည့်ရက်စွဲအတွက် Data မရှိ)");continue;}
    try{
     for await(const result of forSection(section,f,rows,studio.getSectionLayout(section))){
      // Watermark the final PNG for every section, including Preview and ZIP output.
      const finalBlob=await window.FCWatermark.applyBlob(result.blob,f);
-     if(previewOnly){
+     if(previewOnly||files===0){
       const prev=$("downPreviewImage");
       if(prev.dataset.url)URL.revokeObjectURL(prev.dataset.url);
       const url=URL.createObjectURL(finalBlob);
       prev.dataset.url=url;prev.src=url;prev.hidden=false;$("previewExportPlaceholder").hidden=true;
+      if(previewOnly){
       // The sample is also downloadable, but preview does not trigger a download.
       const a=$("downloadLink");a.hidden=false;a.href=url;a.download=result.name;a.textContent="⬇ Preview PNG Download";
       $("progressBar").style.width="100%";
       studio.status(label+" — PNG Preview ဖန်တီးပြီး။");return;
+      }
      }
      // Each section owns its filenames, including identically named frames.
      const folder=studio.SECTION[section].replace(/[\\/:*?"<>|]/g,"-");
@@ -216,7 +218,7 @@ async function exportAll(previewOnly){
   if(!files)throw Error("PNG ထုတ်နိုင်သော Data မရှိပါ။ "+warnings.join(" | "));
   $("progressBar").style.width="100%";
   const suffix=$("downSection").value==="all"?"all-sections":$("downSection").value;
-  studio.publishBlob(zip.finish(),"future-code-"+suffix+"-frames-"+studio.getDate()+".zip");
+  studio.publishBlob(zip.finish(),"future-code-"+suffix+"-frames-"+studio.getDate()+(warnings.length?"-partial":"")+".zip");
   studio.status(warnings.length?"ZIP ကို တစ်စိတ်တစ်ပိုင်းသာ ဖန်တီးနိုင်ခဲ့သည်။ PNG "+files+" ပုံ၊ မပါဝင်ခဲ့သည့်အပိုင်း: "+warnings.join(" | "):"PNG "+files+" ပုံပါသော ZIP အပြည့်အစုံ အဆင်သင့်ဖြစ်ပါပြီ။",warnings.length>0);
  }catch(err){console.error("Frame workspace export failed",err);studio.status("Export မအောင်မြင်ပါ — "+err.message,true);}
  finally{studio.setWorking(false);}
