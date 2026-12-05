@@ -260,6 +260,17 @@ function mergeLatestOdds(morning,update){
 }
 
 let loadedSheet=null;
+let workspaceSheetOverride=false;
+// Only the same-origin Frame Download Center can set its verified export dataset.
+window.FutureCodeOddsWorkspace=Object.freeze({setSheet(sheet){
+ if(!new URLSearchParams(location.search).has("frame-engine"))throw Error("Not a frame engine");
+ if(!sheet?.reportDate||!Array.isArray(sheet.matches)||!sheet.matches.length)throw Error("Invalid export sheet");
+ workspaceSheetOverride=true;
+ loadedSheet=sheet;
+ render(loadedSheet);
+ setupLeagueFilter(loadedSheet);
+ return loadedSheet;
+}});
 
 let selectedLeagues=new Set();
 function setupLeagueFilter(data){
@@ -346,6 +357,7 @@ async function load(){
   if(!response.ok)throw Error("HTTP "+response.status);
   const data=await response.json();
   if(data.reportDate!==day||!Array.isArray(data.matches))throw Error("invalid sheet");
+  if(workspaceSheetOverride)return;
   loadedSheet=mergeLatestOdds(data,null);render(loadedSheet);
   setupLeagueFilter(loadedSheet);
   // Supplemental afternoon sheet is optional; it NEVER creates a new section.
@@ -355,7 +367,7 @@ async function load(){
    const updated=await (window.FootballData?window.FootballData.fetch:fetch)(latestUrl.href,{cache:"no-store"});
    if(updated.ok){
     const supplement=await updated.json();
-    if(loadedSheet?.reportDate===day){
+    if(!workspaceSheetOverride&&loadedSheet?.reportDate===day){
      loadedSheet=mergeLatestOdds(data,supplement);
      render(loadedSheet);
      renderSelectedOddsButtons();
@@ -363,6 +375,7 @@ async function load(){
    }
   }catch(err){console.info("ယခုကြေး မရသေးပါ — မူလကြေးကိုသာ ပြသထားသည်",err);}
  }catch(err){
+  if(workspaceSheetOverride)return;
   console.error("Daily odds loading error",err);
   loadedSheet=null;
   selectedLeagues.clear();
