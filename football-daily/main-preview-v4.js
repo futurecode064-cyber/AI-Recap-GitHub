@@ -69,11 +69,12 @@
  }
  async function render(m,options={}){
   if(options.result&&!(m?.status==="finished"&&/^\d+\s*[-:]\s*\d+$/.test(clean(m.finalScore))))throw Error("အတည်ပြု ပွဲပြီးရလဒ် မရှိသေးပါ");
-  if(!eligible(m))throw Error("Version 2 သုံးသပ်ချက်နှင့် ရွေးချယ်မှု အတည်ပြုချက် မပြည့်စုံပါ");
+  const approvedEditorial=eligible(m);
+  if(!options.result&&!approvedEditorial)throw Error("Version 2 သုံးသပ်ချက်နှင့် ရွေးချယ်မှု အတည်ပြုချက် မပြည့်စုံပါ");
   await window.FutureCodeCanvasKit?.fonts?.();
   await document.fonts?.load('600 24px "FCMyanmar"');
   await document.fonts?.ready;
-  const W=1080,prose=editorial(m),pick=selection(m),isResult=options.result===true;
+  const W=1080,isResult=options.result===true,prose=approvedEditorial?editorial(m):"ဤပွဲအတွက် ပွဲကြိုသုံးသပ်ချက်နှင့် ရွေးချယ်မှု မထုတ်ဝေထားပါ။",pick=approvedEditorial?selection(m):"";
   const homeName=m.homeDisplay||m.home,awayName=m.awayDisplay||m.away;
   const currentColor=/^#[0-9a-f]{6}$/i.test(options.color||"")?options.color:(isGoal?"#b69a52":"#236886");
   const mix=(a,b,t)=>"#"+a.slice(1).match(/../g).map((v,i)=>Math.round(parseInt(v,16)*(1-t)+parseInt(b.slice(1+i*2,3+i*2),16)*t).toString(16).padStart(2,"0")).join("");
@@ -85,7 +86,7 @@
   if(!lines.length)throw Error("V2 သုံးသပ်ချက်စာသား မရှိပါ");
   // Content drives the height; there is no square spacer or vertically centred article.
   const articleY=isResult?(m.resultPeriod==="AET"?370:334):350;
-  const articleH=lines.length*leading+48,pickY=articleY+articleH+18,pickH=isResult?156:118,H=pickY+pickH+28;
+  const articleH=lines.length*leading+48,pickY=articleY+articleH+18,pickH=isResult?156:118,H=approvedEditorial?pickY+pickH+28:articleY+articleH+28;
   if(H>32767||H*W>108000000)throw Error("စာသားအရွယ်အစား များလွန်းပါသည်");
   const [homeLogo,awayLogo,leagueLogo,stadium]=await Promise.all([
    image(m.homeCrestUrl),image(m.awayCrestUrl),image(m.leagueLogoUrl),image(isGoal?"../assets/preview-stadium-night.jpg":"./assets/preview-stadium-night.jpg")
@@ -120,6 +121,7 @@
   panel(c,48,articleY,984,articleH,20,"#ffffff06",null);
   c.fillStyle=WHITE;c.font='600 '+font+'px "FCMyanmar",sans-serif';c.textAlign="left";c.textBaseline="top";
   let ty=articleY+24;for(const str of lines){c.fillText(str,74,ty);ty+=leading;}
+  if(approvedEditorial){
   panel(c,48,pickY,984,pickH,20,mix(isGoal?"#17140f":"#111c2b",currentColor,.12),mix("#263344",currentColor,.3),1.5);
   c.fillStyle=currentColor;c.fillRect(69,pickY+24,4,pickH-48);
   crest(c,pick===homeName?homeLogo:awayLogo,92,pickY+(pickH-76)/2,76,pick);
@@ -128,6 +130,7 @@
   const nameY=pickY+(isResult?99:79);
   txt(pick,pickCenter,nameY,730,isResult?44:38,WHITE,900);
   if(isResult){c.font='900 44px "FCMyanmar",sans-serif';const textWidth=Math.min(620,c.measureText(pick).width);circle(pickCenter,nameY,Math.max(210,textWidth/2+60),43);}
+  }
   return options.includeBrandBanner===false?canvas:(isResult?originalGoalBanner(canvas):brandCanvas(canvas));
  }
  // Use only the two approved, original PNG assets. Both are committed under
