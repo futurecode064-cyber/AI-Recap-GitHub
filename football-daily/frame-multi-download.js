@@ -42,7 +42,7 @@
   const list=[];if(!studio.getState())return list;
   for(const k of KEYS){
    const p=prefs[k];if(!p.enabled)continue;
-   const rows=selectedRows(k);if(!rows.length)continue;
+   const rows=selectedRows(k);if(!rows.length&&!(["odds","oddsCards","oddsV2"].includes(k)&&!records(k).length))continue;
    for(const f of frames(k))if(contains(p.frames,f.id))list.push({section:k,frame:f,rows});
   }
   return list;
