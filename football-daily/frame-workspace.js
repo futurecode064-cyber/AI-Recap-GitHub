@@ -215,14 +215,36 @@ async function loadData(){
  if(!data?.published||!Array.isArray(data.matches))throw Error("Published ပွဲစာရင်း မရှိသေးပါ။");
  published=data;date=data.reportDate;
  await home.contentWindow.FutureCodeTipScores?.load(date,(home.contentWindow.FootballData?home.contentWindow.FootballData.fetch:home.contentWindow.fetch.bind(home.contentWindow)));
- oddsData=odds.contentWindow.FutureCodeFrameEditor.getOddsSheet();
- if(!oddsData?.matches?.length){try{await waitFor(()=>odds.contentWindow.FutureCodeFrameEditor.getOddsSheet()?.matches?.length,15000);oddsData=odds.contentWindow.FutureCodeFrameEditor.getOddsSheet();}catch(e){console.warn("Odds data not ready",e);}}
+ // The published report, not the browser's calendar date, owns the export.
+ oddsData=null;
+ try{
+  const sheet=await dataFetch("./data/odds/"+encodeURIComponent(date)+".json");
+  if(sheet.reportDate!==date||!Array.isArray(sheet.matches)||!sheet.matches.length)throw Error("ပေါက်ကြေးရက်စွဲ / ပွဲစာရင်း မကိုက်ညီပါ");
+  const rows=sheet.matches.map(m=>({...m}));
+  const quote=q=>typeof q==="string"&&/^(?:-\d+|\d+[+-]\d+|\d+=|ဒဲ့)$/.test(q.trim())?q.trim():"";
+  try{
+   const latest=await dataFetch("./data/odds/evening/"+encodeURIComponent(date)+".json");
+   if(latest.reportDate===date&&Array.isArray(latest.matches)){
+    const byRow=new Map();
+    for(const x of latest.matches){const n=Number(x.row);if(Number.isSafeInteger(n)&&n>0&&!byRow.has(n))byRow.set(n,x);}
+    for(const [i,m] of rows.entries()){
+     const x=byRow.get(Number(m.pdfRow||m.number||i+1));
+     if(!x||["league","home","away","upperTeam","kickoffDisplay"].some(k=>String(x[k]??"")!==String(m[k]??"")))continue;
+     if(String(x.morningBodyOdds)!==String(m.bodyOdds)||String(x.morningGoalTotalOdds)!==String(m.goalTotalOdds))continue;
+     m.currentBodyOdds=quote(x.eveningBodyOdds)||m.currentBodyOdds;
+     m.currentGoalTotalOdds=quote(x.eveningGoalTotalOdds)||m.currentGoalTotalOdds;
+     if(m.myanmarOdds)m.myanmarOdds={...m.myanmarOdds,currentBodyOdds:m.currentBodyOdds,currentGoalTotalOdds:m.currentGoalTotalOdds};
+    }
+   }
+  }catch(e){console.info("No matching evening supplement; retain published current odds",e);}
+  oddsData={...sheet,matches:rows};
+ }catch(e){console.warn("Published odds missing for "+date,e);}
  const yesterday=home.contentWindow.FutureCodeResultsFrames.yesterdayYangon();
  await Promise.all([
   dataFetch("./data/archive/"+yesterday+".json").then(x=>{archive=x.published?x:{matches:[]};}).catch(()=>{archive={matches:[]};}),
   dataFetch("./data/news/latest.json").then(x=>{news=x;}).catch(()=>{news={items:[]};})
  ]);
- $("reportDate").textContent=date+" · ပွဲ "+data.matches.length;
+ $("reportDate").textContent=date+" · ပွဲကြို "+data.matches.length+" ပွဲ · ပေါက်ကြေး "+(oddsData?.matches?.length||0)+" ပွဲ";
 }
 const rawData=k=>k==="previewsV4"?(published?.matches||[]).filter(m=>home.contentWindow?.FutureCodePreviewV4?.eligible(m)):k==="previewsV3"?(published?.matches||[]).filter(m=>home.contentWindow?.FutureCodePreviewV3?.eligible(m)):(k==="odds"||k==="oddsCards"||k==="oddsV2")?(oddsData?.matches||[]):k==="results"||k==="resultsV2"?(archive?.matches||[]).filter(m=>m.status==="finished"&&/^\d+\s*[-:]\s*\d+$/.test(m.finalScore||"")):k==="news"?(news?.items||[]):k==="specials"?(published?.matches||[]).filter(m=>m.specialChoice===true||m.specialAnalysisParagraphs?.length):(published?.matches||[]);
 const matchId=m=>m.fixtureId||m.id||m.home+"-"+m.away;
