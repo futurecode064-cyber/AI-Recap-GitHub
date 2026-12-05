@@ -4,8 +4,8 @@
   "items": [
     {
       "fixtureId": "fc-20261205-01",
-      "home": "Chelsea",
-      "away": "Liverpool",
+      "home": "ချဲလ်ဆီး",
+      "away": "လီဗာပူးလ်",
       "score": "1-2",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -14,12 +14,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Chelsea",
+      "awayEnglish": "Liverpool"
     },
     {
       "fixtureId": "fc-20261205-02",
-      "home": "AFC Bournemouth",
-      "away": "Hull City",
+      "home": "ဘုန်းမောက်",
+      "away": "ဟူးစီးတီး",
       "score": "3-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -28,12 +30,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "AFC Bournemouth",
+      "awayEnglish": "Hull City"
     },
     {
       "fixtureId": "fc-20261205-03",
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
+      "home": "အေဗီလာ",
+      "away": "ပဲလေ့စ်",
       "score": "2-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -42,12 +46,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Aston Villa",
+      "awayEnglish": "Crystal Palace"
     },
     {
       "fixtureId": "fc-20261205-04",
-      "home": "Leeds United",
-      "away": "Ipswich Town",
+      "home": "လိဒ်",
+      "away": "အစ်ဝှစ်",
       "score": "2-0",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -56,12 +62,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Leeds United",
+      "awayEnglish": "Ipswich Town"
     },
     {
       "fixtureId": "fc-20261205-05",
-      "home": "Manchester United",
-      "away": "Coventry City",
+      "home": "မန်ယူ",
+      "away": "ကိုဗင်ထရီ",
       "score": "2-2",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -70,12 +78,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Manchester United",
+      "awayEnglish": "Coventry City"
     },
     {
       "fixtureId": "fc-20261205-06",
-      "home": "Nottingham Forest",
-      "away": "Brighton & Hove Albion",
+      "home": "နော်တင်ဟမ်",
+      "away": "ဘရိုက်တန်",
       "score": "2-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -84,12 +94,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Nottingham Forest",
+      "awayEnglish": "Brighton & Hove Albion"
     },
     {
       "fixtureId": "fc-20261205-07",
-      "home": "Brentford",
-      "away": "Manchester City",
+      "home": "ဘရန်းဖို့ဒ်",
+      "away": "မန်စီးတီး",
       "score": "2-2",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -98,12 +110,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Brentford",
+      "awayEnglish": "Manchester City"
     },
     {
       "fixtureId": "fc-20261205-08",
-      "home": "Monza",
-      "away": "Como",
+      "home": "မွန်ဇာ",
+      "away": "ကိုမို",
       "score": "1-3",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -112,12 +126,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Monza",
+      "awayEnglish": "Como"
     },
     {
       "fixtureId": "fc-20261205-09",
-      "home": "Frosinone",
-      "away": "Internazionale",
+      "home": "ဖရိုစင်ဝမ်း",
+      "away": "အင်တာမီလန်",
       "score": "1-3",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -126,12 +142,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Frosinone",
+      "awayEnglish": "Internazionale"
     },
     {
       "fixtureId": "fc-20261205-10",
-      "home": "Napoli",
-      "away": "Lecce",
+      "home": "နာပိုလီ",
+      "away": "လက်ချီ",
       "score": "2-0",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -140,12 +158,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Napoli",
+      "awayEnglish": "Lecce"
     },
     {
       "fixtureId": "fc-20261205-11",
-      "home": "Racing Santander",
-      "away": "Deportivo",
+      "home": "ရေဆင်း",
+      "away": "ကော်ရုနာ",
       "score": "2-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -154,12 +174,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Racing Santander",
+      "awayEnglish": "Deportivo"
     },
     {
       "fixtureId": "fc-20261205-12",
-      "home": "Rayo Vallecano",
-      "away": "Levante",
+      "home": "ဗယ်လီကာနို",
+      "away": "လီဗန်တေး",
       "score": "2-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -168,12 +190,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Rayo Vallecano",
+      "awayEnglish": "Levante"
     },
     {
       "fixtureId": "fc-20261205-13",
-      "home": "Villarreal",
-      "away": "Real Sociedad",
+      "home": "ဗီလာရီးရဲလ်",
+      "away": "ဆိုစီဒက်",
       "score": "1-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -182,12 +206,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Villarreal",
+      "awayEnglish": "Real Sociedad"
     },
     {
       "fixtureId": "fc-20261205-14",
-      "home": "Barcelona",
-      "away": "Celta Vigo",
+      "home": "ဘာစီလိုနာ",
+      "away": "ဆဲလ်တာဗီဂို",
       "score": "3-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -196,12 +222,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Barcelona",
+      "awayEnglish": "Celta Vigo"
     },
     {
       "fixtureId": "fc-20261205-15",
-      "home": "FC Augsburg",
-      "away": "FC Cologne",
+      "home": "အော့ဘတ်",
+      "away": "ကိုလုံး",
       "score": "3-2",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -210,12 +238,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "FC Augsburg",
+      "awayEnglish": "FC Cologne"
     },
     {
       "fixtureId": "fc-20261205-16",
-      "home": "Bayer Leverkusen",
-      "away": "Borussia Mönchengladbach",
+      "home": "လေဗာကူဆင်",
+      "away": "ဂလာဘတ်",
       "score": "3-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -224,12 +254,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Bayer Leverkusen",
+      "awayEnglish": "Borussia Mönchengladbach"
     },
     {
       "fixtureId": "fc-20261205-17",
-      "home": "RB Leipzig",
-      "away": "Mainz",
+      "home": "လစ်ဇစ်",
+      "away": "မိန့်ဇ်",
       "score": "3-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -238,12 +270,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-04",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "RB Leipzig",
+      "awayEnglish": "Mainz"
     },
     {
       "fixtureId": "fc-20261205-18",
-      "home": "SC Freiburg",
-      "away": "TSG Hoffenheim",
+      "home": "ဖရိုင်းဘတ်",
+      "away": "ဟော့ဖန်ဟိမ်း",
       "score": "3-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -252,12 +286,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "SC Freiburg",
+      "awayEnglish": "TSG Hoffenheim"
     },
     {
       "fixtureId": "fc-20261205-19",
-      "home": "1. FC Union Berlin",
-      "away": "Hamburg SV",
+      "home": "ယူနီယံဘာလင်",
+      "away": "ဟမ်းဘတ်",
       "score": "3-2",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -266,12 +302,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-04",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "1. FC Union Berlin",
+      "awayEnglish": "Hamburg SV"
     },
     {
       "fixtureId": "fc-20261205-20",
-      "home": "Eintracht Frankfurt",
-      "away": "Werder Bremen",
+      "home": "ဖရန့်ဖတ်",
+      "away": "ဝါဒါဘရီမင်",
       "score": "3-2",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -280,12 +318,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-04",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Eintracht Frankfurt",
+      "awayEnglish": "Werder Bremen"
     },
     {
       "fixtureId": "fc-20261205-21",
-      "home": "Lille",
-      "away": "AJ Auxerre",
+      "home": "လိုင်လီ",
+      "away": "အော်ဇေး",
       "score": "2-0",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -294,12 +334,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-02",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Lille",
+      "awayEnglish": "AJ Auxerre"
     },
     {
       "fixtureId": "fc-20261205-22",
-      "home": "AS Monaco",
-      "away": "Angers",
+      "home": "မိုနာကို",
+      "away": "အန်းဂါး",
       "score": "2-0",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -308,12 +350,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-02",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "AS Monaco",
+      "awayEnglish": "Angers"
     },
     {
       "fixtureId": "fc-20261205-23",
-      "home": "Paris FC",
-      "away": "Le Mans",
+      "home": "ပဲရစ်",
+      "away": "လီမန်းစ်",
       "score": "2-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -322,12 +366,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Paris FC",
+      "awayEnglish": "Le Mans"
     },
     {
       "fixtureId": "fc-20261205-24",
-      "home": "Lens",
-      "away": "Le Havre AC",
+      "home": "လန်းစ်",
+      "away": "လီဟာဗေး",
       "score": "3-0",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -336,12 +382,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-02",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Lens",
+      "awayEnglish": "Le Havre AC"
     },
     {
       "fixtureId": "fc-20261205-25",
-      "home": "Strasbourg",
-      "away": "Lorient",
+      "home": "စထရာဘော့",
+      "away": "လိုရီယန့်",
       "score": "2-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -350,12 +398,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Strasbourg",
+      "awayEnglish": "Lorient"
     },
     {
       "fixtureId": "fc-20261205-26",
-      "home": "Bolton Wanderers",
-      "away": "Blackburn Rovers",
+      "home": "ဘော်တန်",
+      "away": "ဘလက်ဘန်း",
       "score": "1-2",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -364,12 +414,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Bolton Wanderers",
+      "awayEnglish": "Blackburn Rovers"
     },
     {
       "fixtureId": "fc-20261205-27",
-      "home": "Bristol City",
-      "away": "Swansea City",
+      "home": "ဘရစ်စတိုးစီးတီး",
+      "away": "ဆွမ်ဆီး",
       "score": "1-2",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -378,12 +430,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-02",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Bristol City",
+      "awayEnglish": "Swansea City"
     },
     {
       "fixtureId": "fc-20261205-28",
-      "home": "Middlesbrough",
-      "away": "Derby County",
+      "home": "မစ်ဒယ်ဘရော့",
+      "away": "ဒါဘီ",
       "score": "2-0",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -392,12 +446,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Middlesbrough",
+      "awayEnglish": "Derby County"
     },
     {
       "fixtureId": "fc-20261205-29",
-      "home": "Watford",
-      "away": "Millwall",
+      "home": "ဝက်ဖို့ဒ်",
+      "away": "မီဝေါ",
       "score": "1-0",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -406,12 +462,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Watford",
+      "awayEnglish": "Millwall"
     },
     {
       "fixtureId": "fc-20261205-30",
-      "home": "Cardiff City",
-      "away": "Lincoln City",
+      "home": "ကာဒစ်",
+      "away": "လင်ကွန်း",
       "score": "2-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -420,12 +478,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Cardiff City",
+      "awayEnglish": "Lincoln City"
     },
     {
       "fixtureId": "fc-20261205-31",
-      "home": "Charlton Athletic",
-      "away": "Birmingham City",
+      "home": "ချာတန်",
+      "away": "ဘာမင်ဂမ်",
       "score": "1-2",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -434,12 +494,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Charlton Athletic",
+      "awayEnglish": "Birmingham City"
     },
     {
       "fixtureId": "fc-20261205-32",
-      "home": "Norwich City",
-      "away": "Wrexham",
+      "home": "နော်ဝှစ်",
+      "away": "ဝရက်ဟမ်",
       "score": "2-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -448,12 +510,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Norwich City",
+      "awayEnglish": "Wrexham"
     },
     {
       "fixtureId": "fc-20261205-33",
-      "home": "Portsmouth",
-      "away": "West Bromwich Albion",
+      "home": "ပို့စ်မောက်",
+      "away": "ဝက်ဘရွန်း",
       "score": "1-2",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -462,12 +526,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Portsmouth",
+      "awayEnglish": "West Bromwich Albion"
     },
     {
       "fixtureId": "fc-20261205-34",
-      "home": "Stoke City",
-      "away": "Queens Park Rangers",
+      "home": "စတုတ်စီးတီး",
+      "away": "ကျူပီအာ",
       "score": "2-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -476,12 +542,14 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Stoke City",
+      "awayEnglish": "Queens Park Rangers"
     },
     {
       "fixtureId": "fc-20261205-35",
-      "home": "Wolverhampton Wanderers",
-      "away": "Southampton",
+      "home": "ဝုဗ်",
+      "away": "ဆောက်သမ်တန်",
       "score": "1-1",
       "sourceType": "independent-web",
       "sourceName": "Sports Mole",
@@ -490,7 +558,9 @@
       "sourceDateKind": "verified-snapshot-date",
       "sourcePublishedDate": "2026-12-03",
       "checkedDate": "2026-12-05",
-      "independentWebVerification": "verified"
+      "independentWebVerification": "verified",
+      "homeEnglish": "Wolverhampton Wanderers",
+      "awayEnglish": "Southampton"
     }
   ]
 }

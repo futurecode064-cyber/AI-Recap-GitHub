@@ -1605,5 +1605,6 @@
       "description": "Veduta interna dello Juventus Stadium dalla tribuna ovest."
     }
   },
-  "releaseStatus": "CANDIDATE_PENDING_BROWSER_QA"
+  "releaseStatus": "LIVE_VERIFIED",
+  "qaReceipt": "data/qa/2026-12-05.json"
 }

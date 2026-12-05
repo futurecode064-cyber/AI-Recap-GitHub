@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-05",
+  "publishedCommit": "f0bf9ccebc13e9cae32c422f4bc0f2c771a772c0",
+  "publication": "LIVE_VERIFIED",
+  "structural": "PASS",
+  "previewV2": "PASS",
+  "counts": {
+    "previews": 35,
+    "odds": 35,
+    "vipTips": 35,
+    "special": 2,
+    "news": 10
+  },
+  "focusedTests": {
+    "passed": 23,
+    "failed": 0
+  },
+  "live": {
+    "routes": [
+      "/",
+      "/ykz-family/",
+      "/bw-sport/",
+      "/ko-thet-family/",
+      "/kmm-sport-hub/",
+      "/future-code-journal/",
+      "/goal-zone-english/"
+    ],
+    "previewsPerRoute": 35,
+    "brokenVisibleImages": 0,
+    "cloudflare": "SUCCESS"
+  },
+  "downloads": {
+    "main": {
+      "bytes": 893130,
+      "size": [
+        1200,
+        1095
+      ]
+    },
+    "v2two": {
+      "bytes": 352431,
+      "size": [
+        1200,
+        1038
+      ]
+    },
+    "v2three": {
+      "bytes": 519655,
+      "size": [
+        1200,
+        1559
+      ]
+    },
+    "v2zip": {
+      "bytes": 352693,
+      "signature": "PK"
+    },
+    "v4": {
+      "bytes": 865897,
+      "size": [
+        1080,
+        856
+      ]
+    }
+  },
+  "visualInspection": "Two-match exported PNG checked: correct Myanmar shaping, both team crests, league logo, times and price blocks visible.",
+  "limitations": [
+    "Full CI has existing suspended-BCF and stale DOM/version expectations; V2 expects four logo nodes per match while current UI has two; V4 expects old square geometry. Actual published V2 and V4 PNG downloads succeed.",
+    "Crest mapping legacy CI requires old brand-export-teams path; new same-origin daily assets render successfully.",
+    "Executor direct HTTP network route returned 403; browser production QA succeeded for all seven active routes.",
+    "No video publication verified in this session."
+  ],
+  "tipNameCorrection": "Canonical home and away labels synchronized with report; English originals retained separately."
+}
