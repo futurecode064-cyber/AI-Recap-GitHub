@@ -238,6 +238,9 @@ async function loadData(){
    }
   }catch(e){console.info("No matching evening supplement; retain published current odds",e);}
   oddsData={...sheet,matches:rows};
+  // Render the same dated sheet into the DOM capture iframe, including current quotes.
+  const sync=odds.contentWindow.FutureCodeOddsWorkspace?.setSheet;
+  if(typeof sync==="function")sync(oddsData);
  }catch(e){console.warn("Published odds missing for "+date,e);}
  const yesterday=home.contentWindow.FutureCodeResultsFrames.yesterdayYangon();
  await Promise.all([
