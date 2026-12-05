@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "counts": {
+    "previews": 35,
+    "odds": 35,
+    "vip": 35,
+    "special": 2,
+    "news": 10,
+    "crests": 70
+  },
+  "sources": {
+    "espnScoreboards": 6,
+    "espnEventSummaries": 35,
+    "teamSchedules": 70,
+    "standings": 6,
+    "independentTips": 35
+  },
+  "sourceTimeCorrections": [
+    {
+      "fixtureId": "fc-20261205-29",
+      "printed": "9:30 PM",
+      "verified": "07:00 PM",
+      "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401880114",
+      "reason": "Official-provider fixture kickoff differs from owner sheet; source time retained."
+    }
+  ],
+  "releaseStatus": "CANDIDATE_PENDING_BROWSER_QA"
+}
