@@ -1,4 +1,4 @@
-name: Future Code AI Studio v1.4.3 Release Candidate
+name: Future Code AI Studio v1.4.4 Release Candidate
 on:
   push:
     branches: [main]
@@ -16,6 +16,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+      - name: Verify public edition source
+        run: python3 tests/validate_free_studio.py
       - name: Prepare Android SDK 35
         run: |
           set -e
@@ -53,11 +55,41 @@ jobs:
           with zipfile.ZipFile(base/'unsigned.apk','a',zipfile.ZIP_DEFLATED) as z:
               for p in (base/'dex').glob('*.dex'):z.write(p,p.name)
           PY
-          "$BT/zipalign" -f -p 4 build/upgrade/unsigned.apk build/FutureCodeAIStudio-v1.4.3-UNSIGNED.apk
-          test -s build/FutureCodeAIStudio-v1.4.3-UNSIGNED.apk
+          "$BT/zipalign" -f -p 4 build/upgrade/unsigned.apk build/FutureCodeAIStudio-v1.4.4-UNSIGNED.apk
+          test -s build/FutureCodeAIStudio-v1.4.4-UNSIGNED.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: fc-ai-studio-v1.4.3-unsigned
-          path: build/FutureCodeAIStudio-v1.4.3-UNSIGNED.apk
+          name: fc-ai-studio-v1.4.4-unsigned
+          path: build/FutureCodeAIStudio-v1.4.4-UNSIGNED.apk
           if-no-files-found: error
           retention-days: 7
+
+      - name: Sign free edition with original release certificate
+        env:
+          RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          RELEASE_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ -z "$RELEASE_KEYSTORE_BASE64" ] || [ -z "$RELEASE_KEYSTORE_PASSWORD" ]; then
+            echo "Original signing configuration unavailable; unsigned build only." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          umask 077
+          DIR=$(mktemp -d)
+          trap 'rm -rf "$DIR"' EXIT
+          printf '%s' "$RELEASE_KEYSTORE_BASE64" | base64 -d > "$DIR/release.p12"
+          printf '%s\n' "$RELEASE_KEYSTORE_PASSWORD" > "$DIR/password.txt"
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          "$BT/apksigner" sign --ks "$DIR/release.p12" --ks-pass "file:$DIR/password.txt" --out build/FutureCodeAIStudio-v1.4.4.apk build/FutureCodeAIStudio-v1.4.4-UNSIGNED.apk
+          "$BT/apksigner" verify --verbose --print-certs build/FutureCodeAIStudio-v1.4.4.apk | tee build/signature.txt
+          grep -Fqi 'e46c3dfab7df42adc81c4fd796c8efc6a50812bca8e465c7d6ba29b936301118' build/signature.txt
+          sha256sum build/FutureCodeAIStudio-v1.4.4.apk > build/sha256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fc-ai-studio-v1.4.4-signed
+          path: |
+            build/FutureCodeAIStudio-v1.4.4.apk
+            build/signature.txt
+            build/sha256.txt
+          if-no-files-found: ignore
+          retention-days: 14
