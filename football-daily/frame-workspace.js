@@ -249,7 +249,21 @@ async function loadData(){
  ]);
  $("reportDate").textContent=date+" · ပွဲကြို "+data.matches.length+" ပွဲ · ပေါက်ကြေး "+(oddsData?.matches?.length||0)+" ပွဲ";
 }
-const rawData=k=>k==="previewsV4"?(published?.matches||[]).filter(m=>home.contentWindow?.FutureCodePreviewV4?.eligible(m)):k==="previewsV3"?(published?.matches||[]).filter(m=>home.contentWindow?.FutureCodePreviewV3?.eligible(m)):(k==="odds"||k==="oddsCards"||k==="oddsV2")?(oddsData?.matches||[]):k==="results"||k==="resultsV2"?(archive?.matches||[]).filter(m=>m.status==="finished"&&/^\d+\s*[-:]\s*\d+$/.test(m.finalScore||"")):k==="news"?(news?.items||[]):k==="specials"?(published?.matches||[]).filter(m=>m.specialChoice===true||m.specialAnalysisParagraphs?.length):(published?.matches||[]);
+// Score exports cover the complete owner odds sheet, independently of preview eligibility.
+function aiExportRows(){
+ const previews=published?.matches||[];
+ if(!oddsData||oddsData.reportDate!==published?.reportDate)return previews;
+ const originals=new Map(previews.filter(m=>m?.fixtureId).map(m=>[m.fixtureId,m]));
+ const seen=new Set(),rows=[];
+ for(const m of oddsData.matches||[]){
+  if(!m?.fixtureId||!m.canonicalHome||!m.canonicalAway||seen.has(m.fixtureId))continue;
+  seen.add(m.fixtureId);
+  rows.push(originals.get(m.fixtureId)||{...m,home:m.canonicalHome,away:m.canonicalAway});
+ }
+ for(const m of previews)if(!m.fixtureId||!seen.has(m.fixtureId))rows.push(m);
+ return rows.length>=previews.length?rows:previews;
+}
+const rawData=k=>k==="ai"?aiExportRows():k==="previewsV4"?(published?.matches||[]).filter(m=>home.contentWindow?.FutureCodePreviewV4?.eligible(m)):k==="previewsV3"?(published?.matches||[]).filter(m=>home.contentWindow?.FutureCodePreviewV3?.eligible(m)):(k==="odds"||k==="oddsCards"||k==="oddsV2")?(oddsData?.matches||[]):k==="results"||k==="resultsV2"?(archive?.matches||[]).filter(m=>m.status==="finished"&&/^\d+\s*[-:]\s*\d+$/.test(m.finalScore||"")):k==="news"?(news?.items||[]):k==="specials"?(published?.matches||[]).filter(m=>m.specialChoice===true||m.specialAnalysisParagraphs?.length):(published?.matches||[]);
 const matchId=m=>m.fixtureId||m.id||m.home+"-"+m.away;
 const matchLabel=m=>m.title||((m.homeDisplay||m.home||"")+" VS "+(m.awayDisplay||m.away||""));
 function showList(){
