@@ -1,0 +1,118 @@
+{
+  "reportDate": "2026-12-06",
+  "timezone": "Asia/Yangon",
+  "status": "PUBLISHED_VERIFIED",
+  "contentCommit": "a0cee6458e976fd488a118899c9b57c0bb05597d",
+  "exportFixCommit": "8d2d7616bbdc536f3caf1ba131ae3e500bc795e9",
+  "rollbackCommit": "402f6a158bb678658694216dca47fbbb36634e76",
+  "cloudflare": {
+    "content": "success",
+    "exportFix": "success"
+  },
+  "counts": {
+    "sourcePDFRows": 20,
+    "odds": 20,
+    "previews": 17,
+    "specialChoices": 2,
+    "tips": 20,
+    "probabilities": 20,
+    "news": 10,
+    "yesterdayFinalResults": 35,
+    "maungFinalResults": 35
+  },
+  "routes": {
+    "main": "PASS",
+    "goalZoneMyanmar": "PASS",
+    "goalZoneEnglish": "PASS",
+    "ykzFamily": "PASS",
+    "bwSport": "PASS",
+    "koThetFamily": "PASS",
+    "kmmSportHub": "PASS",
+    "bcf": "Suspension preserved"
+  },
+  "readback": {
+    "exactFiles": 34,
+    "mismatches": 0
+  },
+  "downloads": {
+    "previewV2Two": {
+      "size": [
+        1200,
+        1038
+      ]
+    },
+    "previewV2Three": {
+      "size": [
+        1200,
+        1559
+      ]
+    },
+    "previewV2ZIP": {
+      "pngs": 6,
+      "corruptEntries": 0
+    },
+    "previewV4": {
+      "size": [
+        1080,
+        856
+      ]
+    },
+    "myanmarNews": {
+      "size": [
+        2400,
+        4224
+      ]
+    },
+    "englishOdds": {
+      "size": [
+        2160,
+        6236
+      ]
+    },
+    "frameOddsZIP": {
+      "pngs": 1,
+      "size": [
+        2400,
+        5984
+      ]
+    },
+    "tipsZIP": {
+      "pngs": 3,
+      "fixtureCount": 20
+    },
+    "englishZIP": {
+      "pngs": 16,
+      "previews": 17,
+      "specialChoices": 2,
+      "odds": 20,
+      "news": 10,
+      "corruptEntries": 0
+    },
+    "videoSample": {
+      "codec": "h264",
+      "size": [
+        720,
+        1280
+      ],
+      "durationSeconds": 20.5053
+    }
+  },
+  "verification": {
+    "structuralGate": "PASS",
+    "previewV2Gate": "PASS",
+    "englishModelTranslation": "PASS",
+    "newFrameAICoverageRegression": "PASS",
+    "visualSamples": "Inspected PNG samples for readable Myanmar/English, crests, dates and odds; checked all ZIP PNG decoders."
+  },
+  "limitations": [
+    "Existing fixed historical-version / suspended BCF / strict equal preview-and-odds-count CI checks remain incompatible with standing publication scope.",
+    "Legacy AI-theme mock regression omits logos required by the current asset gate; new coverage regression and actual three-theme live ZIP pass.",
+    "Mobile viewport QA was not separately rerun."
+  ],
+  "notes": [
+    "Original morning PDF bytes preserved. Printed 6.11.2026 header conflicts with the explicit Dec 6 request; all twenty fixtures and local times independently match Dec 6.",
+    "No current-odds PDF supplied: current prices remain unavailable.",
+    "No new maung slip published from the morning odds PDF.",
+    "Frame Editor tips export now joins the complete same-date odds fixture set by fixtureId, retains researched preview objects and excludes duplicate identities."
+  ]
+}
