@@ -7,7 +7,7 @@
   "sourceSHA256": "f92425d83197f6e868d2bd25abf9950e02a5a2a19575225b1a111c088ceefdcc",
   "sourceRows": 29,
   "sourceFont": "W49ArtHouse-2009",
-  "transcription": "Dedicated PDF page 1. Rows 1–20 matched to dated odds and exact current prices; rows 21–29 transcribed from legacy glyph codes, names not independently verified; raw labels retained. Source prices and times retained; existing renderer applies five-sun conversion and chronological ordering. All results intentionally blank.",
+  "transcription": "Dedicated PDF page 1: all 29 source rows, prices, printed kickoff and upper side preserved. Exact legacy glyph strings extracted using pdftotext -raw; Burmese display spelling manually reviewed and three names corrected. Existing renderer applies five-sun display conversion and chronological ordering. Results unchanged.",
   "rows": [
     {
       "id": "maung-20261206-01",
@@ -84,9 +84,9 @@
       "sourceHome": "ဂျီနိုအာ",
       "sourceAway": "တိုရီနို",
       "sourceLegacy": {
-        "home": "*sDekt d m",
-        "away": "wd&k Dedk",
-        "upper": "*sDekt d m"
+        "home": "*sDedktm",
+        "away": "wdk&Dedk",
+        "upper": "*sDedktm"
       }
     },
     {
@@ -125,7 +125,7 @@
       "sourceAway": "အူဒီးနီး",
       "sourceLegacy": {
         "home": "*sLAifwyf",
-        "away": "tl';D eD;",
+        "away": "tl'D;eD;",
         "upper": "*sLAifwyf"
       }
     },
@@ -164,9 +164,9 @@
       "sourceHome": "အိုဆာစူနာ",
       "sourceAway": "အဲလ်ချီ",
       "sourceLegacy": {
-        "home": "tdq k mplem",
+        "home": "tdkqmplem",
         "away": "tJvfcsD",
-        "upper": "tdq k mplem"
+        "upper": "tdkqmplem"
       }
     },
     {
@@ -184,7 +184,7 @@
       "sourceHome": "ဘီဘာအိုလ်",
       "sourceAway": "ရီးရဲလ်",
       "sourceLegacy": {
-        "home": "bDbmtdvk f",
+        "home": "bDbmtdkvf",
         "away": "&D;&Jvf",
         "upper": "&D;&Jvf"
       }
@@ -284,9 +284,9 @@
       "sourceHome": "ထရွိုင်း",
       "sourceAway": "လိုင်ယွန်",
       "sourceLegacy": {
-        "home": "x&GKd if;",
-        "away": "vdik f,Gef",
-        "upper": "vdik f,Gef"
+        "home": "x&GdKif;",
+        "away": "vdkif,Gef",
+        "upper": "vdkif,Gef"
       }
     },
     {
@@ -325,7 +325,7 @@
       "sourceAway": "နိုက်စ်",
       "sourceLegacy": {
         "home": "rmaq;vf",
-        "away": "eduk fpf",
+        "away": "edkufpf",
         "upper": "rmaq;vf"
       }
     },
@@ -385,7 +385,7 @@
       "sourceAway": "ဟိုက်ဒန်ဟိမ်း",
       "sourceLegacy": {
         "home": "pdef hay:vD",
-        "away": "[du k f'ef[dr;f",
+        "away": "[dkuf'ef[drf;",
         "upper": "pdef hay:vD"
       }
     },
@@ -405,7 +405,7 @@
       "sourceAway": "မတ်ဒီဘတ်",
       "sourceLegacy": {
         "home": "0kzfbwf",
-        "away": "rwf'b D wf",
+        "away": "rwf'Dbwf",
         "upper": "0kzfbwf"
       }
     },
@@ -414,17 +414,17 @@
       "sourceRow": 21,
       "time": "8:30 PM",
       "body": "1+80",
-      "upper": "အဗေးရွန်",
+      "upper": "အေဗးရွန်",
       "lower": "စက်တီရို",
       "total": "2-95",
       "league": "Serie B",
       "upperIsAway": false,
       "result": "",
-      "sourceHome": "အဗေးရွန်",
+      "sourceHome": "အေဗးရွန်",
       "sourceAway": "စက်တီရို",
       "sourceLegacy": {
         "home": "taA;&Gef",
-        "away": "pufwD&kd",
+        "away": "pufwD&dk",
         "upper": "taA;&Gef"
       }
     },
@@ -442,9 +442,9 @@
       "sourceHome": "ခရီမိုနီစီ",
       "sourceAway": "ကာတန်ဇာရို",
       "sourceLegacy": {
-        "home": "c&Drdek DpD",
+        "home": "c&DrdkeDpD",
         "away": "umwefZm&dk",
-        "upper": "c&Drdek DpD"
+        "upper": "c&DrdkeDpD"
       }
     },
     {
@@ -461,9 +461,9 @@
       "sourceHome": "ဗီရိုနာ",
       "sourceAway": "ပါလာမို",
       "sourceLegacy": {
-        "home": "AD&edk m",
+        "home": "AD&dkem",
         "away": "ygvmrdk",
-        "upper": "AD&edk m"
+        "upper": "AD&dkem"
       }
     },
     {
@@ -481,7 +481,7 @@
       "sourceAway": "အမ်ပိုလီ",
       "sourceLegacy": {
         "home": "tefw,fvm",
-        "away": "trfyv dk D",
+        "away": "trfydkvD",
         "upper": "tefw,fvm"
       }
     },
@@ -529,16 +529,16 @@
       "time": "12:00 AM",
       "body": "-5",
       "upper": "ဆီတာ",
-      "lower": "ဘလံပိုး",
+      "lower": "ဘလုံပီး",
       "total": "3+65",
       "league": "La Liga 2",
       "upperIsAway": false,
       "result": "",
       "sourceHome": "ဆီတာ",
-      "sourceAway": "ဘလံပိုး",
+      "sourceAway": "ဘလုံပီး",
       "sourceLegacy": {
         "home": "qDwm",
-        "away": "bvHyk D;",
+        "away": "bvHkyD;",
         "upper": "qDwm"
       }
     },
@@ -547,13 +547,13 @@
       "sourceRow": 28,
       "time": "12:00 AM",
       "body": "-70",
-      "upper": "စပို့တင်းဂီဂွန်း",
+      "upper": "စပို့တင်းဂီဂျွန်",
       "lower": "ဂရန်နာဒါ",
       "total": "2-60",
       "league": "La Liga 2",
       "upperIsAway": false,
       "result": "",
-      "sourceHome": "စပို့တင်းဂီဂွန်း",
+      "sourceHome": "စပို့တင်းဂီဂျွန်",
       "sourceAway": "ဂရန်နာဒါ",
       "sourceLegacy": {
         "home": "pydk hwif;*D*Gsef",
@@ -575,9 +575,9 @@
       "sourceHome": "ဂီရိုနာ",
       "sourceAway": "ဗယ်လာဒိုးလစ်",
       "sourceLegacy": {
-        "home": "*D&edk m",
+        "home": "*D&dkem",
         "away": "A,fvm'dk;vpf",
-        "upper": "*D&edk m"
+        "upper": "*D&dkem"
       }
     }
   ]
