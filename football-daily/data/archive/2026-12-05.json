@@ -31,7 +31,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401879213",
@@ -265,7 +265,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/363.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/364.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.1.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "finalScore": "3-0",
+      "regulationScore": "3-0",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-02",
@@ -289,7 +295,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401879216",
@@ -468,8 +474,8 @@
         "competition": "eng.1"
       },
       "homeOdds": 1.3704,
-      "awayOdds": 8.0,
-      "drawOdds": 5.0,
+      "awayOdds": 8,
+      "drawOdds": 5,
       "overUnder": 2.5,
       "oddsProvider": "DraftKings",
       "oddsSourceUrl": "https://www.espn.com/soccer/odds/_/gameId/401879216",
@@ -523,7 +529,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/349.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/306.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.1.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "finalScore": "0-2",
+      "regulationScore": "0-2",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-03",
@@ -547,7 +559,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401879215",
@@ -781,7 +793,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/362.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/384.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.1.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "finalScore": "3-3",
+      "regulationScore": "3-3",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-04",
@@ -805,7 +823,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401879211",
@@ -984,7 +1002,7 @@
         "competition": "eng.1"
       },
       "homeOdds": 1.4444,
-      "awayOdds": 7.0,
+      "awayOdds": 7,
       "drawOdds": 4.7,
       "overUnder": 2.5,
       "oddsProvider": "DraftKings",
@@ -1039,7 +1057,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/357.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/373.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.1.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "finalScore": "2-1",
+      "regulationScore": "2-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-05",
@@ -1063,7 +1087,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401879210",
@@ -1297,7 +1321,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/360.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/388.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.1.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "finalScore": "3-1",
+      "regulationScore": "3-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-06",
@@ -1321,7 +1351,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401878747",
@@ -1499,7 +1529,7 @@
         "season": "2026-27",
         "competition": "eng.1"
       },
-      "homeOdds": 3.0,
+      "homeOdds": 3,
       "awayOdds": 2.4,
       "drawOdds": 3.4,
       "overUnder": 2.5,
@@ -1555,7 +1585,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/393.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/331.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.1.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "finalScore": "0-0",
+      "regulationScore": "0-0",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-07",
@@ -1579,7 +1615,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": true,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401879214",
@@ -1816,7 +1852,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/337.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/382.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.1.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-08",
@@ -1840,7 +1882,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401874975",
@@ -2018,7 +2060,7 @@
         "season": "2026-27",
         "competition": "ita.1"
       },
-      "homeOdds": 7.0,
+      "homeOdds": 7,
       "awayOdds": 1.4,
       "drawOdds": 4.5,
       "overUnder": 3.5,
@@ -2074,7 +2116,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/4007.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/2572.png",
-      "leagueLogoUrl": "/assets/league-logos/ita.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ita.1.png",
+      "finalScore": "2-0",
+      "regulationScore": "2-0",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-09",
@@ -2098,7 +2146,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401875023",
@@ -2276,9 +2324,9 @@
         "season": "2026-27",
         "competition": "ita.1"
       },
-      "homeOdds": 5.0,
+      "homeOdds": 5,
       "awayOdds": 1.4545,
-      "drawOdds": 5.0,
+      "drawOdds": 5,
       "overUnder": 3.5,
       "oddsProvider": "DraftKings",
       "oddsSourceUrl": "https://www.espn.com/soccer/odds/_/gameId/401875023",
@@ -2332,7 +2380,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/4057.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/110.png",
-      "leagueLogoUrl": "/assets/league-logos/ita.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ita.1.png",
+      "finalScore": "4-4",
+      "regulationScore": "4-4",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-10",
@@ -2356,7 +2410,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401874788",
@@ -2535,7 +2589,7 @@
         "competition": "ita.1"
       },
       "homeOdds": 1.3125,
-      "awayOdds": 8.0,
+      "awayOdds": 8,
       "drawOdds": 5.25,
       "overUnder": 3.5,
       "oddsProvider": "DraftKings",
@@ -2590,7 +2644,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/114.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/113.png",
-      "leagueLogoUrl": "/assets/league-logos/ita.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ita.1.png",
+      "finalScore": "0-1",
+      "regulationScore": "0-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-11",
@@ -2614,7 +2674,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401882780",
@@ -2848,7 +2908,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/87.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/90.png",
-      "leagueLogoUrl": "/assets/league-logos/esp.1.png"
+      "leagueLogoUrl": "/assets/league-logos/esp.1.png",
+      "finalScore": "1-2",
+      "regulationScore": "1-2",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-12",
@@ -2872,7 +2938,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401882779",
@@ -3106,7 +3172,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/101.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/1538.png",
-      "leagueLogoUrl": "/assets/league-logos/esp.1.png"
+      "leagueLogoUrl": "/assets/league-logos/esp.1.png",
+      "finalScore": "2-1",
+      "regulationScore": "2-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-13",
@@ -3130,7 +3202,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401882777",
@@ -3364,7 +3436,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/102.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/89.png",
-      "leagueLogoUrl": "/assets/league-logos/esp.1.png"
+      "leagueLogoUrl": "/assets/league-logos/esp.1.png",
+      "finalScore": "3-1",
+      "regulationScore": "3-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-14",
@@ -3388,7 +3466,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401882783",
@@ -3567,8 +3645,8 @@
         "competition": "esp.1"
       },
       "homeOdds": 1.1538,
-      "awayOdds": 13.0,
-      "drawOdds": 9.0,
+      "awayOdds": 13,
+      "drawOdds": 9,
       "overUnder": 3.5,
       "oddsProvider": "DraftKings",
       "oddsSourceUrl": "https://www.espn.com/soccer/odds/_/gameId/401882783",
@@ -3622,7 +3700,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/83.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/85.png",
-      "leagueLogoUrl": "/assets/league-logos/esp.1.png"
+      "leagueLogoUrl": "/assets/league-logos/esp.1.png",
+      "finalScore": "4-1",
+      "regulationScore": "4-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-15",
@@ -3646,7 +3730,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401884713",
@@ -3880,7 +3964,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/3841.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/122.png",
-      "leagueLogoUrl": "/assets/league-logos/ger.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ger.1.png",
+      "finalScore": "2-0",
+      "regulationScore": "2-0",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-16",
@@ -3904,7 +3994,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401884716",
@@ -4085,7 +4175,7 @@
       },
       "homeOdds": 1.2778,
       "awayOdds": 7.5,
-      "drawOdds": 6.0,
+      "drawOdds": 6,
       "overUnder": 3.5,
       "oddsProvider": "DraftKings",
       "oddsSourceUrl": "https://www.espn.com/soccer/odds/_/gameId/401884716",
@@ -4139,7 +4229,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/131.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/268.png",
-      "leagueLogoUrl": "/assets/league-logos/ger.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ger.1.png",
+      "finalScore": "3-1",
+      "regulationScore": "3-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-17",
@@ -4163,7 +4259,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401884717",
@@ -4397,7 +4493,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/11420.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/2950.png",
-      "leagueLogoUrl": "/assets/league-logos/ger.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ger.1.png",
+      "finalScore": "1-3",
+      "regulationScore": "1-3",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-18",
@@ -4421,7 +4523,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": true,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401884715",
@@ -4658,7 +4760,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/126.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/7911.png",
-      "leagueLogoUrl": "/assets/league-logos/ger.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ger.1.png",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-19",
@@ -4682,7 +4790,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401884712",
@@ -4916,7 +5024,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/598.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/127.png",
-      "leagueLogoUrl": "/assets/league-logos/ger.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ger.1.png",
+      "finalScore": "1-2",
+      "regulationScore": "1-2",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-20",
@@ -4940,7 +5054,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401884714",
@@ -5174,7 +5288,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/125.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/137.png",
-      "leagueLogoUrl": "/assets/league-logos/ger.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ger.1.png",
+      "finalScore": "2-1",
+      "regulationScore": "2-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-21",
@@ -5198,7 +5318,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401876384",
@@ -5432,7 +5552,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/166.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/172.png",
-      "leagueLogoUrl": "/assets/league-logos/fra.1.png"
+      "leagueLogoUrl": "/assets/league-logos/fra.1.png",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-22",
@@ -5456,7 +5582,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401876382",
@@ -5635,8 +5761,8 @@
         "competition": "fra.1"
       },
       "homeOdds": 1.2703,
-      "awayOdds": 10.0,
-      "drawOdds": 6.0,
+      "awayOdds": 10,
+      "drawOdds": 6,
       "overUnder": 3.5,
       "oddsProvider": "DraftKings",
       "oddsSourceUrl": "https://www.espn.com/soccer/odds/_/gameId/401876382",
@@ -5690,7 +5816,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/174.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/7868.png",
-      "leagueLogoUrl": "/assets/league-logos/fra.1.png"
+      "leagueLogoUrl": "/assets/league-logos/fra.1.png",
+      "finalScore": "2-1",
+      "regulationScore": "2-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-23",
@@ -5714,7 +5846,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401876381",
@@ -5948,7 +6080,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/6851.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/2697.png",
-      "leagueLogoUrl": "/assets/league-logos/fra.1.png"
+      "leagueLogoUrl": "/assets/league-logos/fra.1.png",
+      "finalScore": "0-0",
+      "regulationScore": "0-0",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-24",
@@ -5972,7 +6110,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401876385",
@@ -6151,7 +6289,7 @@
         "competition": "fra.1"
       },
       "homeOdds": 1.339,
-      "awayOdds": 8.0,
+      "awayOdds": 8,
       "drawOdds": 5.75,
       "overUnder": 3.5,
       "oddsProvider": "DraftKings",
@@ -6206,7 +6344,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/175.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/3236.png",
-      "leagueLogoUrl": "/assets/league-logos/fra.1.png"
+      "leagueLogoUrl": "/assets/league-logos/fra.1.png",
+      "finalScore": "0-1",
+      "regulationScore": "0-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-25",
@@ -6230,7 +6374,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401876379",
@@ -6464,7 +6608,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/180.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/273.png",
-      "leagueLogoUrl": "/assets/league-logos/fra.1.png"
+      "leagueLogoUrl": "/assets/league-logos/fra.1.png",
+      "finalScore": "0-2",
+      "regulationScore": "0-2",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-26",
@@ -6488,7 +6638,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880124",
@@ -6722,7 +6872,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/358.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/365.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.2.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.2.png",
+      "finalScore": "3-1",
+      "regulationScore": "3-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-27",
@@ -6746,7 +6902,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880123",
@@ -6980,7 +7136,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/333.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/318.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.2.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.2.png",
+      "finalScore": "2-4",
+      "regulationScore": "2-4",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-28",
@@ -7004,7 +7166,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880119",
@@ -7183,7 +7345,7 @@
         "competition": "eng.2"
       },
       "homeOdds": 1.2353,
-      "awayOdds": 11.0,
+      "awayOdds": 11,
       "drawOdds": 6.5,
       "overUnder": 3.5,
       "oddsProvider": "DraftKings",
@@ -7238,7 +7400,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/369.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/374.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.2.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.2.png",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-29",
@@ -7262,7 +7430,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880114",
@@ -7446,7 +7614,7 @@
         "season": "2026-27",
         "competition": "eng.2"
       },
-      "homeOdds": 3.0,
+      "homeOdds": 3,
       "awayOdds": 2.35,
       "drawOdds": 3.45,
       "overUnder": 2.5,
@@ -7502,7 +7670,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/395.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/391.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.2.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.2.png",
+      "finalScore": "1-2",
+      "regulationScore": "1-2",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-30",
@@ -7526,7 +7700,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880121",
@@ -7760,7 +7934,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/347.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/314.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.2.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.2.png",
+      "finalScore": "3-2",
+      "regulationScore": "3-2",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-31",
@@ -7784,7 +7964,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880120",
@@ -7962,7 +8142,7 @@
         "season": "2026-27",
         "competition": "eng.2"
       },
-      "homeOdds": 4.0,
+      "homeOdds": 4,
       "awayOdds": 1.9091,
       "drawOdds": 3.6,
       "overUnder": 2.5,
@@ -8018,7 +8198,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/372.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/392.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.2.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.2.png",
+      "finalScore": "2-1",
+      "regulationScore": "2-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-32",
@@ -8042,7 +8228,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880118",
@@ -8276,7 +8462,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/381.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/352.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.2.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.2.png",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-33",
@@ -8300,7 +8492,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880117",
@@ -8534,7 +8726,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/385.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/383.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.2.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.2.png",
+      "finalScore": "0-2",
+      "regulationScore": "0-2",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-34",
@@ -8558,7 +8756,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880115",
@@ -8738,7 +8936,7 @@
       },
       "homeOdds": 2.7,
       "awayOdds": 2.95,
-      "drawOdds": 3.0,
+      "drawOdds": 3,
       "overUnder": 2.5,
       "oddsProvider": "DraftKings",
       "oddsSourceUrl": "https://www.espn.com/soccer/odds/_/gameId/401880115",
@@ -8792,7 +8990,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/336.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/334.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.2.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.2.png",
+      "finalScore": "1-0",
+      "regulationScore": "1-0",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     },
     {
       "fixtureId": "fc-20261205-35",
@@ -8816,7 +9020,7 @@
       "nightEditorialDate": "2026-12-05",
       "eligibleForPreview": true,
       "specialChoice": false,
-      "status": "scheduled",
+      "status": "finished",
       "researchCheckedDate": "2026-12-05",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880113",
@@ -8996,7 +9200,7 @@
       },
       "homeOdds": 1.7692,
       "awayOdds": 4.2,
-      "drawOdds": 4.0,
+      "drawOdds": 4,
       "overUnder": 2.5,
       "oddsProvider": "DraftKings",
       "oddsSourceUrl": "https://www.espn.com/soccer/odds/_/gameId/401880113",
@@ -9050,7 +9254,13 @@
       },
       "homeCrestUrl": "/assets/team-logos/2026-12-05/380.png",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/376.png",
-      "leagueLogoUrl": "/assets/league-logos/eng.2.png"
+      "leagueLogoUrl": "/assets/league-logos/eng.2.png",
+      "finalScore": "4-1",
+      "regulationScore": "4-1",
+      "resultPeriod": "FT",
+      "resultStatusDetail": "FT",
+      "resultSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "resultVerifiedDate": "2026-12-06"
     }
   ]
 }
