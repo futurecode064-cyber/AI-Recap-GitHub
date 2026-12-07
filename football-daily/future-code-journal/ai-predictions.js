@@ -62,11 +62,13 @@
   }
   (window.FootballData?window.FootballData.fetch:fetch)(new URL("../data/today.json",document.baseURI),{cache:"no-store"})
     .then(r=>{if(!r.ok)throw Error("Data unavailable");return r.json();})
-    .then(data=>{
+    .then(async data=>{
       if(data.published!==true||!Array.isArray(data.matches))throw Error("Unpublished or invalid data");
       reportDate=data.reportDate||"";
       date.textContent=reportDate+" · မြန်မာစံတော်ချိန်";
-      current=data.matches.filter(m=>m.status!=="finished"&&m.home&&m.away);
+      let sheet=null;
+      try{const r=await (window.FootballData?window.FootballData.fetch:fetch)(new URL("../data/odds/"+reportDate+".json",document.baseURI),{cache:"no-store"});if(r.ok)sheet=await r.json();}catch(error){console.warn("Complete daily fixture sheet unavailable",error);}
+      current=(window.FutureCodeDailyFixtures?.join(data,sheet)||data.matches).filter(m=>m.status!=="finished"&&m.home&&m.away);
       const names=[...new Set(current.map(m=>m.league).filter(Boolean))].sort();
       for(const name of names){const opt=document.createElement("option");opt.value=name;opt.textContent=name;filter.append(opt)}
       filter.addEventListener("change",render);render();

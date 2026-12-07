@@ -420,8 +420,9 @@
       const stories=Array.isArray(news?.items)?news.items:[];
       const context={day,previousDay,odds,oddsById:new Map(oddsMatches.filter(m=>m.fixtureId).map(m=>[m.fixtureId,m])),
         oddsByKey:new Map(oddsMatches.map(m=>[key(m),m]))};
+      const completeMatches=(window.FutureCodeDailyFixtures?.join(report,odds)||report.matches).filter(m=>m.status!=="finished"&&want(m));
       const source={preview:matches,special:matches.filter(m=>m.specialChoice===true),odds:oddsMatches,
-        results:finals,ai:matches,probability:matches,news:stories};
+        results:finals,ai:completeMatches,probability:completeMatches,news:stories};
       const ZIP=window.FutureCodeFrameZip?.Archive;
       if(!ZIP){status.textContent="ZIP module unavailable";return;}
       btn.disabled=true;let count=0;const warnings=[];const archive=new ZIP();
