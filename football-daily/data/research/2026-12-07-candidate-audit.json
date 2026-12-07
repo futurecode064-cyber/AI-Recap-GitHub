@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-07",
+  "status": "CANDIDATE_AWAITING_RELEASE_QA",
+  "counts": {
+    "pdfRows": 12,
+    "previews": 3,
+    "specialChoices": 2,
+    "tips": 12,
+    "oneXtwo": 12,
+    "forms": 24,
+    "news": 10,
+    "photos": 10,
+    "yesterdayFT": 20
+  },
+  "limitations": [
+    "Polish current-season standings not independently verified; existing AI model uses verified recent results with its documented fallback."
+  ],
+  "sourceCorrections": [
+    "Owner sheet uses two spellings for the same upper/home club; the home-column spelling is used consistently.",
+    "Printed Scottish Championship heading corrected to verified Scottish Premiership; original heading retained in source ledger."
+  ],
+  "newMaungPublished": false,
+  "currentOddsPublished": false
+}

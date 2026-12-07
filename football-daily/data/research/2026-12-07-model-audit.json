@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-07",
+  "models": [
+    {
+      "id": "fc-20261207-01",
+      "tips": [
+        "2-1",
+        "1-0",
+        "1-1"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 58,
+          "away": 42,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401875011",
+          "provider": "DraftKings",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 52,
+          "under": 48,
+          "line": "2.5",
+          "method": "ဂိုးပေါ်/အောက် ကြေး",
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401875011"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-02",
+      "tips": [
+        "1-1",
+        "1-0",
+        "1-1"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 73,
+          "away": 27,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401875107",
+          "provider": "DraftKings",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 54,
+          "under": 46,
+          "line": "2.5",
+          "method": "ဂိုးပေါ်/အောက် ကြေး",
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401875107"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-03",
+      "tips": [
+        "2-1",
+        "1-0",
+        "2-1"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 83,
+          "away": 17,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401882778",
+          "provider": "DraftKings",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 54,
+          "under": 46,
+          "line": "2.5",
+          "method": "ဂိုးပေါ်/အောက် ကြေး",
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401882778"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-04",
+      "tips": [
+        "1-1",
+        "1-0",
+        "2-0"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 80,
+          "away": 20,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401874729",
+          "provider": "DraftKings",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 58,
+          "under": 42,
+          "line": "2.5",
+          "method": "နောက်ဆုံး ၅ ပွဲ ဂိုးပျမ်းမျှ · Poisson",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401874500/viborg-ff-lyngby-boldklub"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-05",
+      "tips": [
+        "1-0",
+        "1-0",
+        "1-1"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 70,
+          "away": 30,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401885384",
+          "provider": "DraftKings",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 46,
+          "under": 54,
+          "line": "2.5",
+          "method": "ဂိုးပေါ်/အောက် ကြေး",
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401885384"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-06",
+      "tips": [
+        "1-3",
+        "0-1",
+        "1-2"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 23,
+          "away": 77,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401878317",
+          "provider": "DraftKings",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 58,
+          "under": 42,
+          "line": "2.5",
+          "method": "ဂိုးပေါ်/အောက် ကြေး",
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401878317"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-07",
+      "tips": [
+        "1-0",
+        "1-0",
+        "1-1"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 66,
+          "away": 34,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401882293",
+          "provider": "DraftKings",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 46,
+          "under": 54,
+          "line": "2.5",
+          "method": "ဂိုးပေါ်/အောက် ကြေး",
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401882293"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-08",
+      "tips": [
+        "2-0",
+        "1-0",
+        "1-1"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 69,
+          "away": 31,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401883098",
+          "provider": "DraftKings",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 64,
+          "under": 36,
+          "line": "2.5",
+          "method": "နောက်ဆုံး ၅ ပွဲ ဂိုးပျမ်းမျှ · Poisson",
+          "source": "https://www.espn.com/soccer/match/_/gameId/401883105/cordoba-cadiz"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-09",
+      "tips": [
+        "1-1",
+        "0-1",
+        "1-1"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 45,
+          "away": 55,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401876675",
+          "provider": "DraftKings",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 59,
+          "under": 41,
+          "line": "2.5",
+          "method": "ဂိုးပေါ်/အောက် ကြေး",
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401876675"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-10",
+      "tips": [
+        "1-1",
+        "1-0",
+        "1-1"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 51,
+          "away": 49,
+          "source": "https://www.pokerstars.fr/en/sports/soccer/1/turkish-super-league/194215/kasimpasa-v-goztepe/36382183/",
+          "provider": "PokerStars Sports — Match Odds",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 54,
+          "under": 46,
+          "line": "2.5",
+          "method": "ဂိုးပေါ်/အောက် ကြေး",
+          "source": "https://www.pokerstars.fr/en/sports/soccer/1/turkish-super-league/194215/kasimpasa-v-goztepe/36382183/"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-11",
+      "tips": [
+        "1-1",
+        "1-0",
+        "1-1"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 66,
+          "away": 34,
+          "source": "https://www.pokerstars.fr/en/sports/soccer/1/polish-ekstraklasa/97/wisla-plock-v-slask-wroclaw/36387903/",
+          "provider": "PokerStars Sports — Match Odds",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 58,
+          "under": 42,
+          "line": "2.5",
+          "method": "ဂိုးပေါ်/အောက် ကြေး",
+          "source": "https://www.pokerstars.fr/en/sports/soccer/1/polish-ekstraklasa/97/wisla-plock-v-slask-wroclaw/36387903/"
+        }
+      }
+    },
+    {
+      "id": "fc-20261207-12",
+      "tips": [
+        "1-1",
+        "0-1",
+        "1-1"
+      ],
+      "probabilities": {
+        "win": {
+          "home": 42,
+          "away": 58,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401900898",
+          "provider": "DraftKings",
+          "basis": "သရေမပါသော နှစ်ဖက်အလေးသာမှု (1X2 ကြေးမှ)"
+        },
+        "goals": {
+          "over": 50,
+          "under": 50,
+          "line": "2.5",
+          "method": "ဂိုးပေါ်/အောက် ကြေး",
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401900898"
+        }
+      }
+    }
+  ]
+}
