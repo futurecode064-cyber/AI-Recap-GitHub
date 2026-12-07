@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-07T10:14:00Z",
   "apps": [
     {
       "id": "riderent",
@@ -283,7 +283,21 @@
       "name": "Future Code RentTrack",
       "version": "1.1.1",
       "file": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/FutureCodeRentTrack-v1.1.1.apk"
+    },
+    {
+      "id": "master-creator",
+      "name": "Future Code Master Creator",
+      "packageName": "mm.futurecode.mastercreator",
+      "versionName": "1.0.1",
+      "versionCode": 2,
+      "minSdk": 26,
+      "file": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/Future-Code-Master-Creator-1.0.1.apk",
+      "sizeBytes": 4603556,
+      "sha256": "817545f4a28b1270707fed483f61a9fa0f336aa5823cc3185537401b44ebbe48",
+      "certificateSha256": "f7ab248ad707a093d0f5ee9a76807ebbcbe321e0608ce7be90fff7328213a3a0",
+      "releasedAt": "2026-12-07",
+      "releaseNotes": "Offline App / Game Creator, Video Maker, Image Studio, Developer Tools နှင့် Master Creator သီးသန့် Auto Update။ APK Export အတွက် Credit လိုသည်။ ငွေဖြည့်စနစ် မဖွင့်ရသေးပါ။ ဖုန်းအစစ် စမ်းသပ်ဗားရှင်း။"
     }
   ],
-  "count": 20
+  "count": 21
 }

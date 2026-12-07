@@ -1,0 +1,2 @@
+# Staged only — do not merge until signed APK is present
+Upload the verified signed binary at portal/apps/Future-Code-Master-Creator-1.0.1.apk. Expected size 4603556; SHA-256 817545f4a28b1270707fed483f61a9fa0f336aa5823cc3185537401b44ebbe48; signer f7ab248ad707a093d0f5ee9a76807ebbcbe321e0608ce7be90fff7328213a3a0. The portal card and manifest are prepared but not live. Verify checksum, run existing portal tests, merge only once the binary is present. Payment intake remains OFF. Existing app listings and stats unchanged.
