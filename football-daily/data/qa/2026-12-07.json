@@ -1,0 +1,382 @@
+{
+  "reportDate": "2026-12-07",
+  "timezone": "Asia/Yangon",
+  "status": "PUBLISHED_VERIFIED_WITH_QA_LIMITATIONS",
+  "contentCommit": "a3e7213550c367f948649e5122aaa0d58e9470d6",
+  "coverageFixCommit": "1cc38c4efd7c720241fd17ab10205c54d79f4f0e",
+  "rollbackCommit": "3c95678fe9eef2363b0e43a7117adfcaeafca0fb",
+  "counts": {
+    "sourcePDFRows": 12,
+    "odds": 12,
+    "previews": 3,
+    "specialChoices": 2,
+    "tips": 12,
+    "probabilities": 12,
+    "news": 10,
+    "existingYesterdayFinalResults": 20
+  },
+  "publication": {
+    "sourcePDFSHA256": "35fcacff229ae2613743c049e17a7fede55b48913a3f648cac05dd1a09d74e03",
+    "productionBranch": "football-daily-render",
+    "atomicContentCommit": true,
+    "deployment": "Actual production routes display Dec 7 data and coverage-fix cache versions. GitHub combined status exposes no check entries; not treated as a deployment failure or success signal."
+  },
+  "routes": {
+    "/": "PASS live date/counts and loaded images",
+    "/ykz-family/": "PASS live date/counts and loaded images",
+    "/bw-sport/": "PASS live date/counts and loaded images",
+    "/ko-thet-family/": "PASS live date/counts and loaded images",
+    "/kmm-sport-hub/": "PASS live date/counts and loaded images",
+    "/future-code-journal/": "PASS live date/counts and loaded images",
+    "/goal-zone-english/": "PASS live date/counts and loaded images"
+  },
+  "goalZoneMM": "PASS reviewed current news, 12 AI cards, complete AI/probability/news ZIP",
+  "goalZoneEN": "PASS reviewed three previews, two extended choices, 12 odds, 12 AI cards, ten translated news stories, full ZIP and English odds PNG",
+  "downloads": {
+    "previewV2Two": [
+      1200,
+      1038
+    ],
+    "previewV2Three": [
+      1200,
+      1559
+    ],
+    "previewV2ZIP": {
+      "pngCount": 1,
+      "containsMatches": 3,
+      "corruptEntries": 0
+    },
+    "mainLeagueOdds": [
+      2160,
+      540
+    ],
+    "frameAllLeagueOddsZIP": {
+      "pngs": 1,
+      "matches": 12,
+      "size": [
+        2400,
+        4812
+      ]
+    },
+    "frameThreeTipsThemes": {
+      "pngs": 3,
+      "matchesPerPNG": 12
+    },
+    "englishFullZIP": {
+      "pngs": 21,
+      "odds": 12,
+      "ai": 12,
+      "probabilities": 12,
+      "news": 10,
+      "previews": 3,
+      "specialChoices": 2,
+      "results": 20,
+      "corruptEntries": 0
+    },
+    "myanmarAIProbabilityNewsZIP": {
+      "pngs": 13,
+      "ai": 12,
+      "probabilities": 12,
+      "news": 10,
+      "corruptEntries": 0
+    },
+    "englishNews": [
+      2400,
+      3714
+    ],
+    "englishPreview": [
+      1200,
+      1459
+    ],
+    "archiveMetadata": {
+      "en-fixed": [
+        {
+          "name": "preview/GOAL-ZONE-2026-12-07-preview-each-01-of-03.png",
+          "size": [
+            1200,
+            1459
+          ]
+        },
+        {
+          "name": "preview/GOAL-ZONE-2026-12-07-preview-each-02-of-03.png",
+          "size": [
+            1200,
+            1413
+          ]
+        },
+        {
+          "name": "preview/GOAL-ZONE-2026-12-07-preview-each-03-of-03.png",
+          "size": [
+            1200,
+            1459
+          ]
+        },
+        {
+          "name": "special/GOAL-ZONE-2026-12-07-special-each-01-of-02.png",
+          "size": [
+            1200,
+            1551
+          ]
+        },
+        {
+          "name": "special/GOAL-ZONE-2026-12-07-special-each-02-of-02.png",
+          "size": [
+            1200,
+            1505
+          ]
+        },
+        {
+          "name": "odds/GOAL-ZONE-2026-12-07-odds-single-01-of-01.png",
+          "size": [
+            1200,
+            2706
+          ]
+        },
+        {
+          "name": "results/GOAL-ZONE-2026-12-07-results-two-01-of-02.png",
+          "size": [
+            1200,
+            3021
+          ]
+        },
+        {
+          "name": "results/GOAL-ZONE-2026-12-07-results-two-02-of-02.png",
+          "size": [
+            1200,
+            3191
+          ]
+        },
+        {
+          "name": "ai/GOAL-ZONE-2026-12-07-ai-two-01-of-02.png",
+          "size": [
+            6560,
+            2268
+          ]
+        },
+        {
+          "name": "ai/GOAL-ZONE-2026-12-07-ai-two-02-of-02.png",
+          "size": [
+            6560,
+            2268
+          ]
+        },
+        {
+          "name": "probability/GOAL-ZONE-2026-12-07-probability-single-01-of-01.png",
+          "size": [
+            6560,
+            2769
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-01-of-10.png",
+          "size": [
+            2400,
+            4370
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-02-of-10.png",
+          "size": [
+            2400,
+            4218
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-03-of-10.png",
+          "size": [
+            2400,
+            4014
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-04-of-10.png",
+          "size": [
+            2400,
+            4218
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-05-of-10.png",
+          "size": [
+            2400,
+            4116
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-06-of-10.png",
+          "size": [
+            2400,
+            4116
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-07-of-10.png",
+          "size": [
+            2400,
+            4116
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-08-of-10.png",
+          "size": [
+            2400,
+            4218
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-09-of-10.png",
+          "size": [
+            2400,
+            4116
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-10-of-10.png",
+          "size": [
+            2400,
+            4116
+          ]
+        }
+      ],
+      "mm": [
+        {
+          "name": "ai/GOAL-ZONE-2026-12-07-ai-two-01-of-02.png",
+          "size": [
+            1280,
+            1818
+          ]
+        },
+        {
+          "name": "ai/GOAL-ZONE-2026-12-07-ai-two-02-of-02.png",
+          "size": [
+            1280,
+            1818
+          ]
+        },
+        {
+          "name": "probability/GOAL-ZONE-2026-12-07-probability-single-01-of-01.png",
+          "size": [
+            1280,
+            3106
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-01-of-10.png",
+          "size": [
+            2400,
+            4320
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-02-of-10.png",
+          "size": [
+            2400,
+            4422
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-03-of-10.png",
+          "size": [
+            2400,
+            4218
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-04-of-10.png",
+          "size": [
+            2400,
+            4472
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-05-of-10.png",
+          "size": [
+            2400,
+            4382
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-06-of-10.png",
+          "size": [
+            2400,
+            4484
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-07-of-10.png",
+          "size": [
+            2400,
+            4280
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-08-of-10.png",
+          "size": [
+            2400,
+            4574
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-09-of-10.png",
+          "size": [
+            2400,
+            4322
+          ]
+        },
+        {
+          "name": "news/GOAL-ZONE-2026-12-07-news-each-10-of-10.png",
+          "size": [
+            2400,
+            4320
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "name": "VIP Internet · Bookies · AI Tips/Final Goal · AI.png",
+          "size": [
+            1200,
+            2101
+          ]
+        },
+        {
+          "name": "VIP Internet · Bookies · AI Tips/Best Your Choice · AI.png",
+          "size": [
+            1200,
+            2228
+          ]
+        },
+        {
+          "name": "VIP Internet · Bookies · AI Tips/Special One · AI.png",
+          "size": [
+            1200,
+            1763
+          ]
+        }
+      ]
+    }
+  },
+  "verification": {
+    "dailyPackageGuard": "STRUCTURAL_PASS",
+    "previewV2": "PASS three cards; no errors or warnings",
+    "focusedRegressionTests": "23 PASS; two legacy odds-clock assertions fail on historical cache string/suspended BCF expectations",
+    "coverageJoin": "PASS same-date 12 rows, preview preservation, duplicate suppression and stale-sheet rejection",
+    "scriptSyntax": "PASS",
+    "visual": "Decoded all downloaded PNGs and inspected contact sheets: crests, Myanmar/English text, quote sides, current blank prices, V2 requested counts, independent score grid, preserved customer top/footer banners.",
+    "video": "Existing live studio preview started with 20 yesterday fixtures / 20 slides; no new full video rendered."
+  },
+  "limitations": [
+    "Mobile viewport QA not separately rerun; no claim of exhaustive device coverage.",
+    "Main individual AI PNG event did not complete in one browser attempt; three complete 12-fixture tips PNGs verified through existing Frame Editor ZIP instead. No confirmed UI error diagnosed.",
+    "Not every export layout permutation across every brand was exercised.",
+    "Polish current season standings unavailable; last five verified and documented recent-only Poisson model used."
+  ],
+  "notes": [
+    "Original morning quotes preserved and current quotes blank: separate current-odds PDF not supplied.",
+    "No new maung slip published from the morning PDF.",
+    "Scottish PDF competition label corrected to independently verified Premiership; raw label retained in source ledger.",
+    "Existing yesterday results and existing dedicated maung data preserved.",
+    "Goal Zone complete-fixture join fixes previously preview-limited AI/probability exports without expanding editorial preview scope.",
+    "BCF suspension preserved."
+  ]
+}
