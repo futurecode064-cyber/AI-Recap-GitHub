@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-08",
+  "reportDate": "2026-12-08",
+  "published": true,
+  "sourceType": "dedicated-maung-pdf",
+  "sourcePDF": "မောင်း ၈.pdf",
+  "sourceSHA256": "307b4cbb342d30e747367f07160e41e736f508227240862ee7f9db57e49f2773",
+  "sourceRows": 24,
+  "sourceFont": "W49ArtHouse-2009",
+  "transcription": "Dedicated PDF page 1; all 24 printed rows, source kickoff, legacy team labels, upper sides and exact source prices retained. 22 daily fixtures matched to current odds; two additional fixtures retained separately. Existing renderer handles five-sun conversion and chronological ordering. All results intentionally blank.",
+  "rows": [
+    {
+      "id": "maung-20261208-01",
+      "fixtureId": "fc-20261208-01",
+      "sourceRow": 1,
+      "time": "12:15 AM",
+      "body": "-50",
+      "upper": "ဗစ်ကင်း",
+      "lower": "ဖီယင်နု",
+      "total": "4+90",
+      "league": "UEFA Champions League",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဗစ်ကင်း",
+      "sourceAway": "ဖီယင်နု",
+      "sourceLegacy": {
+        "home": "Apfuif;",
+        "away": "zD,ifek",
+        "upper": "Apfuif;"
+      }
+    },
+    {
+      "id": "maung-20261208-02",
+      "fixtureId": "fc-20261208-02",
+      "sourceRow": 2,
+      "time": "12:15 AM",
+      "body": "2-45",
+      "upper": "ဗီလာရီးရဲလ်",
+      "lower": "ဆာဘက်ဘန်ကူ",
+      "total": "4+10",
+      "league": "UEFA Champions League",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဗီလာရီးရဲလ်",
+      "sourceAway": "ဆာဘက်ဘန်ကူ",
+      "sourceLegacy": {
+        "home": "ADvm&D;&Jvf",
+        "away": "qmbufbeful",
+        "upper": "ADvm&D;&Jvf"
+      }
+    },
+    {
+      "id": "maung-20261208-03",
+      "fixtureId": "fc-20261208-03",
+      "sourceRow": 3,
+      "time": "2:30 AM",
+      "body": "-5",
+      "upper": "ဂါလာတာစာရေး",
+      "lower": "အေအီးကေ",
+      "total": "3+10",
+      "league": "UEFA Champions League",
+      "upperIsAway": true,
+      "result": "",
+      "sourceHome": "အေအီးကေ",
+      "sourceAway": "ဂါလာတာစာရေး",
+      "sourceLegacy": {
+        "home": "attD;au",
+        "away": "*gvmwmpma&;",
+        "upper": "*gvmwmpma&;"
+      }
+    },
+    {
+      "id": "maung-20261208-04",
+      "fixtureId": "fc-20261208-04",
+      "sourceRow": 4,
+      "time": "2:30 AM",
+      "body": "1-20",
+      "upper": "ရိုးမား",
+      "lower": "စပို့တင်း",
+      "total": "3-65",
+      "league": "UEFA Champions League",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ရိုးမား",
+      "sourceAway": "စပို့တင်း",
+      "sourceLegacy": {
+        "home": "&dk;rm;",
+        "away": "pydk hwif;",
+        "upper": "&dk;rm;"
+      }
+    },
+    {
+      "id": "maung-20261208-05",
+      "fixtureId": "fc-20261208-05",
+      "sourceRow": 5,
+      "time": "2:30 AM",
+      "body": "-85",
+      "upper": "ပီအက်စ်ဂျီ",
+      "lower": "အေဗီလာ",
+      "total": "3-35",
+      "league": "UEFA Champions League",
+      "upperIsAway": true,
+      "result": "",
+      "sourceHome": "အေဗီလာ",
+      "sourceAway": "ပီအက်စ်ဂျီ",
+      "sourceLegacy": {
+        "home": "atADvm",
+        "away": "yDtufpf*sD",
+        "upper": "yDtufpf*sD"
+      }
+    },
+    {
+      "id": "maung-20261208-06",
+      "fixtureId": "fc-20261208-06",
+      "sourceRow": 6,
+      "time": "2:30 AM",
+      "body": "-95",
+      "upper": "ဘာစီလိုနာ",
+      "lower": "မန်စီးတီး",
+      "total": "4+70",
+      "league": "UEFA Champions League",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဘာစီလိုနာ",
+      "sourceAway": "မန်စီးတီး",
+      "sourceLegacy": {
+        "home": "bmpDvdkem",
+        "away": "refpD;wD;",
+        "upper": "bmpDvdkem"
+      }
+    },
+    {
+      "id": "maung-20261208-07",
+      "fixtureId": "fc-20261208-07",
+      "sourceRow": 7,
+      "time": "2:30 AM",
+      "body": "2-15",
+      "upper": "ဘိုင်ယန်",
+      "lower": "စလားဗီးယား",
+      "total": "4-5",
+      "league": "UEFA Champions League",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဘိုင်ယန်",
+      "sourceAway": "စလားဗီးယား",
+      "sourceLegacy": {
+        "home": "bdkif,ef",
+        "away": "pvm;AD;,m;",
+        "upper": "bdkif,ef"
+      }
+    },
+    {
+      "id": "maung-20261208-08",
+      "fixtureId": "fc-20261208-08",
+      "sourceRow": 8,
+      "time": "2:30 AM",
+      "body": "-90",
+      "upper": "မန်ယူ",
+      "lower": "လစ်ဇစ်",
+      "total": "4+60",
+      "league": "UEFA Champions League",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "မန်ယူ",
+      "sourceAway": "လစ်ဇစ်",
+      "sourceLegacy": {
+        "home": "ref,l",
+        "away": "vpfZpf",
+        "upper": "ref,l"
+      }
+    },
+    {
+      "id": "maung-20261208-09",
+      "fixtureId": "fc-20261208-09",
+      "sourceRow": 9,
+      "time": "2:30 AM",
+      "body": "1+70",
+      "upper": "နာပိုလီ",
+      "lower": "ကလပ်ဘရု",
+      "total": "4+85",
+      "league": "UEFA Champions League",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "နာပိုလီ",
+      "sourceAway": "ကလပ်ဘရု",
+      "sourceLegacy": {
+        "home": "emydkvD",
+        "away": "uvyfb&k",
+        "upper": "emydkvD"
+      }
+    },
+    {
+      "id": "maung-20261208-10",
+      "fixtureId": "fc-20261208-10",
+      "sourceRow": 10,
+      "time": "2:15 AM",
+      "body": "-65",
+      "upper": "နော့ဝစ်",
+      "lower": "ဘလက်ဘန်း",
+      "total": "3+55",
+      "league": "Championship",
+      "upperIsAway": true,
+      "result": "",
+      "sourceHome": "ဘလက်ဘန်း",
+      "sourceAway": "နော့ဝစ်",
+      "sourceLegacy": {
+        "home": "bvufbef;",
+        "away": "aemf0Spf",
+        "upper": "aemf0Spf"
+      }
+    },
+    {
+      "id": "maung-20261208-11",
+      "fixtureId": "fc-20261208-11",
+      "sourceRow": 11,
+      "time": "2:15 AM",
+      "body": "-15",
+      "upper": "မီဝေါ",
+      "lower": "ရှက်ဖီးလ်ယူ",
+      "total": "2-95",
+      "league": "Championship",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "မီဝေါ",
+      "sourceAway": "ရှက်ဖီးလ်ယူ",
+      "sourceLegacy": {
+        "home": "rDa0g",
+        "away": "&SufzD;vf,l",
+        "upper": "rDa0g"
+      }
+    },
+    {
+      "id": "maung-20261208-12",
+      "fixtureId": "fc-20261208-12",
+      "sourceRow": 12,
+      "time": "2:15 AM",
+      "body": "-40",
+      "upper": "ဝုဗ်",
+      "lower": "ကျူပီအာ",
+      "total": "2-100",
+      "league": "Championship",
+      "upperIsAway": true,
+      "result": "",
+      "sourceHome": "ကျူပီအာ",
+      "sourceAway": "ဝုဗ်",
+      "sourceLegacy": {
+        "home": "usLyDtm",
+        "away": "0kAf",
+        "upper": "0kAf"
+      }
+    },
+    {
+      "id": "maung-20261208-13",
+      "fixtureId": "fc-20261208-13",
+      "sourceRow": 13,
+      "time": "2:15 AM",
+      "body": "1+15",
+      "upper": "ဆွမ်ဆီး",
+      "lower": "ဘော်တန်",
+      "total": "3+30",
+      "league": "Championship",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဆွမ်ဆီး",
+      "sourceAway": "ဘော်တန်",
+      "sourceLegacy": {
+        "home": "qGrfqD;",
+        "away": "abmfwef",
+        "upper": "qGrfqD;"
+      }
+    },
+    {
+      "id": "maung-20261208-14",
+      "fixtureId": "fc-20261208-14",
+      "sourceRow": 14,
+      "time": "2:15 AM",
+      "body": "1+15",
+      "upper": "ဝက်ဘရွန်း",
+      "lower": "ကာဒစ်",
+      "total": "3-40",
+      "league": "Championship",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဝက်ဘရွန်း",
+      "sourceAway": "ကာဒစ်",
+      "sourceLegacy": {
+        "home": "0ufb&Gef;",
+        "away": "um'pf",
+        "upper": "0ufb&Gef;"
+      }
+    },
+    {
+      "id": "maung-20261208-15",
+      "fixtureId": "fc-20261208-15",
+      "sourceRow": 15,
+      "time": "2:15 AM",
+      "body": "1+70",
+      "upper": "ဝရက်ဟမ်",
+      "lower": "ချာတန်",
+      "total": "2-75",
+      "league": "Championship",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဝရက်ဟမ်",
+      "sourceAway": "ချာတန်",
+      "sourceLegacy": {
+        "home": "0&uf[rf",
+        "away": "csmwef",
+        "upper": "0&uf[rf"
+      }
+    },
+    {
+      "id": "maung-20261208-16",
+      "fixtureId": "fc-20261208-16",
+      "sourceRow": 16,
+      "time": "2:30 AM",
+      "body": "1-30",
+      "upper": "ဘာမင်ဂမ်",
+      "lower": "ဝက်ဖို့ဒ်",
+      "total": "3+35",
+      "league": "Championship",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဘာမင်ဂမ်",
+      "sourceAway": "ဝက်ဖို့ဒ်",
+      "sourceLegacy": {
+        "home": "bmrif*rf",
+        "away": "0ufzdk'fh",
+        "upper": "bmrif*rf"
+      }
+    },
+    {
+      "id": "maung-20261208-17",
+      "fixtureId": "fc-20261208-17",
+      "sourceRow": 17,
+      "time": "2:30 AM",
+      "body": "-25",
+      "upper": "ဝက်စ်ဟမ်း",
+      "lower": "မစ်ဒယ်ဘရော့",
+      "total": "3+25",
+      "league": "Championship",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဝက်စ်ဟမ်း",
+      "sourceAway": "မစ်ဒယ်ဘရော့",
+      "sourceLegacy": {
+        "home": "0ufpf[rf;",
+        "away": "rpf',fba&mh",
+        "upper": "0ufpf[rf;"
+      }
+    },
+    {
+      "id": "maung-20261208-18",
+      "fixtureId": "fc-20261208-18",
+      "sourceRow": 18,
+      "time": "6:00 PM",
+      "body": "1-10",
+      "upper": "ဘီနီဗန်တို",
+      "lower": "ပါဒိုဗာ",
+      "total": "3+85",
+      "league": "Serie B",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဘီနီဗန်တို",
+      "sourceAway": "ပါဒိုဗာ",
+      "sourceLegacy": {
+        "home": "bDeDAefwdk",
+        "away": "yg'dkAm",
+        "upper": "bDeDAefwdk"
+      }
+    },
+    {
+      "id": "maung-20261208-19",
+      "fixtureId": "fc-20261208-19",
+      "sourceRow": 19,
+      "time": "8:30 PM",
+      "body": "-20",
+      "upper": "ကာရာရီစီ",
+      "lower": "ပီဆာ",
+      "total": "2-90",
+      "league": "Serie B",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ကာရာရီစီ",
+      "sourceAway": "ပီဆာ",
+      "sourceLegacy": {
+        "home": "um&m&DpD",
+        "away": "yDqm",
+        "upper": "um&m&DpD"
+      }
+    },
+    {
+      "id": "maung-20261208-20",
+      "fixtureId": "fc-20261208-20",
+      "sourceRow": 20,
+      "time": "8:30 PM",
+      "body": "-65",
+      "upper": "မန်တိုဗာ",
+      "lower": "ဗစ်စင်ဇာ",
+      "total": "3+95",
+      "league": "Serie B",
+      "upperIsAway": true,
+      "result": "",
+      "sourceHome": "ဗစ်စင်ဇာ",
+      "sourceAway": "မန်တိုဗာ",
+      "sourceLegacy": {
+        "home": "ApfpifZm",
+        "away": "refwdkbm",
+        "upper": "refwdkbm"
+      }
+    },
+    {
+      "id": "maung-20261208-21",
+      "fixtureId": "fc-20261208-21",
+      "sourceRow": 21,
+      "time": "10:45 PM",
+      "body": "1+75",
+      "upper": "အက်စ်ကိုလီ",
+      "lower": "ဂျူဗီစတက်ဘီးယား",
+      "total": "3+80",
+      "league": "Serie B",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "အက်စ်ကိုလီ",
+      "sourceAway": "ဂျူဗီစတက်ဘီးယား",
+      "sourceLegacy": {
+        "home": "tufpfudkvD",
+        "away": "*sLADpwufbD;,m;",
+        "upper": "tufpfudkvD"
+      }
+    },
+    {
+      "id": "maung-20261208-22",
+      "fixtureId": "fc-20261208-22",
+      "sourceRow": 22,
+      "time": "1:00 AM",
+      "body": "-60",
+      "upper": "မိုဒီနာ",
+      "lower": "ဆမ်ဒိုး",
+      "total": "2-75",
+      "league": "Serie B",
+      "upperIsAway": true,
+      "result": "",
+      "sourceHome": "ဆမ်ဒိုး",
+      "sourceAway": "မိုဒီနာ",
+      "sourceLegacy": {
+        "home": "qrf'dk;",
+        "away": "rdk'Dem",
+        "upper": "rdk'Dem"
+      }
+    },
+    {
+      "id": "maung-20261208-23",
+      "fixtureId": null,
+      "sourceRow": 23,
+      "time": "8:30 PM",
+      "body": "1+100",
+      "upper": "အေမာရန်တီ",
+      "lower": "AVS",
+      "total": "2-85",
+      "league": "Portugal Liga 2",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "အေမာရန်တီ",
+      "sourceAway": "AVS",
+      "sourceLegacy": {
+        "home": "atrm&efwD",
+        "away": "AVS",
+        "upper": "atrm&efwD"
+      }
+    },
+    {
+      "id": "maung-20261208-24",
+      "fixtureId": null,
+      "sourceRow": 24,
+      "time": "11:30 PM",
+      "body": "1+15",
+      "upper": "ဆလာမစ်",
+      "lower": "ကာမီအိုတီဆာ",
+      "total": "3+90",
+      "league": "Cyprus Division 1",
+      "upperIsAway": false,
+      "result": "",
+      "sourceHome": "ဆလာမစ်",
+      "sourceAway": "ကာမီအိုတီဆာ",
+      "sourceLegacy": {
+        "home": "qvmrpf",
+        "away": "umrDtdkwDqm",
+        "upper": "qvmrpf"
+      }
+    }
+  ]
+}
