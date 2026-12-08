@@ -1,0 +1,29 @@
+name: Verify and import Master Creator 1.0.15
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/master-creator-115-import.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify signed APK
+        run: |
+          set -euo pipefail
+          f=portal/apps/Future-Code-Master-Creator-1.0.15.apk
+          curl --fail --location --retry 2 --max-time 120 'https://br-late-haze-bizxonbv.storage.c-5.ap-southeast-1.aws.neon.tech/mastercreator-releases/Future-Code-Master-Creator-1.0.15.apk' -o "$f"
+          echo '6bd70eefca2ce45fa03034794d3df1ad7be848ad1ecde809127d3ed6f95b10dd  '"$f" | sha256sum -c -
+          test "$(stat -c%s "$f")" = 3450863
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          if [ ! -x "$BT/apksigner" ]; then sdkmanager "build-tools;35.0.0"; fi
+          "$BT/apksigner" verify --verbose --print-certs "$f" | tee /tmp/verify.txt
+          grep -F 'f7ab248ad707a093d0f5ee9a76807ebbcbe321e0608ce7be90fff7328213a3a0' /tmp/verify.txt
+          grep -F 'Verified using v2 scheme (APK Signature Scheme v2): true' /tmp/verify.txt
+          "$BT/aapt" dump badging "$f" | grep -F "package: name='mm.futurecode.mastercreator' versionCode='16' versionName='1.0.15'"
+          git config user.name 'Future Code release'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$f"
+          if ! git diff --cached --quiet; then git commit -m 'Import verified signed Master Creator v1.0.15 APK'; git push origin HEAD:main; fi
