@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-08T04:16:00Z",
   "apps": [
     {
       "id": "riderent",
@@ -283,7 +283,21 @@
       "name": "Future Code RentTrack",
       "version": "1.1.1",
       "file": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/FutureCodeRentTrack-v1.1.1.apk"
+    },
+    {
+      "id": "master-creator",
+      "name": "Fucture Code Master Swan Creator",
+      "packageName": "mm.futurecode.mastercreator",
+      "versionName": "1.0.6",
+      "versionCode": 7,
+      "minSdk": 26,
+      "file": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/Future-Code-Master-Creator-1.0.6.apk",
+      "sizeBytes": 4952602,
+      "sha256": "96c9f1eb448872d6b4174b79d8b72f6aa20a878e734086e6a1a0171a56944856",
+      "certificateSha256": "f7ab248ad707a093d0f5ee9a76807ebbcbe321e0608ce7be90fff7328213a3a0",
+      "releasedAt": "2026-12-08",
+      "releaseNotes": "App Creator နှင့် Video Master၊ မြန်မာဖောင့် ၁၂ မျိုး၊ CRD စနစ်၊ Auto Update။ ငွေဖြည့်ခွင့်ကို Admin မှ သီးခြားဖွင့်ရပါမည်။ Video Master အတွက် Android 10+ လိုအပ်ပါသည်။"
     }
   ],
-  "count": 20
+  "count": 21
 }

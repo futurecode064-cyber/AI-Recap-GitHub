@@ -1,0 +1,2 @@
+# Staged release, do not merge until binary is uploaded
+Upload the signed APK at portal/apps/Future-Code-Master-Creator-1.0.6.apk. Size 4952602; SHA256 96c9f1eb448872d6b4174b79d8b72f6aa20a878e734086e6a1a0171a56944856; signer f7ab248ad707a093d0f5ee9a76807ebbcbe321e0608ce7be90fff7328213a3a0. The old download filename is retained for existing updater compatibility; the installed app label is Fucture Code Master Swan Creator. Verify checksum before merging. This branch does not publish the release by itself.
