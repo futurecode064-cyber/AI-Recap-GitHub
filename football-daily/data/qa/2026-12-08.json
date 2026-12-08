@@ -1,7 +1,7 @@
 {
   "reportDate": "2026-12-08",
   "timezone": "Asia/Yangon",
-  "status": "PUBLISHED_CONTENT_AWAITING_LIVE_EXPORT_QA",
+  "status": "PUBLISHED_LIVE_VERIFIED",
   "coreCommit": "54e965a01d65919dcedd3a3f76f7f54204a9b3e7",
   "rollbackCommit": "f5666a00035bb7659e4720cb57d773b4ae655cf4",
   "counts": {
@@ -37,14 +37,63 @@
   },
   "coreLiveVerification": "Main site observed December 8, 17 previews and two choices with published prose.",
   "newsProvenance": "Ten full current source articles read, original five-paragraph Myanmar articles and English translations; ten licensed archive photos visually inspected.",
-  "pending": [
-    "Final live brand/read-back and real downloads"
-  ],
+  "pending": [],
   "previewV2": {
     "ok": true,
     "checked": 17,
     "formatVersion": "2.1",
     "errors": []
   },
-  "newsPhotosVisuallyVerified": 10
+  "newsPhotosVisuallyVerified": 10,
+  "contentCommit": "f5439f842aa4387819825843cf13cd26c75112b2",
+  "liveVerification": {
+    "date": "2026-12-08",
+    "previewsPerActiveBrand": 17,
+    "activeBrandRoutes": [
+      "/",
+      "/future-code-journal/",
+      "/goal-zone-english/",
+      "/ykz-family/",
+      "/bw-sport/",
+      "/ko-thet-family/",
+      "/kmm-sport-hub/"
+    ],
+    "mainOdds": 22,
+    "mainProbabilities": 22,
+    "tipLeagueGroups": 3,
+    "mainNews": 10,
+    "englishNews": 10,
+    "englishNewsMyanmarText": false,
+    "videoOddsSelectableMatches": 22,
+    "bcf": "Suspension preserved"
+  },
+  "downloadVerification": {
+    "oddsPNG": "Real browser download; logos, times, morning odds and blank current odds visually checked.",
+    "previewTwoPNG": {
+      "size": [
+        1200,
+        1038
+      ],
+      "visuallyInspected": true
+    },
+    "previewThreePNG": {
+      "size": [
+        1200,
+        1559
+      ],
+      "visuallyInspected": true
+    },
+    "previewZIP": {
+      "entries": 1,
+      "crc": "PASS"
+    },
+    "newsPNG": {
+      "size": [
+        2400,
+        4342
+      ],
+      "visuallyInspected": true
+    },
+    "scope": "Representative live PNG/ZIP exports checked; full video encoding and every brand export not rerun."
+  }
 }
