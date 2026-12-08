@@ -39,5 +39,12 @@
   "newsProvenance": "Ten full current source articles read, original five-paragraph Myanmar articles and English translations; ten licensed archive photos visually inspected.",
   "pending": [
     "Final live brand/read-back and real downloads"
-  ]
+  ],
+  "previewV2": {
+    "ok": true,
+    "checked": 17,
+    "formatVersion": "2.1",
+    "errors": []
+  },
+  "newsPhotosVisuallyVerified": 10
 }
