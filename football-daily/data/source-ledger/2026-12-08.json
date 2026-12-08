@@ -5671,5 +5671,77 @@
         }
       }
     }
+  ],
+  "newsSources": [
+    {
+      "id": "hot-20261208-01",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
+      "sourceDateISO": "2026-12-07T12:33:59Z",
+      "sourceBodyRead": true,
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Anfield_stadium_(Liverpool)_panorama_view_from_main_stand.jpg"
+    },
+    {
+      "id": "hot-20261208-02",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report",
+      "sourceDateISO": "2026-12-07T15:10:11Z",
+      "sourceBodyRead": true,
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:David_Silva_statue_-_Etihad_Stadium.jpg"
+    },
+    {
+      "id": "hot-20261208-03",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
+      "sourceDateISO": "2026-12-07T22:02:52Z",
+      "sourceBodyRead": true,
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Wembley_Stadium,_London.jpg"
+    },
+    {
+      "id": "hot-20261208-04",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury",
+      "sourceDateISO": "2026-12-07T15:03:48Z",
+      "sourceBodyRead": true,
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Leny_Yoro_(08-10-2023)_12_(cropped).jpg"
+    },
+    {
+      "id": "hot-20261208-05",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+      "sourceDateISO": "2026-12-07T18:23:44Z",
+      "sourceBodyRead": true,
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:PSG_attacking_vs_Atletico_Madrid_Club_World_Cup_(cropped).jpg"
+    },
+    {
+      "id": "hot-20261208-06",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50713685/raphinha-erling-haaland-hansi-flick-barcelona-manchester-city",
+      "sourceDateISO": "2026-12-07T13:55:21Z",
+      "sourceBodyRead": true,
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Raphinha_%282025%29.png"
+    },
+    {
+      "id": "hot-20261208-07",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50712363/arsenal-declan-rice-premier-league-season-hardest",
+      "sourceDateISO": "2026-12-07T10:47:01Z",
+      "sourceBodyRead": true,
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Declan_Rice.jpg"
+    },
+    {
+      "id": "hot-20261208-08",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50714602/uswnt-claire-hutton-torn-acl-likely-miss-world-cup",
+      "sourceDateISO": "2026-12-07T16:10:23Z",
+      "sourceBodyRead": true,
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Claire_Hutton_USWNT_v_Colombia_Mar_7_2026-71.jpg"
+    },
+    {
+      "id": "hot-20261208-09",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50708417/galaxy-firm-team-audit-plummet-mls-cup",
+      "sourceDateISO": "2026-12-08T01:30:43Z",
+      "sourceBodyRead": true,
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:DHSP29MAY2021.png"
+    },
+    {
+      "id": "hot-20261208-10",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50715700/uswnt-april-games-nigeria-uruguay-world-cup",
+      "sourceDateISO": "2026-12-07T19:08:58Z",
+      "sourceBodyRead": true,
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:12._Emma_Hayes_%2821964566975%29_%28cropped%29.jpg"
+    }
   ]
 }

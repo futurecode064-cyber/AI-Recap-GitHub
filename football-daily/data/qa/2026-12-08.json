@@ -1,0 +1,43 @@
+{
+  "reportDate": "2026-12-08",
+  "timezone": "Asia/Yangon",
+  "status": "PUBLISHED_CONTENT_AWAITING_LIVE_EXPORT_QA",
+  "coreCommit": "54e965a01d65919dcedd3a3f76f7f54204a9b3e7",
+  "rollbackCommit": "f5666a00035bb7659e4720cb57d773b4ae655cf4",
+  "counts": {
+    "pdfRows": 22,
+    "previews": 17,
+    "specialChoices": 2,
+    "tips": 22,
+    "oneXtwo": 22,
+    "lastFiveTeams": 44,
+    "news": 10,
+    "newsPhotos": 10,
+    "yesterdayFT": 12
+  },
+  "guard": {
+    "date": "2026-12-08",
+    "status": "STRUCTURAL_PASS",
+    "counts": {
+      "previews": 17,
+      "odds": 22,
+      "special": 2,
+      "tips": 22,
+      "news": 10
+    },
+    "errors": [],
+    "requires": "Independent source audit plus actual live section/PNG/ZIP/video verification"
+  },
+  "regressions": {
+    "timeAndNativeSaveChecks": {
+      "pass": 20,
+      "fail": 0
+    },
+    "legacyAllBrandsOddsTest": "Two known assertions expect active scripts on intentionally suspended BCF. BCF suspension preserved."
+  },
+  "coreLiveVerification": "Main site observed December 8, 17 previews and two choices with published prose.",
+  "newsProvenance": "Ten full current source articles read, original five-paragraph Myanmar articles and English translations; ten licensed archive photos visually inspected.",
+  "pending": [
+    "Final live brand/read-back and real downloads"
+  ]
+}
