@@ -1,0 +1,64 @@
+{
+  "reportDate": "2026-12-08",
+  "timezone": "Asia/Yangon",
+  "status": "CORE_RELEASE_NEWS_PENDING",
+  "rollbackCommit": "f5666a00035bb7659e4720cb57d773b4ae655cf4",
+  "counts": {
+    "pdfRows": 22,
+    "previews": 17,
+    "specialChoices": 2,
+    "tips": 22,
+    "oneXtwo": 22,
+    "lastFiveTeams": 44
+  },
+  "guard": {
+    "date": "2026-12-08",
+    "status": "FAIL",
+    "counts": {
+      "previews": 17,
+      "odds": 22,
+      "special": 2,
+      "tips": 22,
+      "news": 10
+    },
+    "errors": [
+      "News is stale",
+      "News edition date does not match publication day",
+      "hot-20261207-01: previously published event/source replay without a verified newer development",
+      "hot-20261207-01: previously published event/source replay without a verified newer development",
+      "hot-20261207-02: previously published event/source replay without a verified newer development",
+      "hot-20261207-02: previously published event/source replay without a verified newer development",
+      "hot-20261207-03: previously published event/source replay without a verified newer development",
+      "hot-20261207-03: previously published event/source replay without a verified newer development",
+      "hot-20261207-04: previously published event/source replay without a verified newer development",
+      "hot-20261207-04: previously published event/source replay without a verified newer development",
+      "hot-20261207-05: previously published event/source replay without a verified newer development",
+      "hot-20261207-05: previously published event/source replay without a verified newer development",
+      "hot-20261207-06: previously published event/source replay without a verified newer development",
+      "hot-20261207-06: previously published event/source replay without a verified newer development",
+      "hot-20261207-07: previously published event/source replay without a verified newer development",
+      "hot-20261207-07: previously published event/source replay without a verified newer development",
+      "hot-20261207-08: previously published event/source replay without a verified newer development",
+      "hot-20261207-08: previously published event/source replay without a verified newer development",
+      "hot-20261207-09: previously published event/source replay without a verified newer development",
+      "hot-20261207-09: previously published event/source replay without a verified newer development",
+      "hot-20261207-10: previously published event/source replay without a verified newer development",
+      "hot-20261207-10: previously published event/source replay without a verified newer development"
+    ],
+    "requires": "Independent source audit plus actual live section/PNG/ZIP/video verification"
+  },
+  "regressions": {
+    "pass": 21,
+    "fail": 2,
+    "failureReason": "Both existing odds-clock assertions expect scripts on intentionally suspended BCF pages. Owner suspension preserved; no BCF changes."
+  },
+  "pending": [
+    "Ten-story fresh news release",
+    "Live browser and real PNG/ZIP verification"
+  ],
+  "sourceCorrections": [
+    "Sabah domestic/cup results included; penalty goals excluded",
+    "Slavia domestic results included",
+    "Club Brugge Belgian Cup defeat included"
+  ]
+}
