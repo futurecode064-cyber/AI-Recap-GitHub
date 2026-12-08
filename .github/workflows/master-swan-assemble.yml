@@ -1,0 +1,24 @@
+name: Assemble verified Master Swan signed APK
+on:
+  push:
+    branches: [publish/master-swan-1.0.7]
+    paths: ['release-transfer/master-swan-1.0.7/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble and verify exact owner-signed release
+        run: |
+          cat release-transfer/master-swan-1.0.7/part-* > portal/apps/Future-Code-Master-Creator-1.0.7.apk
+          test "$(stat -c %s 'portal/apps/Future-Code-Master-Creator-1.0.7.apk')" = 4977453
+          echo '3f9da9dda321197daa5d9a00b2fc3890817d02df45f4f518624566f038eb4d61  portal/apps/Future-Code-Master-Creator-1.0.7.apk' | sha256sum -c -
+          unzip -t 'portal/apps/Future-Code-Master-Creator-1.0.7.apk' >/dev/null
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'portal/apps/Future-Code-Master-Creator-1.0.7.apk'
+          git rm -r release-transfer/master-swan-1.0.7
+          git commit -m 'Assemble exact signed Master Swan 1.0.7 APK'
+          git push origin HEAD:publish/master-swan-1.0.7
