@@ -1,0 +1,56 @@
+name: Verify and release Master Swan Creator 1.0.16
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/master-creator-116-release.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble and verify owner-signed APK
+        run: |
+          set -euo pipefail
+          f=portal/apps/Future-Code-Master-Creator-1.0.16.apk
+          cat release-staging/master-creator-116/part-* | base64 -d > "$f"
+          echo 'b81156b32aa11b31812eedae34354c6c14e610868db8f5702e4b95d6f20e46e3  '"$f" | sha256sum -c -
+          test "$(stat -c%s "$f")" = 3450863
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          if [ ! -x "$BT/apksigner" ]; then sdkmanager "build-tools;35.0.0"; fi
+          "$BT/apksigner" verify --verbose --print-certs "$f" | tee /tmp/verify.txt
+          grep -F 'f7ab248ad707a093d0f5ee9a76807ebbcbe321e0608ce7be90fff7328213a3a0' /tmp/verify.txt
+          grep -F 'Verified using v2 scheme (APK Signature Scheme v2): true' /tmp/verify.txt
+          grep -F 'Verified using v3 scheme (APK Signature Scheme v3): true' /tmp/verify.txt
+          "$BT/aapt" dump badging "$f" | grep -F "package: name='mm.futurecode.mastercreator' versionCode='17' versionName='1.0.16'"
+          python3 - <<'PY'
+          import json,re,pathlib
+          desc="မြန်မာလို စာရေးတတ်ရုံဖြင့် AI အကူအညီနှင့် ကိုယ်ပိုင် App ဖန်တီးနိုင်ပါသည်။ Professional Prompt ရယူခြင်း၊ HTML Code ထည့်သွင်းခြင်း၊ Preview စစ်ဆေးခြင်း၊ ကိုယ်ပိုင်အမည်နှင့် Icon သတ်မှတ်၍ Android APK အစစ် ထုတ်ယူခြင်းတို့ ပါဝင်ပါသည်။ Video Master ဖြင့် ဗီဒီယိုများ ပေါင်းစပ်၊ ဖြတ်တောက်၊ စာတန်း၊ ပုံ၊ အသံနှင့် Effects ထည့်သွင်း၍ MP4 ထုတ်ယူနိုင်ပါသည်။ App နှင့် Video မြန်မာဘာသာ သင်ခန်းစာများ အခမဲ့လေ့လာနိုင်ပါသည်။ Prompt ၅၀၀ ကျပ်၊ Preview ၅၀၀ ကျပ်၊ APK ၃,၀၀၀ ကျပ်၊ MP4 တစ်ဖိုင် ၂၀၀ ကျပ်။ Auto Download မူလ ON ဖြစ်ပြီး Version အသစ်ကို အလိုအလျောက် စစ်ဆေး၊ Download ရယူနိုင်ပါသည်။ Android Install အတည်ပြုချက် လိုအပ်ပါသည်။ Video Master အတွက် Android 10+ လိုအပ်ပါသည်။"
+          path=pathlib.Path('portal/apps/latest.json')
+          data=json.loads(path.read_text())
+          app=next(x for x in data['apps'] if x['id']=='master-creator')
+          assert app['versionCode']<=17
+          url='https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/Future-Code-Master-Creator-1.0.16.apk'
+          app.update(versionName='1.0.16',versionCode=17,file=url,apkUrl=url,sizeBytes=3450863,sha256='b81156b32aa11b31812eedae34354c6c14e610868db8f5702e4b95d6f20e46e3',releasedAt='2026-12-09',releaseNotes=desc)
+          data['updatedAt']='2026-12-09'
+          path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+          path=pathlib.Path('portal/apps/index.html')
+          h=path.read_text()
+          def card(m):
+              c=m.group()
+              c=re.sub(r'Android 8\.0\+ · v[\d.]+','Android 8.0+ · v1.0.16',c)
+              c=re.sub(r'Future-Code-Master-Creator-[\d.]+\.apk','Future-Code-Master-Creator-1.0.16.apk',c)
+              c=re.sub(r'(<p class="app-description" id="description-master-creator">).*?(</p>)',lambda m:m[1]+desc+m[2],c,flags=re.S)
+              c=re.sub(r'<small>[\d.]+ MB</small>','<small>3.45 MB</small>',c)
+              return c.replace('App Creator · Video Master','ကိုယ်ပိုင် App ဖန်တီးခြင်း · Video MP4 ထုတ်ယူခြင်း')
+          h,n=re.subn(r'<article\b[^>]*data-app="master-creator"[^>]*>.*?</article>',card,h,flags=re.S)
+          assert n==1
+          path.write_text(h)
+          PY
+          git config user.name 'Future Code release'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm release-staging/master-creator-116/part-*
+          git add "$f" portal/apps/latest.json portal/apps/index.html
+          git commit -m 'Release Master Swan Creator v1.0.16 with verified APK and Burmese App/Video details'
+          git push origin HEAD:main
