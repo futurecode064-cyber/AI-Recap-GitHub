@@ -211,11 +211,13 @@ async function dataFetch(url){
  const r=await reader(new URL(url,w.document.baseURI).href,{cache:"no-store"});if(!r.ok)throw Error(url+" HTTP "+r.status);return r.json();
 }
 async function loadData(){
- const data=await dataFetch("./data/today.json");
- if(!data?.published||!Array.isArray(data.matches))throw Error("Published ပွဲစာရင်း မရှိသေးပါ။");
- published=data;date=data.reportDate;
- await home.contentWindow.FutureCodeTipScores?.load(date,(home.contentWindow.FootballData?home.contentWindow.FootballData.fetch:home.contentWindow.fetch.bind(home.contentWindow)));
- // The published report, not the browser's calendar date, owns the export.
+ // Opening odds may be published before previews; always use the current Myanmar day.
+ date=new Date(Date.now()+390*60000).toISOString().slice(0,10);
+ const report=await dataFetch("./data/today.json").catch(()=>null);
+ const data=report?.published&&report.reportDate===date&&Array.isArray(report.matches)?report:{reportDate:date,matches:[],published:false};
+ published=data;
+ try{await home.contentWindow.FutureCodeTipScores?.load(date,(home.contentWindow.FootballData?home.contentWindow.FootballData.fetch:home.contentWindow.fetch.bind(home.contentWindow)));}catch(e){console.info("Today's tips not yet available",e);}
+ // Never export yesterday's editorial material or odds under today's date.
  oddsData=null;
  try{
   const sheet=await dataFetch("./data/odds/"+encodeURIComponent(date)+".json");
