@@ -1,0 +1,26 @@
+{
+  "reportDate": "2026-12-09",
+  "status": "CANDIDATE_VALIDATED_LIVE_QA_PENDING",
+  "rollbackCommit": "88104e64412882c7db9e2ab1fe481aa24d77d4db",
+  "counts": {
+    "pdfRows": 22,
+    "previews": 13,
+    "specialChoices": 2,
+    "vipSources": 22,
+    "oneXtwo": 21,
+    "news": 10
+  },
+  "checks": {
+    "packageGuard": "STRUCTURAL_PASS",
+    "previewV2": "PASS 13/13",
+    "timeFormat": "PASS 3/3",
+    "allBrandsLegacyRegression": "FAIL: pre-existing suspended Bet City page does not contain active export scripts; suspension preserved",
+    "browser": "Local Chromium unavailable; actual live browser checks pending"
+  },
+  "knownGaps": [
+    "Egypt 1X2 unavailable; no odds invented",
+    "Slovan/Shakhtar domestic last-five coverage incomplete; scope explicitly qualified",
+    "Current prices blank until separate owner source",
+    "Some club-specific Championship personnel reporting unavailable; unsupported details omitted"
+  ]
+}
