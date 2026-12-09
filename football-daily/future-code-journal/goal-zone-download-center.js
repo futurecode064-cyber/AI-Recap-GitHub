@@ -385,10 +385,12 @@
     btn.disabled=true;
     let report,odds,previous,news,day,previousDay,allMatches;
     try{
-      report=await read("today.json");
-      if(report.published!==true||!Array.isArray(report.matches)||!report.reportDate)throw Error("ထုတ်ဝေထားသော ပွဲစဉ်များ မရရှိပါ");
-      day=report.reportDate;previousDay=yesterday(day);
-      [odds,previous,news]=await Promise.all([getOdds(day),optional("archive/"+previousDay+".json"),optional("news/latest.json")]);
+      // Odds are independently published before the full editorial report.
+      day=new Date(Date.now()+390*60000).toISOString().slice(0,10);
+      previousDay=yesterday(day);
+      [report,odds,previous,news]=await Promise.all([optional("today.json"),getOdds(day),optional("archive/"+previousDay+".json"),optional("news/latest.json")]);
+      // Never export yesterday's previews under today's filename.
+      if(report?.reportDate!==day||report.published!==true||!Array.isArray(report.matches))report={reportDate:day,matches:[]};
       const rows=[...report.matches,...(odds?.matches||[]),...(previous?.matches||[]).filter(m=>m.status==="finished")];
       const distinct=new Map();
       rows.filter(m=>m&&m.home&&m.away).forEach(m=>{if(!distinct.has(key(m)))distinct.set(key(m),m);});
