@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-09",
-  "status": "CANDIDATE_VALIDATED_LIVE_QA_PENDING",
+  "status": "LIVE_PUBLISHED_REPRESENTATIVE_DOWNLOADS_PASS_FULL_MATRIX_PARTIAL",
   "rollbackCommit": "88104e64412882c7db9e2ab1fe481aa24d77d4db",
   "counts": {
     "pdfRows": 22,
@@ -22,5 +22,61 @@
     "Slovan/Shakhtar domestic last-five coverage incomplete; scope explicitly qualified",
     "Current prices blank until separate owner source",
     "Some club-specific Championship personnel reporting unavailable; unsupported details omitted"
+  ],
+  "publicationCommit": "5bc6d42919e6a95373b1dbcc97cf65f140ceb2ff",
+  "cloudflareDeployment": "0002f03e-affa-4b03-8309-c12ba517aef1",
+  "liveRoutes": {
+    "/": {
+      "date": "2026-12-09",
+      "previews": 13,
+      "specialChoices": 2,
+      "status": "LIVE_PASS"
+    },
+    "/ykz-family/": {
+      "date": "2026-12-09",
+      "previews": 13,
+      "specialChoices": 2,
+      "status": "LIVE_PASS"
+    },
+    "/bw-sport/": {
+      "date": "2026-12-09",
+      "previews": 13,
+      "specialChoices": 2,
+      "status": "LIVE_PASS"
+    },
+    "/ko-thet-family/": {
+      "date": "2026-12-09",
+      "previews": 13,
+      "specialChoices": 2,
+      "status": "LIVE_PASS"
+    },
+    "/future-code-journal/": {
+      "date": "2026-12-09",
+      "previews": 13,
+      "specialChoices": 2,
+      "status": "LIVE_PASS"
+    },
+    "/kmm-sport-hub/": {
+      "date": "2026-12-09",
+      "previews": 13,
+      "specialChoices": 2,
+      "status": "LIVE_PASS"
+    },
+    "/goal-zone-english/": {
+      "date": "2026-12-09",
+      "previews": 13,
+      "specialChoices": 2,
+      "status": "LIVE_PASS"
+    }
+  },
+  "downloads": {
+    "mainPreview": "PASS: PNG 1200x1003, two authentic crests, Myanmar prose visually inspected",
+    "mainOdds": "PASS: PNG 2160x660, three current Champions League rows visually inspected",
+    "englishOddsZIP": "PASS: ZIP integrity verified, odds/GOAL-ZONE-2026-12-09-odds-single-01-of-01.png, 1200x2756, 22 rows and licensed branding visually inspected"
+  },
+  "existingCiIssues": [
+    "Brand PNG contract uses old version regex and URL normalization assumptions; actual representative browser downloads passed",
+    "Bet City service is already suspended and was not re-enabled",
+    "Full every-brand/every-layout/mobile/video matrix not completed"
   ]
 }
