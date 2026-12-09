@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "apps": [
     {
       "id": "riderent",
@@ -288,17 +288,17 @@
       "id": "master-creator",
       "name": "Fucture Code Master Swan Creator",
       "packageName": "mm.futurecode.mastercreator",
-      "versionName": "1.0.15",
-      "versionCode": 16,
+      "versionName": "1.0.16",
+      "versionCode": 17,
       "minSdk": 26,
-      "file": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/Future-Code-Master-Creator-1.0.15.apk",
-      "apkUrl": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/Future-Code-Master-Creator-1.0.15.apk",
+      "file": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/Future-Code-Master-Creator-1.0.16.apk",
+      "apkUrl": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/Future-Code-Master-Creator-1.0.16.apk",
       "sizeBytes": 3450863,
-      "sha256": "6bd70eefca2ce45fa03034794d3df1ad7be848ad1ecde809127d3ed6f95b10dd",
+      "sha256": "b81156b32aa11b31812eedae34354c6c14e610868db8f5702e4b95d6f20e46e3",
       "certificateSha256": "f7ab248ad707a093d0f5ee9a76807ebbcbe321e0608ce7be90fff7328213a3a0",
       "releaseChannel": "stable",
-      "releasedAt": "2026-12-08",
-      "releaseNotes": "အကောင့်မရှိသူများ App အကြောင်း၊ App စာရင်းနှင့် ဈေးနှုန်းကြည့်နိုင်ခြင်း၊ အကောင့်အလိုက် အသုံးပြုခွင့်၊ Server-side Prompt၊ စိတ်ကြိုက် CRD၊ Video Master နှင့် App/Video မြန်မာဘာသာ သင်ခန်းစာများ။ App Updates မှ အလိုအလျောက် Download ရွေးနိုင်ပါသည်။"
+      "releasedAt": "2026-12-09",
+      "releaseNotes": "မြန်မာလို စာရေးတတ်ရုံဖြင့် AI အကူအညီနှင့် ကိုယ်ပိုင် App ဖန်တီးနိုင်ပါသည်။ Professional Prompt ရယူခြင်း၊ HTML Code ထည့်သွင်းခြင်း၊ Preview စစ်ဆေးခြင်း၊ ကိုယ်ပိုင်အမည်နှင့် Icon သတ်မှတ်၍ Android APK အစစ် ထုတ်ယူခြင်းတို့ ပါဝင်ပါသည်။ Video Master ဖြင့် ဗီဒီယိုများ ပေါင်းစပ်၊ ဖြတ်တောက်၊ စာတန်း၊ ပုံ၊ အသံနှင့် Effects ထည့်သွင်း၍ MP4 ထုတ်ယူနိုင်ပါသည်။ App နှင့် Video မြန်မာဘာသာ သင်ခန်းစာများ အခမဲ့လေ့လာနိုင်ပါသည်။ Prompt ၅၀၀ ကျပ်၊ Preview ၅၀၀ ကျပ်၊ APK ၃,၀၀၀ ကျပ်၊ MP4 တစ်ဖိုင် ၂၀၀ ကျပ်။ Auto Download မူလ ON ဖြစ်ပြီး Version အသစ်ကို အလိုအလျောက် စစ်ဆေး၊ Download ရယူနိုင်ပါသည်။ Android Install အတည်ပြုချက် လိုအပ်ပါသည်။ Video Master အတွက် Android 10+ လိုအပ်ပါသည်။"
     }
   ],
   "count": 21
