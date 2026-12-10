@@ -122,7 +122,7 @@
       "body": "ဒဲ့",
       "upper": "အန်းဒါးလက်",
       "lower": "ဟော့ဖန်ဟိမ်း",
-      "total": "3-35",
+      "total": "CLOSE",
       "league": "UEFA Europa League",
       "upperIsAway": false,
       "result": "",
@@ -197,7 +197,7 @@
       "body": "2-100",
       "upper": "ဘင်ဖီကာ",
       "lower": "ခရီတီ",
-      "total": "4+30",
+      "total": "CLOSE",
       "league": "UEFA Europa League",
       "upperIsAway": false,
       "result": "",
@@ -242,7 +242,7 @@
       "body": "2-60",
       "upper": "ဆိုစီဒက်",
       "lower": "တော်ရန်စီ",
-      "total": "4+90",
+      "total": "CLOSE",
       "league": "UEFA Europa League",
       "upperIsAway": false,
       "result": "",
@@ -377,7 +377,7 @@
       "body": "2+50",
       "upper": "မစ်ချယ်လန်း",
       "lower": "လင်ကွန်း",
-      "total": "3-55",
+      "total": "CLOSE",
       "league": "UEFA Conference League",
       "upperIsAway": true,
       "result": "",
@@ -422,7 +422,7 @@
       "body": "1-55",
       "upper": "ထရာဇွန်စပေါ",
       "lower": "ဂျာဘလုနက်",
-      "total": "3-25",
+      "total": "CLOSE",
       "league": "UEFA Conference League",
       "upperIsAway": false,
       "result": "",
@@ -527,7 +527,7 @@
       "body": "-90",
       "upper": "အေဂျက်",
       "lower": "ထရူဒန်စီ",
-      "total": "3-25",
+      "total": "CLOSE",
       "league": "UEFA Conference League",
       "upperIsAway": true,
       "result": "",
@@ -548,6 +548,50 @@
       "result": "",
       "sourceHome": "သွန်း",
       "sourceAway": "ဂျန့်"
+    }
+  ],
+  "ownerTotalOverrides": [
+    {
+      "displayNo": 9,
+      "fixtureId": "fc-20261210-08",
+      "previousTotal": "3-35",
+      "total": "CLOSE",
+      "date": "2026-12-10"
+    },
+    {
+      "displayNo": 16,
+      "fixtureId": "fc-20261210-25",
+      "previousTotal": "3-55",
+      "total": "CLOSE",
+      "date": "2026-12-10"
+    },
+    {
+      "displayNo": 19,
+      "fixtureId": "fc-20261210-28",
+      "previousTotal": "3-25",
+      "total": "CLOSE",
+      "date": "2026-12-10"
+    },
+    {
+      "displayNo": 23,
+      "fixtureId": "fc-20261210-13",
+      "previousTotal": "4+30",
+      "total": "CLOSE",
+      "date": "2026-12-10"
+    },
+    {
+      "displayNo": 26,
+      "fixtureId": "fc-20261210-16",
+      "previousTotal": "4+90",
+      "total": "CLOSE",
+      "date": "2026-12-10"
+    },
+    {
+      "displayNo": 35,
+      "fixtureId": "fc-20261210-35",
+      "previousTotal": "3-25",
+      "total": "CLOSE",
+      "date": "2026-12-10"
     }
   ]
 }
