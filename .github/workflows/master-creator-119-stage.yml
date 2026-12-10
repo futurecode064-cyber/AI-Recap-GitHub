@@ -1,0 +1,32 @@
+name: Stage verified Master Swan Creator 1.0.19 APK
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/master-creator-119-stage.yml']
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble original owner-signed APK
+        run: |
+          set -euo pipefail
+          f=portal/apps/Future-Code-Master-Creator-1.0.19.apk
+          cat release-staging/master-creator-119/part-* > "$f"
+          echo 'ac07c82b6572c70b712b0414c9893c2d62317b3fcaeb17d2ee0a7a327375f7e9  '"$f" | sha256sum -c -
+          test "$(stat -c%s "$f")" = 3459055
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          if [ ! -x "$BT/apksigner" ]; then sdkmanager "build-tools;35.0.0"; fi
+          "$BT/apksigner" verify --verbose --print-certs "$f" | tee /tmp/verify.txt
+          grep -F 'f7ab248ad707a093d0f5ee9a76807ebbcbe321e0608ce7be90fff7328213a3a0' /tmp/verify.txt
+          grep -F 'Verified using v2 scheme (APK Signature Scheme v2): true' /tmp/verify.txt
+          grep -F 'Verified using v3 scheme (APK Signature Scheme v3): true' /tmp/verify.txt
+          "$BT/aapt" dump badging "$f" | grep -F "package: name='mm.futurecode.mastercreator' versionCode='20' versionName='1.0.19'"
+          git config user.name 'Future Code release'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm release-staging/master-creator-119/part-*
+          git add "$f"
+          git commit -m 'Stage verified original-key Master Creator v1.0.19 APK'
+          git push origin HEAD:main
