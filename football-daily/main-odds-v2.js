@@ -1,6 +1,7 @@
 "use strict";
 /* Main Odds V2: logo-free league-grouped Myanmar price sheet, mirrored in PNG. */
 (function(){
+ if(window.FutureCodePublicationHold?.isPaused("oddsV2"))return;
  if(document.documentElement.dataset.footballBrandName||!/^\/odds(?:\.html)?\/?$/.test(location.pathname))return;
  const $=s=>document.getElementById(s),str=v=>String(v??"").normalize("NFC").trim(),num=v=>str(v)||"—";
  const today=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Yangon",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(x=>[x.type,x.value]));return p.year+"-"+p.month+"-"+p.day;};

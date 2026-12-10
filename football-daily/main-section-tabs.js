@@ -41,6 +41,8 @@
     headingObserver.observe(title,{childList:true});
 
     function show(mode){
+      const held={previewV3:"previewsV3",previewV4:"previewsV4",resultsV2:"resultsV2"}[mode];
+      if(held&&window.FutureCodePublicationHold?.isPaused(held))mode="today";
       view=["yesterday","today","probabilities","ai","video","previewFrame","oddsFrame","news","previewV2","previewV3","previewV4","resultsV2"].includes(mode)?mode:"today";
       document.body.dataset.fcMainView=view;
       const selection=[[previous,view==="yesterday"],[today,view==="today"],[probTab,view==="probabilities"],[videoTab,view==="video"],[aiTab,view==="ai"],[newsTab,view==="news"],[previewV2Tab,view==="previewV2"],[previewV3Tab,view==="previewV3"],[previewV4Tab,view==="previewV4"],[resultsV2Tab,view==="resultsV2"],...frameTabs.filter(([tab])=>tab).map(([tab,mode])=>[tab,view===mode])];
@@ -57,6 +59,8 @@
       nav.scrollIntoView({block:"start",behavior:"auto"});
     }
     function navigate(mode,hash){
+      const held={previewV3:"previewsV3",previewV4:"previewsV4",resultsV2:"resultsV2"}[mode];
+      if(held&&window.FutureCodePublicationHold?.isPaused(held))return;
       if(hash){
         const url=new URL(location.href);
         url.hash=MODE_TO_HASH[mode]||"";
@@ -91,7 +95,9 @@
     });
     for(const [tab,mode] of frameTabs){if(tab)tab.addEventListener("click",event=>{event.preventDefault();navigate(mode,true);});}
     function route(){
-      const mode=HASH_TO_MODE[location.hash]||"today";
+      let mode=HASH_TO_MODE[location.hash]||"today";
+      const held={previewV3:"previewsV3",previewV4:"previewsV4",resultsV2:"resultsV2"}[mode];
+      if(held&&window.FutureCodePublicationHold?.isPaused(held)){const url=new URL(location.href);url.hash="";history.replaceState(null,"",url.href);mode="today";}
       show(mode);
       if(mode!=="today")requestAnimationFrame(scrollToNav);
     }

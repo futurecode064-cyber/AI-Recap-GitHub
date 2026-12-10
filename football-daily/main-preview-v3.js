@@ -1,6 +1,7 @@
 "use strict";
 /* Preview V3: main website only, odds-free stadium card using existing approved V2 editorial. */
 (function(){
+ if(window.FutureCodePublicationHold?.isPaused("previewsV3"))return;
  if(!["/","/index.html"].includes(location.pathname))return;
  const root=document.getElementById("fcPreviewV3");if(!root)return;
  const el=id=>document.getElementById(id);

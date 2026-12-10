@@ -13,6 +13,7 @@
     ["ai","AI ခန့်မှန်းချက်"],["probability","ပွဲစဉ် ဖြစ်နိုင်ခြေ (%)"],
     ["news","ဘောလုံးသတင်း"]
   ];
+  const activeItems=items.filter(([id])=>!window.FutureCodePublicationHold?.isPaused(({previewV4:"previewsV4",resultsV2:"resultsV2"})[id]||id));
   const imageCache=new Map();
   const name=s=>String(s||"football").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,36)||"item";
   const key=m=>m.fixtureId?"fixture:"+m.fixtureId:[m.league||"",m.home||"",m.away||""].join("|");
@@ -356,7 +357,7 @@
     // Layout is intentionally SECTION-SPECIFIC. No global PNG layout switch.
     const initialModes={previewV4:"each",resultsV2:"each",preview:"each",special:"each",odds:"two",results:"two",ai:"two",probability:"single",news:"each"};
     const sectionModeControls=new Map();
-    for(const [id,labelText] of items){
+    for(const [id,labelText] of activeItems){
       if((id==="previewV4"||id==="resultsV2")&&!$("fcPreviewV4"))continue;
       const row=document.createElement("div");row.className="gz-section-mode-row";row.dataset.section=id;
       const label=document.createElement("label");label.className="gz-section-mode-label";
@@ -427,7 +428,7 @@
         oddsByKey:new Map(oddsMatches.map(m=>[key(m),m]))};
       const completeMatches=(window.FutureCodeDailyFixtures?.join(report,odds)||report.matches).filter(m=>m.status!=="finished"&&want(m));
       const source={preview:matches,special:matches.filter(m=>m.specialChoice===true),odds:oddsMatches,
-        results:finals,previewV4:matches.filter(m=>window.FutureCodePreviewV4?.eligible(m)),resultsV2:finals,ai:completeMatches,probability:completeMatches,news:stories};
+        results:finals,previewV4:window.FutureCodePublicationHold?.isPaused("previewsV4")?[]:matches.filter(m=>window.FutureCodePreviewV4?.eligible(m)),resultsV2:window.FutureCodePublicationHold?.isPaused("resultsV2")?[]:finals,ai:completeMatches,probability:completeMatches,news:stories};
       const ZIP=window.FutureCodeFrameZip?.Archive;
       if(!ZIP){status.textContent="ZIP module မရရှိပါ";return;}
       btn.disabled=true;let count=0;const warnings=[];const archive=new ZIP();

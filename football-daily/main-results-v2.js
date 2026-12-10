@@ -2,6 +2,7 @@
 /* MAIN only. Results V2 uses the V4 square poster with verified FT score,
    archived V2 editorial and original pick. Page and PNG share one renderer. */
 (function(){
+ if(window.FutureCodePublicationHold?.isPaused("resultsV2"))return;
  const isGoal=/^\/future-code-journal(?:\/|$)/.test(location.pathname);
  if(!isGoal&&(document.documentElement.dataset.footballBrandName||!["/","/index.html"].includes(location.pathname)))return;
  const $=id=>document.getElementById(id);

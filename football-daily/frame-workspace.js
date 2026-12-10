@@ -2,6 +2,7 @@
 (function(){
 const $=id=>document.getElementById(id);
 const SECTION={odds:"ပေါက်ကြေး",oddsV2:"ပေါက်ကြေး Version 2",oddsCards:"မြန်မာကြေးကတ်ပုံစံ",resultsV2:"ဂိုးရလဒ် Version 2",previews:"ပွဲကြိုသုံးသပ်ချက်",previewsV2:"ပွဲကြိုသုံးသပ်ချက် Version 2",previewsV3:"ပွဲကြိုသုံးသပ်ချက် Version 3",previewsV4:"ပွဲကြိုသုံးသပ်ချက် Version 4",specials:"Special Choice",results:"ဂိုးရလဒ်",ai:"VIP Internet · Bookies · AI Tips",news:"ဘောလုံးသတင်း"},TYPES=Object.keys(SECTION);
+const isPaused=k=>window.FutureCodePublicationHold?.isPaused(k)===true, ACTIVE_TYPES=TYPES.filter(k=>!isPaused(k));
 const home=$("engineHome"),odds=$("engineOdds"),DB="future-code-professional-frame-studio-v2";
 const IDS=["navy","gold","red","green","odds-best","odds-htet","odds-ggoal","odds-hyper-goal","odds-kmm","odds-special-one","odds-the-freedom","odds-bcf","odds-final-goal","odds-ko-chan","odds-team-pmm","odds-thuta","odds-ymc","odds-ko-tut-pi","odds-khin-khin-htar","odds-burmese-red","odds-v2-classic","results-v2-classic","preview-v2-blue","preview-v3-gold","preview-v4-red-gold","preview-bcf","preview-daily","preview-final","preview-ggoal","preview-ko","preview-pmm","preview-htet","results-best","results-htet","results-kotwat","ai-best","ai-final","ai-special","news-journal","special-choice"];
 let state=null,currentId="",isNew=false,working=false,published=null,oddsData=null,archive=null,news=null,date="",savedURL=null;
@@ -191,9 +192,9 @@ function migrateAssignments(){
  localStorage.setItem("fc-workspace-assignments-v1","yes");return changed;
 }
 async function readyEngines(){
- await waitFor(()=>home.contentWindow?.FutureCodeNewsPalette&&home.contentWindow?.FutureCodeNewsFrameExport?.renderDraft&&home.contentWindow?.FutureCodeProfessionalFrames?.ready&&home.contentWindow?.FutureCodeFramePreview?.render&&home.contentWindow?.FutureCodePreviewV2?.render&&home.contentWindow?.FutureCodePreviewV3?.render&&home.contentWindow?.FutureCodePreviewV4?.render&&home.contentWindow?.FutureCodeResultsV2?.renderCanvas&&home.contentWindow?.FutureCodeResultsFrames?.makePng&&home.contentWindow?.FutureCodeAiBulkExport?.renderBlob&&home.contentWindow?.FutureCodeFrameZip?.Archive);
+ await waitFor(()=>home.contentWindow?.FutureCodeNewsPalette&&home.contentWindow?.FutureCodeNewsFrameExport?.renderDraft&&home.contentWindow?.FutureCodeProfessionalFrames?.ready&&home.contentWindow?.FutureCodeFramePreview?.render&&home.contentWindow?.FutureCodePreviewV2?.render&&(isPaused("previewsV3")||home.contentWindow?.FutureCodePreviewV3?.render)&&(isPaused("previewsV4")||home.contentWindow?.FutureCodePreviewV4?.render)&&(isPaused("resultsV2")||home.contentWindow?.FutureCodeResultsV2?.renderCanvas)&&home.contentWindow?.FutureCodeResultsFrames?.makePng&&home.contentWindow?.FutureCodeAiBulkExport?.renderBlob&&home.contentWindow?.FutureCodeFrameZip?.Archive);
  await home.contentWindow.FutureCodeProfessionalFrames.ready;
- await waitFor(()=>odds.contentWindow?.FutureCodeProfessionalFrames?.ready&&odds.contentWindow?.FutureCodeTableOddsFrames?.draw&&odds.contentWindow?.FutureCodeOddsV2?.renderCanvas&&odds.contentWindow?.FutureCodeBurmeseRedOddsFrame?.draw&&odds.contentWindow?.FutureCodeFrameEditor?.getOddsSheet);
+ await waitFor(()=>odds.contentWindow?.FutureCodeProfessionalFrames?.ready&&odds.contentWindow?.FutureCodeTableOddsFrames?.draw&&(isPaused("oddsV2")||odds.contentWindow?.FutureCodeOddsV2?.renderCanvas)&&odds.contentWindow?.FutureCodeBurmeseRedOddsFrame?.draw&&odds.contentWindow?.FutureCodeFrameEditor?.getOddsSheet);
  await odds.contentWindow.FutureCodeProfessionalFrames.ready;
 }
 function reloadOne(el){return new Promise(ok=>{el.addEventListener("load",ok,{once:true});const u=new URL(el.src,location.href);u.searchParams.set("workspaceReload",String(Date.now()));el.src=u.href;});}
@@ -265,7 +266,7 @@ function aiExportRows(){
  for(const m of previews)if(!m.fixtureId||!seen.has(m.fixtureId))rows.push(m);
  return rows.length>=previews.length?rows:previews;
 }
-const rawData=k=>k==="ai"?aiExportRows():k==="previewsV4"?(published?.matches||[]).filter(m=>home.contentWindow?.FutureCodePreviewV4?.eligible(m)):k==="previewsV3"?(published?.matches||[]).filter(m=>home.contentWindow?.FutureCodePreviewV3?.eligible(m)):(k==="odds"||k==="oddsCards"||k==="oddsV2")?(oddsData?.matches||[]):k==="results"||k==="resultsV2"?(archive?.matches||[]).filter(m=>m.status==="finished"&&/^\d+\s*[-:]\s*\d+$/.test(m.finalScore||"")):k==="news"?(news?.items||[]):k==="specials"?(published?.matches||[]).filter(m=>m.specialChoice===true||m.specialAnalysisParagraphs?.length):(published?.matches||[]);
+const rawData=k=>isPaused(k)?[]:k==="ai"?aiExportRows():k==="previewsV4"?(published?.matches||[]).filter(m=>home.contentWindow?.FutureCodePreviewV4?.eligible(m)):k==="previewsV3"?(published?.matches||[]).filter(m=>home.contentWindow?.FutureCodePreviewV3?.eligible(m)):(k==="odds"||k==="oddsCards"||k==="oddsV2")?(oddsData?.matches||[]):k==="results"||k==="resultsV2"?(archive?.matches||[]).filter(m=>m.status==="finished"&&/^\d+\s*[-:]\s*\d+$/.test(m.finalScore||"")):k==="news"?(news?.items||[]):k==="specials"?(published?.matches||[]).filter(m=>m.specialChoice===true||m.specialAnalysisParagraphs?.length):(published?.matches||[]);
 const matchId=m=>m.fixtureId||m.id||m.home+"-"+m.away;
 const matchLabel=m=>m.title||((m.homeDisplay||m.home||"")+" VS "+(m.awayDisplay||m.away||""));
 function showList(){
@@ -425,12 +426,14 @@ async function importState(file){
  state=v;normalize();currentId=state.frames[0]?.id||"";await save("Backup Import ပြီးပါပြီ။");
 }
 function renderExportControls(){
+ for(const opt of $("downSection").options){if(isPaused(opt.value)){opt.disabled=true;opt.hidden=true;}}
+ if(isPaused($("downSection").value))$("downSection").value="all";
  clearExportPreview();
  const section=$("downSection").value,host=$("downFrame"),old=host.value;
  host.replaceChildren(new Option("သတ်မှတ်ထားသော Frame အားလုံး","all"));
- for(const f of frames().filter(x=>section==="all"?used(x.id).length:assigned(x.id,section)))host.add(new Option(f.name,f.id));
+ for(const f of frames().filter(x=>section==="all"?used(x.id).some(k=>!isPaused(k)):!isPaused(section)&&assigned(x.id,section)))host.add(new Option(f.name,f.id));
  host.value=[...host.options].some(x=>x.value===old)?old:"all";
- const amount=TYPES.reduce((n,k)=>n+state.placements[k].length,0);
+ const amount=ACTIVE_TYPES.reduce((n,k)=>n+state.placements[k].length,0);
  $("assignmentCount").textContent=amount+" Section/Frame တွဲဖက်မှု ရှိပါသည်။";
  renderLeagueFilter();
  window.FCStudioMulti?.refresh?.();
@@ -451,7 +454,7 @@ function renderMatchFilter(){
 }
 const combos=()=>{
  const k=$("downSection").value,id=$("downFrame").value;
- return (k==="all"?TYPES:[k]).flatMap(section=>state.placements[section].filter(x=>id==="all"||x===id).map(x=>({section,frame:frame(x)})).filter(x=>x.frame));
+ return (k==="all"?ACTIVE_TYPES:[k].filter(x=>!isPaused(x))).flatMap(section=>state.placements[section].filter(x=>id==="all"||x===id).map(x=>({section,frame:frame(x)})).filter(x=>x.frame));
 };
 function filtered(k){
  const all=rawData(k);
@@ -471,7 +474,7 @@ function tab(which){
  if(!lib)renderExportControls();
 }
 window.FCStudio=Object.freeze({
- TYPES,SECTION,getState:()=>state,getHome:()=>home.contentWindow,getOdds:()=>odds.contentWindow,
+ TYPES:ACTIVE_TYPES,SECTION,getState:()=>state,getHome:()=>home.contentWindow,getOdds:()=>odds.contentWindow,
  getReport:()=>published,getOddsData:()=>oddsData,getArchive:()=>archive,getNews:()=>news,getDate:()=>date,getRows:rawData,
  combos,filtered,status,setWorking,publishBlob,loadData,readyEngines,clearExportPreview,getSectionLayout:k=>sectionLayouts[k]||"one"
 });
