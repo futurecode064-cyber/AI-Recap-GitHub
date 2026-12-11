@@ -467,7 +467,7 @@ function render(){
  const matches=Array.isArray(report.matches)?report.matches:[];
  // The report also supplies odds and tips for fixtures outside the editorial scope.
  const all=selectedDay===-1?matches:matches.filter(m=>
-  m.eligibleForPreview!==false&&Boolean(textOrEmpty(m.dailyPreviewText))
+  m.eligibleForPreview===true&&Boolean(textOrEmpty(m.dailyPreviewText))
  );
  renderLeagueFilters(all);
  const picks=all.filter(m=>m.specialChoice===true);
