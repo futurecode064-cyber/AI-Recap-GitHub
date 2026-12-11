@@ -4,7 +4,7 @@
   "matchDateTimezone": "Asia/Yangon",
   "sourcePDF": "11(2).pdf",
   "sourceRows": 17,
-  "currentPricesAvailable": false,
+  "currentPricesAvailable": true,
   "publicationStatus": "published",
   "previewScope": "Serie A, La Liga, Bundesliga, Ligue 1 and EFL Championship",
   "matches": [
@@ -23,8 +23,8 @@
       "upperTeam": "ဖရိုဆီနိုနီ",
       "bodyOdds": "-50",
       "goalTotalOdds": "3-40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-40",
+      "currentGoalTotalOdds": "3-5",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "02:15",
@@ -48,8 +48,8 @@
         "upperTeam": "ဖရိုဆီနိုနီ",
         "bodyOdds": "-50",
         "goalTotalOdds": "3-40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-40",
+        "currentGoalTotalOdds": "3-5"
       },
       "eligibleForPreview": true,
       "selection": "ဖရိုဆီနိုနီ",
@@ -167,7 +167,10 @@
       "awayOdds": 2.1,
       "oddsProvider": "Bet365",
       "oddsVerifiedDate": "2026-12-11",
-      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689523-udinese-vs-frosinone/1x2"
+      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689523-udinese-vs-frosinone/1x2",
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 1
     },
     {
       "fixtureId": "fc-20261211-02",
@@ -184,8 +187,8 @@
       "upperTeam": "ဆီဗီးလား",
       "bodyOdds": "-100",
       "goalTotalOdds": "2-95",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-100",
+      "currentGoalTotalOdds": "2-90",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "02:30",
@@ -209,8 +212,8 @@
         "upperTeam": "ဆီဗီးလား",
         "bodyOdds": "-100",
         "goalTotalOdds": "2-95",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-100",
+        "currentGoalTotalOdds": "2-90"
       },
       "eligibleForPreview": true,
       "selection": "ဆီဗီးလား",
@@ -324,7 +327,10 @@
       "awayOdds": 2.05,
       "oddsProvider": "Bet365",
       "oddsVerifiedDate": "2026-12-11",
-      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689513-elche-vs-sevilla/1x2"
+      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689513-elche-vs-sevilla/1x2",
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 2
     },
     {
       "fixtureId": "fc-20261211-03",
@@ -341,8 +347,8 @@
       "upperTeam": "ဟမ်းဘတ်",
       "bodyOdds": "-35",
       "goalTotalOdds": "3+65",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-40",
+      "currentGoalTotalOdds": "3+65",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:00",
@@ -366,8 +372,8 @@
         "upperTeam": "ဟမ်းဘတ်",
         "bodyOdds": "-35",
         "goalTotalOdds": "3+65",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-40",
+        "currentGoalTotalOdds": "3+65"
       },
       "eligibleForPreview": true,
       "selection": "ဟမ်းဘတ်",
@@ -486,7 +492,10 @@
       "awayOdds": 3,
       "oddsProvider": "Bet365",
       "oddsVerifiedDate": "2026-12-11",
-      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689720-hamburger-sv-vs-schalke-04/1x2"
+      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689720-hamburger-sv-vs-schalke-04/1x2",
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 3
     },
     {
       "fixtureId": "fc-20261211-04",
@@ -503,8 +512,8 @@
       "upperTeam": "တူးလော့စ်",
       "bodyOdds": "1+90",
       "goalTotalOdds": "3+60",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+90",
+      "currentGoalTotalOdds": "3+65",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "02:15",
@@ -528,8 +537,8 @@
         "upperTeam": "တူးလော့စ်",
         "bodyOdds": "1+90",
         "goalTotalOdds": "3+60",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+90",
+        "currentGoalTotalOdds": "3+65"
       },
       "eligibleForPreview": true,
       "selection": "တူးလော့စ်",
@@ -643,7 +652,10 @@
       "awayOdds": 1.85,
       "oddsProvider": "Bet365",
       "oddsVerifiedDate": "2026-12-11",
-      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689620-aj-auxerre-vs-toulouse/1x2"
+      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689620-aj-auxerre-vs-toulouse/1x2",
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 4
     },
     {
       "fixtureId": "fc-20261211-05",
@@ -660,8 +672,8 @@
       "upperTeam": "ဝရက်ဟမ်း",
       "bodyOdds": "ဒဲ့",
       "goalTotalOdds": "2-90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-5",
+      "currentGoalTotalOdds": "2-60",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "02:30",
@@ -685,8 +697,8 @@
         "upperTeam": "ဝရက်ဟမ်း",
         "bodyOdds": "ဒဲ့",
         "goalTotalOdds": "2-90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-5",
+        "currentGoalTotalOdds": "2-60"
       },
       "eligibleForPreview": true,
       "selection": "ဝရက်ဟမ်း",
@@ -800,7 +812,10 @@
       "awayOdds": 2.6,
       "oddsProvider": "Bet365",
       "oddsVerifiedDate": "2026-12-11",
-      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13694094-bolton-wanderers-vs-wrexham/1x2"
+      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13694094-bolton-wanderers-vs-wrexham/1x2",
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 5
     },
     {
       "fixtureId": "fc-20261211-06",
@@ -817,8 +832,8 @@
       "upperTeam": "ဘီလီဖီးလ်",
       "bodyOdds": "-85",
       "goalTotalOdds": "2-100",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-90",
+      "currentGoalTotalOdds": "3+100",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "00:00",
@@ -842,10 +857,13 @@
         "upperTeam": "ဘီလီဖီးလ်",
         "bodyOdds": "-85",
         "goalTotalOdds": "2-100",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-90",
+        "currentGoalTotalOdds": "3+100"
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 6
     },
     {
       "fixtureId": "fc-20261211-07",
@@ -862,8 +880,8 @@
       "upperTeam": "မက်ဒီဘတ်",
       "bodyOdds": "1+75",
       "goalTotalOdds": "3-50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+60",
+      "currentGoalTotalOdds": "3-60",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "00:00",
@@ -887,10 +905,13 @@
         "upperTeam": "မက်ဒီဘတ်",
         "bodyOdds": "1+75",
         "goalTotalOdds": "3-50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+60",
+        "currentGoalTotalOdds": "3-60"
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 7
     },
     {
       "fixtureId": "fc-20261211-08",
@@ -907,8 +928,8 @@
       "upperTeam": "အရိုကာ",
       "bodyOdds": "ဒဲ့",
       "goalTotalOdds": "2-75",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "ဒဲ့",
+      "currentGoalTotalOdds": "3+90",
       "internetPrediction": "0-0",
       "pdfLastColumn": "0-0",
       "sourceKickoff": "02:45",
@@ -932,12 +953,15 @@
         "upperTeam": "အရိုကာ",
         "bodyOdds": "ဒဲ့",
         "goalTotalOdds": "2-75",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "ဒဲ့",
+        "currentGoalTotalOdds": "3+90"
       },
       "eligibleForPreview": false,
       "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1786.png",
-      "awayOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/158085.png"
+      "awayOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/158085.png",
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 8
     },
     {
       "fixtureId": "fc-20261211-09",
@@ -954,8 +978,8 @@
       "upperTeam": "ဂန့်",
       "bodyOdds": "1=",
       "goalTotalOdds": "3-40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+10",
+      "currentGoalTotalOdds": "3-5",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:15",
@@ -979,11 +1003,14 @@
         "upperTeam": "ဂန့်",
         "bodyOdds": "1=",
         "goalTotalOdds": "3-40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+10",
+        "currentGoalTotalOdds": "3-5"
       },
       "eligibleForPreview": false,
-      "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9987.png"
+      "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9987.png",
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 9
     },
     {
       "fixtureId": "fc-20261211-10",
@@ -1000,8 +1027,8 @@
       "upperTeam": "အယ်မာရီးယား",
       "bodyOdds": "1+50",
       "goalTotalOdds": "3+45",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+95",
+      "currentGoalTotalOdds": "3+50",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:00",
@@ -1025,10 +1052,13 @@
         "upperTeam": "အယ်မာရီးယား",
         "bodyOdds": "1+50",
         "goalTotalOdds": "3+45",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+95",
+        "currentGoalTotalOdds": "3+50"
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 10
     },
     {
       "fixtureId": "fc-20261211-11",
@@ -1045,8 +1075,8 @@
       "upperTeam": "နန်စီ",
       "bodyOdds": "1=",
       "goalTotalOdds": "2-95",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1=",
+      "currentGoalTotalOdds": "2-40",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "01:30",
@@ -1070,10 +1100,13 @@
         "upperTeam": "နန်စီ",
         "bodyOdds": "1=",
         "goalTotalOdds": "2-95",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1=",
+        "currentGoalTotalOdds": "2-40"
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 11
     },
     {
       "fixtureId": "fc-20261211-12",
@@ -1090,8 +1123,8 @@
       "upperTeam": "ဘိုလော့နီ",
       "bodyOdds": "-55",
       "goalTotalOdds": "2-95",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-50",
+      "currentGoalTotalOdds": "2-90",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "01:30",
@@ -1115,10 +1148,13 @@
         "upperTeam": "ဘိုလော့နီ",
         "bodyOdds": "-55",
         "goalTotalOdds": "2-95",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-50",
+        "currentGoalTotalOdds": "2-90"
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 12
     },
     {
       "fixtureId": "fc-20261211-13",
@@ -1135,8 +1171,8 @@
       "upperTeam": "ဂွိုင်ဂန့်",
       "bodyOdds": "-35",
       "goalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-30",
+      "currentGoalTotalOdds": "3+45",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "01:30",
@@ -1160,10 +1196,13 @@
         "upperTeam": "ဂွိုင်ဂန့်",
         "bodyOdds": "-35",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-30",
+        "currentGoalTotalOdds": "3+45"
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 13
     },
     {
       "fixtureId": "fc-20261211-14",
@@ -1180,8 +1219,8 @@
       "upperTeam": "နန့်တက်",
       "bodyOdds": "1+15",
       "goalTotalOdds": "3+75",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+5",
+      "currentGoalTotalOdds": "3+70",
       "internetPrediction": "2-0",
       "pdfLastColumn": "2-0",
       "sourceKickoff": "01:30",
@@ -1205,10 +1244,13 @@
         "upperTeam": "နန့်တက်",
         "bodyOdds": "1+15",
         "goalTotalOdds": "3+75",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+5",
+        "currentGoalTotalOdds": "3+70"
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 14
     },
     {
       "fixtureId": "fc-20261211-15",
@@ -1225,8 +1267,8 @@
       "upperTeam": "လာဗယ်လိုက်",
       "bodyOdds": "-30",
       "goalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-35",
+      "currentGoalTotalOdds": "3+55",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "01:30",
@@ -1250,11 +1292,14 @@
         "upperTeam": "လာဗယ်လိုက်",
         "bodyOdds": "-30",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-35",
+        "currentGoalTotalOdds": "3+55"
       },
       "eligibleForPreview": false,
-      "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7853.png"
+      "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7853.png",
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 15
     },
     {
       "fixtureId": "fc-20261211-16",
@@ -1271,8 +1316,8 @@
       "upperTeam": "ကိုရုမ်",
       "bodyOdds": "-5",
       "goalTotalOdds": "3+80",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-5",
+      "currentGoalTotalOdds": "3+75",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "23:30",
@@ -1295,13 +1340,16 @@
         "upperTeam": "ကိုရုမ်",
         "bodyOdds": "-5",
         "goalTotalOdds": "3+80",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-5",
+        "currentGoalTotalOdds": "3+75"
       },
       "eligibleForPreview": false,
       "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/357274.png",
       "awayOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/96498.png",
-      "leagueLogoUrl": "/assets/league-logos/tur.2.png"
+      "leagueLogoUrl": "/assets/league-logos/tur.2.png",
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 16
     },
     {
       "fixtureId": "fc-20261211-17",
@@ -1318,8 +1366,8 @@
       "upperTeam": "ရာကော့",
       "bodyOdds": "-90",
       "goalTotalOdds": "3+30",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-80",
+      "currentGoalTotalOdds": "3+25",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "23:30",
@@ -1342,12 +1390,17 @@
         "upperTeam": "ရာကော့",
         "bodyOdds": "-90",
         "goalTotalOdds": "3+30",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-80",
+        "currentGoalTotalOdds": "3+25"
       },
       "eligibleForPreview": false,
       "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8243.png",
-      "awayOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4024.png"
+      "awayOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4024.png",
+      "currentOddsSourcePDF": "11 စျေး(1).pdf",
+      "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f",
+      "currentOddsSourceRow": 17
     }
-  ]
+  ],
+  "currentOddsSourcePDF": "11 စျေး(1).pdf",
+  "currentOddsSourceSha256": "7af344d2a8ad421ae72282d29a903ed168262b029e4fbf8f6eb63adc4151eb0f"
 }
