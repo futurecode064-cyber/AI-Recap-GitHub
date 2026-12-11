@@ -55,8 +55,8 @@
       "selection": "ဖရိုဆီနိုနီ",
       "selectionSide": "away",
       "selectionMarket": "handicap",
-      "dailyPreviewText": "အူဒီးနီးက နောက်ဆုံးငါးပွဲမှာ သွင်းဂိုး ၅ ဂိုးနဲ့ ပေးဂိုး ၁၂ ဂိုးရှိပြီး ဂျူဗင်တပ်ကို ဂိုးပြတ်ရှုံးလာပါတယ်။ ဖရိုဆီနိုနီက ပါးမားကို ဂိုးမပေးဘဲ အနိုင်ရခဲ့သလို အင်တာနဲ့ပွဲမှာလည်း လေးဂိုးသွင်းခဲ့ပါတယ်။ ဖရိုဆီနိုနီ အသင်းကို ရွေးချယ်ပါတယ်။",
-      "previewV2Summary": "အူဒီးနီးရဲ့ ခံစစ်က လတ်တလော ဂိုးများများ ပေးနေရပြီး ဖရိုဆီနိုနီက နောက်ဆုံးငါးပွဲမှာ ၁၀ ဂိုး ရခဲ့ပါတယ်။ ဧည့်သည်ရဲ့ တိုက်စစ်ကို အသာပေးထားပါတယ်။ ဖရိုဆီနိုနီ အသင်းကို ရွေးချယ်ပါတယ်။",
+      "dailyPreviewText": "ဖီအိုရင်တီးနားကို အိမ်ကွင်းမှာ အနိုင်ရခဲ့တဲ့ပွဲက အူဒီးနီးအတွက် ခံစစ်ကို စုစည်းပြီး ကပ်ကစားနိုင်သေးကြောင်း ပြခဲ့ပါတယ်။ ဒါပေမဲ့ ဂျူဗင်တပ်နဲ့ပွဲမှာ လေးဂိုးပေးခဲ့ရပြီး နောက်ဆုံးငါးပွဲထဲ သုံးပွဲရှုံးထားတဲ့အခါ ဖရိုဆီနိုနီကို အချိန်ကြာကြာ ခံစစ်သက်သက်နဲ့ ထိန်းဖို့ ခက်ပါတယ်။ ရှေ့တန်းမှာ ကီနန် ဒေးဗစ်နဲ့ အီဒရစ်ဆာ ဂေးတို့ ဒဏ်ရာကြောင့် မပါနိုင်တာက အူဒီးနီး ဘောလုံးပြန်ရချိန် ရှေ့မှာ ထိန်းထားနိုင်မယ့် ရွေးချယ်စရာကိုပါ နည်းသွားစေပါတယ်။ ဖရိုဆီနိုနီဘက်မှာတော့ တိုမတ်စ် ဘော့ဘ်ချက်က ပါးမားကို ဟက်ထရစ်သွင်းပြီး အင်တာနဲ့ပွဲမှာလည်း ဂိုးဆက်ရထားလို့ ဧရိယာထဲရောက်လာတဲ့ ဘောလုံးကို အူဒီးနီးနောက်တန်း အချိန်မီဖြတ်နိုင်ဖို့ အရေးကြီးပါမယ်။ ဖရိုဆီနိုနီက အင်တာကို လေးဂိုးပြန်ပေးခဲ့ရတဲ့အတွက် အူဒီးနီးမှာ တန်ပြန်တိုက်စစ်ကနေ အခွင့်အရေးရနိုင်သေးပေမယ့် လတ်တလော ရှေ့တန်းအဆုံးသတ်မှုကို ချိန်ပြီး ဖရိုဆီနိုနီ အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "အူဒီးနီးက ဂျူဗင်တပ်နဲ့ပွဲမှာ လေးဂိုးပေးခဲ့ရပြီး ကီနန် ဒေးဗစ်နဲ့ အီဒရစ်ဆာ ဂေးတို့ကိုလည်း အားကိုးလို့မရပါဘူး။ ဖရိုဆီနိုနီဘက်မှာတော့ ဘော့ဘ်ချက်က ပါးမားနဲ့ အင်တာတို့ကို ဆက်တိုက် ဂိုးသွင်းထားပါတယ်။ အူဒီးနီးက ဘောလုံးပြန်ရချိန် ရှေ့မှာ မထိန်းနိုင်ရင် ဖရိုဆီနိုနီက ဧရိယာထဲကို ထပ်ခါထပ်ခါ ဝင်ကစားနိုင်ပါမယ်။ ဖရိုဆီနိုနီ အသင်းကို ရွေးချယ်ပါတယ်။",
       "previewV2Selection": "ဖရိုဆီနိုနီ",
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-11",
@@ -66,17 +66,108 @@
       "researchCheckedDate": "2026-12-11",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401874775",
-        "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232",
+        "https://www.sportsmole.co.uk/football/udinese/preview/udinese-vs-frosinone-prediction-team-news-lineups_610840.html",
+        "https://www.oddstorm.com/odds/match/13689523-udinese-vs-frosinone/1x2"
       ],
       "researchGaps": [
-        "Structured last-five, decimal odds, personnel and licensed media incomplete."
+        "No newly verified licensed fixture photo."
       ],
       "specialChoice": true,
       "specialChoiceRank": 1,
       "specialAnalysisParagraphs": [
-        "ဖရိုဆီနိုနီက အဆင့် ၆ မှာ ရပ်တည်နေပြီး အူဒီးနီးထက် ၁၅ မှတ် သာနေပါတယ်။ အိမ်ရှင်က ပွဲအရှိန်လျှော့ပြီး ခံစစ်စုစည်းနိုင်ရင် ဧည့်သည်အတွက် နေရာလွတ်ရှာရ ပိုခက်လာပါမယ်။",
-        "ဖရိုဆီနိုနီက အင်တာကို လေးဂိုးသွင်းနိုင်ခဲ့ပေမယ့် လေးဂိုးလည်း ပြန်ပေးခဲ့ရပါတယ်။ ဘောလုံးဆုံးရှုံးပြီးချိန် နောက်တန်းကို ကာကွယ်နိုင်မလား စောင့်ကြည့်ရမှာပါ။ နှစ်သင်းရဲ့ လတ်တလော ဂိုးဖန်တီးနိုင်စွမ်းကို ချိန်ကြည့်ပြီး ဖရိုဆီနိုနီ အသင်းကို ရွေးချယ်ပါတယ်။"
-      ]
+        "အဆင့် ၁၉ က အူဒီးနီးအတွက် အိမ်ကွင်းရမှတ်က တန်းဆင်းဇုန်က လွတ်မြောက်ရေးမှာ အရေးကြီးပါတယ်။ ဖီအိုရင်တီးနားကို ဂိုးမပေးဘဲ နိုင်ခဲ့တဲ့ပွဲလို ခံစစ်နဲ့ ကွင်းလယ်ကြား နေရာကျဉ်းအောင် ထားနိုင်ရင် ဖရိုဆီနိုနီရဲ့ တိုက်စစ် အရှိန်ပျက်နိုင်ပါတယ်။ စိုးရိမ်ရတာက အူဒီးနီးဟာ ဂျူဗင်တပ်ကို လေးဂိုးပေးခဲ့ရသလို ရိုးမားနဲ့ပွဲမှာလည်း ငါးဂိုးပေးခဲ့ရပြီး တစ်ဂိုးစပေးရတဲ့အခါ ပွဲကို ပြန်ထိန်းဖို့ မလွယ်တာပါ။ ဒေးဗစ်နဲ့ ဂေးတို့ မပါနိုင်ချိန် ဇာနီယိုလိုကို ရှေ့မှာ သုံးဖြစ်ရင် ဘောလုံးကိုင်ထားပေးနိုင်ဖို့နဲ့ နောက်ကတက်လာမယ့်သူတွေကို ချိတ်ပေးဖို့ တာဝန်ပိုများလာပါမယ်။ တစ်ဖက်မှာ ပါးမားနဲ့ အင်တာတို့ကို လေးဂိုးပေါင်းသွင်းထားတဲ့ ဘော့ဘ်ချက်က ဧရိယာထဲရောက်လာတဲ့ ဘောလုံးကို ဂိုးအဖြစ်ပြောင်းနိုင်နေပါတယ်။ ဖရိုဆီနိုနီကို ပြန်ဖိနိုင်မယ့်နည်းက အင်တာနဲ့ပွဲမှာ လေးဂိုးပေးခဲ့ရတဲ့ ဧည့်သည်နောက်တန်းကို ဘောလုံးပြန်ရတာနဲ့ တိုက်ရိုက်စမ်းသပ်ဖို့ပါပဲ။ အဲဒီပုံစံနဲ့ အူဒီးနီး ပွဲကို ကပ်ထားနိုင်ပေမယ့် လက်ရှိ ရှေ့တန်းလူအင်အားနဲ့ ဧရိယာထဲက အဆုံးသတ်မှု ကွာခြားချက်အရ ဖရိုဆီနိုနီ အသင်းကို ရွေးချယ်ပါတယ်။"
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ဂျူဗင်တပ်",
+          "canonicalOpponent": "Juventus",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        },
+        {
+          "opponent": "ဖီအိုရင်တီးနား",
+          "canonicalOpponent": "Fiorentina",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        },
+        {
+          "opponent": "ဘိုလော့နာ",
+          "canonicalOpponent": "Bologna",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        },
+        {
+          "opponent": "ဗင်နီဇီယာ",
+          "canonicalOpponent": "Venezia",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        },
+        {
+          "opponent": "ရိုးမား",
+          "canonicalOpponent": "Roma",
+          "teamGoals": 2,
+          "opponentGoals": 5,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "အင်တာ",
+          "canonicalOpponent": "Inter",
+          "teamGoals": 4,
+          "opponentGoals": 4,
+          "result": "D",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        },
+        {
+          "opponent": "ပါးမား",
+          "canonicalOpponent": "Parma",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        },
+        {
+          "opponent": "အေစီမီလန်",
+          "canonicalOpponent": "AC Milan",
+          "teamGoals": 1,
+          "opponentGoals": 5,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        },
+        {
+          "opponent": "ကယ်ဂလီယာရီ",
+          "canonicalOpponent": "Cagliari",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        },
+        {
+          "opponent": "တိုရီနို",
+          "canonicalOpponent": "Torino",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/udinese-frosinone-2026-12-11-1781232"
+        }
+      ],
+      "homeOdds": 3.25,
+      "drawOdds": 3.7,
+      "awayOdds": 2.1,
+      "oddsProvider": "Bet365",
+      "oddsVerifiedDate": "2026-12-11",
+      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689523-udinese-vs-frosinone/1x2"
     },
     {
       "fixtureId": "fc-20261211-02",
@@ -125,8 +216,8 @@
       "selection": "ဆီဗီးလား",
       "selectionSide": "away",
       "selectionMarket": "handicap",
-      "dailyPreviewText": "အယ်ချီက လိဂ်ဇယား အဆင့် ၁၉ မှာရှိပြီး နောက်ဆုံးငါးပွဲမှာ နိုင်ပွဲမရှိပါဘူး။ ဆီဗီးလားက ဆိုစီဒက်နဲ့ မာလာဂါကို အနိုင်ရခဲ့ပြီး အဲဒီငါးပွဲကာလမှာ ၁၂ ဂိုး သွင်းထားပါတယ်။ အယ်ချီအနေနဲ့ ဂိုးဧရိယာနားမှာ ဧည့်သည်တွေကို ဘောလုံးလက်ခံခွင့် လျှော့ချနိုင်မှ ပွဲကိုထိန်းနိုင်ပါမယ်။ ဆီဗီးလား အသင်းကို ရွေးချယ်ပါတယ်။",
-      "previewV2Summary": "အယ်ချီက နောက်ဆုံးငါးပွဲမှာ သုံးဂိုးသာရခဲ့ချိန် ဆီဗီးလားက ၁၂ ဂိုး ရထားပါတယ်။ အခွင့်အရေးတွေကို အဆုံးသတ်ရာမှာ ဧည့်သည်ဘက်က အားသာပါတယ်။ ဆီဗီးလား အသင်းကို ရွေးချယ်ပါတယ်။",
+      "dailyPreviewText": "အယ်ချီက အက်သလက်တီကိုနဲ့ပွဲမှာ နှစ်ဂိုးသွင်းနိုင်ခဲ့ပေမယ့် အိုဆာဆူနာ၊ ဘက်တစ်နဲ့ ဗလင်စီယာတို့ကို ရင်ဆိုင်တဲ့ပွဲတွေမှာ ဂိုးမရခဲ့ပါဘူး။ အမှတ်ပေးဇယား အဆင့် ၁၉ ရောက်နေတဲ့ အယ်ချီအတွက် ဆီဗီးလားနဲ့ပွဲမှာ အရေးကြီးတာက ခံစစ်ပိတ်ထားရင်းနဲ့ ဘောလုံးရတဲ့အခါ ဧည့်သည်နောက်တန်းကို ပြန်ဆုတ်ခိုင်းနိုင်ဖို့ပါ။ ဆီဗီးလားက ဆိုစီဒက်ကို လေးဂိုးသွင်းခဲ့ပြီး မာလာဂါနဲ့ ဖလားပွဲမှာလည်း ဂိုးမြူးခဲ့လို့ အယ်ချီက ကွင်းလယ်မှာ ဘောလုံးအလွယ်တကူ ဆုံးရှုံးရင် ဧရိယာထဲမှာ မကြာခဏ ခံစစ်ပြန်စီရပါမယ်။ ဆီဗီးလားကို အလာဗက်စ်က ဂိုးမပေးဘဲ ထိန်းခဲ့ဖူးတာကြောင့် အယ်ချီလည်း ပွဲကို ကပ်ထားနိုင်သေးပေမယ့် အခွင့်အရေးရလာချိန် အဆုံးသတ်နိုင်မှုအရ ဆီဗီးလား အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "အယ်ချီက နောက်ဆုံးငါးပွဲမှာ သုံးဂိုးသာရပြီး အိုဆာဆူနာနဲ့ နောက်ဆုံးလိဂ်ပွဲမှာ ဂိုးမသွင်းနိုင်ခဲ့ပါဘူး။ ဆီဗီးလားက ဆိုစီဒက်နဲ့ပွဲမှာ လေးဂိုးသွင်းနိုင်ခဲ့ပြီး ရှေ့တန်း အခွင့်အရေးတွေကို အသုံးချလာနိုင်ပါတယ်။ အယ်ချီက ဘောလုံးရတဲ့အခါ ရှေ့ကို မထုတ်နိုင်ရင် ဆီဗီးလားရဲ့ ထပ်ဆင့်ဖိအားကို ရင်ဆိုင်ရပါမယ်။ ဆီဗီးလား အသင်းကို ရွေးချယ်ပါတယ်။",
       "previewV2Selection": "ဆီဗီးလား",
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-11",
@@ -136,12 +227,104 @@
       "researchCheckedDate": "2026-12-11",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401882773",
-        "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557",
+        "https://www.sportsmole.co.uk/football/sevilla/preview/elche-vs-sevilla-prediction-team-news-lineups_610828.html",
+        "https://www.oddstorm.com/odds/match/13689513-elche-vs-sevilla/1x2"
       ],
       "researchGaps": [
-        "Structured last-five, decimal odds, personnel and licensed media incomplete."
+        "No newly verified licensed fixture photo."
       ],
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "opponent": "အိုဆာဆူနာ",
+          "canonicalOpponent": "Osasuna",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        },
+        {
+          "opponent": "အက်သလက်တီကို မက်ဒရစ်",
+          "canonicalOpponent": "Atlético Madrid",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        },
+        {
+          "opponent": "လီဗန်တေး",
+          "canonicalOpponent": "Levante",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        },
+        {
+          "opponent": "ဘက်တစ်",
+          "canonicalOpponent": "Real Betis",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        },
+        {
+          "opponent": "ဗလင်စီယာ",
+          "canonicalOpponent": "Valencia",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "မာလာဂါ",
+          "canonicalOpponent": "Málaga",
+          "teamGoals": 6,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        },
+        {
+          "opponent": "ဆိုစီဒက်",
+          "canonicalOpponent": "Real Sociedad",
+          "teamGoals": 4,
+          "opponentGoals": 2,
+          "result": "W",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        },
+        {
+          "opponent": "ဘက်တစ်",
+          "canonicalOpponent": "Real Betis",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        },
+        {
+          "opponent": "အလာဗက်စ်",
+          "canonicalOpponent": "Alavés",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        },
+        {
+          "opponent": "ဂီတာဖေး",
+          "canonicalOpponent": "Getafe",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/elche-sevilla-2026-12-11-1812557"
+        }
+      ],
+      "homeOdds": 3.4,
+      "drawOdds": 3.5,
+      "awayOdds": 2.05,
+      "oddsProvider": "Bet365",
+      "oddsVerifiedDate": "2026-12-11",
+      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689513-elche-vs-sevilla/1x2"
     },
     {
       "fixtureId": "fc-20261211-03",
@@ -190,8 +373,8 @@
       "selection": "ဟမ်းဘတ်",
       "selectionSide": "home",
       "selectionMarket": "handicap",
-      "dailyPreviewText": "ဟမ်းဘတ်က နောက်ဆုံးလိဂ်ငါးပွဲမှာ နှစ်ပွဲနိုင်ပြီး ရှော်ကေးက တစ်မှတ်သာရခဲ့ပါတယ်။ ရှော်ကေးက နေရာကျဉ်းအောင် ခံကစားလာရင် အိမ်ရှင်အတွက် ဘောလုံးကို ကွင်းတစ်ဖက်ကနေ တစ်ဖက်ကို မြန်မြန်ရွှေ့ပြီး နေရာလွတ်ရှာနိုင်ဖို့ လိုပါတယ်။ ဟမ်းဘတ် အသင်းကို ရွေးချယ်ပါတယ်။",
-      "previewV2Summary": "ဟမ်းဘတ်က ဇယားမှာ ကိုးမှတ်သာနေပြီး ရှော်ကေးက နောက်ဆုံးငါးပွဲ နိုင်ပွဲမရခဲ့ပါဘူး။ အိမ်ကွင်းမှာ ပွဲကို ပိုဦးဆောင်နိုင်မယ့်ဘက်ကို အသာပေးထားပါတယ်။ ဟမ်းဘတ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "dailyPreviewText": "ဟမ်းဘတ်က ဘိုင်ယန်ကို အိမ်ကွင်းမှာ ဂိုးမပေးဘဲ ထိန်းခဲ့ပြီး ယူနီယံဘာလင်ကို အဝေးကွင်းမှာ အနိုင်ရထားပါတယ်။ ရှော်ကေးကတော့ ဒေါ့မွန်ကို တစ်ဂိုးတည်းနဲ့ ရှုံးခဲ့တဲ့ပွဲမှာ ပွဲကို ကပ်ထားနိုင်ပေမယ့် နောက်ဆုံးငါးပွဲမှာ နှစ်ဂိုးသာ သွင်းထားလို့ ဟမ်းဘတ်ကို ရှေ့မတက်ရဲအောင် ပြန်ခြိမ်းခြောက်နိုင်ပါ့မလားဆိုတာ မေးစရာရှိပါတယ်။ ဟမ်းဘတ်ဘက်မှာ မူဟိုင်းမ်နဲ့ ရမ်ဘတ် မပါနိုင်တဲ့အခါ ရှေ့တက်ကစားရင်း နောက်မှာ နေရာလွတ်မကျန်ဖို့ ပိုဂရုစိုက်ရပါမယ်။ ရှော်ကေးက စတုဂတ်ကို ဂိုးမပေးဘဲ ထိန်းခဲ့သလို အလယ်ကိုပိတ်ထားနိုင်ရင် ဟမ်းဘတ်အတွက်လည်း အလွယ်တကူ ဂိုးပေါက်ပွင့်မှာ မဟုတ်ပါဘူး။ အိမ်ကွင်းနဲ့ လတ်တလော နှစ်သင်းရဲ့ ဂိုးအခွင့်အရေးကို အသုံးချနိုင်မှုကို ချိန်ပြီး ဟမ်းဘတ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "ဟမ်းဘတ်က ဘိုင်ယန်ကို အိမ်ကွင်းမှာ ဂိုးမပေးဘဲ ထိန်းခဲ့ပြီး ယူနီယံဘာလင်ကို အဝေးမှာ အနိုင်ရထားပါတယ်။ ရှော်ကေးက ဒေါ့မွန်ကို တစ်ဂိုးတည်းနဲ့ ရှုံးခဲ့ပေမယ့် နောက်ဆုံးငါးပွဲမှာ နှစ်ဂိုးသာ သွင်းထားပါတယ်။ ရှော်ကေးဘက်က တန်ပြန်ဖိအားနည်းနေတဲ့အခါ ဟမ်းဘတ်မှာ အိမ်ကွင်းကနေ ပွဲကို ပိုဦးဆောင်နိုင်ဖို့ အခွင့်သာပါတယ်။ ဟမ်းဘတ် အသင်းကို ရွေးချယ်ပါတယ်။",
       "previewV2Selection": "ဟမ်းဘတ်",
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-11",
@@ -201,17 +384,109 @@
       "researchCheckedDate": "2026-12-11",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401884704",
-        "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/"
+        "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/",
+        "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
+        "https://www.oddstorm.com/odds/match/13689720-hamburger-sv-vs-schalke-04/1x2",
+        "https://datencenter.dfb.de/en/data-center/bundesliga/2026-2027/12/2419468"
       ],
       "researchGaps": [
-        "Structured last-five, decimal odds, personnel and licensed media incomplete."
+        "No newly verified licensed fixture photo."
       ],
       "specialChoice": true,
       "specialChoiceRank": 2,
       "specialAnalysisParagraphs": [
-        "ရှော်ကေးက နောက်ဆုံးလိဂ်ငါးပွဲမှာ လေးပွဲရှုံးခဲ့ပါတယ်။ ဟမ်းဘတ်က ဘောလုံးကို စောစောထိန်းနိုင်ရင် ရှော်ကေးကို ကွင်းတစ်ခြမ်းထဲမှာ အချိန်ကြာကြာ ဖိထားနိုင်ပါမယ်။",
-        "ဟမ်းဘတ်ကိုယ်တိုင်လည်း အဲဒီငါးပွဲမှာ နှစ်ပွဲရှုံးခဲ့လို့ ရှေ့ကို လူများများတက်တဲ့အချိန် တန်ပြန်တိုက်စစ်ကို ဂရုစိုက်ရပါမယ်။ အိမ်ကွင်းနဲ့ မကြာသေးခင် ရလဒ်တွေကို ချိန်ပြီး ဟမ်းဘတ် အသင်းကို ရွေးချယ်ပါတယ်။"
-      ]
+        "ရှော်ကေးကို ရင်ဆိုင်ရတဲ့ ဒီအိမ်ကွင်းပွဲမှာ ဟမ်းဘတ်အတွက် ခက်ခဲမယ့်အချက်က ဘောလုံးပိုင်ဆိုင်မှုကို ဂိုးအခွင့်အရေးအဖြစ် ဘယ်လောက်မြန်မြန် ပြောင်းနိုင်မလဲဆိုတာပါ။ ရှော်ကေးက ပါဒါဘွန်းကို ရှစ်ဂိုးပေးခဲ့ရတဲ့ပွဲရှိသလို စတုဂတ်ကိုတော့ ဂိုးမပေးဘဲ ထိန်းထားနိုင်ခဲ့ပြီး ဒေါ့မွန်ကိုလည်း တစ်ဂိုးသာပေးခဲ့ရပါတယ်။ ဒါကြောင့် ရှော်ကေးက ဧရိယာရှေ့မှာ လူစုထားရင် ဟမ်းဘတ်က အလယ်ကို အတင်းဖြတ်ဖို့ထက် ဘောလုံးကို ကွင်းတစ်ဖက်ကနေ တစ်ဖက် မြန်မြန်ရွှေ့ပြီး နောက်တန်းကို နေရာရွှေ့ခိုင်းမှ ပိုအကျိုးရှိမယ်။ မူဟိုင်းမ်နဲ့ ရမ်ဘတ် မပါနိုင်ချိန် ဟမ်းဘတ်က ဘောလုံးဆုံးရှုံးတဲ့နေရာကို အနီးဆုံးလူက စောစောဖိနိုင်ဖို့လည်း လိုပါတယ်။ ဘိုင်ယန်နဲ့ပွဲမှာ သရေထိန်းခဲ့တဲ့ အိမ်ရှင်က ရှော်ကေးရဲ့ အဖွင့်ပိုင်းကို စိတ်ရှည်ရှည် ကိုင်တွယ်နိုင်မယ့် အထောက်အထားရှိပါတယ်။ ရှော်ကေးအတွက် အမှတ်ရဖို့လမ်းက ပွဲကို ဂိုးမရှိအောင် ကြာကြာထိန်းပြီး ဟမ်းဘတ် လူပိုတင်တဲ့အချိန် နေရာလွတ်ကို အသုံးချဖို့ပါ။ ဒါပေမဲ့ ငါးပွဲအတွင်း နှစ်ဂိုးသာရခဲ့တဲ့ ရှော်ကေးထက် အိမ်ကွင်းမှာ ဂိုးအခွင့်အရေး ပိုရှာနိုင်မယ့် ဟမ်းဘတ် အသင်းကို ရွေးချယ်ပါတယ်။"
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ယူနီယံဘာလင်",
+          "canonicalOpponent": "Union Berlin",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/"
+        },
+        {
+          "opponent": "ဘိုင်ယန်မြူးနစ်",
+          "canonicalOpponent": "Bayern Munich",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/"
+        },
+        {
+          "opponent": "ဝါဒါဘရီမင်",
+          "canonicalOpponent": "Werder Bremen",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/"
+        },
+        {
+          "opponent": "မိုချန်ဂလာဘတ်",
+          "canonicalOpponent": "Borussia Mönchengladbach",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/"
+        },
+        {
+          "opponent": "ဖရန့်ဖတ်",
+          "canonicalOpponent": "Eintracht Frankfurt",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဒေါ့မွန်",
+          "canonicalOpponent": "Borussia Dortmund",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://datencenter.dfb.de/en/data-center/bundesliga/2026-2027/12/2419468"
+        },
+        {
+          "opponent": "ပါဒါဘွန်း",
+          "canonicalOpponent": "Paderborn",
+          "teamGoals": 1,
+          "opponentGoals": 8,
+          "result": "L",
+          "sourceUrl": "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/"
+        },
+        {
+          "opponent": "စတုဂတ်",
+          "canonicalOpponent": "Stuttgart",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/"
+        },
+        {
+          "opponent": "ဟော့ဖန်ဟိုင်းမ်",
+          "canonicalOpponent": "Hoffenheim",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/"
+        },
+        {
+          "opponent": "လိုက်ဇစ်",
+          "canonicalOpponent": "RB Leipzig",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://stadiro.com/matches/germany/bundesliga/2026-12-11/hamburger-sv-v-schalke/"
+        }
+      ],
+      "homeOdds": 2.25,
+      "drawOdds": 3.5,
+      "awayOdds": 3,
+      "oddsProvider": "Bet365",
+      "oddsVerifiedDate": "2026-12-11",
+      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689720-hamburger-sv-vs-schalke-04/1x2"
     },
     {
       "fixtureId": "fc-20261211-04",
@@ -260,8 +535,8 @@
       "selection": "တူးလော့စ်",
       "selectionSide": "away",
       "selectionMarket": "handicap",
-      "dailyPreviewText": "အော့ဇေးက လိုင်လီကို သရေခံနိုင်ခဲ့ပေမယ့် နောက်ဆုံးငါးပွဲမှာ သုံးဂိုးသာ သွင်းထားပါတယ်။ တူးလော့စ်က ပီအက်စ်ဂျီကို ရှုံးလာပေမယ့် အဲဒီငါးပွဲကာလမှာ နှစ်ပွဲနိုင်ပြီး ခုနစ်ဂိုးရထားပါတယ်။ အိမ်ရှင်က ခံစစ်ပုံစံမပျက် ထိန်းနိုင်ရင် ပွဲကပ်သွားနိုင်ပါတယ်။ တူးလော့စ် အသင်းကို ရွေးချယ်ပါတယ်။",
-      "previewV2Summary": "အော့ဇေးက လိုင်လီကို သရေခံခဲ့လို့ ဧည့်သည်အတွက် လွယ်မယ့်ပွဲ မဟုတ်ပါဘူး။ ငါးပွဲအတွင်း သွင်းဂိုး ခုနစ်ဂိုးနဲ့ သုံးဂိုး ကွာဟချက်ကြောင့် တူးလော့စ်ဘက်ကို အသာပေးပါတယ်။ တူးလော့စ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "dailyPreviewText": "လိုင်လီနဲ့ မိုနာကိုတို့ကို သရေထိန်းခဲ့တဲ့ အော့ဇေးက ပွဲကို အချိန်ကြာကြာ ကပ်ထားနိုင်ပါတယ်။ ဒါပေမဲ့ နောက်ဆုံးငါးပွဲမှာ သုံးဂိုးသာရထားလို့ တူးလော့စ် စောစောဦးဆောင်သွားရင် အိမ်ရှင်က လူပိုတင်ပြီး ပုံမှန်ခံစစ်ပုံစံကနေ ခွာကစားရနိုင်ပါတယ်။ တူးလော့စ်က ပီအက်စ်ဂျီနဲ့ပွဲမှာ ဂိုးမရခဲ့ပေမယ့် ရင်းနဲ့ စထရာဘိုးတို့ကို သုံးဂိုးစီ သွင်းခဲ့သလို ပွဲအရှိန်ပြောင်းသွားတဲ့အခါ အော့ဇေးထက် ဂိုးပြန်ရှာနိုင်တဲ့ အထောက်အထား ပိုရှိပါတယ်။ အော့ဇေးက ကွင်းလယ်မှာ ဧည့်သည်ကို အချိန်မပေးဘဲ ကစားနိုင်ရင် သရေတစ်မှတ်ကို ထိန်းထားနိုင်သေးပေမယ့် နှစ်သင်းရဲ့ ဂိုးအခွင့်အရေး အသုံးချနိုင်မှုအရ တူးလော့စ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "အော့ဇေးက လိုင်လီကို သရေထိန်းနိုင်ခဲ့ပေမယ့် ငါးပွဲအတွင်း သုံးဂိုးသာ သွင်းထားပါတယ်။ တူးလော့စ်က ပီအက်စ်ဂျီကို ရှုံးလာပေမယ့် ရင်းနဲ့ စထရာဘိုးတို့ကို သုံးဂိုးစီ သွင်းခဲ့ပါတယ်။ အဖွင့်ဂိုးပေးလိုက်ရရင် အော့ဇေးအတွက် ပွဲကို ပြန်လှည့်ဖို့ ခက်နိုင်တာက တူးလော့စ်ဘက်ကို အသာပေးရတဲ့အချက်ပါ။ တူးလော့စ် အသင်းကို ရွေးချယ်ပါတယ်။",
       "previewV2Selection": "တူးလော့စ်",
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-11",
@@ -271,12 +546,104 @@
       "researchCheckedDate": "2026-12-11",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401876375",
-        "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547",
+        "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-toulouse-prediction-team-news-lineups_610796.html",
+        "https://www.oddstorm.com/odds/match/13689620-aj-auxerre-vs-toulouse/1x2"
       ],
       "researchGaps": [
-        "Structured last-five, decimal odds, personnel and licensed media incomplete."
+        "No newly verified licensed fixture photo."
       ],
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "opponent": "လိုင်လီ",
+          "canonicalOpponent": "Lille",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        },
+        {
+          "opponent": "မာဆေး",
+          "canonicalOpponent": "Marseille",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        },
+        {
+          "opponent": "မိုနာကို",
+          "canonicalOpponent": "Monaco",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        },
+        {
+          "opponent": "ပဲရစ်အက်ဖ်စီ",
+          "canonicalOpponent": "Paris FC",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        },
+        {
+          "opponent": "စထရာဘိုး",
+          "canonicalOpponent": "Strasbourg",
+          "teamGoals": 1,
+          "opponentGoals": 5,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ပီအက်စ်ဂျီ",
+          "canonicalOpponent": "Paris Saint-Germain",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        },
+        {
+          "opponent": "ရင်း",
+          "canonicalOpponent": "Rennes",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        },
+        {
+          "opponent": "လန်းစ်",
+          "canonicalOpponent": "Lens",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        },
+        {
+          "opponent": "စထရာဘိုး",
+          "canonicalOpponent": "Strasbourg",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        },
+        {
+          "opponent": "မာဆေး",
+          "canonicalOpponent": "Marseille",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://www.pronocast.com/en/football/match/auxerre-toulouse-2026-12-11-1783547"
+        }
+      ],
+      "homeOdds": 4.2,
+      "drawOdds": 3.6,
+      "awayOdds": 1.85,
+      "oddsProvider": "Bet365",
+      "oddsVerifiedDate": "2026-12-11",
+      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13689620-aj-auxerre-vs-toulouse/1x2"
     },
     {
       "fixtureId": "fc-20261211-05",
@@ -325,8 +692,8 @@
       "selection": "ဝရက်ဟမ်း",
       "selectionSide": "away",
       "selectionMarket": "handicap",
-      "dailyPreviewText": "ဘော်တန်က ဆွမ်ဆီးကို အဝေးကွင်းမှာ အနိုင်ရခဲ့ပြီး လိဂ်သုံးပွဲဆက် နိုင်ထားပါတယ်။ ဝရက်ဟမ်ကတော့ နောက်ဆုံးငါးပွဲ မရှုံးဘဲ သုံးပွဲနိုင်ခဲ့ပါတယ်။ ဘော်တန်ရဲ့ လတ်တလောတိုက်စစ်ကို လျှော့တွက်လို့မရပေမယ့် ရလဒ်ထိန်းနိုင်မှု ပိုတည်ငြိမ်တဲ့ ဝရက်ဟမ်ကို အသာပေးထားပါတယ်။ ဝရက်ဟမ်း အသင်းကို ရွေးချယ်ပါတယ်။",
-      "previewV2Summary": "ဘော်တန် သုံးပွဲဆက်နိုင်ထားပြီး ဝရက်ဟမ် ငါးပွဲဆက် မရှုံးထားလို့ အပြန်အလှန် ကစားရမယ့်ပွဲပါ။ ရလဒ်တည်ငြိမ်မှုအရ ဝရက်ဟမ်ကို အသာပေးပါတယ်။ ဝရက်ဟမ်း အသင်းကို ရွေးချယ်ပါတယ်။",
+      "dailyPreviewText": "ဆွမ်ဆီးကို အဝေးမှာ နိုင်ခဲ့တဲ့ ဘော်တန်က သုံးပွဲဆက်နိုင်ပြီး အဲဒီသုံးပွဲမှာ ကိုးဂိုးသွင်းထားပါတယ်။ ဆွမ်ဆီးနဲ့ပွဲမှာ လူစားဝင်ပြီး ဂိုးရခဲ့တဲ့ ရိုင်ယန် ဟာဒီက မိခင်အသင်း ဝရက်ဟမ်းကို ရင်ဆိုင်ခွင့်မရှိတာကြောင့် ဘော်တန်ရဲ့ ဒုတိယပိုင်း တိုက်စစ်အပြောင်းအလဲအတွက် ရွေးချယ်စရာတစ်ခု လျော့သွားပါတယ်။ ဝရက်ဟမ်းက နောက်ဆုံးငါးပွဲ မရှုံးတဲ့အပြင် သုံးပွဲမှာ ဂိုးမပေးခဲ့လို့ ဘော်တန်ရဲ့ အစောပိုင်းဖိအားကို ခံနိုင်ရင် ပွဲကို ကပ်ထားနိုင်ပါမယ်။ ဘော်တန်က သုံးပွဲဆက်နိုင်တဲ့ ကာလမှာတောင် ပွဲတိုင်း ဂိုးပေးခဲ့ရတာကြောင့် ဝရက်ဟမ်းဘက်မှာလည်း ဘောလုံးပြန်ရချိန် တိုက်စစ်ပြန်ဆင်ဖို့ လမ်းပွင့်နေပါတယ်။ ပွဲနောက်ပိုင်း ရလဒ်ထိန်းနိုင်မှုကို အလေးပေးပြီး ဝရက်ဟမ်း အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "ဘော်တန်က သုံးပွဲဆက် အနိုင်ရထားပေမယ့် အဲဒီသုံးပွဲစလုံး ဂိုးပေးခဲ့ရပါတယ်။ ဝရက်ဟမ်းက နောက်ဆုံးငါးပွဲ မရှုံးဘဲ သုံးပွဲမှာ ဂိုးမပေးခဲ့တာက ဘော်တန်ရဲ့ အိမ်ကွင်းဖိအားကို ထိန်းနိုင်ဖို့ အခြေခံကောင်းပါ။ ပွဲကပ်လာချိန် ဘော်တန်က ရိုင်ယန် ဟာဒီကို ထည့်သုံးလို့မရတဲ့အတွက် ဝရက်ဟမ်းရဲ့ နောက်တန်းတည်ငြိမ်မှုကို ပိုအလေးပေးထားပါတယ်။ ဝရက်ဟမ်း အသင်းကို ရွေးချယ်ပါတယ်။",
       "previewV2Selection": "ဝရက်ဟမ်း",
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-11",
@@ -336,12 +703,104 @@
       "researchCheckedDate": "2026-12-11",
       "researchSources": [
         "https://www.espn.com/soccer/match/_/gameId/401880099",
-        "https://mygoal90.com/en/analysis/2026-12-11"
+        "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham",
+        "https://www.sportsmole.co.uk/football/bolton-wanderers/preview/bolton-vs-wrexham-prediction-team-news-lineups_610822.html",
+        "https://www.oddstorm.com/odds/match/13694094-bolton-wanderers-vs-wrexham/1x2"
       ],
       "researchGaps": [
-        "Structured last-five, decimal odds, personnel and licensed media incomplete."
+        "No newly verified licensed fixture photo."
       ],
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "opponent": "ဆွမ်ဆီး",
+          "canonicalOpponent": "Swansea City",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham"
+        },
+        {
+          "opponent": "ဘလက်ဘန်း",
+          "canonicalOpponent": "Blackburn Rovers",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham"
+        },
+        {
+          "opponent": "ဘာမင်ဂမ်",
+          "canonicalOpponent": "Birmingham City",
+          "teamGoals": 4,
+          "opponentGoals": 2,
+          "result": "W",
+          "sourceUrl": "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham"
+        },
+        {
+          "opponent": "ဝက်စ်ဘရွန်း",
+          "canonicalOpponent": "West Bromwich Albion",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham"
+        },
+        {
+          "opponent": "ပို့စ်မောက်",
+          "canonicalOpponent": "Portsmouth",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ချာလ်တန်",
+          "canonicalOpponent": "Charlton Athletic",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham"
+        },
+        {
+          "opponent": "နောဝစ်ချ်",
+          "canonicalOpponent": "Norwich City",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham"
+        },
+        {
+          "opponent": "ပို့စ်မောက်",
+          "canonicalOpponent": "Portsmouth",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham"
+        },
+        {
+          "opponent": "ဘရစ္စတိုးစီးတီး",
+          "canonicalOpponent": "Bristol City",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham"
+        },
+        {
+          "opponent": "လင်ကွန်း",
+          "canonicalOpponent": "Lincoln City",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://www.logicmatch.io/preview/1563324-bolton-v-wrexham"
+        }
+      ],
+      "homeOdds": 2.7,
+      "drawOdds": 3.25,
+      "awayOdds": 2.6,
+      "oddsProvider": "Bet365",
+      "oddsVerifiedDate": "2026-12-11",
+      "oddsSourceUrl": "https://www.oddstorm.com/odds/match/13694094-bolton-wanderers-vs-wrexham/1x2"
     },
     {
       "fixtureId": "fc-20261211-06",
