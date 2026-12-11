@@ -352,8 +352,8 @@
       "awayTeamId": "15784",
       "canonicalHome": "Académico de Viseu",
       "canonicalAway": "Arouca",
-      "homeCrestUrl": "/api/team-crest/21607.png",
-      "awayCrestUrl": "/api/team-crest/15784.png",
+      "homeCrestUrl": "/assets/team-logos/2026-12-11/21607.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-11/15784.png",
       "leagueLogoUrl": "/assets/league-logos/por.1.png",
       "espnEventId": "401885375",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401885375",
@@ -364,7 +364,9 @@
         "currentBodyOdds": "",
         "currentGoalTotalOdds": ""
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1786.png",
+      "awayOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/158085.png"
     },
     {
       "fixtureId": "fc-20261211-09",
@@ -397,7 +399,7 @@
       "awayTeamId": "5579",
       "canonicalHome": "Racing Genk",
       "canonicalAway": "OH Leuven",
-      "homeCrestUrl": "/api/team-crest/938.png",
+      "homeCrestUrl": "/assets/team-logos/2026-12-11/938.png",
       "awayCrestUrl": "/assets/team-logos/2026-11-27/5579.png",
       "leagueLogoUrl": "/assets/league-logos/bel.1.png",
       "espnEventId": "401878924",
@@ -409,7 +411,8 @@
         "currentBodyOdds": "",
         "currentGoalTotalOdds": ""
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9987.png"
     },
     {
       "fixtureId": "fc-20261211-10",
@@ -667,7 +670,7 @@
       "awayTeamId": "7732",
       "canonicalHome": "Stade Laval",
       "canonicalAway": "Dunkerque",
-      "homeCrestUrl": "/api/team-crest/3266.png",
+      "homeCrestUrl": "/assets/team-logos/2026-12-11/3266.png",
       "awayCrestUrl": "/assets/team-logos/2026-11-23/dunkerque.png",
       "leagueLogoUrl": "/assets/league-logos/fra.2.png",
       "espnEventId": "401876671",
@@ -679,7 +682,8 @@
         "currentBodyOdds": "",
         "currentGoalTotalOdds": ""
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7853.png"
     },
     {
       "fixtureId": "fc-20261211-16",
@@ -712,8 +716,8 @@
       "awayTeamId": "132335",
       "canonicalHome": "Çorum FK",
       "canonicalAway": "Amed SFK",
-      "homeCrestUrl": "/api/team-crest/132334.png",
-      "awayCrestUrl": "/api/team-crest/132335.png",
+      "homeCrestUrl": "/assets/team-logos/2026-12-11/132334.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-11/132335.png",
       "espnEventId": "401888364",
       "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401888364",
       "myanmarOdds": {
@@ -723,7 +727,9 @@
         "currentBodyOdds": "",
         "currentGoalTotalOdds": ""
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/357274.png",
+      "awayOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/96498.png"
     },
     {
       "fixtureId": "fc-20261211-17",
@@ -756,8 +762,8 @@
       "awayTeamId": "rakow",
       "canonicalHome": "Wisła Płock",
       "canonicalAway": "Raków Częstochowa",
-      "homeCrestUrl": "/api/team-crest/wisla-plock.jpg",
-      "awayCrestUrl": "/api/team-crest/rakow.jpg",
+      "homeCrestUrl": "/assets/team-logos/2026-12-11/wisla-plock.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-11/rakow.png",
       "leagueLogoUrl": "/assets/league-logos/pol.1.png",
       "fixtureSourceUrl": "https://ekstraklasa.org/en/calendar/?day=2026-12-11&entry=match-870007ca-ca65-4328-9674-bcef616edc63&month=12&year=2026",
       "myanmarOdds": {
@@ -767,7 +773,9 @@
         "currentBodyOdds": "",
         "currentGoalTotalOdds": ""
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "homeOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8243.png",
+      "awayOriginalCrestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4024.png"
     }
   ]
 }
