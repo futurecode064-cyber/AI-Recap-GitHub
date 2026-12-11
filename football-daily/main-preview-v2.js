@@ -119,7 +119,7 @@
   const f=window.FootballData?.fetch||fetch,res=await f(new URL("./data/today.json",document.baseURI),{cache:"no-store"});
   if(!res.ok)throw Error("Published data မရပါ");
   const j=await res.json();if(!j.published||!Array.isArray(j.matches))throw Error("ပွဲကြိုဒေတာ မရပါ");
-  const eligible=j.matches.filter(m=>m.eligibleForPreview!==false&&m.fixtureId&&clean(m.dailyPreviewText)&&m.myanmarOdds);
+  const eligible=j.matches.filter(m=>m.eligibleForPreview===true&&m.fixtureId&&clean(m.dailyPreviewText)&&m.myanmarOdds);
   const missing=eligible.filter(m=>!clean(m.previewV2Summary)||m.previewV2EditorialDate!==j.reportDate||m.previewV2SourcePreviewDate!==j.reportDate||m.previewV2FormatVersion!=="2.1"||![m.homeDisplay,m.awayDisplay,"ဂိုးပေါ်","ဂိုးအောက်","Over","Under"].includes(m.previewV2Selection));
   if(missing.length)throw Error("Version 2 အတိုချုပ်/ရွေးချယ်မှု အတည်မပြုရသေးသောပွဲ "+missing.length+" ပွဲရှိပါတယ်။ အချက်အလက်ကို ပြန်စစ်ရန် လိုအပ်ပါတယ်။");
   items=eligible;date=j.reportDate;
