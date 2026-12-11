@@ -17,7 +17,7 @@ function badge(name,url,cls="team-badge"){
  const main=window.FutureCodeMainLogoAssets?.imageUrl(url),brand=window.FutureCodeBrandExportData?.imageUrl(url);
  const src=safeLogo(main&&main!==url?main:brand||main||url);
  if(src){
-  const img=element("img","team-logo");img.src=src;img.alt=name+" အသင်းလိုဂို";img.loading="lazy";img.decoding="async";
+  const img=element("img","team-logo");img.alt=name+" အသင်းလိုဂို";img.loading="eager";img.decoding="async";img.src=src;
   img.onerror=()=>{img.remove();frame.appendChild(element("span","logo-fallback",name.slice(0,2)));};
   frame.appendChild(img);
  }else frame.appendChild(element("span","logo-fallback",name.slice(0,2)));
