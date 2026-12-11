@@ -427,7 +427,8 @@
       const context={day,previousDay,odds,oddsById:new Map(oddsMatches.filter(m=>m.fixtureId).map(m=>[m.fixtureId,m])),
         oddsByKey:new Map(oddsMatches.map(m=>[key(m),m]))};
       const completeMatches=(window.FutureCodeDailyFixtures?.join(report,odds)||report.matches).filter(m=>m.status!=="finished"&&want(m));
-      const source={preview:matches,special:matches.filter(m=>m.specialChoice===true),odds:oddsMatches,
+      const previewMatches=matches.filter(m=>m.eligibleForPreview===true&&typeof m.dailyPreviewText==='string'&&m.dailyPreviewText.trim());
+      const source={preview:previewMatches,special:previewMatches.filter(m=>m.specialChoice===true),odds:oddsMatches,
         results:finals,previewV4:window.FutureCodePublicationHold?.isPaused("previewsV4")?[]:matches.filter(m=>window.FutureCodePreviewV4?.eligible(m)),resultsV2:window.FutureCodePublicationHold?.isPaused("resultsV2")?[]:finals,ai:completeMatches,probability:completeMatches,news:stories};
       const ZIP=window.FutureCodeFrameZip?.Archive;
       if(!ZIP){status.textContent="ZIP module မရရှိပါ";return;}
