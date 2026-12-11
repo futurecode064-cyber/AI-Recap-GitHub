@@ -464,7 +464,11 @@ function render(){
   $("matchCount").textContent="—";$("specialCount").textContent="—";
   list.appendChild(node("div","empty-card","သုံးသပ်ချက်များ ရယူနေပါတယ်…"));return;
  }
- const all=Array.isArray(report.matches)?report.matches:[];
+ const matches=Array.isArray(report.matches)?report.matches:[];
+ // The report also supplies odds and tips for fixtures outside the editorial scope.
+ const all=selectedDay===-1?matches:matches.filter(m=>
+  m.eligibleForPreview!==false&&Boolean(textOrEmpty(m.dailyPreviewText))
+ );
  renderLeagueFilters(all);
  const picks=all.filter(m=>m.specialChoice===true);
  const selected=all.filter(m=>(selectedLeague==="all"||selectedLeague==="special"&&m.specialChoice===true||canonicalLeague(m.league)===selectedLeague)&&(selectedDay!==-1||validFinal(m)));
