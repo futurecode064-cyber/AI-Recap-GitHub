@@ -7,7 +7,7 @@
   "sourceSHA256": "e48adf60fad83e2e347f0cdb845d2d8104c5273c518c164291351c1be0753c9b",
   "sourceRows": 31,
   "sourceFont": "W49ArtHouse-2009",
-  "transcription": "Dedicated PDF page 1, 31 rows. Matched fixture identities, kickoff and both prices with morning data. Row 22 upper team is Preston per dedicated PDF, overriding morning upper team only in this sheet. Raw prices retained; existing renderer performs standing five-point display conversion. Results blank. Owner correction: Troyes display name and three total prices updated.",
+  "transcription": "Dedicated PDF page 1, 31 rows. Matched fixture identities, kickoff and both prices with morning data. Row 22 upper team is Preston per dedicated PDF, overriding morning upper team only in this sheet. Raw prices retained; existing renderer performs standing five-point display conversion. Results blank. Owner correction: Troyes display name and three total prices updated. Owner subsequent correction: row 22 upper team is Middlesbrough; prices unchanged.",
   "rows": [
     {
       "id": "maung-20261212-01",
@@ -330,11 +330,11 @@
       "sourceRow": 22,
       "time": "7:00 PM",
       "body": "1-35",
-      "upper": "ပရက်စ်တန်",
-      "lower": "မစ်ဒယ်ဘရော့",
+      "upper": "မစ်ဒယ်ဘရော့",
+      "lower": "ပရက်စ်တန်",
       "total": "3=",
       "league": "English League Championship",
-      "upperIsAway": false,
+      "upperIsAway": true,
       "result": "",
       "sourceHome": "ပရက်စ်တန်",
       "sourceAway": "မစ်ဒယ်ဘရော့"
