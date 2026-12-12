@@ -7,7 +7,7 @@
   "sourceSHA256": "e48adf60fad83e2e347f0cdb845d2d8104c5273c518c164291351c1be0753c9b",
   "sourceRows": 31,
   "sourceFont": "W49ArtHouse-2009",
-  "transcription": "Dedicated PDF page 1, 31 rows. Matched fixture identities, kickoff and both prices with morning data. Row 22 upper team is Preston per dedicated PDF, overriding morning upper team only in this sheet. Raw prices retained; existing renderer performs standing five-point display conversion. Results blank.",
+  "transcription": "Dedicated PDF page 1, 31 rows. Matched fixture identities, kickoff and both prices with morning data. Row 22 upper team is Preston per dedicated PDF, overriding morning upper team only in this sheet. Raw prices retained; existing renderer performs standing five-point display conversion. Results blank. Owner correction: Troyes display name and three total prices updated.",
   "rows": [
     {
       "id": "maung-20261212-01",
@@ -122,7 +122,7 @@
       "body": "-10",
       "upper": "အလာဗက်စ်",
       "lower": "လီဗန်တေး",
-      "total": "3+100",
+      "total": "2-100",
       "league": "La Liga",
       "upperIsAway": true,
       "result": "",
@@ -182,7 +182,7 @@
       "body": "1-15",
       "upper": "ဒေါ့မွန်",
       "lower": "အော့ဘတ်",
-      "total": "4+100",
+      "total": "3-100",
       "league": "Bundesliga",
       "upperIsAway": false,
       "result": "",
@@ -316,13 +316,13 @@
       "time": "2:15 AM",
       "body": "1+60",
       "upper": "ဘရက်စ်",
-      "lower": "ထရွိုင်းစ်",
+      "lower": "ထရိုယက်",
       "total": "3+80",
       "league": "Ligue 1",
       "upperIsAway": false,
       "result": "",
       "sourceHome": "ဘရက်စ်",
-      "sourceAway": "ထရွိုင်းစ်"
+      "sourceAway": "ထရိုယက်"
     },
     {
       "id": "maung-20261212-22",
@@ -407,7 +407,7 @@
       "body": "-55",
       "upper": "ဆွမ်ဆီး",
       "lower": "ချာတန်",
-      "total": "3+100",
+      "total": "2-100",
       "league": "English League Championship",
       "upperIsAway": true,
       "result": "",
@@ -475,5 +475,21 @@
       "sourceAway": "မီဝေါ"
     }
   ],
-  "ownerTotalOverrides": []
+  "ownerTotalOverrides": [
+    {
+      "sourceRow": 8,
+      "previous": "3+100",
+      "total": "2-100"
+    },
+    {
+      "sourceRow": 12,
+      "previous": "4+100",
+      "total": "3-100"
+    },
+    {
+      "sourceRow": 27,
+      "previous": "3+100",
+      "total": "2-100"
+    }
+  ]
 }
