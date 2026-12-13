@@ -1170,6 +1170,26 @@ async function serveTeamCrest(request, path){
    return new Response(request.method==="HEAD"?null:bytes,{headers:{"Content-Type":"image/jpeg","Cache-Control":"public,max-age=86400,s-maxage=604800","X-Content-Type-Options":"nosniff","Cross-Origin-Resource-Policy":"same-origin"}});
   }catch{return new Response("Crest unavailable",{status:502});}
  }
+ // Fürth: the first relay returned HTTP 502 in live ZIP exports.
+ // Fixed, identity-checked PNG sources; no user-controlled URLs.
+ if(path==="/api/team-crest/3070.png"){
+  if(request.method!=="GET"&&request.method!=="HEAD")return new Response("Method Not Allowed",{status:405,headers:{"Allow":"GET, HEAD"}});
+  const sources=[
+   "https://assets.football-logos.cc/logos/germany/256x256/spvgg-greuther-furth.a2c53e85.png",
+   "https://www.footylogos.com/dls/logo/rgba-v1/spvgg-greuther-furth.png",
+   "https://a.espncdn.com/i/teamlogos/soccer/500/3070.png"
+  ];
+  for(const url of sources){
+   try{
+    const response=await fetch(url,{redirect:"follow",headers:{"Accept":"image/png,image/*;q=0.9"},cf:{cacheEverything:true,cacheTtlByStatus:{"200-299":86400,"400-599":0}}});
+    if(!response.ok)continue;
+    const bytes=await response.arrayBuffer(),b=new Uint8Array(bytes);
+    if(b.length<24||b.length>1048576||![137,80,78,71,13,10,26,10].every((n,i)=>b[i]===n))continue;
+    return new Response(request.method==="HEAD"?null:bytes,{headers:{"Content-Type":"image/png","Cache-Control":"public,max-age=86400,s-maxage=604800","X-Content-Type-Options":"nosniff","Cross-Origin-Resource-Policy":"same-origin","X-Crest-Source":new URL(url).hostname}});
+   }catch{}
+  }
+  return new Response("Crest unavailable",{status:502,headers:{"Cache-Control":"no-store"}});
+ }
  const league=path==="/api/team-crest/league-45.png";
  const match=/^\/api\/team-crest\/(\d+)\.png$/.exec(path);
  if(!league&&(!match||!["258","261","257","263","21607","15784","938","3266","132334","132335","3070"].includes(match[1])))return new Response("Not found",{status:404});
