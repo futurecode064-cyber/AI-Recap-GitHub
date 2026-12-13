@@ -7,7 +7,7 @@
   "sourceSHA256": "523e68591dfc460e4d72da338f2f9bdf65b261389186cb09794ff94164274605",
   "sourceRows": 30,
   "sourceFont": "W49ArtHouse-2009",
-  "transcription": "Replacement dedicated PDF page 1, 30 rows. Retain first 20 fixture identities; row 11 home display corrected to PDF Deportivo spelling. Remove previous three German second-tier rows. Add five Serie B and five Spanish LaLiga 2 rows from replacement PDF, standalone without invented shared fixture IDs. Prices checked against all 30 PDF rows. Raw prices retained for existing renderer. Results blank.",
+  "transcription": "Replacement dedicated PDF page 1, 30 rows. Retain first 20 fixture identities; row 11 home display corrected to PDF Deportivo spelling. Remove previous three German second-tier rows. Add five Serie B and five Spanish LaLiga 2 rows from replacement PDF, standalone without invented shared fixture IDs. Prices checked against all 30 PDF rows. Raw prices retained for existing renderer. Results blank. Owner corrections: four team display spellings corrected by team identity; all exact 3+100 totals changed to 2-100 in this maung sheet only.",
   "rows": [
     {
       "id": "maung-20261213-01",
@@ -302,7 +302,7 @@
       "body": "-60",
       "upper": "နော်ဝှစ်",
       "lower": "လင်ကွန်း",
-      "total": "3+100",
+      "total": "2-100",
       "league": "English League Championship",
       "upperIsAway": true,
       "result": "",
@@ -316,13 +316,13 @@
       "time": "8:30 PM",
       "body": "-75",
       "upper": "ခရီမိုနီစီ",
-      "lower": "ကာရာစီ",
+      "lower": "ကာရာရီစီ",
       "total": "2-65",
       "league": "Serie B",
       "upperIsAway": false,
       "result": "",
       "sourceHome": "ခရီမိုနီစီ",
-      "sourceAway": "ကာရာစီ",
+      "sourceAway": "ကာရာရီစီ",
       "canonicalHome": "Cremonese",
       "canonicalAway": "Carrarese"
     },
@@ -350,13 +350,13 @@
       "time": "8:30 PM",
       "body": "-95",
       "upper": "အန်တယ်လာ",
-      "lower": "အရီဇို",
+      "lower": "အာရက်ဇို",
       "total": "3+70",
       "league": "Serie B",
       "upperIsAway": false,
       "result": "",
       "sourceHome": "အန်တယ်လာ",
-      "sourceAway": "အရီဇို",
+      "sourceAway": "အာရက်ဇို",
       "canonicalHome": "Virtus Entella",
       "canonicalAway": "Arezzo"
     },
@@ -401,13 +401,13 @@
       "time": "7:30 PM",
       "body": "-80",
       "upper": "အီဘာ",
-      "lower": "စပို့တင်းဂီဂွန်း",
+      "lower": "စပို့တင်းဂီဂျွန်",
       "total": "2-80",
       "league": "Spanish LaLiga 2",
       "upperIsAway": false,
       "result": "",
       "sourceHome": "အီဘာ",
-      "sourceAway": "စပို့တင်းဂီဂွန်း",
+      "sourceAway": "စပို့တင်းဂီဂျွန်",
       "canonicalHome": "Eibar",
       "canonicalAway": "Sporting Gijón"
     },
@@ -434,14 +434,14 @@
       "sourceRow": 28,
       "time": "12:00 AM",
       "body": "-10",
-      "upper": "ကတ်စတယ်လုံ",
+      "upper": "ကတ်စတယ်လွန်",
       "lower": "ကော်ဒိုဘာ",
       "total": "3-15",
       "league": "Spanish LaLiga 2",
       "upperIsAway": true,
       "result": "",
       "sourceHome": "ကော်ဒိုဘာ",
-      "sourceAway": "ကတ်စတယ်လုံ",
+      "sourceAway": "ကတ်စတယ်လွန်",
       "canonicalHome": "Córdoba",
       "canonicalAway": "Castellón"
     },
@@ -478,6 +478,13 @@
       "sourceAway": "တီနီရိုက်",
       "canonicalHome": "Real Valladolid",
       "canonicalAway": "Tenerife"
+    }
+  ],
+  "ownerTotalOverrides": [
+    {
+      "sourceRow": 20,
+      "previous": "3+100",
+      "total": "2-100"
     }
   ]
 }
