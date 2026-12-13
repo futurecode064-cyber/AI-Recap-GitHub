@@ -646,7 +646,7 @@
   const crestBytesCache=new Map();
   async function embeddedCrest(src){
     const u=new URL(src,document.baseURI);
-    if(u.origin!==location.origin||!/^\/assets\/(?:team-logos|league-logos)\//.test(u.pathname)||!u.pathname.endsWith(".png"))return null;
+    if(u.origin!==location.origin||!(/^(?:\/assets\/(?:team-logos|league-logos)\/|\/api\/team-crest\/)/.test(u.pathname))||!u.pathname.endsWith(".png"))return null;
     if(!crestBytesCache.has(u.href)){
       const task=(async()=>{
         const r=await fetch(u.href,{cache:"no-store"});
