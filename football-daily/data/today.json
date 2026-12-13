@@ -74,7 +74,117 @@
           "pdfRow": 1,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "အာဆင်နယ်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "အာတီတာရဲ့ အာဆင်နယ်အသင်းဟာ ရမှတ် ၃၁ မှတ်နဲ့ အမှတ်ပေးဇယားထိပ်ဆုံးမှာ ရပ်တည်နေသေးပေမယ့် နောက်ဆုံးပရီးမီးယားလိဂ် လေးပွဲဆက်တိုက် သရေကျထားတာကြောင့် နိုင်ပွဲပြန်လည်ရရှိဖို့ လိုအပ်နေပါတယ်။ ဘုန်းမောက်ကတော့ ရမှတ် ၂၂ မှတ်နဲ့ အဆင့် ၈ မှာရှိနေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ သုံးပွဲနိုင်ထားတဲ့အသင်း ဖြစ်ပါတယ်။ အာဆင်နယ်ဘက်မှာ ဆာကာ ဒဏ်ရာကြောင့် မပါဝင်နိုင်တာက တောင်ပံတိုက်စစ်အတွက် ထိခိုက်မှုရှိပေမယ့် ဘုန်းမောက်ရဲ့ အမြင့်ဘောလုယူကစားတတ်တဲ့ပုံစံကို ကွင်းလယ်ဘောလုံးထိန်းချုပ်မှုနဲ့ တုံ့ပြန်နိုင်စွမ်းရှိပါတယ်။ အာဆင်နယ်အနေနဲ့ ချန်ပီယံဆုအတွက် အမှတ်ဆုံးရှုံးမှုတွေကို ရပ်တန့်ဖို့ လိုအပ်နေသလို အိမ်ကွင်းအားသာချက်နဲ့ ခံစစ်ပိုင်းတည်ငြိမ်မှုအရလည်း ဘုန်းမောက်ထက် ပိုမိုအားသာနေတာကြောင့် အာဆင်နယ်အသင်းကို ရွေးချယ်ချင်ပါတယ်။",
+      "previewV2Summary": "အာတီတာရဲ့ အာဆင်နယ်အသင်းဟာ ရမှတ် ၃၁ မှတ်နဲ့ အမှတ်ပေးဇယားထိပ်ဆုံးမှာ ရပ်တည်နေသေးပေမယ့် နောက်ဆုံးပရီးမီးယားလိဂ် လေးပွဲဆက်တိုက် သရေကျထားတာကြောင့် နိုင်ပွဲပြန်လည်ရရှိဖို့ လိုအပ်နေပါတယ်။ ဘုန်းမောက်ကတော့ ရမှတ် ၂၂ မှတ်နဲ့ အဆင့် ၈ မှာရှိနေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ သုံးပွဲနိုင်ထားတဲ့အသင်း ဖြစ်ပါတယ်။ အာဆင်နယ်ဘက်မှာ ဆာကာ ဒဏ်ရာကြောင့် မပါဝင်နိုင်တာက တောင်ပံတိုက်စစ်အတွက် ထိခိုက်မှုရှိပေမယ့် ဘုန်းမောက်ရဲ့ အမြင့်ဘောလုယူကစားတတ်တဲ့ပုံစံကို ကွင်းလယ်ဘောလုံးထိန်းချုပ်မှုနဲ့ တုံ့ပြန်နိုင်စွမ်းရှိပါတယ်။ အာဆင်နယ်အနေနဲ့ ချန်ပီယံဆုအတွက် အမှတ်ဆုံးရှုံးမှုတွေကို ရပ်တန့်ဖို့ လိုအပ်နေသလို အိမ်ကွင်းအားသာချက်နဲ့ ခံစစ်ပိုင်းတည်ငြိမ်မှုအရလည်း ဘုန်းမောက်ထက် ပိုမိုအားသာနေတာကြောင့် အာဆင်နယ်အသင်းကို ရွေးချယ်ချင်ပါတယ်။",
+      "previewV2Selection": "အာဆင်နယ်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/england/premier-league/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "စပါး",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘရန့်ဖို့ဒ်",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မန်စီးတီး",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "နယူးကာဆယ်",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟားလ်စီးတီး",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဟားလ်စီးတီး",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘရိုက်တန်",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဖူလ်ဟမ်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "နော်တင်ဟမ်",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အစ်ဝှစ်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 1,
+      "homePoints": 31,
+      "awayRank": 8,
+      "awayPoints": 22
     },
     {
       "fixtureId": "fc-20261213-02",
@@ -142,7 +252,117 @@
           "pdfRow": 2,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "ဘရိုက်တန်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ဘရိုက်တန်အသင်းဟာ လိဂ် ၁၄ ပွဲမှာ ရမှတ် ၂၄ မှတ်ရရှိထားပြီး သွင်းဂိုး ၂၆ ဂိုးအထိ သွင်းယူထားနိုင်သလို ပေးဂိုး ၁၀ ဂိုးသာရှိထားတာကြောင့် တိုက်စစ်နဲ့ ခံစစ်နှစ်ပိုင်းစလုံးမှာ စွမ်းဆောင်ရည်ကောင်းမွန်နေပါတယ်။ အဲဗာတန်ကတော့ ရမှတ် ၁၈ မှတ်နဲ့ အဆင့် ၁၃ မှာ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ တစ်ပွဲသာ အနိုင်ရထားပါတယ်။ ဘရိုက်တန်ဘက်မှာ မီတိုမာနဲ့ လူးဝစ်ဒန့်ခ်တို့ ဒဏ်ရာကြောင့် မပါဝင်နိုင်တာက အားနည်းချက်ဖြစ်သလို အဲဗာတန်ရဲ့ ခုနစ်ဂိုးသွင်းယူထားတဲ့ တိုက်စစ်မှူး ဘယ်ရီကိုလည်း သတိထားရပါမယ်။ အဲဗာတန်ရဲ့ ခံစစ်ကျစ်လျစ်မှုကို ဘရိုက်တန်က ကွင်းအကျယ်အသုံးချပြီး တိုက်စစ်ဆင်လာနိုင်တာကြောင့် အိမ်ရှင်အသင်းဘက်က ပိုမိုမျှော်လင့်ချင်ပါတယ်။",
+      "previewV2Summary": "ဘရိုက်တန်အသင်းဟာ လိဂ် ၁၄ ပွဲမှာ ရမှတ် ၂၄ မှတ်ရရှိထားပြီး သွင်းဂိုး ၂၆ ဂိုးအထိ သွင်းယူထားနိုင်သလို ပေးဂိုး ၁၀ ဂိုးသာရှိထားတာကြောင့် တိုက်စစ်နဲ့ ခံစစ်နှစ်ပိုင်းစလုံးမှာ စွမ်းဆောင်ရည်ကောင်းမွန်နေပါတယ်။ အဲဗာတန်ကတော့ ရမှတ် ၁၈ မှတ်နဲ့ အဆင့် ၁၃ မှာ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ တစ်ပွဲသာ အနိုင်ရထားပါတယ်။ ဘရိုက်တန်ဘက်မှာ မီတိုမာနဲ့ လူးဝစ်ဒန့်ခ်တို့ ဒဏ်ရာကြောင့် မပါဝင်နိုင်တာက အားနည်းချက်ဖြစ်သလို အဲဗာတန်ရဲ့ ခုနစ်ဂိုးသွင်းယူထားတဲ့ တိုက်စစ်မှူး ဘယ်ရီကိုလည်း သတိထားရပါမယ်။ အဲဗာတန်ရဲ့ ခံစစ်ကျစ်လျစ်မှုကို ဘရိုက်တန်က ကွင်းအကျယ်အသုံးချပြီး တိုက်စစ်ဆင်လာနိုင်တာကြောင့် အိမ်ရှင်အသင်းဘက်က ပိုမိုမျှော်လင့်ချင်ပါတယ်။",
+      "previewV2Selection": "ဘရိုက်တန်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/england/premier-league/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "နော်တင်ဟမ်",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘုန်းမောက်",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "နယူးကာဆယ်",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟားလ်စီးတီး",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘရန့်ဖို့ဒ်",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဖူလ်ဟမ်",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အက်စ်တွန်ဗီလာ",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လီဗာပူးလ်",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘရန့်ဖို့ဒ်",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကိုဗင်ထရီ",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 5,
+      "homePoints": 24,
+      "awayRank": 13,
+      "awayPoints": 18
     },
     {
       "fixtureId": "fc-20261213-03",
@@ -210,7 +430,113 @@
           "pdfRow": 3,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "နော်တင်ဟမ်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ဆန်းဒါးလန်းနဲ့ နော်တင်ဟမ်တို့ဟာ တန်းဆင်းဇုန်အနီးမှာ ရုန်းကန်နေရတဲ့အသင်းတွေဖြစ်ပြီး ရမှတ်နှစ်မှတ်သာ ကွာဟနေကြပါတယ်။ ဆန်းဒါးလန်းဟာ ၁၄ ပွဲမှာ သွင်းဂိုး ၁၀ ဂိုးသာရှိထားသလို အသင်းရဲ့ အရေးပါတဲ့ ကွင်းလယ်ကစားသမား ရှာကာ ဒဏ်ရာရရှိနေပြီး မူနီယာလည်း ပွဲပယ်ခံထားရပါတယ်။ နော်တင်ဟမ်ကတော့ နောက်ဆုံးငါးပွဲမှာ နှစ်ပွဲနိုင်၊ နှစ်ပွဲသရေ၊ တစ်ပွဲရှုံးထားပြီး ဂစ်ဘ်စ်ဝှိုက်နဲ့ ဒီလပ်တို့ရဲ့ တိုက်စစ်ချိတ်ဆက်မှုကနေ ဆန်းဒါးလန်းခံစစ်ကို ဒုက္ခပေးလာနိုင်ပါတယ်။ နှစ်သင်းစလုံး ဂိုးသွင်းအားမကောင်းတာကြောင့် အပြိုင်အဆိုင်နဲ့ ဂိုးရဖို့ခက်ခဲနိုင်တဲ့ပွဲ ဖြစ်ပေမယ့် လူစာရင်းအခြေအနေနဲ့ လတ်တလောခြေစွမ်းအရ နော်တင်ဟမ်ဘက်က ပိုမိုအားသာနေပါတယ်။",
+      "previewV2Summary": "ဆန်းဒါးလန်းနဲ့ နော်တင်ဟမ်တို့ဟာ တန်းဆင်းဇုန်အနီးမှာ ရုန်းကန်နေရတဲ့အသင်းတွေဖြစ်ပြီး ရမှတ်နှစ်မှတ်သာ ကွာဟနေကြပါတယ်။ ဆန်းဒါးလန်းဟာ ၁၄ ပွဲမှာ သွင်းဂိုး ၁၀ ဂိုးသာရှိထားသလို အသင်းရဲ့ အရေးပါတဲ့ ကွင်းလယ်ကစားသမား ရှာကာ ဒဏ်ရာရရှိနေပြီး မူနီယာလည်း ပွဲပယ်ခံထားရပါတယ်။ နော်တင်ဟမ်ကတော့ နောက်ဆုံးငါးပွဲမှာ နှစ်ပွဲနိုင်၊ နှစ်ပွဲသရေ၊ တစ်ပွဲရှုံးထားပြီး ဂစ်ဘ်စ်ဝှိုက်နဲ့ ဒီလပ်တို့ရဲ့ တိုက်စစ်ချိတ်ဆက်မှုကနေ ဆန်းဒါးလန်းခံစစ်ကို ဒုက္ခပေးလာနိုင်ပါတယ်။ နှစ်သင်းစလုံး ဂိုးသွင်းအားမကောင်းတာကြောင့် အပြိုင်အဆိုင်နဲ့ ဂိုးရဖို့ခက်ခဲနိုင်တဲ့ပွဲ ဖြစ်ပေမယ့် လူစာရင်းအခြေအနေနဲ့ လတ်တလောခြေစွမ်းအရ နော်တင်ဟမ်ဘက်က ပိုမိုအားသာနေပါတယ်။",
+      "previewV2Selection": "နော်တင်ဟမ်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/england/premier-league/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "နယူးကာဆယ်",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လီဗာပူးလ်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "စပါး",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အက်စ်တွန်ဗီလာ",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ချဲလ်ဆီး",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဘရိုက်တန်",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟားလ်စီးတီး",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ချဲလ်ဆီး",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘုန်းမောက်",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မန်စီးတီး",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false
     },
     {
       "fixtureId": "fc-20261213-04",
@@ -278,7 +604,114 @@
           "pdfRow": 4,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "အေဗီလာ",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ကိုဗင်ထရီအသင်းဟာ လိဂ် ၁၄ ပွဲမှာ ကိုးပွဲအထိ ရှုံးနိမ့်ထားပြီး ပေးဂိုး ၂၇ ဂိုးရှိနေတာက ခံစစ်ပိုင်းအားနည်းချက်ကို ဖော်ပြနေပါတယ်။ အူနိုင်းအမ်မရီရဲ့ အက်စ်တွန်ဗီလာကတော့ ရမှတ် ၁၉ မှတ်ရရှိထားပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ တစ်ပွဲနိုင်၊ လေးပွဲသရေနဲ့ ရှုံးပွဲမရှိထားပါဘူး။ ဗီလာရဲ့ ခြောက်ဂိုးသွင်းယူထားတဲ့ ဂျက်ဆင်ဟာ ကိုဗင်ထရီခံစစ်ရဲ့ နေရာလွတ်တွေကို အသုံးချလာနိုင်သလို အိမ်ရှင်ဘက်မှာလည်း တိုက်စစ်ကစားသမား ဟာဂျီရိုက် မပါဝင်နိုင်တဲ့ အားနည်းချက်ရှိနေပါတယ်။ ဗီလာအနေနဲ့ သရေပွဲများနေတာကို ပြုပြင်ဖို့လိုအပ်ပေမယ့် ကစားသမားအရည်အသွေးနဲ့ နည်းဗျူဟာပိုင်းအရ ကိုဗင်ထရီကို အဝေးကွင်းမှာ အနိုင်ယူနိုင်မယ့် အခြေအနေရှိပါတယ်။",
+      "previewV2Summary": "ကိုဗင်ထရီအသင်းဟာ လိဂ် ၁၄ ပွဲမှာ ကိုးပွဲအထိ ရှုံးနိမ့်ထားပြီး ပေးဂိုး ၂၇ ဂိုးရှိနေတာက ခံစစ်ပိုင်းအားနည်းချက်ကို ဖော်ပြနေပါတယ်။ အူနိုင်းအမ်မရီရဲ့ အက်စ်တွန်ဗီလာကတော့ ရမှတ် ၁၉ မှတ်ရရှိထားပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ တစ်ပွဲနိုင်၊ လေးပွဲသရေနဲ့ ရှုံးပွဲမရှိထားပါဘူး။ ဗီလာရဲ့ ခြောက်ဂိုးသွင်းယူထားတဲ့ ဂျက်ဆင်ဟာ ကိုဗင်ထရီခံစစ်ရဲ့ နေရာလွတ်တွေကို အသုံးချလာနိုင်သလို အိမ်ရှင်ဘက်မှာလည်း တိုက်စစ်ကစားသမား ဟာဂျီရိုက် မပါဝင်နိုင်တဲ့ အားနည်းချက်ရှိနေပါတယ်။ ဗီလာအနေနဲ့ သရေပွဲများနေတာကို ပြုပြင်ဖို့လိုအပ်ပေမယ့် ကစားသမားအရည်အသွေးနဲ့ နည်းဗျူဟာပိုင်းအရ ကိုဗင်ထရီကို အဝေးကွင်းမှာ အနိုင်ယူနိုင်မယ့် အခြေအနေရှိပါတယ်။",
+      "previewV2Selection": "အေဗီလာ",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/england/premier-league/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "မန်ယူ",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အစ်ဝှစ်",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လိဒ်စ်",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ပဲလေ့စ်",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အဲဗာတန်",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ပဲလေ့စ်",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အဲဗာတန်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အစ်ဝှစ်",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဆန်းဒါးလန်း",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မန်ယူ",
+          "teamGoals": 4,
+          "opponentGoals": 4,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "awayPoints": 19
     },
     {
       "fixtureId": "fc-20261213-05",
@@ -346,7 +779,116 @@
           "pdfRow": 5,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "မန်ယူ",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "မန်ယူနဲ့ ခရစ္စတယ်ပဲလေ့စ်တို့ တွေ့ဆုံမှုဟာ လက်ရှိအမှတ်ပေးဇယားအခြေအနေအရ တန်းဆင်းဇုန်ကနေ ရုန်းထွက်ဖို့ အရေးကြီးတဲ့ပွဲတစ်ပွဲ ဖြစ်လာပါတယ်။ ခရစ္စတယ်ပဲလေ့စ်ဟာ ရမှတ်ရှစ်မှတ်နဲ့ ဇယားအောက်ဆုံးမှာ ရပ်တည်နေပြီး ၁၄ ပွဲမှာ ပေးဂိုး ၃၅ ဂိုးအထိရှိနေပါတယ်။ မန်ယူကလည်း ရမှတ် ၁၁ မှတ်သာ ရရှိထားပေမယ့် နောက်ဆုံးလိဂ်ပွဲမှာ နိုင်ပွဲပြန်လည်ရရှိခဲ့ပါတယ်။ မန်ယူဘက်မှာ ဆက်စ်ကို၊ အူဂါတေ၊ ယိုရိုနဲ့ မာတီနက်ဇ်တို့ ဒဏ်ရာပြဿနာရှိနေတာကြောင့် အကောင်းဆုံးလူစာရင်းကို အသုံးပြုနိုင်မှာ မဟုတ်ပါဘူး။ ဒါပေမယ့် ဘရူနိုဖာနန်ဒက်စ်ရဲ့ ကွင်းလယ်ကစားအားနဲ့ အခွင့်အရေးဖန်တီးနိုင်စွမ်းက ပဲလေ့စ်ရဲ့ အားနည်းနေတဲ့ခံစစ်ကို ဖိအားပေးနိုင်တာကြောင့် မန်ယူအသင်းကို အနည်းငယ်ပိုမိုကြိုက်နှစ်သက်ပါတယ်။",
+      "previewV2Summary": "မန်ယူနဲ့ ခရစ္စတယ်ပဲလေ့စ်တို့ တွေ့ဆုံမှုဟာ လက်ရှိအမှတ်ပေးဇယားအခြေအနေအရ တန်းဆင်းဇုန်ကနေ ရုန်းထွက်ဖို့ အရေးကြီးတဲ့ပွဲတစ်ပွဲ ဖြစ်လာပါတယ်။ ခရစ္စတယ်ပဲလေ့စ်ဟာ ရမှတ်ရှစ်မှတ်နဲ့ ဇယားအောက်ဆုံးမှာ ရပ်တည်နေပြီး ၁၄ ပွဲမှာ ပေးဂိုး ၃၅ ဂိုးအထိရှိနေပါတယ်။ မန်ယူကလည်း ရမှတ် ၁၁ မှတ်သာ ရရှိထားပေမယ့် နောက်ဆုံးလိဂ်ပွဲမှာ နိုင်ပွဲပြန်လည်ရရှိခဲ့ပါတယ်။ မန်ယူဘက်မှာ ဆက်စ်ကို၊ အူဂါတေ၊ ယိုရိုနဲ့ မာတီနက်ဇ်တို့ ဒဏ်ရာပြဿနာရှိနေတာကြောင့် အကောင်းဆုံးလူစာရင်းကို အသုံးပြုနိုင်မှာ မဟုတ်ပါဘူး။ ဒါပေမယ့် ဘရူနိုဖာနန်ဒက်စ်ရဲ့ ကွင်းလယ်ကစားအားနဲ့ အခွင့်အရေးဖန်တီးနိုင်စွမ်းက ပဲလေ့စ်ရဲ့ အားနည်းနေတဲ့ခံစစ်ကို ဖိအားပေးနိုင်တာကြောင့် မန်ယူအသင်းကို အနည်းငယ်ပိုမိုကြိုက်နှစ်သက်ပါတယ်။",
+      "previewV2Selection": "မန်ယူ",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/england/premier-league/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "အက်စ်တွန်ဗီလာ",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ချဲလ်ဆီး",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟားလ်စီးတီး",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကိုဗင်ထရီ",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လီဗာပူးလ်",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ကိုဗင်ထရီ",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "နယူးကာဆယ်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘရန့်ဖို့ဒ်",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လီဗာပူးလ်",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အက်စ်တွန်ဗီလာ",
+          "teamGoals": 4,
+          "opponentGoals": 4,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/england/premier-league/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 20,
+      "homePoints": 8,
+      "awayPoints": 11
     },
     {
       "fixtureId": "fc-20261213-06",
@@ -414,7 +956,117 @@
           "pdfRow": 6,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "လာဇီယို",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ဂတ်တူဆိုရဲ့ လာဇီယိုအသင်းဟာ စီးရီးအေ ၁၄ ပွဲမှာ ရှုံးပွဲမရှိဘဲ ရမှတ် ၃၆ မှတ်နဲ့ အမှတ်ပေးဇယားကို ဦးဆောင်နေပြီး ဂက်စ်ပါရီနီရဲ့ ရိုးမားကတော့ သုံးမှတ်အကွာကနေ ဖိအားပေးနေပါတယ်။ ရိုးမားဟာ သွင်းဂိုး ၄၀ အထိ ရရှိထားတာကြောင့် တိုက်စစ်ပိုင်းမှာ အလွန်ကောင်းမွန်နေပေမယ့် နောက်ဆုံးလိဂ်ပွဲမှာ ဘိုလော့နာကို ရှုံးနိမ့်ထားပါတယ်။ လာဇီယိုကတော့ နောက်ဆုံးလိဂ်ငါးပွဲမှာ သုံးပွဲနိုင်၊ နှစ်ပွဲသရေနဲ့ ရှုံးပွဲမရှိထားပါတယ်။ ရိုးမားဘက်မှာ မန်ချီနီ၊ ပယ်လီဂရီနီနဲ့ တောင်ပံခံစစ်ကစားသမားအချို့ မပါဝင်နိုင်တာကြောင့် လာဇီယိုရဲ့ ဇက်ကက်ဂ်နီ၊ အီဆက်ဆင်တို့ရဲ့ တောင်ပံတိုက်စစ်ကို ထိန်းချုပ်ဖို့ ခက်ခဲလာနိုင်ပါတယ်။ ရောမဒါဘီဖြစ်လို့ အမှားအယွင်းခံနိုင်ရည်နည်းပါးမယ့် ပွဲမျိုးဖြစ်ပြီး လာဇီယိုရဲ့ ရှုံးပွဲမရှိသေးတဲ့ တည်ငြိမ်မှုကို ပိုမိုယုံကြည်ချင်ပါတယ်။",
+      "previewV2Summary": "ဂတ်တူဆိုရဲ့ လာဇီယိုအသင်းဟာ စီးရီးအေ ၁၄ ပွဲမှာ ရှုံးပွဲမရှိဘဲ ရမှတ် ၃၆ မှတ်နဲ့ အမှတ်ပေးဇယားကို ဦးဆောင်နေပြီး ဂက်စ်ပါရီနီရဲ့ ရိုးမားကတော့ သုံးမှတ်အကွာကနေ ဖိအားပေးနေပါတယ်။ ရိုးမားဟာ သွင်းဂိုး ၄၀ အထိ ရရှိထားတာကြောင့် တိုက်စစ်ပိုင်းမှာ အလွန်ကောင်းမွန်နေပေမယ့် နောက်ဆုံးလိဂ်ပွဲမှာ ဘိုလော့နာကို ရှုံးနိမ့်ထားပါတယ်။ လာဇီယိုကတော့ နောက်ဆုံးလိဂ်ငါးပွဲမှာ သုံးပွဲနိုင်၊ နှစ်ပွဲသရေနဲ့ ရှုံးပွဲမရှိထားပါတယ်။ ရိုးမားဘက်မှာ မန်ချီနီ၊ ပယ်လီဂရီနီနဲ့ တောင်ပံခံစစ်ကစားသမားအချို့ မပါဝင်နိုင်တာကြောင့် လာဇီယိုရဲ့ ဇက်ကက်ဂ်နီ၊ အီဆက်ဆင်တို့ရဲ့ တောင်ပံတိုက်စစ်ကို ထိန်းချုပ်ဖို့ ခက်ခဲလာနိုင်ပါတယ်။ ရောမဒါဘီဖြစ်လို့ အမှားအယွင်းခံနိုင်ရည်နည်းပါးမယ့် ပွဲမျိုးဖြစ်ပြီး လာဇီယိုရဲ့ ရှုံးပွဲမရှိသေးတဲ့ တည်ငြိမ်မှုကို ပိုမိုယုံကြည်ချင်ပါတယ်။",
+      "previewV2Selection": "လာဇီယို",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/italy/serie-a/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "အတ္တလန္တာ",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "တိုရီနို",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လက်ချီ",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "နာပိုလီ",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကက်ဂလီယာရီ",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဘိုလော့နာ",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မွန်ဇာ",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ပါးမား",
+          "teamGoals": 5,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဆက်ဆူအိုလို",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အူဒီးနီး",
+          "teamGoals": 5,
+          "opponentGoals": 2,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 1,
+      "homePoints": 36,
+      "awayRank": 2,
+      "awayPoints": 33
     },
     {
       "fixtureId": "fc-20261213-07",
@@ -482,7 +1134,216 @@
           "pdfRow": 7,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "အင်တာမီလန်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ခရစ္စတီယန်ချီဗူရဲ့ အင်တာမီလန်အသင်းဟာ ရမှတ် ၃၃ မှတ်နဲ့ အမှတ်ပေးဇယားအဆင့် ၃ မှာရှိနေပြီး ထိပ်ဆုံးက လာဇီယိုနဲ့ သုံးမှတ်သာ ကွာဟနေပါတယ်။ တိုရီနိုကတော့ နောက်ဆုံးလိဂ်ငါးပွဲဆက် နိုင်ပွဲပျောက်ဆုံးနေပြီး ရမှတ် ၁၅ မှတ်နဲ့ အဆင့် ၁၃ မှာ ရပ်တည်နေပါတယ်။ အင်တာမီလန်ဟာ ဂျီနိုအာကို လေးဂိုးပြတ် အနိုင်ယူထားပေမယ့် ဖရိုဆီနိုနီနဲ့ လေးဂိုးစီ သရေကျထားတာကြောင့် ခံစစ်ပိုင်းမှာ ပြုပြင်စရာတွေရှိနေပါတယ်။ သူရမ်နဲ့ ဇီလင်းစကီးတို့ မပါဝင်နိုင်ပေမယ့် လော်တာရိုမာတီနက်ဇ်၊ ဘာရယ်လာနဲ့ ဒီမာကိုတို့ရဲ့ တိုက်စစ်အင်အားက တိုရီနိုခံစစ်အတွက် ကြီးမားတဲ့စိန်ခေါ်မှုဖြစ်လာနိုင်ပါတယ်။ အိမ်ကွင်းကစားအား၊ အသင်းအင်အားနဲ့ တိုက်စစ်စွမ်းဆောင်ရည်အရ အင်တာမီလန်အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "ခရစ္စတီယန်ချီဗူရဲ့ အင်တာမီလန်အသင်းဟာ ရမှတ် ၃၃ မှတ်နဲ့ အမှတ်ပေးဇယားအဆင့် ၃ မှာရှိနေပြီး ထိပ်ဆုံးက လာဇီယိုနဲ့ သုံးမှတ်သာ ကွာဟနေပါတယ်။ တိုရီနိုကတော့ နောက်ဆုံးလိဂ်ငါးပွဲဆက် နိုင်ပွဲပျောက်ဆုံးနေပြီး ရမှတ် ၁၅ မှတ်နဲ့ အဆင့် ၁၃ မှာ ရပ်တည်နေပါတယ်။ အင်တာမီလန်ဟာ ဂျီနိုအာကို လေးဂိုးပြတ် အနိုင်ယူထားပေမယ့် ဖရိုဆီနိုနီနဲ့ လေးဂိုးစီ သရေကျထားတာကြောင့် ခံစစ်ပိုင်းမှာ ပြုပြင်စရာတွေရှိနေပါတယ်။ သူရမ်နဲ့ ဇီလင်းစကီးတို့ မပါဝင်နိုင်ပေမယ့် လော်တာရိုမာတီနက်ဇ်၊ ဘာရယ်လာနဲ့ ဒီမာကိုတို့ရဲ့ တိုက်စစ်အင်အားက တိုရီနိုခံစစ်အတွက် ကြီးမားတဲ့စိန်ခေါ်မှုဖြစ်လာနိုင်ပါတယ်။ အိမ်ကွင်းကစားအား၊ အသင်းအင်အားနဲ့ တိုက်စစ်စွမ်းဆောင်ရည်အရ အင်တာမီလန်အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "အင်တာမီလန်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/italy/serie-a/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ဖရိုဆီနိုနီ",
+          "teamGoals": 4,
+          "opponentGoals": 4,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဂျီနိုအာ",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အတ္တလန္တာ",
+          "teamGoals": 4,
+          "opponentGoals": 4,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကိုမို",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အေစီမီလန်",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဂျီနိုအာ",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လာဇီယို",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "နာပိုလီ",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လက်ချီ",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဖရိုဆီနိုနီ",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": true,
+      "homeRank": 3,
+      "homePoints": 33,
+      "awayRank": 13,
+      "awayPoints": 15,
+      "specialChoiceRank": 1,
+      "specialAnalysisParagraphs": [
+        "အင်တာမီလန်အသင်းဟာ ချန်ပီယံဆုအတွက် အမှတ်ပေးဇယားထိပ်ဆုံးက လာဇီယိုကို ဖိအားပေးနိုင်ဖို့ ဒီပွဲမှာ ရမှတ်ပြည့်ရရှိဖို့ လိုအပ်နေပါတယ်။ ချီဗူရဲ့အသင်းဟာ တစ်ပွဲပျမ်းမျှ သွင်းဂိုး ၂.၈၆ ဂိုးနဲ့ ဂိုးကန်သွင်းမှု ၂၁ ကြိမ်ကျော်ရှိထားတာကြောင့် တိုက်စစ်အခွင့်အရေး ဖန်တီးနိုင်စွမ်းမှာ တိုရီနိုထက် သိသိသာသာ အားသာနေပါတယ်။",
+        "တိုရီနိုကတော့ နောက်ဆုံးလိဂ်ငါးပွဲမှာ နိုင်ပွဲမရရှိထားသလို အဝေးကွင်းမှာ အင်တာရဲ့ တောင်ပံခံစစ်ကစားသမားတွေကနေ ဖန်တီးလာမယ့် တိုက်စစ်တွေကို ထိန်းချုပ်ဖို့ ခက်ခဲနိုင်ပါတယ်။ ဒီမာကိုရဲ့ ဖြတ်တင်ဘောတွေနဲ့ လော်တာရိုမာတီနက်ဇ်ရဲ့ ဂိုးဧရိယာအတွင်း နေရာယူနိုင်စွမ်းတို့က ဒီပွဲရဲ့ အဆုံးအဖြတ်ဖြစ်လာနိုင်ပါတယ်။",
+        "အင်တာမီလန်ကို ရွေးချယ်ရခြင်း",
+        "အသင်းနှစ်သင်းကြား ရမှတ် ၁၈ မှတ် ကွာဟနေခြင်း။",
+        "တိုရီနို နောက်ဆုံးငါးပွဲဆက် နိုင်ပွဲမရရှိထားခြင်း။",
+        "အင်တာမီလန်၏ တိုက်စစ်ဖန်တီးနိုင်စွမ်းနှင့် အိမ်ကွင်းအားသာချက်။",
+        "အမှတ်ပေးဇယားထိပ်ဆုံးနေရာအတွက် အနိုင်ရရှိရန် လိုအပ်နေခြင်း။",
+        "သတိထားရမည့်အချက် — အင်တာဟာ ဖရိုဆီနိုနီနဲ့ အတ္တလန္တာတို့ကို လေးဂိုးစီပေးထားရတာကြောင့် ခံစစ်ပိုင်း အားနည်းချက်ရှိနေပါတယ်။ ပွဲအနိုင်ရရှိနိုင်ခြင်းနဲ့ သတ်မှတ်ထားတဲ့ဘော်ဒီကြေးကို ကျော်ဖြတ်နိုင်ခြင်းကလည်း မတူညီပါဘူး။"
+      ],
+      "specialChoiceSourceHeading": "Special Choice (1)",
+      "specialChoiceSourceSubtitle": "၁၃ ဒီဇင်ဘာ ၂၀၂၆ | ယနေ့အထူးရွေးချယ်မှု",
+      "specialPredictedScore": "3-0",
+      "specialChoicePredictedScore": "3-0",
+      "specialHomeLastFive": [
+        {
+          "opponent": "ဒေါ့မွန်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "ဖရိုဆီနိုနီ",
+          "teamGoals": 4,
+          "opponentGoals": 4,
+          "result": "D",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "ဂျီနိုအာ",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "စတုဂတ်",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "အတ္တလန္တာ",
+          "teamGoals": 4,
+          "opponentGoals": 4,
+          "result": "D",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        }
+      ],
+      "specialAwayLastFive": [
+        {
+          "opponent": "ဂျီနိုအာ",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "လာဇီယို",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "နာပိုလီ",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "လက်ချီ",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "ဖရိုဆီနိုနီ",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        }
+      ]
     },
     {
       "fixtureId": "fc-20261213-08",
@@ -550,7 +1411,117 @@
           "pdfRow": 8,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "ဖီအိုရင်တီးနား",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ဂျီလာဒီနိုရဲ့ ပါးမားအသင်းဟာ ရမှတ်ရှစ်မှတ်သာ ရရှိထားပြီး နောက်ဆုံးလိဂ်လေးပွဲဆက် ရှုံးနိမ့်ထားတာကြောင့် အမှတ်ပေးဇယားအောက်ဆုံးမှာ ရုန်းကန်နေရပါတယ်။ ဖီအိုရင်တီးနားကလည်း ရာသီအစကတည်းက ခြေစွမ်းမတည်ငြိမ်ခဲ့ပေမယ့် နောက်ဆုံးငါးပွဲမှာ နှစ်ပွဲအနိုင်ရရှိထားပါတယ်။ ပါးမားရဲ့ တိုက်စစ်က ၁၄ ပွဲမှာ ၁၀ ဂိုးသာ သွင်းယူနိုင်ခဲ့တာကြောင့် ဖီအိုရင်တီးနားရဲ့ ဂိုးသမား ဒီဂီယာ ဦးဆောင်မယ့် ခံစစ်ကို ကျော်ဖြတ်ဖို့ မလွယ်ကူပါဘူး။ ဖီအိုရင်တီးနားဘက်မှာလည်း ခံစစ်ပိုင်းယိုယွင်းမှုရှိနေသေးပေမယ့် ပက်ဒရိုဂွန်ဆာဗက်စ်နဲ့ မက်စ်တန်တူအိုနိုတို့ရဲ့ တိုက်စစ်ဖန်တီးနိုင်စွမ်းက ကွာခြားချက်တစ်ခုကို ဖန်တီးပေးနိုင်ပါတယ်။ နှစ်သင်းစလုံး ရမှတ်လိုအပ်နေတဲ့ပွဲဖြစ်ပေမယ့် ဖီအိုရင်တီးနားအသင်းကို ပိုမိုမျှော်လင့်ချင်ပါတယ်။",
+      "previewV2Summary": "ဂျီလာဒီနိုရဲ့ ပါးမားအသင်းဟာ ရမှတ်ရှစ်မှတ်သာ ရရှိထားပြီး နောက်ဆုံးလိဂ်လေးပွဲဆက် ရှုံးနိမ့်ထားတာကြောင့် အမှတ်ပေးဇယားအောက်ဆုံးမှာ ရုန်းကန်နေရပါတယ်။ ဖီအိုရင်တီးနားကလည်း ရာသီအစကတည်းက ခြေစွမ်းမတည်ငြိမ်ခဲ့ပေမယ့် နောက်ဆုံးငါးပွဲမှာ နှစ်ပွဲအနိုင်ရရှိထားပါတယ်။ ပါးမားရဲ့ တိုက်စစ်က ၁၄ ပွဲမှာ ၁၀ ဂိုးသာ သွင်းယူနိုင်ခဲ့တာကြောင့် ဖီအိုရင်တီးနားရဲ့ ဂိုးသမား ဒီဂီယာ ဦးဆောင်မယ့် ခံစစ်ကို ကျော်ဖြတ်ဖို့ မလွယ်ကူပါဘူး။ ဖီအိုရင်တီးနားဘက်မှာလည်း ခံစစ်ပိုင်းယိုယွင်းမှုရှိနေသေးပေမယ့် ပက်ဒရိုဂွန်ဆာဗက်စ်နဲ့ မက်စ်တန်တူအိုနိုတို့ရဲ့ တိုက်စစ်ဖန်တီးနိုင်စွမ်းက ကွာခြားချက်တစ်ခုကို ဖန်တီးပေးနိုင်ပါတယ်။ နှစ်သင်းစလုံး ရမှတ်လိုအပ်နေတဲ့ပွဲဖြစ်ပေမယ့် ဖီအိုရင်တီးနားအသင်းကို ပိုမိုမျှော်လင့်ချင်ပါတယ်။",
+      "previewV2Selection": "ဖီအိုရင်တီးနား",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/italy/serie-a/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "အေစီမီလန်",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဖရိုဆီနိုနီ",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ရိုးမား",
+          "teamGoals": 1,
+          "opponentGoals": 5,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘိုလော့နာ",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အတ္တလန္တာ",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ကက်ဂလီယာရီ",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အူဒီးနီး",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မွန်ဇာ",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဂျူဗင်တပ်",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဆက်ဆူအိုလို",
+          "teamGoals": 4,
+          "opponentGoals": 2,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 20,
+      "homePoints": 8,
+      "awayRank": 16,
+      "awayPoints": 12
     },
     {
       "fixtureId": "fc-20261213-09",
@@ -618,7 +1589,117 @@
           "pdfRow": 9,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "အေစီမီလန်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "အယ်လီဂရီရဲ့ နာပိုလီအသင်းဟာ ရမှတ် ၁၉ မှတ်နဲ့ အဆင့် ၉ မှာ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ တစ်ပွဲသာ အနိုင်ရရှိထားပါတယ်။ ရူဘင်အမိုရင်ရဲ့ အေစီမီလန်ကတော့ ရမှတ် ၃၃ မှတ်ရရှိထားသလို နောက်ဆုံးလိဂ်ငါးပွဲစလုံး အနိုင်ရထားတဲ့အသင်း ဖြစ်ပါတယ်။ နာပိုလီအနေနဲ့ ဒီဘရိုင်းနားနဲ့ မက်တိုမီနေးတို့ရဲ့ ကွင်းလယ်ကစားအားကို အသုံးချပြီး ပွဲကိုထိန်းချုပ်ဖို့ ကြိုးစားလာနိုင်ပေမယ့် မီလန်ရဲ့ ပူလီဆစ်နဲ့ ဂွန်ဆာလိုရာမို့စ်တို့ရဲ့ အမြန်တိုက်စစ်က အိမ်ရှင်ခံစစ်ကို ဒုက္ခပေးနိုင်ပါတယ်။ နာပိုလီရဲ့ အိမ်ကွင်းကစားအားကို လျှော့တွက်လို့မရသလို မီလန်ကလည်း ဥရောပပွဲစဉ်ကစားထားရတာကြောင့် ပင်ပန်းနွမ်းနယ်မှုရှိနိုင်ပါတယ်။ ဒါပေမယ့် လက်ရှိရလဒ်တည်ငြိမ်မှုနဲ့ တိုက်စစ်စွမ်းဆောင်ရည်ကို ကြည့်မယ်ဆိုရင် အေစီမီလန်အသင်းဘက်က ပိုမိုအားသာနေပါတယ်။",
+      "previewV2Summary": "အယ်လီဂရီရဲ့ နာပိုလီအသင်းဟာ ရမှတ် ၁၉ မှတ်နဲ့ အဆင့် ၉ မှာ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ တစ်ပွဲသာ အနိုင်ရရှိထားပါတယ်။ ရူဘင်အမိုရင်ရဲ့ အေစီမီလန်ကတော့ ရမှတ် ၃၃ မှတ်ရရှိထားသလို နောက်ဆုံးလိဂ်ငါးပွဲစလုံး အနိုင်ရထားတဲ့အသင်း ဖြစ်ပါတယ်။ နာပိုလီအနေနဲ့ ဒီဘရိုင်းနားနဲ့ မက်တိုမီနေးတို့ရဲ့ ကွင်းလယ်ကစားအားကို အသုံးချပြီး ပွဲကိုထိန်းချုပ်ဖို့ ကြိုးစားလာနိုင်ပေမယ့် မီလန်ရဲ့ ပူလီဆစ်နဲ့ ဂွန်ဆာလိုရာမို့စ်တို့ရဲ့ အမြန်တိုက်စစ်က အိမ်ရှင်ခံစစ်ကို ဒုက္ခပေးနိုင်ပါတယ်။ နာပိုလီရဲ့ အိမ်ကွင်းကစားအားကို လျှော့တွက်လို့မရသလို မီလန်ကလည်း ဥရောပပွဲစဉ်ကစားထားရတာကြောင့် ပင်ပန်းနွမ်းနယ်မှုရှိနိုင်ပါတယ်။ ဒါပေမယ့် လက်ရှိရလဒ်တည်ငြိမ်မှုနဲ့ တိုက်စစ်စွမ်းဆောင်ရည်ကို ကြည့်မယ်ဆိုရင် အေစီမီလန်အသင်းဘက်က ပိုမိုအားသာနေပါတယ်။",
+      "previewV2Selection": "အေစီမီလန်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/italy/serie-a/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "လက်ချီ",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဆက်ဆူအိုလို",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "တိုရီနို",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လာဇီယို",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဂျူဗင်တပ်",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ပါးမား",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကက်ဂလီယာရီ",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဖရိုဆီနိုနီ",
+          "teamGoals": 5,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဂျီနိုအာ",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အင်တာမီလန်",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/italy/serie-a/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 9,
+      "homePoints": 19,
+      "awayRank": 4,
+      "awayPoints": 33
     },
     {
       "fixtureId": "fc-20261213-10",
@@ -686,7 +1767,115 @@
           "pdfRow": 10,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "အေတီကို",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ဒီယေဂိုဆီမြွန်နီရဲ့ အက်သလက်တီကိုမက်ဒရစ်အသင်းဟာ ရမှတ် ၃၄ မှတ်နဲ့ အမှတ်ပေးဇယားထိပ်ပိုင်းမှာ ရပ်တည်နေသေးပေမယ့် နောက်ဆုံးလိဂ်ငါးပွဲမှာ သုံးပွဲအထိ ရှုံးနိမ့်ထားတာကြောင့် ခြေစွမ်းပြန်လည်တည်ငြိမ်ဖို့ လိုအပ်နေပါတယ်။ ဗလင်စီယာကတော့ ရမှတ် ၁၆ မှတ်သာ ရရှိထားပေမယ့် နောက်ဆုံးလိဂ်ငါးပွဲမှာ သုံးပွဲနိုင်ထားတဲ့အသင်း ဖြစ်ပါတယ်။ အက်သလက်တီကိုဘက်မှာ ဂျူလီယန်အယ်လ်ဗာရက်ဇ် မပါဝင်နိုင်သလို နောက်ဆုံးလိဂ်ပွဲမှာ ဘက်တစ်ကို ခြောက်ဂိုးအထိ ပေးခဲ့ရတာကြောင့် ခံစစ်ပိုင်းကိုလည်း ပြုပြင်ရဦးမှာပါ။ ဒါပေမယ့် ဗလင်စီယာရဲ့ ရာသီတစ်လျှောက် တိုက်စစ်စွမ်းဆောင်ရည်နဲ့ အက်သလက်တီကိုရဲ့ အိမ်ကွင်းအားသာချက်ကို နှိုင်းယှဉ်ကြည့်မယ်ဆိုရင် ဆီမြွန်နီရဲ့အသင်း နိုင်ပွဲပြန်လည်ရရှိနိုင်ဖို့ အခွင့်အရေးပိုများနေပါတယ်။",
+      "previewV2Summary": "ဒီယေဂိုဆီမြွန်နီရဲ့ အက်သလက်တီကိုမက်ဒရစ်အသင်းဟာ ရမှတ် ၃၄ မှတ်နဲ့ အမှတ်ပေးဇယားထိပ်ပိုင်းမှာ ရပ်တည်နေသေးပေမယ့် နောက်ဆုံးလိဂ်ငါးပွဲမှာ သုံးပွဲအထိ ရှုံးနိမ့်ထားတာကြောင့် ခြေစွမ်းပြန်လည်တည်ငြိမ်ဖို့ လိုအပ်နေပါတယ်။ ဗလင်စီယာကတော့ ရမှတ် ၁၆ မှတ်သာ ရရှိထားပေမယ့် နောက်ဆုံးလိဂ်ငါးပွဲမှာ သုံးပွဲနိုင်ထားတဲ့အသင်း ဖြစ်ပါတယ်။ အက်သလက်တီကိုဘက်မှာ ဂျူလီယန်အယ်လ်ဗာရက်ဇ် မပါဝင်နိုင်သလို နောက်ဆုံးလိဂ်ပွဲမှာ ဘက်တစ်ကို ခြောက်ဂိုးအထိ ပေးခဲ့ရတာကြောင့် ခံစစ်ပိုင်းကိုလည်း ပြုပြင်ရဦးမှာပါ။ ဒါပေမယ့် ဗလင်စီယာရဲ့ ရာသီတစ်လျှောက် တိုက်စစ်စွမ်းဆောင်ရည်နဲ့ အက်သလက်တီကိုရဲ့ အိမ်ကွင်းအားသာချက်ကို နှိုင်းယှဉ်ကြည့်မယ်ဆိုရင် ဆီမြွန်နီရဲ့အသင်း နိုင်ပွဲပြန်လည်ရရှိနိုင်ဖို့ အခွင့်အရေးပိုများနေပါတယ်။",
+      "previewV2Selection": "အေတီကို",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/la-liga/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ဘက်တစ်",
+          "teamGoals": 5,
+          "opponentGoals": 6,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘာစီလိုနာ",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အယ်လ်ချီ",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဂီတာဖေးလ်",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘာစီလိုနာ",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဂီတာဖေးလ်",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အိုဆာဆူနာ",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဗယ်လီကာနို",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ရီးရဲလ်မက်ဒရစ်",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အယ်လ်ချီ",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homePoints": 34,
+      "awayPoints": 16
     },
     {
       "fixtureId": "fc-20261213-11",
@@ -754,7 +1943,114 @@
           "pdfRow": 11,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "ဘီဘာအိုလ်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "လာကော်ရူနာအသင်းဟာ ရမှတ် ၁၈ မှတ်နဲ့ အမှတ်ပေးဇယားအလယ်ပိုင်းမှာ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ နှစ်ပွဲနိုင်၊ တစ်ပွဲသရေ၊ နှစ်ပွဲရှုံးထားပါတယ်။ ဘီလ်ဘာအိုကတော့ ရမှတ်အသာရရှိထားသလို ရီးရဲလ်မက်ဒရစ်လို အသင်းမျိုးကိုလည်း နောက်ဆုံးထိပ်တိုက်တွေ့ဆုံမှုမှာ သရေကစားထားနိုင်ပါတယ်။ လာကော်ရူနာအနေနဲ့ အိမ်ကွင်းပရိသတ်တွေရဲ့ အားပေးမှုနဲ့အတူ ခံစစ်ကို ကျစ်လျစ်အောင်တည်ဆောက်ပြီး တန်ပြန်တိုက်စစ်ကနေ အခွင့်အရေးရှာလာနိုင်ပါတယ်။ ဘီလ်ဘာအိုရဲ့ တောင်ပံတိုက်စစ်နဲ့ ဘောလုံးဆုံးရှုံးပြီးချိန်မှာ ချက်ချင်းဖိအားပေးနိုင်စွမ်းကတော့ လာကော်ရူနာရဲ့ ကစားပုံကို အခက်အခဲဖြစ်စေနိုင်ပါတယ်။ အိမ်ရှင်က လွယ်လွယ်နဲ့ အရှုံးပေးမယ့်အသင်းမဟုတ်ပေမယ့် ကစားသမားအရည်အသွေးနဲ့ အသင်းလိုက်ကစားပုံအရ ဘီလ်ဘာအိုကို ပိုမိုကြိုက်နှစ်သက်ပါတယ်။",
+      "previewV2Summary": "လာကော်ရူနာအသင်းဟာ ရမှတ် ၁၈ မှတ်နဲ့ အမှတ်ပေးဇယားအလယ်ပိုင်းမှာ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ နှစ်ပွဲနိုင်၊ တစ်ပွဲသရေ၊ နှစ်ပွဲရှုံးထားပါတယ်။ ဘီလ်ဘာအိုကတော့ ရမှတ်အသာရရှိထားသလို ရီးရဲလ်မက်ဒရစ်လို အသင်းမျိုးကိုလည်း နောက်ဆုံးထိပ်တိုက်တွေ့ဆုံမှုမှာ သရေကစားထားနိုင်ပါတယ်။ လာကော်ရူနာအနေနဲ့ အိမ်ကွင်းပရိသတ်တွေရဲ့ အားပေးမှုနဲ့အတူ ခံစစ်ကို ကျစ်လျစ်အောင်တည်ဆောက်ပြီး တန်ပြန်တိုက်စစ်ကနေ အခွင့်အရေးရှာလာနိုင်ပါတယ်။ ဘီလ်ဘာအိုရဲ့ တောင်ပံတိုက်စစ်နဲ့ ဘောလုံးဆုံးရှုံးပြီးချိန်မှာ ချက်ချင်းဖိအားပေးနိုင်စွမ်းကတော့ လာကော်ရူနာရဲ့ ကစားပုံကို အခက်အခဲဖြစ်စေနိုင်ပါတယ်။ အိမ်ရှင်က လွယ်လွယ်နဲ့ အရှုံးပေးမယ့်အသင်းမဟုတ်ပေမယ့် ကစားသမားအရည်အသွေးနဲ့ အသင်းလိုက်ကစားပုံအရ ဘီလ်ဘာအိုကို ပိုမိုကြိုက်နှစ်သက်ပါတယ်။",
+      "previewV2Selection": "ဘီဘာအိုလ်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/la-liga/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ရေးဆင်း",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘာစီလိုနာ",
+          "teamGoals": 1,
+          "opponentGoals": 5,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အလာဗက်စ်",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အက်စ်ပန်ညို",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အိုဆာဆူနာ",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဗယ်လီကာနို",
+          "teamGoals": 5,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ရီးရဲလ်မက်ဒရစ်",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မာလာဂါ",
+          "teamGoals": 4,
+          "opponentGoals": 3,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အက်စ်ပန်ညို",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အိုဆာဆူနာ",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homePoints": 18
     },
     {
       "fixtureId": "fc-20261213-12",
@@ -822,7 +2118,115 @@
           "pdfRow": 12,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "ဆိုစီဒက်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ဆိုစီဒက်အသင်းဟာ ရမှတ် ၂၂ မှတ်ရရှိထားပေမယ့် နောက်ဆုံးလိဂ်ငါးပွဲမှာ လေးပွဲအထိ ရှုံးနိမ့်ထားတာကြောင့် အမှတ်ပေးဇယားအထက်ပိုင်းက အသင်းတွေနဲ့ တဖြည်းဖြည်းဝေးကွာလာပါတယ်။ ဂီတာဖေးလ်ကတော့ ရမှတ် ၁၃ မှတ်နဲ့ တန်းဆင်းဇုန်အနီးမှာ ရပ်တည်နေပြီး ၁၅ ပွဲမှာ သွင်းဂိုးရှစ်ဂိုးသာ ရရှိထားတဲ့အသင်း ဖြစ်ပါတယ်။ ဆိုစီဒက်ဘက်မှာ အိုဒရီယိုဇိုလာ၊ ဘာရင်နက်ချီယာနဲ့ ယန်ဂယ်ဟာရဲရားတို့ ဒဏ်ရာကြောင့် မပါဝင်နိုင်တာက အသင်းရဲ့ လူစာရင်းကို ထိခိုက်စေနိုင်ပါတယ်။ ဒါပေမယ့် ဂီတာဖေးလ်ရဲ့ အားနည်းနေတဲ့ တိုက်စစ်ကို ထိန်းချုပ်နိုင်မယ်ဆိုရင် ဆိုစီဒက်အနေနဲ့ အိမ်ကွင်းမှာ ဘောလုံးပိုင်ဆိုင်မှုအသာနဲ့ ပွဲကိုဦးဆောင်နိုင်ဖို့ အခွင့်အရေးရှိပါတယ်။ ခြေစွမ်းပြန်လည်တိုးတက်ဖို့ လိုအပ်နေတဲ့ ဆိုစီဒက်အသင်းကိုပဲ ရွေးချယ်ချင်ပါတယ်။",
+      "previewV2Summary": "ဆိုစီဒက်အသင်းဟာ ရမှတ် ၂၂ မှတ်ရရှိထားပေမယ့် နောက်ဆုံးလိဂ်ငါးပွဲမှာ လေးပွဲအထိ ရှုံးနိမ့်ထားတာကြောင့် အမှတ်ပေးဇယားအထက်ပိုင်းက အသင်းတွေနဲ့ တဖြည်းဖြည်းဝေးကွာလာပါတယ်။ ဂီတာဖေးလ်ကတော့ ရမှတ် ၁၃ မှတ်နဲ့ တန်းဆင်းဇုန်အနီးမှာ ရပ်တည်နေပြီး ၁၅ ပွဲမှာ သွင်းဂိုးရှစ်ဂိုးသာ ရရှိထားတဲ့အသင်း ဖြစ်ပါတယ်။ ဆိုစီဒက်ဘက်မှာ အိုဒရီယိုဇိုလာ၊ ဘာရင်နက်ချီယာနဲ့ ယန်ဂယ်ဟာရဲရားတို့ ဒဏ်ရာကြောင့် မပါဝင်နိုင်တာက အသင်းရဲ့ လူစာရင်းကို ထိခိုက်စေနိုင်ပါတယ်။ ဒါပေမယ့် ဂီတာဖေးလ်ရဲ့ အားနည်းနေတဲ့ တိုက်စစ်ကို ထိန်းချုပ်နိုင်မယ်ဆိုရင် ဆိုစီဒက်အနေနဲ့ အိမ်ကွင်းမှာ ဘောလုံးပိုင်ဆိုင်မှုအသာနဲ့ ပွဲကိုဦးဆောင်နိုင်ဖို့ အခွင့်အရေးရှိပါတယ်။ ခြေစွမ်းပြန်လည်တိုးတက်ဖို့ လိုအပ်နေတဲ့ ဆိုစီဒက်အသင်းကိုပဲ ရွေးချယ်ချင်ပါတယ်။",
+      "previewV2Selection": "ဆိုစီဒက်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/la-liga/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ဗီလာရီးရဲလ်",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ရီးရဲလ်မက်ဒရစ်",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဆီဗီးလား",
+          "teamGoals": 2,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ရေးဆင်း",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဗယ်လီကာနို",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဗလင်စီယာ",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အက်စ်ပန်ညို",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အက်သလက်တီကို",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဗီလာရီးရဲလ်",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဆီဗီးလား",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homePoints": 22,
+      "awayPoints": 13
     },
     {
       "fixtureId": "fc-20261213-13",
@@ -890,7 +2294,218 @@
           "pdfRow": 13,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "ရီးရဲလ်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "မော်ရင်ဟိုရဲ့ ရီးရဲလ်မက်ဒရစ်အသင်းဟာ ရမှတ် ၃၇ မှတ်နဲ့ ဒုတိယနေရာမှာ ရပ်တည်နေပြီး ထိပ်ဆုံးက ဘာစီလိုနာနဲ့ ရှစ်မှတ်အကွာကို ရောက်ရှိနေပါတယ်။ နောက်ဆုံးချန်ပီယံလိဂ်ပွဲမှာ အာဆင်နယ်ကို အဝေးကွင်း၌ လေးဂိုးနှစ်ဂိုးနဲ့ အနိုင်ယူထားနိုင်တာက အသင်းရဲ့ ယုံကြည်မှုကို ပြန်လည်မြင့်တက်စေပါတယ်။ အိုဆာဆူနာကတော့ ရမှတ် ၁၉ မှတ်နဲ့ အလယ်အလတ်အဆင့်မှာ ရှိနေပြီး နောက်ဆုံးလိဂ်လေးပွဲမှာ ရှုံးပွဲမရှိထားပေမယ့် အဝေးကွင်းခုနစ်ပွဲမှာ တစ်ပွဲသာ အနိုင်ရထားပါတယ်။ အမ်ဘာပေ၊ ဗီနီစီးယပ်စ်နဲ့ ဘယ်လင်ဟမ်တို့ရဲ့ တိုက်စစ်ချိတ်ဆက်မှုကို အိုဆာဆူနာအနေနဲ့ မိနစ် ၉၀ လုံး တောင့်ခံဖို့ ခက်ခဲနိုင်ပါတယ်။ အမှတ်ပေးဇယားထိပ်ဆုံးနေရာအတွက် အမှတ်ထပ်မဆုံးရှုံးသင့်တော့တဲ့ ရီးရဲလ်မက်ဒရစ်အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "မော်ရင်ဟိုရဲ့ ရီးရဲလ်မက်ဒရစ်အသင်းဟာ ရမှတ် ၃၇ မှတ်နဲ့ ဒုတိယနေရာမှာ ရပ်တည်နေပြီး ထိပ်ဆုံးက ဘာစီလိုနာနဲ့ ရှစ်မှတ်အကွာကို ရောက်ရှိနေပါတယ်။ နောက်ဆုံးချန်ပီယံလိဂ်ပွဲမှာ အာဆင်နယ်ကို အဝေးကွင်း၌ လေးဂိုးနှစ်ဂိုးနဲ့ အနိုင်ယူထားနိုင်တာက အသင်းရဲ့ ယုံကြည်မှုကို ပြန်လည်မြင့်တက်စေပါတယ်။ အိုဆာဆူနာကတော့ ရမှတ် ၁၉ မှတ်နဲ့ အလယ်အလတ်အဆင့်မှာ ရှိနေပြီး နောက်ဆုံးလိဂ်လေးပွဲမှာ ရှုံးပွဲမရှိထားပေမယ့် အဝေးကွင်းခုနစ်ပွဲမှာ တစ်ပွဲသာ အနိုင်ရထားပါတယ်။ အမ်ဘာပေ၊ ဗီနီစီးယပ်စ်နဲ့ ဘယ်လင်ဟမ်တို့ရဲ့ တိုက်စစ်ချိတ်ဆက်မှုကို အိုဆာဆူနာအနေနဲ့ မိနစ် ၉၀ လုံး တောင့်ခံဖို့ ခက်ခဲနိုင်ပါတယ်။ အမှတ်ပေးဇယားထိပ်ဆုံးနေရာအတွက် အမှတ်ထပ်မဆုံးရှုံးသင့်တော့တဲ့ ရီးရဲလ်မက်ဒရစ်အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ရီးရဲလ်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/la-liga/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ဘီလ်ဘာအို",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဆိုစီဒက်",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အလာဗက်စ်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဆယ်လ်တာဗီဂို",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဗလင်စီယာ",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "အယ်လ်ချီ",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဗလင်စီယာ",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မာလာဂါ",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘီလ်ဘာအို",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လာကော်ရူနာ",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/la-liga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": true,
+      "homeRank": 2,
+      "homePoints": 37,
+      "awayRank": 11,
+      "awayPoints": 19,
+      "specialChoiceRank": 2,
+      "specialAnalysisParagraphs": [
+        "ရီးရဲလ်မက်ဒရစ်အသင်းအနေနဲ့ အမှတ်ပေးဇယားထိပ်ဆုံးက ဘာစီလိုနာနဲ့ ရမှတ်ကွာဟမှုကို လျှော့ချနိုင်ဖို့ ဒီလိုအိမ်ကွင်းပွဲစဉ်မျိုးမှာ အမှတ်ဆုံးရှုံးခံလို့ မရတော့ပါဘူး။ ကြားရက်က အာဆင်နယ်ကို လေးဂိုးသွင်းယူနိုင်ခဲ့တာကလည်း ရီးရဲလ်မက်ဒရစ်ရဲ့ တိုက်စစ်ပိုင်းမှာ အင်အားကောင်းမွန်နေဆဲဖြစ်ကြောင်း ပြသနေပါတယ်။",
+        "အိုဆာဆူနာကတော့ နောက်ဆုံးလေးပွဲမှာ ရှုံးပွဲမရှိထားပေမယ့် အဝေးကွင်းစွမ်းဆောင်ရည်က အတော်လေးအားနည်းနေပါတယ်။ အဝေးကွင်းခုနစ်ပွဲမှာ ပေးဂိုး ၂၀ အထိရှိနေတဲ့ ခံစစ်နဲ့ အမ်ဘာပေ၊ ဗီနီစီးယပ်စ်တို့ရဲ့ တစ်ဦးချင်းစွမ်းဆောင်ရည်တွေကို ရင်ဆိုင်ရမှာဖြစ်ပါတယ်။",
+        "ရီးရဲလ်မက်ဒရစ်အနေနဲ့ ပွဲအစောပိုင်းမှာ ဦးဆောင်ဂိုးရရှိခဲ့မယ်ဆိုရင် အိုဆာဆူနာက ခံစစ်ကစားပုံကို ပြောင်းလဲပြီး တိုက်စစ်ဆင်လာရနိုင်တာကြောင့် ရီးရဲလ်ရဲ့ လျင်မြန်တဲ့ တန်ပြန်တိုက်စစ်တွေ ပိုမိုထိရောက်လာနိုင်ပါတယ်။",
+        "ရီးရဲလ်မက်ဒရစ်ကို ရွေးချယ်ရခြင်း",
+        "နောက်ဆုံးပြိုင်ပွဲစုံ ငါးပွဲမှာ သွင်းဂိုး ၁၅ ဂိုးရှိထားခြင်း။",
+        "အိုဆာဆူနာ အဝေးကွင်းခုနစ်ပွဲမှာ ငါးပွဲအထိ ရှုံးနိမ့်ထားခြင်း။",
+        "ကစားသမားအင်အားနှင့် တစ်ဦးချင်းစွမ်းဆောင်ရည် သိသိသာသာအားသာခြင်း။",
+        "ဘာစီလိုနာကို လိုက်မီနိုင်ရေး အနိုင်ရရှိရန် အရေးကြီးနေခြင်း။",
+        "အိမ်ကွင်း၌ အိုဆာဆူနာနှင့် နောက်ဆုံးသုံးကြိမ်တွေ့ဆုံရာတွင် ပေးဂိုးမရှိဘဲ အနိုင်ရရှိထားခြင်း။",
+        "သတိထားရမည့်အချက် — ရီးရဲလ်မက်ဒရစ်မှာ ရိုဒရီဂိုနဲ့ အဆင်စီယိုတို့ ဒဏ်ရာပြဿနာရှိနေသလို အိုဆာဆူနာကလည်း ခံစစ်ပိတ်ဆို့ကစားလာနိုင်တာကြောင့် ဂိုးပြတ်နိုင်ပွဲကို အာမခံလို့မရပါဘူး။"
+      ],
+      "specialChoiceSourceHeading": "Special Choice (2)",
+      "specialChoiceSourceSubtitle": "၁၃ ဒီဇင်ဘာ ၂၀၂၆ | ယနေ့အထူးရွေးချယ်မှု",
+      "specialPredictedScore": "3-0",
+      "specialChoicePredictedScore": "3-0",
+      "specialHomeLastFive": [
+        {
+          "opponent": "အာဆင်နယ်",
+          "teamGoals": 4,
+          "opponentGoals": 2,
+          "result": "W",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "ဘီလ်ဘာအို",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "ဆိုစီဒက်",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "အလာဗက်စ်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "PSV",
+          "teamGoals": 5,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        }
+      ],
+      "specialAwayLastFive": [
+        {
+          "opponent": "အယ်လ်ချီ",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "ဗလင်စီယာ",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "မာလာဂါ",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "ဘီလ်ဘာအို",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        },
+        {
+          "opponent": "လာကော်ရူနာ",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "Owner-approved chat manuscript",
+          "competitionScope": "all competitions (approved manuscript; not independently rechecked)"
+        }
+      ]
     },
     {
       "fixtureId": "fc-20261213-14",
@@ -958,7 +2573,115 @@
           "pdfRow": 14,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "ဖရိုင်းဘတ်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "အာ့စ်ဖစ်ရှာရဲ့ မိန့်ဇ်အသင်းဟာ ရမှတ် ၁၆ မှတ်ရရှိထားပြီး နောက်ဆုံးလိဂ်နှစ်ပွဲဆက် အနိုင်ရရှိထားတာကြောင့် ခြေစွမ်းပြန်လည်တိုးတက်လာနေပါတယ်။ ဂျူလီယန်ရှူးစတာရဲ့ ဖရိုင်းဘတ်ကတော့ ရမှတ် ၂၄ မှတ်နဲ့ အမှတ်ပေးဇယားထိပ်ပိုင်းမှာ ရပ်တည်နေသလို နောက်ဆုံးလိဂ်ငါးပွဲမှာ သုံးပွဲနိုင်၊ နှစ်ပွဲသရေနဲ့ ရှုံးပွဲမရှိထားပါဘူး။ မိန့်ဇ်ဘက်မှာ ဒိုမီနစ်ကိုး ဒဏ်ရာကြောင့် မပါဝင်နိုင်တာက ကွင်းလယ်ခံစစ်ပိုင်းအတွက် ထိခိုက်နိုင်ပါတယ်။ ဖရိုင်းဘတ်ရဲ့ ဂရီဖိုနဲ့ ဂျင်တာတို့လို အတွေ့အကြုံရင့် ကစားသမားတွေရဲ့ စွမ်းဆောင်ရည်က အိမ်ရှင်ရဲ့ ဖိအားပေးကစားပုံကို တုံ့ပြန်နိုင်ဖို့ အထောက်အကူဖြစ်စေမှာပါ။ မိန့်ဇ်ရဲ့ လတ်တလောတိုးတက်လာတဲ့ ခြေစွမ်းကို အသိအမှတ်ပြုရပေမယ့် တစ်ရာသီလုံးရဲ့ ခံစစ်တည်ငြိမ်မှုအရ ဖရိုင်းဘတ်ကို ပိုမိုမျှော်လင့်ချင်ပါတယ်။",
+      "previewV2Summary": "အာ့စ်ဖစ်ရှာရဲ့ မိန့်ဇ်အသင်းဟာ ရမှတ် ၁၆ မှတ်ရရှိထားပြီး နောက်ဆုံးလိဂ်နှစ်ပွဲဆက် အနိုင်ရရှိထားတာကြောင့် ခြေစွမ်းပြန်လည်တိုးတက်လာနေပါတယ်။ ဂျူလီယန်ရှူးစတာရဲ့ ဖရိုင်းဘတ်ကတော့ ရမှတ် ၂၄ မှတ်နဲ့ အမှတ်ပေးဇယားထိပ်ပိုင်းမှာ ရပ်တည်နေသလို နောက်ဆုံးလိဂ်ငါးပွဲမှာ သုံးပွဲနိုင်၊ နှစ်ပွဲသရေနဲ့ ရှုံးပွဲမရှိထားပါဘူး။ မိန့်ဇ်ဘက်မှာ ဒိုမီနစ်ကိုး ဒဏ်ရာကြောင့် မပါဝင်နိုင်တာက ကွင်းလယ်ခံစစ်ပိုင်းအတွက် ထိခိုက်နိုင်ပါတယ်။ ဖရိုင်းဘတ်ရဲ့ ဂရီဖိုနဲ့ ဂျင်တာတို့လို အတွေ့အကြုံရင့် ကစားသမားတွေရဲ့ စွမ်းဆောင်ရည်က အိမ်ရှင်ရဲ့ ဖိအားပေးကစားပုံကို တုံ့ပြန်နိုင်ဖို့ အထောက်အကူဖြစ်စေမှာပါ။ မိန့်ဇ်ရဲ့ လတ်တလောတိုးတက်လာတဲ့ ခြေစွမ်းကို အသိအမှတ်ပြုရပေမယ့် တစ်ရာသီလုံးရဲ့ ခံစစ်တည်ငြိမ်မှုအရ ဖရိုင်းဘတ်ကို ပိုမိုမျှော်လင့်ချင်ပါတယ်။",
+      "previewV2Selection": "ဖရိုင်းဘတ်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/bundesliga/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "လိုက်ဇစ်",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ယူနီယံဘာလင်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အော့စ်ဘတ်",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘိုင်ယန်မြူးနစ်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အယ်လ်ဗာဘတ်",
+          "teamGoals": 1,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဟော့ဖန်ဟိမ်း",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လိုက်ဇစ်",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အယ်လ်ဗာဘတ်",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ယူနီယံဘာလင်",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အော့စ်ဘတ်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homePoints": 16,
+      "awayPoints": 24
     },
     {
       "fixtureId": "fc-20261213-15",
@@ -1026,7 +2749,116 @@
           "pdfRow": 15,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "ဘိုင်ယန်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ဗင်းဆင့်ကွန်ပနီရဲ့ ဘိုင်ယန်မြူးနစ်အသင်းဟာ လိဂ် ၁၂ ပွဲမှာ ခုနစ်ပွဲနိုင်၊ ငါးပွဲသရေနဲ့ ရှုံးပွဲမရှိဘဲ ရမှတ် ၂၆ မှတ်ရရှိထားပါတယ်။ ဟော့ဖန်ဟိမ်းကတော့ ရမှတ် ၁၃ မှတ်နဲ့ အဆင့် ၁၅ မှာ ရုန်းကန်နေရပါတယ်။ ဘိုင်ယန်အသင်းမှာ ဟယ်ရီကိန်း၊ မူစီယာလာ၊ နူအာတို့ ဒဏ်ရာကြောင့် မပါဝင်နိုင်သလို ကင်မစ်ချ်လည်း ပွဲပယ်ခံထားရတာကြောင့် အကောင်းဆုံးလူစာရင်းနဲ့ ယှဉ်ပြိုင်နိုင်မှာမဟုတ်ပါဘူး။ ဟော့ဖန်ဟိမ်းဘက်မှာလည်း ခံစစ်မှူး ကာဘက်ခ် ပွဲပယ်ခံထားရပြီး ကရာမာရစ် ပါဝင်နိုင်ဖို့ မသေချာသေးပါဘူး။ ဘိုင်ယန်အနေနဲ့ တိုက်စစ်ပိုင်းမှာ အပြောင်းအလဲလုပ်ရနိုင်ပေမယ့် လူးဝစ်ဒီယက်ဇ်ရဲ့ လျင်မြန်မှုနဲ့ ဘောလုံးပိုင်ဆိုင်မှုအသာစီးကနေ ဟော့ဖန်ဟိမ်းကို ဖိအားပေးလာနိုင်ပါတယ်။ လူစာရင်းပြဿနာကြောင့် ခက်ခဲနိုင်ပေမယ့် ဘိုင်ယန်မြူးနစ်ကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "ဗင်းဆင့်ကွန်ပနီရဲ့ ဘိုင်ယန်မြူးနစ်အသင်းဟာ လိဂ် ၁၂ ပွဲမှာ ခုနစ်ပွဲနိုင်၊ ငါးပွဲသရေနဲ့ ရှုံးပွဲမရှိဘဲ ရမှတ် ၂၆ မှတ်ရရှိထားပါတယ်။ ဟော့ဖန်ဟိမ်းကတော့ ရမှတ် ၁၃ မှတ်နဲ့ အဆင့် ၁၅ မှာ ရုန်းကန်နေရပါတယ်။ ဘိုင်ယန်အသင်းမှာ ဟယ်ရီကိန်း၊ မူစီယာလာ၊ နူအာတို့ ဒဏ်ရာကြောင့် မပါဝင်နိုင်သလို ကင်မစ်ချ်လည်း ပွဲပယ်ခံထားရတာကြောင့် အကောင်းဆုံးလူစာရင်းနဲ့ ယှဉ်ပြိုင်နိုင်မှာမဟုတ်ပါဘူး။ ဟော့ဖန်ဟိမ်းဘက်မှာလည်း ခံစစ်မှူး ကာဘက်ခ် ပွဲပယ်ခံထားရပြီး ကရာမာရစ် ပါဝင်နိုင်ဖို့ မသေချာသေးပါဘူး။ ဘိုင်ယန်အနေနဲ့ တိုက်စစ်ပိုင်းမှာ အပြောင်းအလဲလုပ်ရနိုင်ပေမယ့် လူးဝစ်ဒီယက်ဇ်ရဲ့ လျင်မြန်မှုနဲ့ ဘောလုံးပိုင်ဆိုင်မှုအသာစီးကနေ ဟော့ဖန်ဟိမ်းကို ဖိအားပေးလာနိုင်ပါတယ်။ လူစာရင်းပြဿနာကြောင့် ခက်ခဲနိုင်ပေမယ့် ဘိုင်ယန်မြူးနစ်ကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဘိုင်ယန်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/bundesliga/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ဖရိုင်းဘတ်",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အော့စ်ဘတ်",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဖရန့်ဖတ်",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ရှော်ကေး",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဝါဒါဘရီမင်",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ပတ်ဒါဘွန်း",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟမ်းဘတ်",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကိုလုံး",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မိန့်ဇ်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဒေါ့မွန်",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 15,
+      "homePoints": 13,
+      "awayPoints": 26
     },
     {
       "fixtureId": "fc-20261213-16",
@@ -1094,7 +2926,116 @@
           "pdfRow": 16,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "လေဗာကူဆင်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ဝါဒါဘရီမင်အသင်းဟာ ရမှတ် ၁၉ မှတ်ရရှိထားပြီး လိဂ် ၁၂ ပွဲမှာ ၂၅ ဂိုးအထိ သွင်းယူနိုင်ထားတာကြောင့် တိုက်စစ်ပိုင်းမှာ လျှော့တွက်လို့မရတဲ့အသင်း ဖြစ်ပါတယ်။ လေဗာကူဆင်ကတော့ ရမှတ် ၂၅ မှတ်နဲ့ အမှတ်ပေးဇယားအဆင့် ၃ မှာရှိနေပြီး နောက်ဆုံးပြိုင်ပွဲစုံ ခုနစ်ပွဲမှာ ခြောက်ပွဲအနိုင်ရရှိထားပါတယ်။ ဝါဒါဘရီမင်ဘက်မှာ ဝိုင်ဆာ၊ စတေ့ချ်နဲ့ မူဆာတို့အပါအဝင် ဒဏ်ရာရကစားသမားများပြားနေသလို လေဗာကူဆင်မှာလည်း အန်ဒရစ်ချ်နဲ့ တယ်ရီယာတို့ မပါဝင်နိုင်ပါဘူး။ လေဗာကူဆင်ရဲ့ ပက်ထရစ်ရှစ်ခ်နဲ့ မူဆာဒီယာဘီတို့က ဝါဒါဘရီမင်ခံစစ်ရဲ့ နေရာလွတ်တွေကို အသုံးချလာနိုင်သလို ကွင်းလယ်ကနေ တိုက်စစ်ကို မြန်မြန်ဆန်ဆန် ပြောင်းလဲကစားနိုင်မှုကလည်း အားသာချက်ဖြစ်ပါတယ်။ အဝေးကွင်းပွဲစဉ်ဖြစ်ပေမယ့် လတ်တလောနိုင်ပွဲဆက်နေတဲ့ လေဗာကူဆင်ဘက်က ပိုမိုမျှော်လင့်ချင်ပါတယ်။",
+      "previewV2Summary": "ဝါဒါဘရီမင်အသင်းဟာ ရမှတ် ၁၉ မှတ်ရရှိထားပြီး လိဂ် ၁၂ ပွဲမှာ ၂၅ ဂိုးအထိ သွင်းယူနိုင်ထားတာကြောင့် တိုက်စစ်ပိုင်းမှာ လျှော့တွက်လို့မရတဲ့အသင်း ဖြစ်ပါတယ်။ လေဗာကူဆင်ကတော့ ရမှတ် ၂၅ မှတ်နဲ့ အမှတ်ပေးဇယားအဆင့် ၃ မှာရှိနေပြီး နောက်ဆုံးပြိုင်ပွဲစုံ ခုနစ်ပွဲမှာ ခြောက်ပွဲအနိုင်ရရှိထားပါတယ်။ ဝါဒါဘရီမင်ဘက်မှာ ဝိုင်ဆာ၊ စတေ့ချ်နဲ့ မူဆာတို့အပါအဝင် ဒဏ်ရာရကစားသမားများပြားနေသလို လေဗာကူဆင်မှာလည်း အန်ဒရစ်ချ်နဲ့ တယ်ရီယာတို့ မပါဝင်နိုင်ပါဘူး။ လေဗာကူဆင်ရဲ့ ပက်ထရစ်ရှစ်ခ်နဲ့ မူဆာဒီယာဘီတို့က ဝါဒါဘရီမင်ခံစစ်ရဲ့ နေရာလွတ်တွေကို အသုံးချလာနိုင်သလို ကွင်းလယ်ကနေ တိုက်စစ်ကို မြန်မြန်ဆန်ဆန် ပြောင်းလဲကစားနိုင်မှုကလည်း အားသာချက်ဖြစ်ပါတယ်။ အဝေးကွင်းပွဲစဉ်ဖြစ်ပေမယ့် လတ်တလောနိုင်ပွဲဆက်နေတဲ့ လေဗာကူဆင်ဘက်က ပိုမိုမျှော်လင့်ချင်ပါတယ်။",
+      "previewV2Selection": "လေဗာကူဆင်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/bundesliga/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ဖရန့်ဖတ်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မိုချန်ဂလာဘတ်",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟမ်းဘတ်",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "စတုဂတ်",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟော့ဖန်ဟိမ်း",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "မိုချန်ဂလာဘတ်",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဒေါ့မွန်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ပတ်ဒါဘွန်း",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကိုလုံး",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "စတုဂတ်",
+          "teamGoals": 2,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homePoints": 19,
+      "awayRank": 3,
+      "awayPoints": 25
     },
     {
       "fixtureId": "fc-20261213-17",
@@ -1162,7 +3103,116 @@
           "pdfRow": 17,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "လိုင်လီ",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "လော်ရီယန့်အသင်းဟာ လိဂ် ၁၃ ပွဲမှာ ရမှတ် ၁၉ မှတ်ရရှိထားပြီး ပေးဂိုး ၁၁ ဂိုးသာရှိထားတာကြောင့် ခံစစ်ပိုင်းမှာ ထင်သလောက် အားနည်းတဲ့အသင်းမဟုတ်ပါဘူး။ လိုင်လီကတော့ ရမှတ် ၂၂ မှတ်နဲ့ အထက်ပိုင်းမှာ ရပ်တည်နေပြီး ကြားရက်ချန်ပီယံလိဂ်ပွဲမှာ စတုဂတ်ကို အဝေးကွင်း၌ အနိုင်ရရှိထားပါတယ်။ လော်ရီယန့်ရဲ့ အဓိကအားနည်းချက်က လိဂ် ၁၃ ပွဲမှာ ၁၂ ဂိုးသာ သွင်းယူနိုင်ခဲ့တဲ့ တိုက်စစ်ပိုင်း ဖြစ်ပါတယ်။ လိုင်လီအနေနဲ့ အိမ်ရှင်အသင်းရဲ့ ခံစစ်ကျစ်လျစ်မှုကို ကျော်ဖြတ်ဖို့ စိတ်ရှည်ရှည်နဲ့ တိုက်စစ်ဆင်ကစားရမှာဖြစ်ပြီး ဦးဆောင်ဂိုးရရှိခဲ့မယ်ဆိုရင် ပွဲကိုထိန်းချုပ်ဖို့ အခွင့်အရေးပိုများလာနိုင်ပါတယ်။ ဂိုးများမယ့်ပွဲမျိုးထက် အကြိတ်အနယ်ကစားရနိုင်တဲ့ပွဲဖြစ်ပြီး လိုင်လီအသင်းကို အနည်းငယ်ပိုမိုကြိုက်နှစ်သက်ပါတယ်။",
+      "previewV2Summary": "လော်ရီယန့်အသင်းဟာ လိဂ် ၁၃ ပွဲမှာ ရမှတ် ၁၉ မှတ်ရရှိထားပြီး ပေးဂိုး ၁၁ ဂိုးသာရှိထားတာကြောင့် ခံစစ်ပိုင်းမှာ ထင်သလောက် အားနည်းတဲ့အသင်းမဟုတ်ပါဘူး။ လိုင်လီကတော့ ရမှတ် ၂၂ မှတ်နဲ့ အထက်ပိုင်းမှာ ရပ်တည်နေပြီး ကြားရက်ချန်ပီယံလိဂ်ပွဲမှာ စတုဂတ်ကို အဝေးကွင်း၌ အနိုင်ရရှိထားပါတယ်။ လော်ရီယန့်ရဲ့ အဓိကအားနည်းချက်က လိဂ် ၁၃ ပွဲမှာ ၁၂ ဂိုးသာ သွင်းယူနိုင်ခဲ့တဲ့ တိုက်စစ်ပိုင်း ဖြစ်ပါတယ်။ လိုင်လီအနေနဲ့ အိမ်ရှင်အသင်းရဲ့ ခံစစ်ကျစ်လျစ်မှုကို ကျော်ဖြတ်ဖို့ စိတ်ရှည်ရှည်နဲ့ တိုက်စစ်ဆင်ကစားရမှာဖြစ်ပြီး ဦးဆောင်ဂိုးရရှိခဲ့မယ်ဆိုရင် ပွဲကိုထိန်းချုပ်ဖို့ အခွင့်အရေးပိုများလာနိုင်ပါတယ်။ ဂိုးများမယ့်ပွဲမျိုးထက် အကြိတ်အနယ်ကစားရနိုင်တဲ့ပွဲဖြစ်ပြီး လိုင်လီအသင်းကို အနည်းငယ်ပိုမိုကြိုက်နှစ်သက်ပါတယ်။",
+      "previewV2Selection": "လိုင်လီ",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/france/ligue-1/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "စထရာဘော့",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ပီအက်စ်ဂျီ",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ရင်းနက်စ်",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လီဟာဗေး",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘရက်စ်",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "အော်ဇေး",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လီမန်းစ်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လိုင်ယွန်",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ရင်းနက်စ်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လန်းစ်",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homePoints": 19,
+      "awayRank": 6,
+      "awayPoints": 22
     },
     {
       "fixtureId": "fc-20261213-18",
@@ -1230,7 +3280,116 @@
           "pdfRow": 18,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "ရင်းနက်စ်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ရင်းနက်စ်အသင်းဟာ ရမှတ် ၂၀ မှတ်ရရှိထားပြီး သွင်းဂိုး ၂၈ ဂိုးနဲ့ ပေးဂိုး ၂၈ ဂိုးရှိထားတာကြောင့် တိုက်စစ်ပိုင်းကောင်းမွန်သလောက် ခံစစ်ပိုင်းအားနည်းနေပါတယ်။ မိုနာကိုကတော့ ရမှတ် ၂၃ မှတ်ရရှိထားပြီး ရာသီတစ်လျှောက် နှစ်ပွဲသာ ရှုံးနိမ့်ထားတဲ့အသင်း ဖြစ်ပါတယ်။ ဒါပေမယ့် မိုနာကိုဟာ လိဂ် ၁၁ ပွဲဆက်တိုက် ပေးဂိုးရှိထားသလို ရင်းနက်စ်ကလည်း ယခုရာသီအိမ်ကွင်းခုနစ်ပွဲမှာ ငါးပွဲအထိ အနိုင်ရထားပါတယ်။ ရင်းနက်စ်ရဲ့ တိုက်စစ်မှူး လီပေါလ်ရဲ့ ဂိုးသွင်းစွမ်းရည်က မိုနာကိုခံစစ်အတွက် အဓိကစိန်ခေါ်မှုဖြစ်လာနိုင်ပြီး မိုနာကိုအနေနဲ့လည်း အိမ်ရှင်ရဲ့ ခံစစ်နေရာလွတ်တွေကို အသုံးချလာနိုင်ပါတယ်။ အမှတ်ပေးဇယားအရ မိုနာကိုက ပိုမိုအားသာနေပေမယ့် ရင်းနက်စ်ရဲ့ အိမ်ကွင်းစွမ်းဆောင်ရည်ကို အခြေခံပြီး အိမ်ရှင်အသင်းကို ပိုမိုနှစ်သက်ပါတယ်။",
+      "previewV2Summary": "ရင်းနက်စ်အသင်းဟာ ရမှတ် ၂၀ မှတ်ရရှိထားပြီး သွင်းဂိုး ၂၈ ဂိုးနဲ့ ပေးဂိုး ၂၈ ဂိုးရှိထားတာကြောင့် တိုက်စစ်ပိုင်းကောင်းမွန်သလောက် ခံစစ်ပိုင်းအားနည်းနေပါတယ်။ မိုနာကိုကတော့ ရမှတ် ၂၃ မှတ်ရရှိထားပြီး ရာသီတစ်လျှောက် နှစ်ပွဲသာ ရှုံးနိမ့်ထားတဲ့အသင်း ဖြစ်ပါတယ်။ ဒါပေမယ့် မိုနာကိုဟာ လိဂ် ၁၁ ပွဲဆက်တိုက် ပေးဂိုးရှိထားသလို ရင်းနက်စ်ကလည်း ယခုရာသီအိမ်ကွင်းခုနစ်ပွဲမှာ ငါးပွဲအထိ အနိုင်ရထားပါတယ်။ ရင်းနက်စ်ရဲ့ တိုက်စစ်မှူး လီပေါလ်ရဲ့ ဂိုးသွင်းစွမ်းရည်က မိုနာကိုခံစစ်အတွက် အဓိကစိန်ခေါ်မှုဖြစ်လာနိုင်ပြီး မိုနာကိုအနေနဲ့လည်း အိမ်ရှင်ရဲ့ ခံစစ်နေရာလွတ်တွေကို အသုံးချလာနိုင်ပါတယ်။ အမှတ်ပေးဇယားအရ မိုနာကိုက ပိုမိုအားသာနေပေမယ့် ရင်းနက်စ်ရဲ့ အိမ်ကွင်းစွမ်းဆောင်ရည်ကို အခြေခံပြီး အိမ်ရှင်အသင်းကို ပိုမိုနှစ်သက်ပါတယ်။",
+      "previewV2Selection": "ရင်းနက်စ်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/france/ligue-1/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ဘရက်စ်",
+          "teamGoals": 4,
+          "opponentGoals": 3,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "တူးလော့စ်",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လော်ရီယန့်",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လိုင်လီ",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "နိုက်စ်",
+          "teamGoals": 2,
+          "opponentGoals": 5,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "အန်ဂါး",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လိုင်ယွန်",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အော်ဇေး",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လီမန်းစ်",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ပီအက်ဖ်စီ",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homePoints": 20,
+      "awayRank": 5,
+      "awayPoints": 23
     },
     {
       "fixtureId": "fc-20261213-19",
@@ -1298,7 +3457,117 @@
           "pdfRow": 19,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "လိုင်ယွန်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "လိုင်ယွန်နဲ့ မာဆေးလ်တို့ဟာ အမှတ်ပေးဇယားထိပ်ပိုင်းမှာ ရပ်တည်နေကြပြီး တစ်မှတ်သာ ကွာဟနေတာကြောင့် ဒီပွဲဟာ နှစ်သင်းစလုံးအတွက် အရေးပါပါတယ်။ လိုင်ယွန်ဟာ ရမှတ် ၂၃ မှတ်နဲ့ ပေးဂိုး ၁၃ ဂိုးရှိထားပြီး မာဆေးလ်ကတော့ ရမှတ် ၂၄ မှတ်နဲ့ သွင်းဂိုး ၂၇ ဂိုးရရှိထားပါတယ်။ မာဆေးလ်ရဲ့ တိုက်စစ်က ပိုမိုထက်မြက်နေပေမယ့် ကွင်းလယ်ကစားသမား ဟွိုင်ဘယာ့ဂ် မပါဝင်နိုင်တာက ကွင်းလယ်ထိန်းချုပ်မှုအတွက် ထိခိုက်နိုင်ပါတယ်။ လိုင်ယွန်အနေနဲ့ အိမ်ကွင်းမှာ ကွင်းလယ်ဖိအားပေးမှုနဲ့ တောင်ပံတိုက်စစ်တွေကို အသုံးချပြီး မာဆေးလ်ရဲ့ ခံစစ်အားနည်းချက်တွေကို စမ်းသပ်လာနိုင်ပါတယ်။ နှစ်သင်းကြား ခြေစွမ်းအရ သိသိသာသာကွာဟမှုမရှိပေမယ့် ခံစစ်ပိုင်းတည်ငြိမ်မှုနဲ့ အိမ်ကွင်းအားသာချက်ကြောင့် လိုင်ယွန်အသင်းကို ရွေးချယ်ချင်ပါတယ်။",
+      "previewV2Summary": "လိုင်ယွန်နဲ့ မာဆေးလ်တို့ဟာ အမှတ်ပေးဇယားထိပ်ပိုင်းမှာ ရပ်တည်နေကြပြီး တစ်မှတ်သာ ကွာဟနေတာကြောင့် ဒီပွဲဟာ နှစ်သင်းစလုံးအတွက် အရေးပါပါတယ်။ လိုင်ယွန်ဟာ ရမှတ် ၂၃ မှတ်နဲ့ ပေးဂိုး ၁၃ ဂိုးရှိထားပြီး မာဆေးလ်ကတော့ ရမှတ် ၂၄ မှတ်နဲ့ သွင်းဂိုး ၂၇ ဂိုးရရှိထားပါတယ်။ မာဆေးလ်ရဲ့ တိုက်စစ်က ပိုမိုထက်မြက်နေပေမယ့် ကွင်းလယ်ကစားသမား ဟွိုင်ဘယာ့ဂ် မပါဝင်နိုင်တာက ကွင်းလယ်ထိန်းချုပ်မှုအတွက် ထိခိုက်နိုင်ပါတယ်။ လိုင်ယွန်အနေနဲ့ အိမ်ကွင်းမှာ ကွင်းလယ်ဖိအားပေးမှုနဲ့ တောင်ပံတိုက်စစ်တွေကို အသုံးချပြီး မာဆေးလ်ရဲ့ ခံစစ်အားနည်းချက်တွေကို စမ်းသပ်လာနိုင်ပါတယ်။ နှစ်သင်းကြား ခြေစွမ်းအရ သိသိသာသာကွာဟမှုမရှိပေမယ့် ခံစစ်ပိုင်းတည်ငြိမ်မှုနဲ့ အိမ်ကွင်းအားသာချက်ကြောင့် လိုင်ယွန်အသင်းကို ရွေးချယ်ချင်ပါတယ်။",
+      "previewV2Selection": "လိုင်ယွန်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://footypulse.org/leagues/france/ligue-1/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ထရွိုင်းစ်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မိုနာကို",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လိုင်လီ",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘရက်စ်",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အန်ဂါး",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "နိုက်စ်",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အော်ဇေး",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လီမန်းစ်",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "လန်းစ်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "တူးလော့စ်",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://footypulse.org/leagues/france/ligue-1/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 4,
+      "homePoints": 23,
+      "awayRank": 2,
+      "awayPoints": 24
     },
     {
       "fixtureId": "fc-20261213-20",
@@ -1341,7 +3610,7 @@
         "currentBodyOdds": "",
         "currentGoalTotalOdds": ""
       },
-      "eligibleForPreview": false,
+      "eligibleForPreview": true,
       "homeOdds": 3.25,
       "drawOdds": 3.48,
       "awayOdds": 2.08,
@@ -1366,7 +3635,117 @@
           "pdfRow": 20,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "နော်ဝှစ်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "လင်ကွန်းအသင်းဟာ ရမှတ် ၁၉ မှတ်နဲ့ အဆင့် ၁၉ မှာ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ တစ်ပွဲနိုင်၊ တစ်ပွဲသရေ၊ သုံးပွဲရှုံးထားပါတယ်။ နော်ဝစ်ချ်ကတော့ ရမှတ် ၂၈ မှတ်နဲ့ အဆင့် ၁၄ မှာ ရပ်တည်နေပြီး နောက်ဆုံးငါးပွဲမှာ တစ်ပွဲနိုင်၊ လေးပွဲသရေနဲ့ ရှုံးပွဲမရှိထားပါဘူး။ လင်ကွန်းဟာ နောက်ဆုံးပွဲမှာ စတုတ်စီးတီးကို နှစ်ဂိုးပြတ်အနိုင်ယူထားတာကြောင့် အိမ်ကွင်းမှာ ယုံကြည်မှုပြန်လည်ရရှိလာနိုင်ပါတယ်။ နော်ဝစ်ချ်ကတော့ နောက်ဆုံးလေးပွဲဆက် သရေကျထားတာကြောင့် ပွဲကိုအနိုင်နဲ့ အဆုံးသတ်နိုင်ဖို့ တိုက်စစ်ပိုင်းမှာ ပိုမိုထိရောက်ဖို့ လိုအပ်နေပါတယ်။ လင်ကွန်းရဲ့ အိမ်ကွင်းနိုင်ပွဲက အသင်းအတွက် အားတက်စရာဖြစ်ပေမယ့် နော်ဝစ်ချ်ရဲ့ ရလဒ်တည်ငြိမ်မှုနဲ့ အမှတ်ပေးဇယားအသာစီးကို ထည့်သွင်းစဉ်းစားပြီး နော်ဝစ်ချ်ဘက်က ပိုမိုမျှော်လင့်ချင်ပါတယ်။",
+      "previewV2Summary": "လင်ကွန်းအသင်းဟာ ရမှတ် ၁၉ မှတ်နဲ့ အဆင့် ၁၉ မှာ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ တစ်ပွဲနိုင်၊ တစ်ပွဲသရေ၊ သုံးပွဲရှုံးထားပါတယ်။ နော်ဝစ်ချ်ကတော့ ရမှတ် ၂၈ မှတ်နဲ့ အဆင့် ၁၄ မှာ ရပ်တည်နေပြီး နောက်ဆုံးငါးပွဲမှာ တစ်ပွဲနိုင်၊ လေးပွဲသရေနဲ့ ရှုံးပွဲမရှိထားပါဘူး။ လင်ကွန်းဟာ နောက်ဆုံးပွဲမှာ စတုတ်စီးတီးကို နှစ်ဂိုးပြတ်အနိုင်ယူထားတာကြောင့် အိမ်ကွင်းမှာ ယုံကြည်မှုပြန်လည်ရရှိလာနိုင်ပါတယ်။ နော်ဝစ်ချ်ကတော့ နောက်ဆုံးလေးပွဲဆက် သရေကျထားတာကြောင့် ပွဲကိုအနိုင်နဲ့ အဆုံးသတ်နိုင်ဖို့ တိုက်စစ်ပိုင်းမှာ ပိုမိုထိရောက်ဖို့ လိုအပ်နေပါတယ်။ လင်ကွန်းရဲ့ အိမ်ကွင်းနိုင်ပွဲက အသင်းအတွက် အားတက်စရာဖြစ်ပေမယ့် နော်ဝစ်ချ်ရဲ့ ရလဒ်တည်ငြိမ်မှုနဲ့ အမှတ်ပေးဇယားအသာစီးကို ထည့်သွင်းစဉ်းစားပြီး နော်ဝစ်ချ်ဘက်က ပိုမိုမျှော်လင့်ချင်ပါတယ်။",
+      "previewV2Selection": "နော်ဝှစ်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/championship/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "စတုတ်စီးတီး",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/championship/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကာဒစ်",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/championship/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဝုဗ်",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/championship/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ချာလ်တန်",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/championship/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ရက်စ်ဟမ်း",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/championship/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဘလက်ဘန်း",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/championship/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ရက်စ်ဟမ်း",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/championship/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ပရက်စတန်",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/championship/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကျူပီအာ",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/championship/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကာဒစ်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/championship/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 19,
+      "homePoints": 19,
+      "awayRank": 14,
+      "awayPoints": 28
     },
     {
       "fixtureId": "fc-20261213-21",
@@ -1409,7 +3788,7 @@
         "currentBodyOdds": "",
         "currentGoalTotalOdds": ""
       },
-      "eligibleForPreview": false,
+      "eligibleForPreview": true,
       "homeOdds": 3.58,
       "drawOdds": 3.96,
       "awayOdds": 1.84,
@@ -1434,7 +3813,117 @@
           "pdfRow": 21,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "ဝုဖ်ဘတ်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ဂရူသာဖတ်အသင်းဟာ ရမှတ် ၁၃ မှတ်နဲ့ အဆင့် ၁၆ မှာ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ တစ်ပွဲနိုင်၊ တစ်ပွဲသရေ၊ သုံးပွဲရှုံးထားပါတယ်။ ဝုဖ်ဘတ်ကတော့ ရမှတ် ၂၃ မှတ်နဲ့ အဆင့် ၅ မှာရှိနေပြီး လိဂ် ၁၄ ပွဲမှာ သွင်းဂိုး ၃၀ အထိ ရရှိထားပါတယ်။ ဂရူသာဖတ်ရဲ့ ခံစစ်ဟာ ပေးဂိုး ၂၄ ဂိုးရှိနေပြီး တိုက်စစ်ပိုင်းမှာလည်း ၁၆ ဂိုးသာ ရရှိထားတာကြောင့် ဝုဖ်ဘတ်နဲ့ နှိုင်းယှဉ်မယ်ဆိုရင် အားနည်းနေပါတယ်။ ဝုဖ်ဘတ်အနေနဲ့ အိမ်ရှင်ရဲ့ ခံစစ်ကို ကွင်းလယ်ကနေ ဘောလုံးဖြန့်ဝေမှုနဲ့ တိုက်စစ်ဖိအားပေးမှုတွေကတစ်ဆင့် ကျော်ဖြတ်လာနိုင်ပါတယ်။ အဆင့်မြင့်တန်းကို ပြန်လည်တက်ရောက်နိုင်ဖို့ အမှတ်တွေလိုအပ်နေတဲ့ ဝုဖ်ဘတ်အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "ဂရူသာဖတ်အသင်းဟာ ရမှတ် ၁၃ မှတ်နဲ့ အဆင့် ၁၆ မှာ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲမှာ တစ်ပွဲနိုင်၊ တစ်ပွဲသရေ၊ သုံးပွဲရှုံးထားပါတယ်။ ဝုဖ်ဘတ်ကတော့ ရမှတ် ၂၃ မှတ်နဲ့ အဆင့် ၅ မှာရှိနေပြီး လိဂ် ၁၄ ပွဲမှာ သွင်းဂိုး ၃၀ အထိ ရရှိထားပါတယ်။ ဂရူသာဖတ်ရဲ့ ခံစစ်ဟာ ပေးဂိုး ၂၄ ဂိုးရှိနေပြီး တိုက်စစ်ပိုင်းမှာလည်း ၁၆ ဂိုးသာ ရရှိထားတာကြောင့် ဝုဖ်ဘတ်နဲ့ နှိုင်းယှဉ်မယ်ဆိုရင် အားနည်းနေပါတယ်။ ဝုဖ်ဘတ်အနေနဲ့ အိမ်ရှင်ရဲ့ ခံစစ်ကို ကွင်းလယ်ကနေ ဘောလုံးဖြန့်ဝေမှုနဲ့ တိုက်စစ်ဖိအားပေးမှုတွေကတစ်ဆင့် ကျော်ဖြတ်လာနိုင်ပါတယ်။ အဆင့်မြင့်တန်းကို ပြန်လည်တက်ရောက်နိုင်ဖို့ အမှတ်တွေလိုအပ်နေတဲ့ ဝုဖ်ဘတ်အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဝုဖ်ဘတ်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/2-bundesliga/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ကိုင်ဇာစလော့တန်",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အာမီးနီးယားဘီလီဖီးလ်",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟန်နိုဗာ",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဒိုင်နမိုဒရက်စ်ဒန်",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟိုလ်စတိန်းကီးလ်",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "မက်ဒ်ဘာ့ဂ်",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘရောင်းရှ်ဝိုက်",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟိုလ်စတိန်းကီးလ်",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟာသာဘာလင်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "အော့စ်နာဘတ်",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 16,
+      "homePoints": 13,
+      "awayRank": 5,
+      "awayPoints": 23
     },
     {
       "fixtureId": "fc-20261213-22",
@@ -1477,7 +3966,7 @@
         "currentBodyOdds": "",
         "currentGoalTotalOdds": ""
       },
-      "eligibleForPreview": false,
+      "eligibleForPreview": true,
       "homeOdds": 2.17,
       "drawOdds": 3.66,
       "awayOdds": 2.93,
@@ -1502,7 +3991,117 @@
           "pdfRow": 22,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "ဘိုချမ်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "ဘိုချမ်အသင်းဟာ ရမှတ် ၂၀ မှတ်နဲ့ အဆင့် ၆ မှာ ရပ်တည်နေပြီး ဟိုက်ဒန်ဟိမ်းကတော့ ရမှတ် ၁၉ မှတ်နဲ့ အဆင့် ၈ မှာရှိနေပါတယ်။ အမှတ်ပေးဇယားအရ နီးကပ်နေပေမယ့် လတ်တလောခြေစွမ်းကိုကြည့်မယ်ဆိုရင် ဘိုချမ်က နောက်ဆုံးလိဂ်ငါးပွဲမှာ လေးပွဲအနိုင်ရရှိထားပါတယ်။ ဟိုက်ဒန်ဟိမ်းကတော့ နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားသလို ယခုရာသီ အဝေးကွင်းခုနစ်ပွဲမှာလည်း ငါးပွဲအထိ ရှုံးနိမ့်ထားပါတယ်။ ဟိုက်ဒန်ဟိမ်းရဲ့ တိုက်စစ်က ၂၄ ဂိုးသွင်းယူနိုင်ထားပေမယ့် ပေးဂိုး ၂၆ ဂိုးရှိနေတာကြောင့် ခံစစ်ပိုင်းကို ဘိုချမ်က အသုံးချလာနိုင်ပါတယ်။ ဘိုချမ်အနေနဲ့ ရလဒ်ကောင်းတွေကို ဆက်လက်ထိန်းသိမ်းနိုင်ဖို့ အခြေအနေကောင်းနေပြီး အိမ်ရှင်အသင်းကို ပိုမိုအားပေးချင်ပါတယ်။",
+      "previewV2Summary": "ဘိုချမ်အသင်းဟာ ရမှတ် ၂၀ မှတ်နဲ့ အဆင့် ၆ မှာ ရပ်တည်နေပြီး ဟိုက်ဒန်ဟိမ်းကတော့ ရမှတ် ၁၉ မှတ်နဲ့ အဆင့် ၈ မှာရှိနေပါတယ်။ အမှတ်ပေးဇယားအရ နီးကပ်နေပေမယ့် လတ်တလောခြေစွမ်းကိုကြည့်မယ်ဆိုရင် ဘိုချမ်က နောက်ဆုံးလိဂ်ငါးပွဲမှာ လေးပွဲအနိုင်ရရှိထားပါတယ်။ ဟိုက်ဒန်ဟိမ်းကတော့ နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားသလို ယခုရာသီ အဝေးကွင်းခုနစ်ပွဲမှာလည်း ငါးပွဲအထိ ရှုံးနိမ့်ထားပါတယ်။ ဟိုက်ဒန်ဟိမ်းရဲ့ တိုက်စစ်က ၂၄ ဂိုးသွင်းယူနိုင်ထားပေမယ့် ပေးဂိုး ၂၆ ဂိုးရှိနေတာကြောင့် ခံစစ်ပိုင်းကို ဘိုချမ်က အသုံးချလာနိုင်ပါတယ်။ ဘိုချမ်အနေနဲ့ ရလဒ်ကောင်းတွေကို ဆက်လက်ထိန်းသိမ်းနိုင်ဖို့ အခြေအနေကောင်းနေပြီး အိမ်ရှင်အသင်းကို ပိုမိုအားပေးချင်ပါတယ်။",
+      "previewV2Selection": "ဘိုချမ်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/2-bundesliga/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "နုရင်ဘတ်",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဒါမ့်စတတ်",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "စိန့်ပေါ်လီ",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကာလ်စရူဟာ",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကော့ဘတ်စ်",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "စိန့်ပေါ်လီ",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "နုရင်ဘတ်",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဒါမ့်စတတ်",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟန်နိုဗာ",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကာလ်စရူဟာ",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 6,
+      "homePoints": 20,
+      "awayRank": 8,
+      "awayPoints": 19
     },
     {
       "fixtureId": "fc-20261213-23",
@@ -1545,7 +4144,7 @@
         "currentBodyOdds": "",
         "currentGoalTotalOdds": ""
       },
-      "eligibleForPreview": false,
+      "eligibleForPreview": true,
       "homeOdds": 3.4,
       "drawOdds": 3.5,
       "awayOdds": 2.02,
@@ -1570,7 +4169,117 @@
           "pdfRow": 23,
           "sourceDate": "2026-12-13"
         }
-      }
+      },
+      "selection": "စိန့်ပေါ်လီ",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "dailyPreviewText": "အော့စ်နာဘတ်အသင်းဟာ ရမှတ် ၁၂ မှတ်နဲ့ အဆင့် ၁၇ မှာ ရုန်းကန်နေရပြီး နောက်ဆုံးလိဂ်ငါးပွဲဆက် နိုင်ပွဲပျောက်ဆုံးနေပါတယ်။ စိန့်ပေါ်လီကတော့ ရမှတ် ၁၈ မှတ်နဲ့ အဆင့် ၁၀ မှာ ရပ်တည်နေပြီး နောက်ဆုံးငါးပွဲမှာ နှစ်ပွဲအနိုင်ရရှိထားပါတယ်။ အော့စ်နာဘတ်ရဲ့ အိမ်ကွင်းခုနစ်ပွဲမှာ လေးပွဲအထိ ရှုံးနိမ့်ထားတာက အားနည်းချက်တစ်ခုဖြစ်ပေမယ့် စိန့်ပေါ်လီကလည်း ယခုရာသီ အဝေးကွင်းနိုင်ပွဲ မရရှိသေးတာကြောင့် ဒီပွဲကို လွယ်ကူမယ်လို့ သတ်မှတ်လို့မရပါဘူး။ နှစ်သင်းစလုံး တိုက်စစ်ပိုင်းထက် ခံစစ်တည်ငြိမ်မှုကို ပိုမိုဦးစားပေးရနိုင်တဲ့ အခြေအနေရှိပါတယ်။ စိန့်ပေါ်လီရဲ့ လတ်တလောနိုင်ပွဲရရှိထားမှုနဲ့ အော့စ်နာဘတ်ရဲ့ ခြေစွမ်းကျဆင်းနေမှုကြောင့် ဧည့်သည်အသင်းကို အနည်းငယ်ပိုမိုကြိုက်နှစ်သက်ပါတယ်။",
+      "previewV2Summary": "အော့စ်နာဘတ်အသင်းဟာ ရမှတ် ၁၂ မှတ်နဲ့ အဆင့် ၁၇ မှာ ရုန်းကန်နေရပြီး နောက်ဆုံးလိဂ်ငါးပွဲဆက် နိုင်ပွဲပျောက်ဆုံးနေပါတယ်။ စိန့်ပေါ်လီကတော့ ရမှတ် ၁၈ မှတ်နဲ့ အဆင့် ၁၀ မှာ ရပ်တည်နေပြီး နောက်ဆုံးငါးပွဲမှာ နှစ်ပွဲအနိုင်ရရှိထားပါတယ်။ အော့စ်နာဘတ်ရဲ့ အိမ်ကွင်းခုနစ်ပွဲမှာ လေးပွဲအထိ ရှုံးနိမ့်ထားတာက အားနည်းချက်တစ်ခုဖြစ်ပေမယ့် စိန့်ပေါ်လီကလည်း ယခုရာသီ အဝေးကွင်းနိုင်ပွဲ မရရှိသေးတာကြောင့် ဒီပွဲကို လွယ်ကူမယ်လို့ သတ်မှတ်လို့မရပါဘူး။ နှစ်သင်းစလုံး တိုက်စစ်ပိုင်းထက် ခံစစ်တည်ငြိမ်မှုကို ပိုမိုဦးစားပေးရနိုင်တဲ့ အခြေအနေရှိပါတယ်။ စိန့်ပေါ်လီရဲ့ လတ်တလောနိုင်ပွဲရရှိထားမှုနဲ့ အော့စ်နာဘတ်ရဲ့ ခြေစွမ်းကျဆင်းနေမှုကြောင့် ဧည့်သည်အသင်းကို အနည်းငယ်ပိုမိုကြိုက်နှစ်သက်ပါတယ်။",
+      "previewV2Selection": "စိန့်ပေါ်လီ",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-13",
+      "previewV2SourcePreviewDate": "2026-12-13",
+      "previewV2EditorialStatus": "Owner-approved verbatim manuscript",
+      "previewStatus": "owner-approved-manuscript",
+      "researchCheckedDate": "2026-12-13",
+      "researchSources": [
+        "https://matchtide.net/leagues/2-bundesliga/results",
+        "https://m.24score.com/football/?date=2026-12-13"
+      ],
+      "researchGaps": [
+        "Manuscript reused exactly per owner instruction; not every coach, injury or standing independently reverified.",
+        "Recent form data is last five completed league games, not all competitions."
+      ],
+      "homeLastFive": [
+        {
+          "opponent": "ကော့ဘတ်စ်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဟန်နိုဗာ",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကာလ်စရူဟာ",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ကိုင်ဇာစလော့တန်",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဝုဖ်ဘတ်",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "opponent": "ဟိုက်ဒန်ဟိမ်း",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဒိုင်နမိုဒရက်စ်ဒန်",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "ဘိုချမ်",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "မက်ဒ်ဘာ့ဂ်",
+          "teamGoals": 1,
+          "opponentGoals": 4,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        },
+        {
+          "opponent": "နုရင်ဘတ်",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "sourceUrl": "https://matchtide.net/leagues/2-bundesliga/results",
+          "competitionScope": "league"
+        }
+      ],
+      "lastFiveScope": "league",
+      "specialChoice": false,
+      "homeRank": 17,
+      "homePoints": 12,
+      "awayRank": 10,
+      "awayPoints": 18
     }
   ]
 }
