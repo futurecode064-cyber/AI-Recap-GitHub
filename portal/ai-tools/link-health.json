@@ -4,19 +4,19 @@
     "oss-dimensionalos-dimos": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:07+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-vrsen-agency-swarm": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:09+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-makcedward-nlpaug": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:07+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-ag2ai-ag2": {
@@ -34,7 +34,7 @@
     "oss-kubeflow-pipelines": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:09+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-tracecathq-tracecat": {
@@ -52,7 +52,7 @@
     "oss-stacklok-toolhive": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:21+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-pyg-team-pytorch-geometric": {
@@ -106,13 +106,13 @@
     "oss-nvlabs-sana": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-26T02:54:14+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-devin-axis-ipollowork": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:06+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-nirdiamant-prompt-engineering": {
@@ -124,7 +124,7 @@
     "oss-tmc-langchaingo": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-05T02:31:05+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-modelengine-group-nexent": {
@@ -172,7 +172,7 @@
     "oss-chaterm-chaterm": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:11+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-sybil-solutions-local-studio": {
@@ -250,7 +250,7 @@
     "oss-bojieli-ai-infra-book": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-tokenrhythm-opensquilla": {
@@ -268,7 +268,7 @@
     "oss-clearml-clearml": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:15+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-google-ai-edge-litert-lm": {
@@ -310,7 +310,7 @@
     "oss-fla-org-flash-linear-attention": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-26T02:54:15+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-openbmb-pilotdeck": {
@@ -382,7 +382,7 @@
     "oss-nvidia-transformerengine": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:20+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-ethanyoq-pagekin": {
@@ -394,7 +394,7 @@
     "oss-arcsin1-oh-my-ppt": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-26T02:54:14+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-paddlepaddle-paddleocr": {
@@ -490,7 +490,7 @@
     "oss-genkit-ai-genkit": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-26T02:54:13+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-kiln-ai-kiln": {
@@ -526,7 +526,7 @@
     "oss-mcpjam-inspector": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:09+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-virattt-dexter": {
@@ -610,7 +610,7 @@
     "oss-tensorflow-serving": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-16T01:56:28+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-neywa-labs-mlx-vlm": {
@@ -628,7 +628,7 @@
     "oss-microsoft-pyrit": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:09+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-mesh-llm-mesh-llm": {
@@ -688,7 +688,7 @@
     "oss-funstory-ai-babeldoc": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-28T02:46:18+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-deeplabcut-deeplabcut": {
@@ -1102,7 +1102,7 @@
     "oss-pyannote-pyannote-audio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:08+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-google-ai-edge-litert": {
@@ -3328,7 +3328,7 @@
     "oss-anionex-banana-slides": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-02T16:15:14+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-nvidia-tensorrt-llm": {
@@ -3370,7 +3370,7 @@
     "oss-hacksider-deep-live-cam": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-02T16:15:15+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-xerrors-yuxi": {
@@ -3496,7 +3496,7 @@
     "oss-speechbrain-speechbrain": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:21+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-makazhanalpamys-soup": {
@@ -3838,7 +3838,7 @@
     "oss-huggingface-accelerate": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-02T16:15:16+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-failproofai-failproofai": {
@@ -3928,7 +3928,7 @@
     "oss-lyogavin-airllm": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-02T16:15:18+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-google-research-timesfm": {
@@ -3946,7 +3946,7 @@
     "oss-scrapegraphai-scrapegraph-ai": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:13+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-microsoft-semantic-kernel": {
@@ -4048,7 +4048,7 @@
     "oss-vowpalwabbit-vowpal-wabbit": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-dramaclaw-dramaclaw": {
@@ -4078,7 +4078,7 @@
     "oss-shubhamsaboo-awesome-llm-apps": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:21+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-microsoft-ai-agents-for-beginners": {
@@ -4144,7 +4144,7 @@
     "oss-optuna-optuna": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-02T16:15:16+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-davisking-dlib": {
@@ -4180,7 +4180,7 @@
     "oss-fareedkhan-dev-kimi-k3-in-c": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:14+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-huggingface-tokenizers": {
@@ -4222,7 +4222,7 @@
     "oss-koharu-rs-koharu": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-02T16:15:21+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-kunagent-kun": {
@@ -4240,7 +4240,7 @@
     "oss-wubing2023-paperspine": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-02T16:15:21+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-54yyyu-zotero-mcp": {
@@ -4276,7 +4276,7 @@
     "oss-rasbt-llms-from-scratch": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-23T00:57:28+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-fastai-fastai": {
@@ -4330,7 +4330,7 @@
     "oss-replicate-cog": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-espnet-espnet": {
@@ -4414,13 +4414,13 @@
     "oss-truefoundry-trueforge": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:12+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-pytorch-torchtitan": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:22+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-the-open-agent-openagent": {
@@ -4450,7 +4450,7 @@
     "oss-letsfg-letsfg": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:13+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-transformerlensorg-transformerlens": {
@@ -4474,13 +4474,13 @@
     "oss-chrisryugj-korean-law-mcp": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:13+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-explosion-spacy": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:21+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-tencentcloud-tencentdb-agent-memory": {
@@ -4498,13 +4498,13 @@
     "oss-humansignal-label-studio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:21+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-ggml-org-ggml": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:24+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-juneyaooo-rea-video": {
@@ -4522,7 +4522,7 @@
     "oss-voltagent-voltagent": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:23+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-ten-framework-ten-framework": {
@@ -4546,13 +4546,13 @@
     "oss-github-copilot-sdk": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-droidrun-mobilerun": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-wangzan101-mika": {
@@ -4570,7 +4570,7 @@
     "oss-unit8co-darts": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-deeplethe-utopia": {
@@ -4594,13 +4594,13 @@
     "oss-mochidiffusion-mochidiffusion": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:15+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-traderalice-openalice": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:15+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-ethanplusai-sellbird": {
@@ -4612,19 +4612,19 @@
     "oss-smol-machines-smolvm": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-kserve-kserve": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:15+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-marker-inc-korea-autorag": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:15+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-dograh-hq-dograh": {
@@ -4642,7 +4642,7 @@
     "oss-aipoch-open-science": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:12+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-pal-ai-lab-coopanion": {
@@ -4654,13 +4654,13 @@
     "oss-openai-openai-cookbook": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:25+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-supercorp-ai-supergateway": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:13+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-nirdiamant-genai-agents": {
@@ -4672,37 +4672,37 @@
     "oss-confident-ai-deepeval": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:24+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-leon-ai-leon": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:24+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-alibaba-zvec": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:24+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-sktime-sktime": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-langchain4j-langchain4j": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:24+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-spring-projects-spring-ai": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:25+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-withastro-flue": {
@@ -4714,7 +4714,7 @@
     "oss-lmcinnes-umap": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:14+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-thewh1teagle-vibe": {
@@ -4726,7 +4726,7 @@
     "oss-agent-substrate-substrate": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:26+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-open-compass-opencompass": {
@@ -4744,43 +4744,43 @@
     "oss-lance-format-lance": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-linkedin-liger-kernel": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:26+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-mizorewww-laya-mlx": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-sylinko-everywhere": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-zenml-io-zenml": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:15+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-iflytek-skillhub": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:20+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-obss-sahi": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:23+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-fluxml-flux-jl": {
@@ -4792,13 +4792,13 @@
     "oss-pydantic-logfire": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:20+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-archestra-ai-archestra": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:20+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-marin-community-marin": {
@@ -4816,7 +4816,7 @@
     "oss-microsoft-mcp": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:20+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-av-harbor": {
@@ -4840,7 +4840,7 @@
     "oss-microsoft-ml-for-beginners": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:28+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-chrisryugj-kordoc": {
@@ -4864,13 +4864,13 @@
     "oss-ultralytics-yolov5": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:28+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-exo-explore-exo": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:28+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-lightning-ai-pytorch-lightning": {
@@ -4888,7 +4888,7 @@
     "oss-nvidia-nemo-speech": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:24+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-thesysdev-openui": {
@@ -4906,67 +4906,67 @@
     "oss-google-sentencepiece": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:28+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-xinnan-tech-xiaozhi-esp32-server": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-24T04:50:29+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-ekkolearnai-ekko-studio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:21+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-nvidia-cutlass": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:05+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-yzhao062-pyod": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:05+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-lykosai-stabilitymatrix": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-chaitin-pandawiki": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:05+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-wandb-wandb": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:05+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-boundaryml-baml": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:05+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-opendcai-dataflow": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-eigenwise-atomic-agents": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:06+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-valuecell-ai-clawx": {
@@ -4978,25 +4978,25 @@
     "oss-buxuku-smartsub": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:23+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-blaizzy-mlx-audio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:23+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-junhoyeo-tokscale": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:23+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-giskard-ai-giskard-oss": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:15+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-nolabs-ai-nono": {
@@ -5014,7 +5014,7 @@
     "oss-isaac-sim-isaacsim": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:23+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-kubernetes-sigs-agent-sandbox": {
@@ -5032,13 +5032,13 @@
     "oss-aurelio-labs-semantic-router": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:23+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-fluidinference-fluidaudio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:20+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-digitalsamba-claude-code-video-toolkit": {
@@ -5050,7 +5050,7 @@
     "oss-microsoft-graphrag": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:21+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-anil-matcha-open-generative-ai": {
@@ -5092,7 +5092,7 @@
     "oss-farama-foundation-gymnasium": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:21+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-stanfordnlp-stanza": {
@@ -5110,7 +5110,7 @@
     "oss-lightningpixel-modly": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:07+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-google-flax": {
@@ -5122,7 +5122,7 @@
     "oss-flwrlabs-flower": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:07+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-vllm-project-semantic-router": {
@@ -5134,31 +5134,31 @@
     "oss-online-ml-river": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:07+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-modelcontextprotocol-go-sdk": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:07+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-liuzhao1225-youdub-webui": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:07+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-cyberstrikeus-cyberstrike": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:23+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-nvidia-nemo-switchyard": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:08+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-shareai-lab-learn-claude-code": {
@@ -5170,7 +5170,7 @@
     "oss-compozy-compozy": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:23+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-anthropics-claude-cookbooks": {
@@ -5182,7 +5182,7 @@
     "oss-fosowl-agenticseek": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:08+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-firecrawl-anydoc": {
@@ -5236,7 +5236,7 @@
     "oss-flyteorg-flyte": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:08+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-open-edge-platform-anomalib": {
@@ -5254,19 +5254,19 @@
     "oss-jiwoochris-artex-global": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:23+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-off-grid-ai-ogam": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:09+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-felinics-memoh": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:09+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-openenv-openenv": {
@@ -5296,7 +5296,7 @@
     "oss-nvidia-cosmos": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:10+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-aaswordman-operit": {
@@ -5356,7 +5356,7 @@
     "oss-purpledoubled-locally-uncensored": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-05T02:31:01+00:00",
+      "checkedAt": "2026-12-13T08:42:59+00:00",
       "source": "github-api"
     },
     "oss-miso-belica-sumy": {
@@ -5374,7 +5374,7 @@
     "oss-sonos-tract": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-25T03:35:11+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-ddalcu-mlx-serve": {
@@ -5416,7 +5416,7 @@
     "oss-datalab-to-chandra": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-11-26T02:54:12+00:00",
+      "checkedAt": "2026-12-13T08:43:01+00:00",
       "source": "github-api"
     },
     "oss-facebookresearch-xformers": {
@@ -6196,7 +6196,7 @@
     "oss-forget-c-jellyfish": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:11+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-andrewyng-openworker": {
@@ -6220,43 +6220,43 @@
     "oss-withcoral-coral": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:20+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-simonlin1212-tradingagents-astock": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:20+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-yikart-aitoearn": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:21+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-microsoft-agent-lightning": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:21+00:00",
+      "checkedAt": "2026-12-13T08:42:57+00:00",
       "source": "github-api"
     },
     "oss-n8n-io-nod": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:22+00:00",
+      "checkedAt": "2026-12-13T08:42:55+00:00",
       "source": "github-api"
     },
     "oss-simplexai-labs-linger": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:23+00:00",
+      "checkedAt": "2026-12-13T08:42:58+00:00",
       "source": "github-api"
     },
     "oss-diygod-pinky": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-03T20:35:25+00:00",
+      "checkedAt": "2026-12-13T08:42:56+00:00",
       "source": "github-api"
     },
     "oss-atuizz-posewear": {
@@ -6328,7 +6328,7 @@
     "oss-oceanbase-seekdb": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-05T02:31:04+00:00",
+      "checkedAt": "2026-12-13T08:43:00+00:00",
       "source": "github-api"
     },
     "oss-i-am-bee-beeai-framework": {
@@ -7002,14 +7002,38 @@
       "http": 200,
       "checkedAt": "2026-12-11T10:22:53+00:00",
       "source": "github-api"
+    },
+    "oss-ludwig-ai-ludwig": {
+      "status": "ok",
+      "http": 200,
+      "checkedAt": "2026-12-13T08:42:57+00:00",
+      "source": "github-api"
+    },
+    "oss-abus-aikorea-voice-pro": {
+      "status": "ok",
+      "http": 200,
+      "checkedAt": "2026-12-13T08:42:59+00:00",
+      "source": "github-api"
+    },
+    "oss-aws-sagemaker-python-sdk": {
+      "status": "ok",
+      "http": 200,
+      "checkedAt": "2026-12-13T08:43:00+00:00",
+      "source": "github-api"
+    },
+    "oss-akegarasu-lora-scripts": {
+      "status": "ok",
+      "http": 200,
+      "checkedAt": "2026-12-13T08:43:01+00:00",
+      "source": "github-api"
     }
   },
   "batchSize": 125,
-  "checkedAt": "2026-12-12T10:35:59+00:00",
+  "checkedAt": "2026-12-13T08:43:01+00:00",
   "summary": {
-    "ok": 1129,
+    "ok": 1133,
     "broken": 1,
     "unknown": 37
   },
-  "remainingUnverified": 33
+  "remainingUnverified": 29
 }
