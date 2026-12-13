@@ -1,11 +1,11 @@
 {
   "packageName": "mm.futurecode.sportsjournal",
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "sha256": "d8ef9a00c3dc21c3b5b7490b211e86fe68d5f530e9ad6e4c1f59f4f03f5fb761",
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "sha256": "fa16eb0a957fbad93785828a11d17c03c4c47a45faf881a55d83810c66309bb3",
   "certificateSha256": "98407044295dba61390bf38c452aa2d8dc8bcfc7390261680bbccbf30d6a66a4",
-  "apkUrl": "https://github.com/futurecode064-cyber/future-code-football-daily/releases/download/journal-compatible-update-20261115/FC-goal-v1.0.6-UPDATE.apk",
-  "publishedAt": "2026-11-15",
-  "releaseNotes": "APK Update download နှင့် install ပြင်ဆင်ချက်၊ version မှန်ကန်စွာပြခြင်း၊ မလိုအပ်သော boot polling ရပ်ခြင်း။",
+  "apkUrl": "https://github.com/futurecode064-cyber/future-code-football-daily/releases/download/goal-zone-v1.0.7-signed-20261213/Goal-Zone-v1.0.7-SIGNED.apk",
+  "publishedAt": "2026-12-13",
+  "releaseNotes": "ChatGPT Website လင့်ခ်အသစ်နှင့် PNG ပုံ Download ချိတ်ဆက်မှု ပြင်ဆင်ထားပါသည်။ မူလ Signing Key ဖြင့် Update တင်နိုင်ပါသည်။",
   "minSdkVersion": 26
 }
