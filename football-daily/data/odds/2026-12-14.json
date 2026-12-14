@@ -4,7 +4,7 @@
   "timezone": "Asia/Yangon",
   "sourcePDF": "14(2).pdf",
   "sourceRows": 17,
-  "currentPricesAvailable": false,
+  "currentPricesAvailable": true,
   "matches": [
     {
       "fixtureId": "fc-20261214-01",
@@ -21,8 +21,8 @@
       "upperTeam": "အတ္တလန်တာ",
       "bodyOdds": "1+80",
       "goalTotalOdds": "3+45",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+85",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "00:00",
@@ -44,8 +44,8 @@
         "upperTeam": "အတ္တလန်တာ",
         "bodyOdds": "1+80",
         "goalTotalOdds": "3+45",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+85",
+        "currentGoalTotalOdds": "3+30"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.84,
@@ -326,7 +326,10 @@
           "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
           "competitionScope": "competitive matches"
         }
-      ]
+      ],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 1
     },
     {
       "fixtureId": "fc-20261214-02",
@@ -343,8 +346,8 @@
       "upperTeam": "ဂျူဗင်တပ်",
       "bodyOdds": "1-60",
       "goalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-60",
+      "currentGoalTotalOdds": "3+55",
       "internetPrediction": "2-0",
       "pdfLastColumn": "2-0",
       "sourceKickoff": "02:15",
@@ -366,8 +369,8 @@
         "upperTeam": "ဂျူဗင်တပ်",
         "bodyOdds": "1-60",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-60",
+        "currentGoalTotalOdds": "3+55"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.41,
@@ -648,7 +651,10 @@
           "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
           "competitionScope": "competitive matches"
         }
-      ]
+      ],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 2
     },
     {
       "fixtureId": "fc-20261214-03",
@@ -665,8 +671,8 @@
       "upperTeam": "အက်စ်ပန်ညို",
       "bodyOdds": "-30",
       "goalTotalOdds": "2-55",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-20",
+      "currentGoalTotalOdds": "2-50",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "02:30",
@@ -688,8 +694,8 @@
         "upperTeam": "အက်စ်ပန်ညို",
         "bodyOdds": "-30",
         "goalTotalOdds": "2-55",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-20",
+        "currentGoalTotalOdds": "2-50"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.63,
@@ -856,7 +862,10 @@
         "https://football-fixtures.co.uk/match/espanyol-vs-celta-vigo-2026-12-14",
         "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 3
     },
     {
       "fixtureId": "fc-20261214-04",
@@ -873,8 +882,8 @@
       "upperTeam": "ဘင်ဖီကာ",
       "bodyOdds": "1-40",
       "goalTotalOdds": "3-25",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-60",
+      "currentGoalTotalOdds": "3-45",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:45",
@@ -896,8 +905,8 @@
         "upperTeam": "ဘင်ဖီကာ",
         "bodyOdds": "1-40",
         "goalTotalOdds": "3-25",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-60",
+        "currentGoalTotalOdds": "3-45"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.45,
@@ -1063,7 +1072,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 4
     },
     {
       "fixtureId": "fc-20261214-05",
@@ -1080,8 +1092,8 @@
       "upperTeam": "အဲဒန်စီ",
       "bodyOdds": "-10",
       "goalTotalOdds": "2-90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-10",
+      "currentGoalTotalOdds": "2-70",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "02:00",
@@ -1103,8 +1115,8 @@
         "upperTeam": "အဲဒန်စီ",
         "bodyOdds": "-10",
         "goalTotalOdds": "2-90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-10",
+        "currentGoalTotalOdds": "2-70"
       },
       "eligibleForPreview": false,
       "homeOdds": 2.45,
@@ -1270,7 +1282,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 5
     },
     {
       "fixtureId": "fc-20261214-06",
@@ -1287,8 +1302,8 @@
       "upperTeam": "မွန်ပယ်လီယာ",
       "bodyOdds": "-85",
       "goalTotalOdds": "2-80",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-75",
+      "currentGoalTotalOdds": "2-65",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "02:15",
@@ -1310,8 +1325,8 @@
         "upperTeam": "မွန်ပယ်လီယာ",
         "bodyOdds": "-85",
         "goalTotalOdds": "2-80",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-75",
+        "currentGoalTotalOdds": "2-65"
       },
       "eligibleForPreview": false,
       "homeOdds": 3.55,
@@ -1477,7 +1492,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 6
     },
     {
       "fixtureId": "fc-20261214-07",
@@ -1494,8 +1512,8 @@
       "upperTeam": "ဘီဆစ်တပ်",
       "bodyOdds": "1=",
       "goalTotalOdds": "3-25",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-20",
+      "currentGoalTotalOdds": "3-25",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "23:30",
@@ -1517,8 +1535,8 @@
         "upperTeam": "ဘီဆစ်တပ်",
         "bodyOdds": "1=",
         "goalTotalOdds": "3-25",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-20",
+        "currentGoalTotalOdds": "3-25"
       },
       "eligibleForPreview": false,
       "homeOdds": 6.01,
@@ -1684,7 +1702,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 7
     },
     {
       "fixtureId": "fc-20261214-08",
@@ -1701,8 +1722,8 @@
       "upperTeam": "နော်ချယ်လန်း",
       "bodyOdds": "2+85",
       "goalTotalOdds": "3-70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+90",
+      "currentGoalTotalOdds": "3-55",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "00:30",
@@ -1724,8 +1745,8 @@
         "upperTeam": "နော်ချယ်လန်း",
         "bodyOdds": "2+85",
         "goalTotalOdds": "3-70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+90",
+        "currentGoalTotalOdds": "3-55"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.3,
@@ -1886,7 +1907,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 8
     },
     {
       "fixtureId": "fc-20261214-09",
@@ -1903,8 +1927,8 @@
       "upperTeam": "ပီရက်စ်",
       "bodyOdds": "-70",
       "goalTotalOdds": "3+85",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-70",
+      "currentGoalTotalOdds": "3+55",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "00:30",
@@ -1926,8 +1950,8 @@
         "upperTeam": "ပီရက်စ်",
         "bodyOdds": "-70",
         "goalTotalOdds": "3+85",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-70",
+        "currentGoalTotalOdds": "3+55"
       },
       "eligibleForPreview": false,
       "homeOdds": 2.04,
@@ -2093,7 +2117,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 9
     },
     {
       "fixtureId": "fc-20261214-10",
@@ -2110,8 +2137,8 @@
       "upperTeam": "အမ်မန်း",
       "bodyOdds": "1+85",
       "goalTotalOdds": "3-70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+90",
+      "currentGoalTotalOdds": "3-60",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "01:30",
@@ -2133,8 +2160,8 @@
         "upperTeam": "အမ်မန်း",
         "bodyOdds": "1+85",
         "goalTotalOdds": "3-70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+90",
+        "currentGoalTotalOdds": "3-60"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.83,
@@ -2301,7 +2328,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 10
     },
     {
       "fixtureId": "fc-20261214-11",
@@ -2318,8 +2348,8 @@
       "upperTeam": "ဗိုလန်ဒန်",
       "bodyOdds": "1+45",
       "goalTotalOdds": "4+75",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+35",
+      "currentGoalTotalOdds": "4+65",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "01:30",
@@ -2341,8 +2371,8 @@
         "upperTeam": "ဗိုလန်ဒန်",
         "bodyOdds": "1+45",
         "goalTotalOdds": "4+75",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+35",
+        "currentGoalTotalOdds": "4+65"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.7,
@@ -2509,7 +2539,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 11
     },
     {
       "fixtureId": "fc-20261214-12",
@@ -2526,8 +2559,8 @@
       "upperTeam": "ဂယ်လာတီ",
       "bodyOdds": "-65",
       "goalTotalOdds": "3+100",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-60",
+      "currentGoalTotalOdds": "2-90",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "00:00",
@@ -2549,8 +2582,8 @@
         "upperTeam": "ဂယ်လာတီ",
         "bodyOdds": "-65",
         "goalTotalOdds": "3+100",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-60",
+        "currentGoalTotalOdds": "2-90"
       },
       "eligibleForPreview": false,
       "homeOdds": 2.1,
@@ -2716,7 +2749,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 12
     },
     {
       "fixtureId": "fc-20261214-13",
@@ -2733,8 +2769,8 @@
       "upperTeam": "ကီဖီစီးယား",
       "bodyOdds": "-90",
       "goalTotalOdds": "2-75",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-75",
+      "currentGoalTotalOdds": "2-65",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "23:30",
@@ -2756,8 +2792,8 @@
         "upperTeam": "ကီဖီစီးယား",
         "bodyOdds": "-90",
         "goalTotalOdds": "2-75",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-75",
+        "currentGoalTotalOdds": "2-65"
       },
       "eligibleForPreview": false,
       "homeOdds": 2,
@@ -2923,7 +2959,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 13
     },
     {
       "fixtureId": "fc-20261214-14",
@@ -2940,8 +2979,8 @@
       "upperTeam": "ချရိုဘရီ",
       "bodyOdds": "-35",
       "goalTotalOdds": "3+60",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-35",
+      "currentGoalTotalOdds": "3+75",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "23:30",
@@ -2963,8 +3002,8 @@
         "upperTeam": "ချရိုဘရီ",
         "bodyOdds": "-35",
         "goalTotalOdds": "3+60",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-35",
+        "currentGoalTotalOdds": "3+75"
       },
       "eligibleForPreview": false,
       "homeOdds": 2.21,
@@ -3130,7 +3169,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 14
     },
     {
       "fixtureId": "fc-20261214-15",
@@ -3147,8 +3189,8 @@
       "upperTeam": "ဘင်ဖီကာ ဘီ",
       "bodyOdds": "-70",
       "goalTotalOdds": "3+90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-70",
+      "currentGoalTotalOdds": "3+100",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "00:30",
@@ -3170,8 +3212,8 @@
         "upperTeam": "ဘင်ဖီကာ ဘီ",
         "bodyOdds": "-70",
         "goalTotalOdds": "3+90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-70",
+        "currentGoalTotalOdds": "3+100"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.96,
@@ -3337,7 +3379,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 15
     },
     {
       "fixtureId": "fc-20261214-16",
@@ -3354,8 +3399,8 @@
       "upperTeam": "တော်ရန်စီ",
       "bodyOdds": "-10",
       "goalTotalOdds": "2-90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "ဒဲ့",
+      "currentGoalTotalOdds": "2-85",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "01:15",
@@ -3377,8 +3422,8 @@
         "upperTeam": "တော်ရန်စီ",
         "bodyOdds": "-10",
         "goalTotalOdds": "2-90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "ဒဲ့",
+        "currentGoalTotalOdds": "2-85"
       },
       "eligibleForPreview": false,
       "homeOdds": 2.58,
@@ -3544,7 +3589,10 @@
       "researchSources": [
         "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 16
     },
     {
       "fixtureId": "fc-20261214-17",
@@ -3561,8 +3609,8 @@
       "upperTeam": "ချဗက်စ်",
       "bodyOdds": "1+75",
       "goalTotalOdds": "3+80",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+80",
+      "currentGoalTotalOdds": "3+85",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "03:15",
@@ -3584,8 +3632,8 @@
         "upperTeam": "ချဗက်စ်",
         "bodyOdds": "1+75",
         "goalTotalOdds": "3+80",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+80",
+        "currentGoalTotalOdds": "3+85"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.79,
@@ -3746,7 +3794,12 @@
       "researchSources": [
         "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148"
       ],
-      "researchGaps": []
+      "researchGaps": [],
+      "currentOddsSourcePDF": "14 စျေး(2).pdf",
+      "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef",
+      "currentOddsSourceRow": 17
     }
-  ]
+  ],
+  "currentOddsSourcePDF": "14 စျေး(2).pdf",
+  "currentOddsSourceSha256": "deec1b5a7e822df9e2f7904453b81d68c153e4d3b2c1b91a047b1463908067ef"
 }
