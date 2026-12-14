@@ -50,11 +50,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": true,
-      "homeOdds": 1.82,
-      "drawOdds": 3.84,
-      "awayOdds": 4.25,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "homeOdds": 1.84,
+      "drawOdds": 3.83,
+      "awayOdds": 4.19,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -80,15 +80,14 @@
       "homePoints": 19,
       "awayRank": 11,
       "awayPoints": 17,
-      "homeForm": "DWWDW",
-      "awayForm": "WLWLD",
-      "lastFiveScope": "Published form sequence; individual dated results not independently verified",
-      "researchGaps": [
-        "Individual dates/opponents for last five not verified"
-      ],
+      "homeForm": "WDWWD",
+      "awayForm": "DLLWL",
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchGaps": [],
       "researchCheckedDate": "2026-12-14",
       "researchSources": [
-        "https://football-fixtures.co.uk/match/atalanta-vs-genoa-2026-12-14"
+        "https://football-fixtures.co.uk/match/atalanta-vs-genoa-2026-12-14",
+        "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095"
       ],
       "selection": "အတ္တလန်တာ",
       "selectionSide": "home",
@@ -105,6 +104,246 @@
       "specialChoiceRank": 1,
       "specialAnalysisParagraphs": [
         "အတ္တလန်တာနဲ့ ဂျီနိုအာတို့ဟာ အမှတ်ပေးဇယားမှာ နီးစပ်နေပေမယ့် ပွဲကို ထိန်းချုပ်တည်ဆောက်နိုင်စွမ်းနဲ့ ဂိုးရရှိနိုင်တဲ့ အခွင့်အရေးဖန်တီးမှုအရ ကွာခြားချက်ရှိပါတယ်။ အတ္တလန်တာက တစ်ပွဲပျမ်းမျှ ၁၃.၉ ကြိမ် ကန်သွင်းထားပြီး ဂျီနိုအာရဲ့ ၁၁.၆ ကြိမ်ထက် ပိုများသလို တိုက်စစ်ပိုင်း မျှော်မှန်းသွင်းဂိုးနှုန်းမှာလည်း ၁.၆၆ နဲ့ ၀.၉၉ ဆိုပြီး ကွာဟနေပါတယ်။ ဂျီနိုအာက ခံစစ်မှာ ပိုမိုစုစည်းကစားနိုင်သော်လည်း ဘောလုံးပိုင်ဆိုင်မှု ပျမ်းမျှ ၄၂ ရာခိုင်နှုန်းသာရှိပြီး အိမ်ရှင်ရဲ့ တိုက်စစ်ဆင်မှုအောက်မှာ အချိန်အတော်ကြာ ခုခံရနိုင်ပါတယ်။ အတ္တလန်တာအတွက်တော့ ရာစပါဒိုရီနဲ့ ကာနက်ဆက်ကီတို့ ဒဏ်ရာ၊ ဇာလက်စကီး ပွဲပယ်ပြဿနာတွေကြောင့် ဘောလုံးဆုံးရှုံးချိန် အမြန်ပြန်လည်စုစည်းနိုင်မှုက အရေးကြီးပါတယ်။ ဂျီနိုအာဘက်မှာ ကိုလံဘို မပါဝင်နိုင်တာက တိုက်စစ်ရွေးချယ်စရာ နည်းပါးစေပြီး အိမ်ရှင်ကို ဖိအားပေးဖို့ ပိုခက်ခဲနိုင်ပါတယ်။ နောက်ဆုံးလိဂ်ထိပ်တိုက်ပွဲတွေမှာ အတ္တလန်တာ အားသာခဲ့တဲ့အချက်နဲ့ လက်ရှိခြေစွမ်းကိုပါ ပေါင်းစပ်ကြည့်ရင် အတ္တလန်တာကို ရွေးချယ်ပါတယ်။"
+      ],
+      "homeLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Riga FC",
+          "teamGoals": 6,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "CL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Lazio",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Lecce",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Borac Banja Luka",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "CL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Inter",
+          "teamGoals": 4,
+          "opponentGoals": 4,
+          "result": "D",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homePlayed": 14,
+      "homeWins": 5,
+      "homeDraws": 4,
+      "homeLosses": 5,
+      "homeGoalsFor": 25,
+      "homeGoalsAgainst": 27,
+      "awayLastFive": [
+        {
+          "date": "2026-12-06",
+          "opponent": "Torino",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Inter",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Coppa Italy",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Inter",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Sassuolo",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Milan",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayPlayed": 14,
+      "awayWins": 5,
+      "awayDraws": 2,
+      "awayLosses": 7,
+      "awayGoalsFor": 15,
+      "awayGoalsAgainst": 22,
+      "specialHomeLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Riga FC",
+          "teamGoals": 6,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "CL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Lazio",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Lecce",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Borac Banja Luka",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "CL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Inter",
+          "teamGoals": 4,
+          "opponentGoals": 4,
+          "result": "D",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "specialAwayLastFive": [
+        {
+          "date": "2026-12-06",
+          "opponent": "Torino",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Inter",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Coppa Italy",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Inter",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Sassuolo",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Milan",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "competitionScope": "competitive matches"
+        }
       ]
     },
     {
@@ -150,10 +389,10 @@
       },
       "eligibleForPreview": true,
       "homeOdds": 1.41,
-      "drawOdds": 5,
-      "awayOdds": 8.2,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "drawOdds": 4.79,
+      "awayOdds": 7.81,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -179,15 +418,14 @@
       "homePoints": 24,
       "awayRank": 14,
       "awayPoints": 13,
-      "homeForm": "WWLWW",
-      "awayForm": "LLWLW",
-      "lastFiveScope": "Published form sequence; individual dated results not independently verified",
-      "researchGaps": [
-        "Individual dates/opponents for last five not verified"
-      ],
+      "homeForm": "WWWLW",
+      "awayForm": "WLWLL",
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchGaps": [],
       "researchCheckedDate": "2026-12-14",
       "researchSources": [
-        "https://football-fixtures.co.uk/match/juventus-vs-monza-2026-12-14"
+        "https://football-fixtures.co.uk/match/juventus-vs-monza-2026-12-14",
+        "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096"
       ],
       "selection": "ဂျူဗင်တပ်",
       "selectionSide": "home",
@@ -204,6 +442,246 @@
       "specialChoiceRank": 2,
       "specialAnalysisParagraphs": [
         "တူရင်မှာ ကစားမယ့် ဂျူဗင်တပ်နဲ့ မွန်ဇာပွဲက အသင်းနှစ်သင်းရဲ့ တိုက်စစ်ပိုင်းထက် ခံစစ်ကွာခြားချက်ကို ပိုမိုထင်ရှားစေနိုင်တဲ့ ပွဲစဉ်ဖြစ်ပါတယ်။ ဂျူဗင်တပ်ဟာ တစ်ပွဲပျမ်းမျှ ၁.၆၄ ဂိုးသွင်းပြီး ၁.၀၇ ဂိုးပေးထားချိန်မှာ မွန်ဇာက ၁.၅၇ ဂိုးသွင်းထားပေမယ့် ၂.၀၇ ဂိုးအထိ ခွင့်ပြုထားရပါတယ်။ ဂျူဗင်တပ်ရဲ့ မျှော်မှန်းပေးဂိုးနှုန်း ၀.၇၆ ဆိုတဲ့ အချက်ကလည်း ပြိုင်ဘက်ကို ဂိုးသွင်းခွင့် ကန့်သတ်နိုင်မှုကို ဖော်ပြနေပါတယ်။ မွန်ဇာဟာ ကိုမိုကို နှစ်ဂိုးပြတ်အနိုင်ရရှိထားပြီး တိုက်စစ်ပိုင်းကို လျှော့တွက်လို့မရပေမယ့် အဝေးကွင်းစွမ်းဆောင်ရည်ကို ပြန်လည်ထူထောင်ရမယ့် အသင်းဖြစ်ပါတယ်။ ဂျူဗင်တပ်မှာ ယီလ်ဒစ်ဇ်၊ သူရမ်တို့ ဒဏ်ရာပြဿနာကြောင့် ဖန်တီးမှုနဲ့ ကွင်းလယ်အပြောင်းအလဲတွေ ရှိလာနိုင်သလို မွန်ဇာဘက်ကလည်း ဘီရင်ဒယ်လီ မပါနိုင်တာကြောင့် တောင်ပံခံစစ်ကို ဂရုစိုက်ရပါမယ်။ အိမ်ရှင်အနေနဲ့ ဘောလုံးပိုင်ဆိုင်မှုကို အကျိုးရှိစွာအသုံးချပြီး မွန်ဇာကို ခံစစ်ဇုန်ထဲ ဖိထားနိုင်ရင် နိုင်ပွဲဆက်ဖို့ အလားအလာကောင်းတာကြောင့် ဂျူဗင်တပ်ကို ရွေးချယ်ပါတယ်။"
+      ],
+      "homeLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Hapoel Beer Sheva",
+          "teamGoals": 5,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "EL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Udinese",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Sassuolo",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Coppa Italy",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Como",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Omonia Nicosia",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "EL Group",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homePlayed": 14,
+      "homeWins": 7,
+      "homeDraws": 3,
+      "homeLosses": 4,
+      "homeGoalsFor": 23,
+      "homeGoalsAgainst": 15,
+      "awayLastFive": [
+        {
+          "date": "2026-12-05",
+          "opponent": "Como",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Roma",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "Fiorentina",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Atalanta",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Bologna",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayPlayed": 14,
+      "awayWins": 4,
+      "awayDraws": 1,
+      "awayLosses": 9,
+      "awayGoalsFor": 22,
+      "awayGoalsAgainst": 29,
+      "specialHomeLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Hapoel Beer Sheva",
+          "teamGoals": 5,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "EL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Udinese",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Sassuolo",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Coppa Italy",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Como",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Omonia Nicosia",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "EL Group",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "specialAwayLastFive": [
+        {
+          "date": "2026-12-05",
+          "opponent": "Como",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Roma",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "Fiorentina",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Atalanta",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Bologna",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Serie A",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "competitionScope": "competitive matches"
+        }
       ]
     },
     {
@@ -249,10 +727,10 @@
       },
       "eligibleForPreview": true,
       "homeOdds": 2.63,
-      "drawOdds": 3.24,
-      "awayOdds": 2.91,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "drawOdds": 3.17,
+      "awayOdds": 2.9,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -278,15 +756,14 @@
       "homePoints": 17,
       "awayRank": 16,
       "awayPoints": 13,
-      "homeForm": "WDWDD",
-      "awayForm": "LLLLD",
-      "lastFiveScope": "Published form sequence; individual dated results not independently verified",
-      "researchGaps": [
-        "Individual dates/opponents for last five not verified"
-      ],
+      "homeForm": "DDWDW",
+      "awayForm": "DLLLL",
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchGaps": [],
       "researchCheckedDate": "2026-12-14",
       "researchSources": [
-        "https://football-fixtures.co.uk/match/espanyol-vs-celta-vigo-2026-12-14"
+        "https://football-fixtures.co.uk/match/espanyol-vs-celta-vigo-2026-12-14",
+        "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094"
       ],
       "selection": "အက်စ်ပန်ညို",
       "selectionSide": "home",
@@ -299,7 +776,133 @@
       "previewV2SourcePreviewDate": "2026-12-14",
       "previewV2EditorialStatus": "AI editorial draft; sourced, no human review claimed",
       "previewStatus": "AI sourced editorial",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-04",
+          "opponent": "Deportivo Alaves",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Primera Division",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Getafe",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Primera Division",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Athletic Bilbao",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Primera Division",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Deportivo La Coruna",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Primera Division",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-10-30",
+          "opponent": "Villarreal",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Primera Division",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homePlayed": 15,
+      "homeWins": 4,
+      "homeDraws": 5,
+      "homeLosses": 6,
+      "homeGoalsFor": 16,
+      "homeGoalsAgainst": 16,
+      "awayLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Marseille",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "competition": "EL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Barcelona",
+          "teamGoals": 1,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Primera Division",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Villarreal",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Primera Division",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Bournemouth",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "EL Group",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Real Madrid",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Primera Division",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayPlayed": 15,
+      "awayWins": 2,
+      "awayDraws": 7,
+      "awayLosses": 6,
+      "awayGoalsFor": 13,
+      "awayGoalsAgainst": 18
     },
     {
       "fixtureId": "fc-20261214-04",
@@ -343,11 +946,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 1.43,
-      "drawOdds": 4.7,
-      "awayOdds": 6.15,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "homeOdds": 1.45,
+      "drawOdds": 4.71,
+      "awayOdds": 6.5,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -369,7 +972,145 @@
       "underOdds": 2.375,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "OFI Crete",
+          "teamGoals": 6,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "EL Group",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Nacional",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Primeira Liga",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Famalicao",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Primeira Liga",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Viktoria Plzen",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "EL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Torreense",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Portuguese Cup",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "WWWLW",
+      "homeRank": 2,
+      "homePlayed": 13,
+      "homeWins": 11,
+      "homeDraws": 1,
+      "homeLosses": 1,
+      "homeGoalsFor": 38,
+      "homeGoalsAgainst": 10,
+      "homePoints": 34,
+      "awayLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Brann Bergen",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "CL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Arouca",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "Primeira Liga",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Casa Pia",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "competition": "Primeira Liga",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "KuPS Kuopio",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "CL Group",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Vitoria Guimaraes",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Portuguese Cup",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "LWDWW",
+      "awayRank": 6,
+      "awayPlayed": 13,
+      "awayWins": 6,
+      "awayDraws": 3,
+      "awayLosses": 4,
+      "awayGoalsFor": 17,
+      "awayGoalsAgainst": 14,
+      "awayPoints": 21,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-05",
@@ -413,11 +1154,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 2.48,
-      "drawOdds": 3.36,
-      "awayOdds": 2.67,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "homeOdds": 2.45,
+      "drawOdds": 3.25,
+      "awayOdds": 2.71,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -439,7 +1180,145 @@
       "underOdds": 1.84,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-05",
+          "opponent": "Tenerife",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "competition": "Segunda Division",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Tenerife",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Copa del Rey",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Girona",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "Segunda Division",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Castellon",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Segunda Division",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-15",
+          "opponent": "Sabadell",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Segunda Division",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "DLWLW",
+      "homeRank": 15,
+      "homePlayed": 17,
+      "homeWins": 6,
+      "homeDraws": 3,
+      "homeLosses": 8,
+      "homeGoalsFor": 19,
+      "homeGoalsAgainst": 24,
+      "homePoints": 21,
+      "awayLastFive": [
+        {
+          "date": "2026-12-09",
+          "opponent": "Mallorca",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Segunda Division",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Real Oviedo",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Segunda Division",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Ponferradina",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Copa del Rey",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Las Palmas",
+          "teamGoals": 1,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Segunda Division",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Leganes",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Segunda Division",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "WWDLL",
+      "awayRank": 18,
+      "awayPlayed": 17,
+      "awayWins": 5,
+      "awayDraws": 2,
+      "awayLosses": 10,
+      "awayGoalsFor": 22,
+      "awayGoalsAgainst": 31,
+      "awayPoints": 17,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/eldense-fc-andorra-segunda-division-spain-960099"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-06",
@@ -483,11 +1362,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 3.64,
+      "homeOdds": 3.55,
       "drawOdds": 3.38,
-      "awayOdds": 1.98,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "awayOdds": 2.02,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -509,7 +1388,145 @@
       "underOdds": 1.89,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-04",
+          "opponent": "Dijon",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Ligue 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "Dunkerque",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Ligue 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Nancy",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Ligue 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-02",
+          "opponent": "Reims",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Ligue 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-10-23",
+          "opponent": "Annecy",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Ligue 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "DLLLL",
+      "homeRank": 16,
+      "homePlayed": 14,
+      "homeWins": 2,
+      "homeDraws": 6,
+      "homeLosses": 6,
+      "homeGoalsFor": 10,
+      "homeGoalsAgainst": 18,
+      "homePoints": 12,
+      "awayLastFive": [
+        {
+          "date": "2026-12-04",
+          "opponent": "Nantes",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "competition": "Ligue 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Lavallois",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Ligue 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Metz",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Ligue 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Annecy",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Ligue 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-10-26",
+          "opponent": "Red Star Paris",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Ligue 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "DLLWW",
+      "awayRank": 4,
+      "awayPlayed": 14,
+      "awayWins": 7,
+      "awayDraws": 4,
+      "awayLosses": 3,
+      "awayGoalsFor": 19,
+      "awayGoalsAgainst": 11,
+      "awayPoints": 25,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/sochaux-montpellier-ligue-2-france-960100"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-07",
@@ -553,11 +1570,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 5.45,
-      "drawOdds": 4.55,
+      "homeOdds": 6.01,
+      "drawOdds": 4.7,
       "awayOdds": 1.49,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -579,7 +1596,145 @@
       "underOdds": 1.61,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-05",
+          "opponent": "Konyaspor",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Super Lig",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Amed SFK",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Super Lig",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Genclerbirligi",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Super Lig",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Kasimpasa",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Super Lig",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-01",
+          "opponent": "Trabzonspor",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Super Lig",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "LLLLL",
+      "homeRank": 17,
+      "homePlayed": 14,
+      "homeWins": 2,
+      "homeDraws": 2,
+      "homeLosses": 10,
+      "homeGoalsFor": 10,
+      "homeGoalsAgainst": 24,
+      "homePoints": 8,
+      "awayLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Bayer Leverkusen",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "EL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Samsunspor",
+          "teamGoals": 6,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "Super Lig",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Galatasaray",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "competition": "Super Lig",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Hapoel Beer Sheva",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "EL Group",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Konyaspor",
+          "teamGoals": 4,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "Super Lig",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "LWDWW",
+      "awayRank": 4,
+      "awayPlayed": 14,
+      "awayWins": 9,
+      "awayDraws": 2,
+      "awayLosses": 3,
+      "awayGoalsFor": 34,
+      "awayGoalsAgainst": 17,
+      "awayPoints": 29,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-08",
@@ -623,11 +1778,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 1.29,
-      "drawOdds": 5.25,
-      "awayOdds": 6.5,
-      "oddsProvider": "Sky Bet via ITV OddsFinder",
-      "oddsSourceUrl": "https://www.itvoddsfinder.com/event/3f4ced13-1cd1-407a-bdf8-b4a689aa9562/fc-nordsjaelland-v-lyngby",
+      "homeOdds": 1.3,
+      "drawOdds": 5.3,
+      "awayOdds": 7.81,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -644,7 +1799,145 @@
           "sourceUrl": "owner-upload:14(2).pdf"
         }
       },
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Hajduk Split",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "CL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Lyngby",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Superliga",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Lyngby",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Danish Cup",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Odense",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Superliga",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Panathinaikos",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "CL Group",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "WDLLW",
+      "homeRank": 4,
+      "homePlayed": 17,
+      "homeWins": 7,
+      "homeDraws": 6,
+      "homeLosses": 4,
+      "homeGoalsFor": 32,
+      "homeGoalsAgainst": 20,
+      "homePoints": 27,
+      "awayLastFive": [
+        {
+          "date": "2026-12-06",
+          "opponent": "FC Nordsjaelland",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Superliga",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "FC Nordsjaelland",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Danish Cup",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Viborg",
+          "teamGoals": 2,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Superliga",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "AGF Aarhus",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Superliga",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Silkeborg",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Superliga",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "DWLLL",
+      "awayRank": 11,
+      "awayPlayed": 17,
+      "awayWins": 2,
+      "awayDraws": 6,
+      "awayLosses": 9,
+      "awayGoalsFor": 22,
+      "awayGoalsAgainst": 35,
+      "awayPoints": 12,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/fc-nordsjaelland-lyngby-danish-cup-denmark-960122"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-09",
@@ -688,11 +1981,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 2.02,
-      "drawOdds": 3.5,
-      "awayOdds": 3.28,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "homeOdds": 2.04,
+      "drawOdds": 3.48,
+      "awayOdds": 3.32,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -714,7 +2007,145 @@
       "underOdds": 1.95,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-06",
+          "opponent": "Jagiellonia Bialystok",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Ekstraklasa",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Rakow Czestochowa",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Ekstraklasa",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Korona Kielce",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Ekstraklasa",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Slask Wroclaw",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Ekstraklasa",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Wisla Plock",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Ekstraklasa",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "LWWDD",
+      "homeRank": 6,
+      "homePlayed": 17,
+      "homeWins": 8,
+      "homeDraws": 4,
+      "homeLosses": 5,
+      "homeGoalsFor": 28,
+      "homeGoalsAgainst": 22,
+      "homePoints": 28,
+      "awayLastFive": [
+        {
+          "date": "2026-12-04",
+          "opponent": "Wisla Krakow",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Ekstraklasa",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Widzew Lodz",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Ekstraklasa",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Gornik Zabrze",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Ekstraklasa",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Lech Poznan",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Ekstraklasa",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-02",
+          "opponent": "Korona Kielce",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Ekstraklasa",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "WLWDW",
+      "awayRank": 4,
+      "awayPlayed": 17,
+      "awayWins": 8,
+      "awayDraws": 5,
+      "awayLosses": 4,
+      "awayGoalsFor": 21,
+      "awayGoalsAgainst": 19,
+      "awayPoints": 29,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-10",
@@ -758,11 +2189,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 1.85,
-      "drawOdds": 4,
-      "awayOdds": 3.38,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "homeOdds": 1.83,
+      "drawOdds": 3.93,
+      "awayOdds": 3.35,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -785,7 +2216,145 @@
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
       "fixtureVerificationNote": "PDF schedule retained; one public fixture source lists postponement, status requires reconfirmation.",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Jong PSV",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Eerste Divisie",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Heracles Almelo",
+          "teamGoals": 0,
+          "opponentGoals": 7,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "FC Utrecht",
+          "teamGoals": 2,
+          "opponentGoals": 5,
+          "result": "L",
+          "competition": "KNVB Cup",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Jong FC Utrecht",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "NAC Breda",
+          "teamGoals": 2,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "WLLLL",
+      "homeRank": 7,
+      "homePlayed": 18,
+      "homeWins": 9,
+      "homeDraws": 1,
+      "homeLosses": 8,
+      "homeGoalsFor": 32,
+      "homeGoalsAgainst": 39,
+      "homePoints": 28,
+      "awayLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Vitesse Arnhem",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "Jong FC Utrecht",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Eerste Divisie",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "FC Dordrecht",
+          "teamGoals": 5,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Eerste Divisie",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Almere City FC",
+          "teamGoals": 1,
+          "opponentGoals": 6,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "FC Volendam",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "LWWLL",
+      "awayRank": 18,
+      "awayPlayed": 18,
+      "awayWins": 5,
+      "awayDraws": 3,
+      "awayLosses": 10,
+      "awayGoalsFor": 34,
+      "awayGoalsAgainst": 43,
+      "awayPoints": 18,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/fc-emmen-helmond-sport-eerste-divisie-netherlands-960101"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-11",
@@ -829,11 +2398,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 1.69,
-      "drawOdds": 4.2,
-      "awayOdds": 3.92,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "homeOdds": 1.7,
+      "drawOdds": 4.04,
+      "awayOdds": 3.75,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -856,7 +2425,145 @@
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
       "fixtureVerificationNote": "PDF schedule retained; one public fixture source lists postponement, status requires reconfirmation.",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Heracles Almelo",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "NAC Breda",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Jong Ajax",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Roda JC Kerkrade",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Helmond Sport",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "LWLLW",
+      "homeRank": 12,
+      "homePlayed": 18,
+      "homeWins": 8,
+      "homeDraws": 1,
+      "homeLosses": 9,
+      "homeGoalsFor": 36,
+      "homeGoalsAgainst": 33,
+      "homePoints": 25,
+      "awayLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "TOP Oss",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Roda JC Kerkrade",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Eerste Divisie",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "RKC Waalwijk",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "Eerste Divisie",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "VVV-Venlo",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Eerste Divisie",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Jong Ajax",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Eerste Divisie",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "LWWWL",
+      "awayRank": 17,
+      "awayPlayed": 18,
+      "awayWins": 6,
+      "awayDraws": 2,
+      "awayLosses": 10,
+      "awayGoalsFor": 24,
+      "awayGoalsAgainst": 36,
+      "awayPoints": 20,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/fc-volendam-fc-eindhoven-eerste-divisie-netherlands-960102"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-12",
@@ -901,10 +2608,10 @@
       },
       "eligibleForPreview": false,
       "homeOdds": 2.1,
-      "drawOdds": 3.32,
-      "awayOdds": 3.24,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "drawOdds": 3.29,
+      "awayOdds": 3.23,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -926,7 +2633,145 @@
       "underOdds": 1.86,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-07",
+          "opponent": "Dinamo Bucuresti",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Liga I",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "UTA Arad",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Liga I",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "CFR Cluj",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Liga I",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-09",
+          "opponent": "FC Botosani",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "competition": "Liga I",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-01",
+          "opponent": "Sepsi Sfantu",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "competition": "Liga I",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "LWLDD",
+      "homeRank": 13,
+      "homePlayed": 18,
+      "homeWins": 3,
+      "homeDraws": 7,
+      "homeLosses": 8,
+      "homeGoalsFor": 20,
+      "homeGoalsAgainst": 29,
+      "homePoints": 16,
+      "awayLastFive": [
+        {
+          "date": "2026-12-06",
+          "opponent": "Universitatea Craiova",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Liga I",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Sepsi Sfantu",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Cupa Romaniei",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Arges Pitesti",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Liga I",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Dinamo Bucuresti",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Liga I",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "UTA Arad",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Liga I",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "LWLWW",
+      "awayRank": 7,
+      "awayPlayed": 18,
+      "awayWins": 9,
+      "awayDraws": 3,
+      "awayLosses": 6,
+      "awayGoalsFor": 21,
+      "awayGoalsAgainst": 20,
+      "awayPoints": 30,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/otelul-galati-petrolul-ploiesti-liga-i-romania-960114"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-13",
@@ -970,11 +2815,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 1.97,
-      "drawOdds": 3.3,
-      "awayOdds": 3.78,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "homeOdds": 2,
+      "drawOdds": 3.33,
+      "awayOdds": 3.69,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -996,7 +2841,145 @@
       "underOdds": 1.727,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-06",
+          "opponent": "Asteras Tripolis",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Super League",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "AEL Larissa",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Greek Cup",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Kalamata FC",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Super League",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "PAOK Thessaloniki",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "competition": "Super League",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Volos FC",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Super League",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "WWDLW",
+      "homeRank": 8,
+      "homePlayed": 13,
+      "homeWins": 5,
+      "homeDraws": 3,
+      "homeLosses": 5,
+      "homeGoalsFor": 21,
+      "homeGoalsAgainst": 22,
+      "homePoints": 18,
+      "awayLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Benfica",
+          "teamGoals": 1,
+          "opponentGoals": 6,
+          "result": "L",
+          "competition": "EL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Iraklis Thessaloniki",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Super League",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Volos FC",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Greek Cup",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Levadiakos",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Super League",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Anderlecht",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "EL Group",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "LWWWL",
+      "awayRank": 6,
+      "awayPlayed": 13,
+      "awayWins": 7,
+      "awayDraws": 2,
+      "awayLosses": 4,
+      "awayGoalsFor": 17,
+      "awayGoalsAgainst": 14,
+      "awayPoints": 23,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/kifisia-ofi-crete-super-league-greece-960110"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-14",
@@ -1040,11 +3023,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 2.2,
-      "drawOdds": 3.26,
-      "awayOdds": 2.8,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "homeOdds": 2.21,
+      "drawOdds": 3.29,
+      "awayOdds": 2.85,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -1066,7 +3049,145 @@
       "underOdds": 1.99,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-05",
+          "opponent": "Lechia Gdansk",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "First League",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "GKS Tychy",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Polish Cup",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Unia Skierniewice",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "First League",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Puszcza Niepolomice",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "First League",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Termalica N.",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "First League",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "WLLLD",
+      "homeRank": 17,
+      "homePlayed": 17,
+      "homeWins": 4,
+      "homeDraws": 6,
+      "homeLosses": 7,
+      "homeGoalsFor": 18,
+      "homeGoalsAgainst": 22,
+      "homePoints": 18,
+      "awayLastFive": [
+        {
+          "date": "2026-12-06",
+          "opponent": "Warta Poznan",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "First League",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Termalica N.",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "First League",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Polonia Bytom",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "First League",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "LKS Lodz",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "First League",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-02",
+          "opponent": "Puszcza Niepolomice",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "First League",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "WLWLD",
+      "awayRank": 12,
+      "awayPlayed": 17,
+      "awayWins": 7,
+      "awayDraws": 3,
+      "awayLosses": 7,
+      "awayGoalsFor": 24,
+      "awayGoalsAgainst": 27,
+      "awayPoints": 24,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/chrobry-glogow-stal-rzeszow-first-league-poland-960145"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-15",
@@ -1110,11 +3231,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 2,
-      "drawOdds": 3.42,
-      "awayOdds": 3.4,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "homeOdds": 1.96,
+      "drawOdds": 3.31,
+      "awayOdds": 3.32,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -1136,7 +3257,145 @@
       "underOdds": 1.88,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-06",
+          "opponent": "Lusitania",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "AVS Futebol SAD",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Penafiel",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Farense",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Chaves",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "DWDWW",
+      "homeRank": 4,
+      "homePlayed": 13,
+      "homeWins": 7,
+      "homeDraws": 4,
+      "homeLosses": 2,
+      "homeGoalsFor": 18,
+      "homeGoalsAgainst": 10,
+      "homePoints": 25,
+      "awayLastFive": [
+        {
+          "date": "2026-12-06",
+          "opponent": "Farense",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Lusitania",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Feirense",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "AVS Futebol SAD",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-01",
+          "opponent": "Academica Coimbra",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "LLDDW",
+      "awayRank": 11,
+      "awayPlayed": 13,
+      "awayWins": 4,
+      "awayDraws": 4,
+      "awayLosses": 5,
+      "awayGoalsFor": 15,
+      "awayGoalsAgainst": 16,
+      "awayPoints": 16,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/benfica-b-vizela-liga-portugal-2-960146"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-16",
@@ -1180,11 +3439,11 @@
         "currentGoalTotalOdds": ""
       },
       "eligibleForPreview": false,
-      "homeOdds": 2.62,
-      "drawOdds": 3.22,
-      "awayOdds": 2.54,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
+      "homeOdds": 2.58,
+      "drawOdds": 3.13,
+      "awayOdds": 2.47,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
         "vipInternet": {
@@ -1206,7 +3465,145 @@
       "underOdds": 1.78,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-14",
       "totalsOddsProvider": "24score",
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-06",
+          "opponent": "Portimonense",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Porto B",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Estoril Praia",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "Portuguese Cup",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-15",
+          "opponent": "Amarante",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Leixoes",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "DDWDD",
+      "homeRank": 16,
+      "homePlayed": 13,
+      "homeWins": 1,
+      "homeDraws": 8,
+      "homeLosses": 4,
+      "homeGoalsFor": 16,
+      "homeGoalsAgainst": 19,
+      "homePoints": 11,
+      "awayLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Real Sociedad",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "EL Group",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Sporting CP B",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Academica Coimbra",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Celtic",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "EL Group",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Benfica",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Portuguese Cup",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "LWDLL",
+      "awayRank": 13,
+      "awayPlayed": 12,
+      "awayWins": 3,
+      "awayDraws": 5,
+      "awayLosses": 4,
+      "awayGoalsFor": 13,
+      "awayGoalsAgainst": 15,
+      "awayPoints": 14,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/felgueiras-1932-torreense-liga-portugal-2-960147"
+      ],
+      "researchGaps": []
     },
     {
       "fixtureId": "fc-20261214-17",
@@ -1252,8 +3649,8 @@
       "eligibleForPreview": false,
       "homeOdds": 1.79,
       "drawOdds": 3.45,
-      "awayOdds": 3.85,
-      "oddsProvider": "TipsterArea",
+      "awayOdds": 3.87,
+      "oddsProvider": "TipsterArea pre-match multi-bookmaker average",
       "oddsSourceUrl": "https://tipsterarea.com/matches/date-14-12-2026",
       "oddsVerifiedDate": "2026-12-14",
       "tipPredictions": {
@@ -1271,7 +3668,145 @@
           "sourceUrl": "owner-upload:14(2).pdf"
         }
       },
-      "specialChoice": false
+      "specialChoice": false,
+      "homeLastFive": [
+        {
+          "date": "2026-12-07",
+          "opponent": "Uniao Leiria",
+          "teamGoals": 4,
+          "opponentGoals": 2,
+          "result": "W",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Tondela",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Maritimo",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "competition": "Portuguese Cup",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-15",
+          "opponent": "Leixoes",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Penafiel",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "homeForm": "WDDLL",
+      "homeRank": 15,
+      "homePlayed": 13,
+      "homeWins": 3,
+      "homeDraws": 3,
+      "homeLosses": 7,
+      "homeGoalsFor": 16,
+      "homeGoalsAgainst": 26,
+      "homePoints": 12,
+      "awayLastFive": [
+        {
+          "date": "2026-12-05",
+          "opponent": "Academica Coimbra",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Felgueiras 1932",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Portimonense",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Amarante",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "competition": "Liga Portugal 2",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148",
+          "competitionScope": "competitive matches"
+        },
+        {
+          "date": "2026-10-25",
+          "opponent": "Uniao Leiria",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "competition": "Liga Portugal 2",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148",
+          "competitionScope": "competitive matches"
+        }
+      ],
+      "awayForm": "LDLLD",
+      "awayRank": 18,
+      "awayPlayed": 12,
+      "awayWins": 2,
+      "awayDraws": 3,
+      "awayLosses": 7,
+      "awayGoalsFor": 13,
+      "awayGoalsAgainst": 24,
+      "awayPoints": 9,
+      "lastFiveScope": "Latest completed competitive fixtures from match source; team perspective, newest first",
+      "researchCheckedDate": "2026-12-14",
+      "researchSources": [
+        "https://tipsterarea.com/match/chaves-porto-b-liga-portugal-2-960148"
+      ],
+      "researchGaps": []
     }
   ]
 }
