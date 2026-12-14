@@ -84,7 +84,7 @@
   if(mode==="results"){
    for(const m of filtered.filter(validFinal))scenes.push(scene(++next,"result",m,5.2*factor));
   }else if(mode==="previews"){
-   for(const m of filtered.filter(m=>String(m.dailyPreviewText||"").trim())){
+   for(const m of filtered.filter(m=>m.eligibleForPreview===true&&String(m.dailyPreviewText||"").trim())){
     const fitted=fitPreview(ctx,m.dailyPreviewText);
     // Reading time grows with the complete article, including Burmese without spaces.
     const reading=Math.max(16,graphemes(m.dailyPreviewText).length/18);
@@ -329,7 +329,7 @@
    const r=await fetchJson("./data/today.json");
    if(r.reportDate!==key||r.published!==true||r.fixtureSnapshot||!Array.isArray(r.matches))
     throw Error("ဒီနေ့ Approved Preview ဒေတာ မတင်ရသေးပါ");
-   return {date:key,matches:r.matches.filter(m=>String(m.dailyPreviewText||"").trim())};
+   return {date:key,matches:r.matches.filter(m=>m.eligibleForPreview===true&&String(m.dailyPreviewText||"").trim())};
   }
   const r=await fetchJson("./data/odds/"+key+".json");
   if(r.reportDate!==key||!Array.isArray(r.matches))throw Error("ဒီနေ့ ပေါက်ကြေးဒေတာ မရသေးပါ");
