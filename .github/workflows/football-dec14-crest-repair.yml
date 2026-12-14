@@ -1,0 +1,36 @@
+name: Dec 14 verified local PNG crest repair
+on:
+  push:
+    branches: [football-daily-render]
+    paths: ['.github/workflows/football-dec14-crest-repair.yml']
+permissions:
+  contents: write
+concurrency:
+  group: football-dec14-crest-repair
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: football-daily-render
+          fetch-depth: 1
+      - name: Download authentic PNG assets and normalize same-origin references
+        run: python3 football-daily/scripts/cache_20261214_crests.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify asset bytes, league aliases, and all brand export contracts
+        run: |
+          node football-daily/scripts/validate_export_assets.cjs football-daily 2026-12-14
+          node --test football-daily/tests/brand-png-daily-contract.test.cjs
+      - name: Publish only verified crest repair
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add football-daily/assets football-daily/data/today.json football-daily/data/odds/2026-12-14.json football-daily/main-export-logos.js football-daily/brand-export-data.js football-daily/ykz-family football-daily/kmm-sport-hub football-daily/ko-thet-family football-daily/bw-sport football-daily/future-code-journal football-daily/tests/brand-png-daily-contract.test.cjs
+          git diff --cached --quiet && exit 0
+          git commit -m 'Fix Dec 14 local crests and PNG export contracts'
+          git push origin HEAD:football-daily-render
