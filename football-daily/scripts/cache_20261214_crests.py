@@ -22,6 +22,7 @@ def validate(p):
  w,h=struct.unpack(">II",b[16:24]); assert 20<=w<=3000 and 20<=h<=3000,(str(p),w,h)
 def download(item):
  url,local=item
+ if url=="https://media.api-sports.io/football/teams/3483.png":url="https://www.chrobry-glogow.pl/klub/herby/chrobry-glogow-herb-RGB.png"
  p=root/local.lstrip("/")
  p.parent.mkdir(parents=True,exist_ok=True)
  subprocess.run(["curl","--fail","--location","--silent","--show-error","--retry","2","--max-time","35",url,"-o",str(p)],check=True)

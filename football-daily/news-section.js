@@ -174,7 +174,7 @@
   ctx.restore();
   ctx.strokeStyle=trim;ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(x+54,y);ctx.lineTo(x-8,y+180);ctx.lineTo(x-40,y+h);ctx.stroke();
   // Verified archival imagery must never be presented as a photo of this news event.
-  if(s.photoVerification?.kind==="archive-photo"){
+  if(["archive-photo","licensed-archive-photo"].includes(s.photoVerification?.kind)){
    ctx.save();
    const tagX=x+76,tagY=y+20,tagW=255,tagH=59;
    ctx.fillStyle="rgba(6,16,26,.92)";ctx.fillRect(tagX,tagY,tagW,tagH);

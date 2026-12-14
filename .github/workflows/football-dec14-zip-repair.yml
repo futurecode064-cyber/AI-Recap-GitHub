@@ -1,0 +1,39 @@
+name: Dec 14 ZIP photo and crest repair
+on:
+  push:
+    branches: [football-daily-render]
+    paths: ['.github/workflows/football-dec14-zip-repair.yml']
+permissions:
+  contents: write
+concurrency:
+  group: football-dec14-zip-repair
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: football-daily-render
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify and publish authentic club crests
+        run: |
+          python3 football-daily/scripts/cache_20261214_crests.py
+          node football-daily/scripts/validate_export_assets.cjs football-daily 2026-12-14
+          node --test football-daily/tests/brand-png-daily-contract.test.cjs
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add football-daily
+          if ! git diff --cached --quiet; then git commit -m 'Fix verified local club crests and PNG pipeline'; git push origin HEAD:football-daily-render; fi
+      - name: Verify licensed news photos and publish
+        if: always()
+        run: |
+          python3 football-daily/scripts/cache_20261214_news_photos.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add football-daily/assets/editorial-photos/2026-12-14 football-daily/data/news/latest.json football-daily/data/news/archive/2026-12-14.json
+          if ! git diff --cached --quiet; then git commit -m 'Attach licensed archive news photos with explicit disclosure'; git push origin HEAD:football-daily-render; fi
