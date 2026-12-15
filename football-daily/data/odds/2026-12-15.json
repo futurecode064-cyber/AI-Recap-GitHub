@@ -3,9 +3,52 @@
   "published": true,
   "timezone": "Asia/Yangon",
   "sourcePDF": "15(4).pdf",
-  "sourceRows": 16,
-  "currentPricesAvailable": false,
+  "sourceRows": 17,
+  "currentPricesAvailable": true,
   "matches": [
+    {
+      "fixtureId": "fc-20261215-17",
+      "pdfRow": 1,
+      "sourcePage": 1,
+      "sourcePDF": "15 စျေး(2).pdf",
+      "league": "Carabao Cup",
+      "leagueCode": "eng.cup",
+      "leagueDisplay": "အင်္ဂလန် ကာရာဘောင်းဖလား",
+      "home": "မန်စီးတီး",
+      "away": "ဘရတ်ဖို့ဒ်",
+      "homeDisplay": "မန်စီးတီး",
+      "awayDisplay": "ဘရတ်ဖို့ဒ်",
+      "upperTeam": "မန်စီးတီး",
+      "bodyOdds": "3+90",
+      "goalTotalOdds": "4+15",
+      "currentBodyOdds": "3+90",
+      "currentGoalTotalOdds": "4+15",
+      "internetPrediction": "3-0",
+      "pdfLastColumn": "3-0",
+      "sourceKickoff": "02:30",
+      "kickoff": "02:30",
+      "kickoffCalendarDate": "2026-12-16",
+      "kickoffDate": "2026-12-16",
+      "nightEditorialDate": "2026-12-15",
+      "kickoffDisplay": "2:30 AM",
+      "kickoffUtc": "2026-12-15T20:00:00.000Z",
+      "status": "scheduled",
+      "canonicalHome": "Manchester City",
+      "canonicalAway": "Bradford City",
+      "homeTeamId": "382",
+      "awayTeamId": "387",
+      "homeCrestUrl": "/assets/team-logos/2026-12-05/382.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-04/387.png",
+      "leagueLogoUrl": "/assets/league-logos/eng.cup.png",
+      "myanmarOdds": {
+        "upperTeam": "မန်စီးတီး",
+        "bodyOdds": "3+90",
+        "goalTotalOdds": "4+15",
+        "currentBodyOdds": "3+90",
+        "currentGoalTotalOdds": "4+15"
+      },
+      "eligibleForPreview": false
+    },
     {
       "fixtureId": "fc-20261215-01",
       "pdfRow": 1,
@@ -21,8 +64,8 @@
       "upperTeam": "ဘိုလော့နာ",
       "bodyOdds": "1+20",
       "goalTotalOdds": "3+85",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+30",
+      "currentGoalTotalOdds": "3+90",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:30",
@@ -44,8 +87,8 @@
         "upperTeam": "ဘိုလော့နာ",
         "bodyOdds": "1+20",
         "goalTotalOdds": "3+85",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+30",
+        "currentGoalTotalOdds": "3+90"
       },
       "eligibleForPreview": true
     },
@@ -64,8 +107,8 @@
       "upperTeam": "မာလာဂါ",
       "bodyOdds": "-70",
       "goalTotalOdds": "3+45",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-40",
+      "currentGoalTotalOdds": "3+50",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "00:30",
@@ -87,8 +130,8 @@
         "upperTeam": "မာလာဂါ",
         "bodyOdds": "-70",
         "goalTotalOdds": "3+45",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-40",
+        "currentGoalTotalOdds": "3+50"
       },
       "eligibleForPreview": true
     },
@@ -107,8 +150,8 @@
       "upperTeam": "ဘက်တစ်",
       "bodyOdds": "1-70",
       "goalTotalOdds": "3+20",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-70",
+      "currentGoalTotalOdds": "3+10",
       "internetPrediction": "0-2",
       "pdfLastColumn": "0-2",
       "sourceKickoff": "00:30",
@@ -130,8 +173,8 @@
         "upperTeam": "ဘက်တစ်",
         "bodyOdds": "1-70",
         "goalTotalOdds": "3+20",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-70",
+        "currentGoalTotalOdds": "3+10"
       },
       "eligibleForPreview": true
     },
@@ -150,8 +193,8 @@
       "upperTeam": "ဗီလာရီးရဲလ်",
       "bodyOdds": "1-70",
       "goalTotalOdds": "3-10",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-75",
+      "currentGoalTotalOdds": "3-20",
       "internetPrediction": "2-2",
       "pdfLastColumn": "2-2",
       "sourceKickoff": "02:30",
@@ -173,8 +216,8 @@
         "upperTeam": "ဗီလာရီးရဲလ်",
         "bodyOdds": "1-70",
         "goalTotalOdds": "3-10",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-75",
+        "currentGoalTotalOdds": "3-20"
       },
       "eligibleForPreview": true
     },
@@ -193,8 +236,8 @@
       "upperTeam": "ဆီဗီလာ",
       "bodyOdds": "1-30",
       "goalTotalOdds": "3+5",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+15",
+      "currentGoalTotalOdds": "3=",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "02:30",
@@ -216,8 +259,8 @@
         "upperTeam": "ဆီဗီလာ",
         "bodyOdds": "1-30",
         "goalTotalOdds": "3+5",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+15",
+        "currentGoalTotalOdds": "3="
       },
       "eligibleForPreview": true
     },
@@ -236,8 +279,8 @@
       "upperTeam": "ဘာစီလိုနာ",
       "bodyOdds": "3+80",
       "goalTotalOdds": "4+5",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "3+30",
+      "currentGoalTotalOdds": "4-60",
       "internetPrediction": "0-4",
       "pdfLastColumn": "0-4",
       "sourceKickoff": "02:30",
@@ -259,8 +302,8 @@
         "upperTeam": "ဘာစီလိုနာ",
         "bodyOdds": "3+80",
         "goalTotalOdds": "4+5",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "3+30",
+        "currentGoalTotalOdds": "4-60"
       },
       "eligibleForPreview": true
     },
@@ -279,8 +322,8 @@
       "upperTeam": "ခူဘာ",
       "bodyOdds": "1-95",
       "goalTotalOdds": "3-70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-100",
+      "currentGoalTotalOdds": "3-60",
       "internetPrediction": "2-2",
       "pdfLastColumn": "2-2",
       "sourceKickoff": "21:20",
@@ -302,8 +345,8 @@
         "upperTeam": "ခူဘာ",
         "bodyOdds": "1-95",
         "goalTotalOdds": "3-70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-100",
+        "currentGoalTotalOdds": "3-60"
       },
       "eligibleForPreview": false
     },
@@ -322,8 +365,8 @@
       "upperTeam": "ဂျီဒါ",
       "bodyOdds": "1-90",
       "goalTotalOdds": "3-65",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-70",
+      "currentGoalTotalOdds": "3-45",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "00:00",
@@ -345,8 +388,8 @@
         "upperTeam": "ဂျီဒါ",
         "bodyOdds": "1-90",
         "goalTotalOdds": "3-65",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-70",
+        "currentGoalTotalOdds": "3-45"
       },
       "eligibleForPreview": false
     },
@@ -365,8 +408,8 @@
       "upperTeam": "မီတန်",
       "bodyOdds": "-65",
       "goalTotalOdds": "3-45",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-70",
+      "currentGoalTotalOdds": "3-40",
       "internetPrediction": "2-2",
       "pdfLastColumn": "2-2",
       "sourceKickoff": "02:15",
@@ -388,8 +431,8 @@
         "upperTeam": "မီတန်",
         "bodyOdds": "-65",
         "goalTotalOdds": "3-45",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-70",
+        "currentGoalTotalOdds": "3-40"
       },
       "eligibleForPreview": false
     },
@@ -408,8 +451,8 @@
       "upperTeam": "အောက်စဖို့ဒ်",
       "bodyOdds": "-55",
       "goalTotalOdds": "3+25",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-60",
+      "currentGoalTotalOdds": "3+40",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "02:15",
@@ -431,8 +474,8 @@
         "upperTeam": "အောက်စဖို့ဒ်",
         "bodyOdds": "-55",
         "goalTotalOdds": "3+25",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-60",
+        "currentGoalTotalOdds": "3+40"
       },
       "eligibleForPreview": false
     },
@@ -451,8 +494,8 @@
       "upperTeam": "ပီတာဘရော့",
       "bodyOdds": "-55",
       "goalTotalOdds": "3+85",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-40",
+      "currentGoalTotalOdds": "3+100",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:15",
@@ -474,8 +517,8 @@
         "upperTeam": "ပီတာဘရော့",
         "bodyOdds": "-55",
         "goalTotalOdds": "3+85",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-40",
+        "currentGoalTotalOdds": "3+100"
       },
       "eligibleForPreview": false
     },
@@ -494,8 +537,8 @@
       "upperTeam": "ဂွာနာ",
       "bodyOdds": "-20",
       "goalTotalOdds": "2-5",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-30",
+      "currentGoalTotalOdds": "2=",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "21:30",
@@ -517,8 +560,8 @@
         "upperTeam": "ဂွာနာ",
         "bodyOdds": "-20",
         "goalTotalOdds": "2-5",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-30",
+        "currentGoalTotalOdds": "2="
       },
       "eligibleForPreview": false
     },
@@ -537,8 +580,8 @@
       "upperTeam": "အလက်ဇန်ဒရီးယား",
       "bodyOdds": "-20",
       "goalTotalOdds": "2=",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-5",
+      "currentGoalTotalOdds": "2+10",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "00:30",
@@ -560,8 +603,8 @@
         "upperTeam": "အလက်ဇန်ဒရီးယား",
         "bodyOdds": "-20",
         "goalTotalOdds": "2=",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-5",
+        "currentGoalTotalOdds": "2+10"
       },
       "eligibleForPreview": false
     },
@@ -580,8 +623,8 @@
       "upperTeam": "ဆာရာမီကာ",
       "bodyOdds": "-30",
       "goalTotalOdds": "2-40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-40",
+      "currentGoalTotalOdds": "2-35",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "00:30",
@@ -603,8 +646,8 @@
         "upperTeam": "ဆာရာမီကာ",
         "bodyOdds": "-30",
         "goalTotalOdds": "2-40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-40",
+        "currentGoalTotalOdds": "2-35"
       },
       "eligibleForPreview": false
     },
@@ -623,8 +666,8 @@
       "upperTeam": "ပေါ့ဗေးလ်",
       "bodyOdds": "-65",
       "goalTotalOdds": "2-90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-60",
+      "currentGoalTotalOdds": "2-80",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "02:15",
@@ -646,8 +689,8 @@
         "upperTeam": "ပေါ့ဗေးလ်",
         "bodyOdds": "-65",
         "goalTotalOdds": "2-90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-60",
+        "currentGoalTotalOdds": "2-80"
       },
       "eligibleForPreview": false
     },
@@ -666,8 +709,8 @@
       "upperTeam": "ဒန်ဖာလိုင်း",
       "bodyOdds": "2+80",
       "goalTotalOdds": "3+40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+90",
+      "currentGoalTotalOdds": "3+20",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "02:15",
@@ -689,10 +732,12 @@
         "upperTeam": "ဒန်ဖာလိုင်း",
         "bodyOdds": "2+80",
         "goalTotalOdds": "3+40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+90",
+        "currentGoalTotalOdds": "3+20"
       },
       "eligibleForPreview": false
     }
-  ]
+  ],
+  "currentOddsSourcePDF": "15 စျေး(2).pdf",
+  "currentOddsSourceSha256": "38378a5850a5b0ab0ded7046376e1bf78aba35e6d7240c721cabe3a188234e33"
 }
