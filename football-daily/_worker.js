@@ -1156,6 +1156,67 @@ async function fcNotifyApi(request,env,path){
 
 // Fixed team crest relay: only the listed ESPN team IDs, no caller-controlled host or path.
 async function serveTeamCrest(request, path){
+ // Fixed-source December 15 PNG relay: no user-supplied upstream URLs.
+ const dec15Crests={
+  "/api/team-crest/dec15-league-scottish-championship.png": [
+    "https://spfl.co.uk/cms-content/images/shares/leagues/WH-SPFL-Championship-274.png"
+  ],
+  "/api/team-crest/dec15-ceramica-cleopatra.png": [
+    "https://assets.footylogos.com/logos/ceramica-cleopatra-fc/ceramica-cleopatra-fc-logo-footylogos.png",
+    "https://www.footylogos.com/dls/logo/rgba-v1/ceramica-cleopatra-fc.png"
+  ],
+  "/api/team-crest/dec15-ittihad-alexandria.png": [
+    "https://assets.footylogos.com/logos/ittihad-alexandria/ittihad-alexandria-logo-footylogos.png",
+    "https://www.footylogos.com/dls/logo/rgba-v1/ittihad-alexandria.png"
+  ],
+  "/api/team-crest/dec15-egy-16957.png": [
+    "https://dsg-images.com/clubs/200x200/16957.png",
+    "https://assets.footylogos.com/logos/el-gouna-fc/el-gouna-fc-logo-footylogos.png"
+  ],
+  "/api/team-crest/dec15-egy-16940.png": [
+    "https://dsg-images.com/clubs/200x200/16940.png"
+  ],
+  "/api/team-crest/dec15-egy-12055.png": [
+    "https://dsg-images.com/clubs/200x200/12055.png"
+  ],
+  "/api/team-crest/dec15-egy-16956.png": [
+    "https://dsg-images.com/clubs/200x200/16956.png",
+    "https://assets.footylogos.com/logos/wadi-degla-sc/wadi-degla-sc-logo-footylogos.png"
+  ],
+  "/api/team-crest/dec15-league-eng4.png": [
+    "https://a.espncdn.com/i/leaguelogos/soccer/500/26.png"
+  ],
+  "/api/team-crest/dec15-espn-8346.png": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png"
+  ],
+  "/api/team-crest/dec15-espn-339.png": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/339.png"
+  ],
+  "/api/team-crest/dec15-espn-348.png": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/348.png"
+  ],
+  "/api/team-crest/dec15-espn-265.png": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/265.png"
+  ],
+  "/api/team-crest/dec15-espn-411.png": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/411.png"
+  ]
+};
+ if(Object.prototype.hasOwnProperty.call(dec15Crests,path)){
+  if(request.method!=="GET"&&request.method!=="HEAD")return new Response("Method Not Allowed",{status:405,headers:{"Allow":"GET, HEAD"}});
+  for(const source of dec15Crests[path]){
+   try{
+    const res=await fetch(source,{redirect:"follow",headers:{"Accept":"image/png"},cf:{cacheEverything:true,cacheTtlByStatus:{"200-299":86400,"400-599":0}}});
+    if(!res.ok)continue;
+    const bytes=await res.arrayBuffer(),b=new Uint8Array(bytes);
+    if(b.length<24||b.length>1048576||![137,80,78,71,13,10,26,10].every((n,i)=>b[i]===n))continue;
+    const dimensions=new DataView(bytes);if(dimensions.getUint32(16)<20||dimensions.getUint32(20)<20)continue;
+    return new Response(request.method==="HEAD"?null:bytes,{headers:{"Content-Type":"image/png","Cache-Control":"public,max-age=86400","X-Content-Type-Options":"nosniff","Cross-Origin-Resource-Policy":"same-origin"}});
+   }catch{}
+  }
+  return new Response("Crest unavailable",{status:502,headers:{"Cache-Control":"no-store"}});
+ }
+
  const polishCrests={
   "/api/team-crest/wisla-plock.jpg":"https://media.cms.ekstraklasa.org/teams/WP%C5%81/efed6802-8252-44a1-9d1b-943d224c4b50/crest.jpg",
   "/api/team-crest/rakow.jpg":"https://media.cms.ekstraklasa.org/teams/RCZ/efed6802-8252-44a1-9d1b-943d224c4b50/crest.jpg"
