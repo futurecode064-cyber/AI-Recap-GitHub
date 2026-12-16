@@ -1081,7 +1081,6 @@
         }
       },
       "researchGaps": [
-        "home crest source not verified",
         "current Myanmar odds not provided"
       ],
       "overOdds": 1.22,
@@ -1200,7 +1199,8 @@
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "researchSources": [
         "https://oddsfilter.com/event/1001648194-gvvv-veenendaal-feyenoord"
-      ]
+      ],
+      "homeCrestUrl": "/api/team-crest/dec16-gvvv-veenendaal.png"
     },
     {
       "fixtureId": "fc-20261216-12",

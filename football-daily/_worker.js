@@ -1158,6 +1158,7 @@ async function fcNotifyApi(request,env,path){
 async function serveTeamCrest(request, path){
  // Fixed-source December 15 PNG relay: no user-supplied upstream URLs.
  const dec15Crests={
+  "/api/team-crest/dec16-gvvv-veenendaal.png": ["https://media.api-sports.io/football/teams/1261.png"],
   "/api/team-crest/dec16-hoek.png": ["https://media.api-sports.io/football/teams/1276.png"],
   "/api/team-crest/dec16-mamelodi-sundowns.png": ["https://www.footylogos.com/dls/logo/rgba-v1/mamelodi-sundowns.png"],
   "/api/team-crest/dec16-pogon-szczecin.png": ["https://www.footylogos.com/dls/logo/rgba-v1/pogon-szczecin.png"],
