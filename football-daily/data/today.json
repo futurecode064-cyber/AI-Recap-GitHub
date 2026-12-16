@@ -1028,8 +1028,7 @@
         }
       },
       "researchGaps": [
-        "current Myanmar odds not provided",
-        "complete last-five score evidence pending"
+        "current Myanmar odds not provided"
       ],
       "overOdds": 2.2,
       "totalGoalsLine": 3.5,
@@ -1054,9 +1053,117 @@
       "homeRank": 9,
       "awayRank": 6,
       "researchSources": [
-        "https://www.sportsmole.co.uk/football/real-sociedad/copa-del-rey/preview/reddis-vs-real-sociedad-prediction-team-news-lineups_611206.html"
+        "https://www.sportsmole.co.uk/football/real-sociedad/copa-del-rey/preview/reddis-vs-real-sociedad-prediction-team-news-lineups_611206.html",
+        "https://oddsfilter.com/event/1001654368-reddis-real-sociedad"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Barcelona B",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654368-reddis-real-sociedad",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Barbastro",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654368-reddis-real-sociedad",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Racing Santander",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654368-reddis-real-sociedad",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Arnedo",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654368-reddis-real-sociedad",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Olot",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654368-reddis-real-sociedad",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Getafe",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654368-reddis-real-sociedad",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Torreense",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654368-reddis-real-sociedad",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Villarreal",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654368-reddis-real-sociedad",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Real Madrid",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654368-reddis-real-sociedad",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Sevilla",
+          "teamGoals": 2,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654368-reddis-real-sociedad",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "homeForm": "DDWDL",
+      "awayForm": "WWLLL",
+      "lastFiveScope": "competitive matches, newest first, team perspective"
     },
     {
       "fixtureId": "fc-20261216-07",
@@ -1118,8 +1225,7 @@
         }
       },
       "researchGaps": [
-        "current Myanmar odds not provided",
-        "complete last-five score evidence pending"
+        "current Myanmar odds not provided"
       ],
       "overOdds": 1.9,
       "totalGoalsLine": 3.5,
@@ -1144,9 +1250,117 @@
       "homeRank": 15,
       "awayRank": 3,
       "researchSources": [
-        "https://www.sportsmole.co.uk/football/atletico-madrid/copa-del-rey/preview/arosa-vs-atletico-prediction-team-news-lineups_611198.html"
+        "https://www.sportsmole.co.uk/football/atletico-madrid/copa-del-rey/preview/arosa-vs-atletico-prediction-team-news-lineups_611198.html",
+        "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Gimnastica Torrelavega",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Racing Santander II",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Celta Vigo",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Real Oviedo II",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Eibar II",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Valencia",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "PSV Eindhoven",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Real Betis",
+          "teamGoals": 5,
+          "opponentGoals": 6,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Barcelona",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Elche",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654370-arosa-atletico-madrid",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "homeForm": "LDWWD",
+      "awayForm": "DDLLW",
+      "lastFiveScope": "competitive matches, newest first, team perspective"
     },
     {
       "fixtureId": "fc-20261216-08",
@@ -1954,7 +2168,118 @@
       "homeCrestSourceUrl": "https://media.api-sports.io/football/teams/1276.png",
       "awayTeamId": "140",
       "awayCrestUrl": "/assets/team-logos/2026-11-26/140.png",
-      "leagueLogoUrl": "/assets/league-logos/ned.cup.png"
+      "leagueLogoUrl": "/assets/league-logos/ned.cup.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "HHC",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Rijnsburgse Boys",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "ROHDA Raalte",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "GVVV Veenendaal",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Kloetinge",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "NEC Nijmegen",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Sturm Graz",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "PSV Eindhoven",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "PEC Zwolle",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Sparta Praha",
+          "teamGoals": 4,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "homeForm": "LWDDW",
+      "awayForm": "LWLDW",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-13",
@@ -2022,7 +2347,118 @@
       "homeCrestUrl": "/assets/team-logos/2026-12-09/148.png",
       "awayTeamId": "154",
       "awayCrestUrl": "/assets/team-logos/2026-11-15/154.png",
-      "leagueLogoUrl": "/assets/league-logos/ned.cup.png"
+      "leagueLogoUrl": "/assets/league-logos/ned.cup.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Telstar",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "Atletico Madrid",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "AZ Alkmaar",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Go Ahead Eagles",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-24",
+          "opponent": "Real Madrid",
+          "teamGoals": 1,
+          "opponentGoals": 5,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Helmond Sport",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "Dordrecht",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "VVV Venlo",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "De Graafschap",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Jong AZ",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "homeForm": "WDWWL",
+      "awayForm": "WLLLL",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-14",
@@ -2090,7 +2526,118 @@
       "homeTeamId": "160",
       "homeCrestUrl": "/assets/team-logos/2026-11-21/160.png",
       "awayCrestUrl": "/api/team-crest/dec16-mamelodi-sundowns.png",
-      "awayCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/mamelodi-sundowns.png"
+      "awayCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/mamelodi-sundowns.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Paris FC",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "Aston Villa",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "Toulouse",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Lorient",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "AS Roma",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Palmeiras",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Polokwane City",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Kruger United",
+          "teamGoals": 5,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Kaizer Chiefs",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "USM Alger",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "homeForm": "WDWWD",
+      "awayForm": "DWWLL",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-15",
@@ -2162,7 +2709,118 @@
       "homeCrestUrl": "/assets/team-logos/2026-11-26/11505.png",
       "awayCrestUrl": "/api/team-crest/dec16-pogon-szczecin.png",
       "awayCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/pogon-szczecin.png",
-      "leagueLogoUrl": "/assets/league-logos/pol.1.png"
+      "leagueLogoUrl": "/assets/league-logos/pol.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Korona Kielce",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-11",
+          "opponent": "Crystal Palace",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "Piast Gliwice",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Radomiak Radom",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Sunderland",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Legia Warszawa",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Gornik Zabrze",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Lech Poznan",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Slask Wroclaw",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Widzew Lodz",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "homeForm": "LDWWD",
+      "awayForm": "DLWLL",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-16",
@@ -2234,7 +2892,118 @@
       "homeCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/al-fateh.png",
       "awayTeamId": "22028",
       "awayCrestUrl": "/assets/team-logos/2026-12-07/22028.png",
-      "leagueLogoUrl": "/assets/league-logos/ksa.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ksa.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Al-Qadisiyah",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Al-Fayha",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Al Riyadh",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Al-Hilal",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-10-22",
+          "opponent": "Al Shabab",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Al-Hilal",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "Abha",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "NEOM",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Al Khaleej",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-10-29",
+          "opponent": "Al-Nassr",
+          "teamGoals": 3,
+          "opponentGoals": 5,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "homeForm": "LLWLL",
+      "awayForm": "DDWWL",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-17",
@@ -2306,7 +3075,118 @@
       "homeCrestUrl": "/assets/team-logos/2026-12-03/793.png",
       "awayCrestUrl": "/api/team-crest/dec16-neom-sc.png",
       "awayCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/neom-sc.png",
-      "leagueLogoUrl": "/assets/league-logos/ksa.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ksa.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Al-Nassr",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603114-al-shabab-neom",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Al-Ettifaq",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603114-al-shabab-neom",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Abha",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603114-al-shabab-neom",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-10-30",
+          "opponent": "Al-Ahli Jeddah",
+          "teamGoals": 6,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603114-al-shabab-neom",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-10-22",
+          "opponent": "Al-Fateh",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603114-al-shabab-neom",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Al Taawon",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603114-al-shabab-neom",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "Al Shaab Hadhramaut",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603114-al-shabab-neom",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "Al Kholood",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603114-al-shabab-neom",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Al-Ittihad",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603114-al-shabab-neom",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-24",
+          "opponent": "Al-Duhail",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603114-al-shabab-neom",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "homeForm": "LWWWW",
+      "awayForm": "DWLLL",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001603114-al-shabab-neom"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-18",
@@ -2378,7 +3258,118 @@
       "homeCrestSourceUrl": "https://www.footylogos.com/dls/logo/al-fayha.png",
       "awayCrestUrl": "/api/team-crest/dec16-al-nassr.png",
       "awayCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/al-nassr.png",
-      "leagueLogoUrl": "/assets/league-logos/ksa.1.png"
+      "leagueLogoUrl": "/assets/league-logos/ksa.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-10",
+          "opponent": "Al Diriyah",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Al-Fateh",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Al-Qadisiyah",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Al-Faisaly",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-10-22",
+          "opponent": "Al-Hazm",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Al Shabab",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "Al-Gharafa",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "Al-Qadisiyah",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Al-Hazm",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-24",
+          "opponent": "Al Sadd",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "homeForm": "DWLWD",
+      "awayForm": "WWWWW",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-19",
@@ -2996,7 +3987,118 @@
       "homeCrestUrl": "/api/team-crest/dec16-atromitos.png",
       "homeCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png",
       "awayTeamId": "887",
-      "awayCrestUrl": "/assets/team-logos/2026-11-24/887.png"
+      "awayCrestUrl": "/assets/team-logos/2026-11-24/887.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Olympiakos",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "Panetolikos",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Panathinaikos",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Levadiakos",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-09",
+          "opponent": "OFI Crete",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-14",
+          "opponent": "Volos",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "Galatasaray",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "PAOK",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "Como",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj",
+          "competitionScope": "competitive matches; recorded score"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Kalamata",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj",
+          "competitionScope": "competitive matches; recorded score"
+        }
+      ],
+      "homeForm": "LLLDD",
+      "awayForm": "WDWLW",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj"
+      ],
+      "researchCheckedDate": "2026-12-16"
     }
   ]
 }
