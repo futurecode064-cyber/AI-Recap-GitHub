@@ -5,7 +5,7 @@
   "sourcePDF": "16(1).pdf",
   "sourceSha256": "f925f22890a5b4796f6069e327f0ee8d6ca3e5d813d72f5a11a263f017404daf",
   "sourceRows": 22,
-  "currentPricesAvailable": false,
+  "currentPricesAvailable": true,
   "matches": [
     {
       "fixtureId": "fc-20261216-01",
@@ -22,8 +22,8 @@
       "upperTeam": "ပဲလေ့စ်",
       "bodyOdds": "-75",
       "goalTotalOdds": "2-70",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-70",
+      "currentGoalTotalOdds": "2-70",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "02:00",
@@ -41,8 +41,8 @@
         "upperTeam": "ပဲလေ့စ်",
         "bodyOdds": "-75",
         "goalTotalOdds": "2-70",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-70",
+        "currentGoalTotalOdds": "2-70"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.07,
@@ -66,9 +66,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 2,
       "totalGoalsLine": 2.5,
       "underOdds": 1.83,
@@ -202,7 +200,10 @@
       "awayRank": 17,
       "researchCheckedDate": "2026-12-16",
       "specialChoice": true,
-      "specialChoiceRank": 1
+      "specialChoiceRank": 1,
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-02",
@@ -219,8 +220,8 @@
       "upperTeam": "လီဗာပူးလ်",
       "bodyOdds": "1+90",
       "goalTotalOdds": "3+30",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-90",
+      "currentGoalTotalOdds": "3=",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:30",
@@ -238,8 +239,8 @@
         "upperTeam": "လီဗာပူးလ်",
         "bodyOdds": "1+90",
         "goalTotalOdds": "3+30",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-90",
+        "currentGoalTotalOdds": "3="
       },
       "eligibleForPreview": true,
       "homeOdds": 1.87,
@@ -263,9 +264,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.666,
       "totalGoalsLine": 2.5,
       "underOdds": 2.24,
@@ -399,7 +398,10 @@
       "awayRank": 11,
       "researchCheckedDate": "2026-12-16",
       "specialChoice": true,
-      "specialChoiceRank": 2
+      "specialChoiceRank": 2,
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-03",
@@ -416,8 +418,8 @@
       "upperTeam": "နာပိုလီ",
       "bodyOdds": "1+45",
       "goalTotalOdds": "3+15",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "1+45",
+      "currentGoalTotalOdds": "3=",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:30",
@@ -435,8 +437,8 @@
         "upperTeam": "နာပိုလီ",
         "bodyOdds": "1+45",
         "goalTotalOdds": "3+15",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "1+45",
+        "currentGoalTotalOdds": "3="
       },
       "eligibleForPreview": true,
       "homeOdds": 1.72,
@@ -461,7 +463,6 @@
         }
       },
       "researchGaps": [
-        "current Myanmar odds not provided",
         "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.66,
@@ -597,7 +598,10 @@
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-16",
       "previewV2SourcePreviewDate": "2026-12-16",
-      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-04",
@@ -614,8 +618,8 @@
       "upperTeam": "ကတ်စတယ်လွန်",
       "bodyOdds": "1-20",
       "goalTotalOdds": "3+30",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "1-10",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "00:30",
@@ -633,8 +637,8 @@
         "upperTeam": "ကတ်စတယ်လွန်",
         "bodyOdds": "1-20",
         "goalTotalOdds": "3+30",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "1-10",
+        "currentGoalTotalOdds": "3+30"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.56,
@@ -659,7 +663,6 @@
         }
       },
       "researchGaps": [
-        "current Myanmar odds not provided",
         "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.66,
@@ -793,7 +796,10 @@
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-16",
       "previewV2SourcePreviewDate": "2026-12-16",
-      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-05",
@@ -810,8 +816,8 @@
       "upperTeam": "အလာဗက်စ်",
       "bodyOdds": "-30",
       "goalTotalOdds": "3+90",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-25",
+      "currentGoalTotalOdds": "3+75",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "00:30",
@@ -829,8 +835,8 @@
         "upperTeam": "အလာဗက်စ်",
         "bodyOdds": "-30",
         "goalTotalOdds": "3+90",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-25",
+        "currentGoalTotalOdds": "3+75"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.85,
@@ -855,7 +861,6 @@
         }
       },
       "researchGaps": [
-        "current Myanmar odds not provided",
         "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.85,
@@ -990,7 +995,10 @@
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-16",
       "previewV2SourcePreviewDate": "2026-12-16",
-      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-06",
@@ -1007,8 +1015,8 @@
       "upperTeam": "ဆိုစီဒက်",
       "bodyOdds": "2+50",
       "goalTotalOdds": "3-50",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "2+45",
+      "currentGoalTotalOdds": "3-55",
       "internetPrediction": "0-3",
       "pdfLastColumn": "0-3",
       "sourceKickoff": "00:30",
@@ -1026,8 +1034,8 @@
         "upperTeam": "ဆိုစီဒက်",
         "bodyOdds": "2+50",
         "goalTotalOdds": "3-50",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "2+45",
+        "currentGoalTotalOdds": "3-55"
       },
       "eligibleForPreview": true,
       "homeOdds": 9.8,
@@ -1051,9 +1059,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 2.2,
       "totalGoalsLine": 3.5,
       "underOdds": 1.68,
@@ -1185,7 +1191,10 @@
       ],
       "homeForm": "DDWDL",
       "awayForm": "WWLLL",
-      "lastFiveScope": "competitive matches, newest first, team perspective"
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-07",
@@ -1202,8 +1211,8 @@
       "upperTeam": "အေတီကို",
       "bodyOdds": "2-65",
       "goalTotalOdds": "4+90",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "3+100",
+      "currentGoalTotalOdds": "4+85",
       "internetPrediction": "1-4",
       "pdfLastColumn": "1-4",
       "sourceKickoff": "02:30",
@@ -1221,8 +1230,8 @@
         "upperTeam": "အေတီကို",
         "bodyOdds": "2-65",
         "goalTotalOdds": "4+90",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "3+100",
+        "currentGoalTotalOdds": "4+85"
       },
       "eligibleForPreview": true,
       "homeOdds": 20.5,
@@ -1246,9 +1255,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.9,
       "totalGoalsLine": 3.5,
       "underOdds": 1.92,
@@ -1380,7 +1387,10 @@
       ],
       "homeForm": "LDWWD",
       "awayForm": "DDLLW",
-      "lastFiveScope": "competitive matches, newest first, team perspective"
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-08",
@@ -1397,8 +1407,8 @@
       "upperTeam": "ဒီပို့တီဗို",
       "bodyOdds": "-95",
       "goalTotalOdds": "3+40",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-95",
+      "currentGoalTotalOdds": "3+65",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "02:30",
@@ -1416,8 +1426,8 @@
         "upperTeam": "ဒီပို့တီဗို",
         "bodyOdds": "-95",
         "goalTotalOdds": "3+40",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-95",
+        "currentGoalTotalOdds": "3+65"
       },
       "eligibleForPreview": true,
       "homeOdds": 3.94,
@@ -1442,7 +1452,6 @@
         }
       },
       "researchGaps": [
-        "current Myanmar odds not provided",
         "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.72,
@@ -1576,7 +1585,10 @@
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-16",
       "previewV2SourcePreviewDate": "2026-12-16",
-      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-09",
@@ -1593,8 +1605,8 @@
       "upperTeam": "အိုဆာစူနာ",
       "bodyOdds": "1+70",
       "goalTotalOdds": "3+60",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "1+50",
+      "currentGoalTotalOdds": "3+70",
       "internetPrediction": "0-2",
       "pdfLastColumn": "0-2",
       "sourceKickoff": "02:30",
@@ -1612,8 +1624,8 @@
         "upperTeam": "အိုဆာစူနာ",
         "bodyOdds": "1+70",
         "goalTotalOdds": "3+60",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "1+50",
+        "currentGoalTotalOdds": "3+70"
       },
       "eligibleForPreview": true,
       "homeOdds": 4.25,
@@ -1638,7 +1650,6 @@
         }
       },
       "researchGaps": [
-        "current Myanmar odds not provided",
         "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.77,
@@ -1772,7 +1783,10 @@
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-16",
       "previewV2SourcePreviewDate": "2026-12-16",
-      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-10",
@@ -1789,8 +1803,8 @@
       "upperTeam": "ဗလင်စီယာ",
       "bodyOdds": "1+90",
       "goalTotalOdds": "3+70",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "1+90",
+      "currentGoalTotalOdds": "3+85",
       "internetPrediction": "0-2",
       "pdfLastColumn": "0-2",
       "sourceKickoff": "02:30",
@@ -1808,8 +1822,8 @@
         "upperTeam": "ဗလင်စီယာ",
         "bodyOdds": "1+90",
         "goalTotalOdds": "3+70",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "1+90",
+        "currentGoalTotalOdds": "3+85"
       },
       "eligibleForPreview": true,
       "homeOdds": 4.2,
@@ -1834,7 +1848,6 @@
         }
       },
       "researchGaps": [
-        "current Myanmar odds not provided",
         "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.89,
@@ -1969,7 +1982,10 @@
       "previewV2FormatVersion": "2.1",
       "previewV2EditorialDate": "2026-12-16",
       "previewV2SourcePreviewDate": "2026-12-16",
-      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-11",
@@ -1986,8 +2002,8 @@
       "upperTeam": "ဖီယင်နု",
       "bodyOdds": "2-90",
       "goalTotalOdds": "4-20",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "2-85",
+      "currentGoalTotalOdds": "4-20",
       "internetPrediction": "0-4",
       "pdfLastColumn": "0-4",
       "sourceKickoff": "00:15",
@@ -2005,8 +2021,8 @@
         "upperTeam": "ဖီယင်နု",
         "bodyOdds": "2-90",
         "goalTotalOdds": "4-20",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "2-85",
+        "currentGoalTotalOdds": "4-20"
       },
       "eligibleForPreview": false,
       "homeOdds": 16,
@@ -2030,9 +2046,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.22,
       "totalGoalsLine": 2.5,
       "underOdds": 3.83,
@@ -2151,7 +2165,10 @@
         "https://oddsfilter.com/event/1001648194-gvvv-veenendaal-feyenoord"
       ],
       "homeCrestUrl": "/api/team-crest/dec16-gvvv-veenendaal.png",
-      "homeCrestSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/GVVV-logo.png"
+      "homeCrestSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/GVVV-logo.png",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-12",
@@ -2168,8 +2185,8 @@
       "upperTeam": "အယ်ခမာ",
       "bodyOdds": "2-85",
       "goalTotalOdds": "4+40",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "2-80",
+      "currentGoalTotalOdds": "4+40",
       "internetPrediction": "0-3",
       "pdfLastColumn": "0-3",
       "sourceKickoff": "01:30",
@@ -2187,8 +2204,8 @@
         "upperTeam": "အယ်ခမာ",
         "bodyOdds": "2-85",
         "goalTotalOdds": "4+40",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "2-80",
+        "currentGoalTotalOdds": "4+40"
       },
       "eligibleForPreview": false,
       "homeOdds": 15.88,
@@ -2212,9 +2229,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.2,
       "totalGoalsLine": 2.5,
       "underOdds": 4.01,
@@ -2334,7 +2349,10 @@
       "researchSources": [
         "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-13",
@@ -2351,8 +2369,8 @@
       "upperTeam": "ပီအက်စ်ဗွီ",
       "bodyOdds": "3+25",
       "goalTotalOdds": "4-30",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "3+20",
+      "currentGoalTotalOdds": "4-30",
       "internetPrediction": "4-1",
       "pdfLastColumn": "4-1",
       "sourceKickoff": "02:30",
@@ -2370,8 +2388,8 @@
         "upperTeam": "ပီအက်စ်ဗွီ",
         "bodyOdds": "3+25",
         "goalTotalOdds": "4-30",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "3+20",
+        "currentGoalTotalOdds": "4-30"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.06,
@@ -2395,9 +2413,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "homeTeamId": "148",
       "homeCrestUrl": "/assets/team-logos/2026-12-09/148.png",
       "awayTeamId": "154",
@@ -2513,7 +2529,10 @@
       "researchSources": [
         "https://oddsfilter.com/event/1001648198-psv-eindhoven-vitesse"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-14",
@@ -2530,8 +2549,8 @@
       "upperTeam": "ပီအက်စ်ဂျီ",
       "bodyOdds": "3+95",
       "goalTotalOdds": "4+85",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "3+90",
+      "currentGoalTotalOdds": "4+80",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "22:30",
@@ -2549,8 +2568,8 @@
         "upperTeam": "ပီအက်စ်ဂျီ",
         "bodyOdds": "3+95",
         "goalTotalOdds": "4+85",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "3+90",
+        "currentGoalTotalOdds": "4+80"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.11,
@@ -2574,9 +2593,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "homeTeamId": "160",
       "homeCrestUrl": "/assets/team-logos/2026-11-21/160.png",
       "awayCrestUrl": "/api/team-crest/dec16-mamelodi-sundowns.png",
@@ -2692,7 +2709,10 @@
         "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns"
       ],
       "researchCheckedDate": "2026-12-16",
-      "leagueLogoUrl": "/api/team-crest/dec16-league-intercontinental.png"
+      "leagueLogoUrl": "/api/team-crest/dec16-league-intercontinental.png",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-15",
@@ -2709,8 +2729,8 @@
       "upperTeam": "ဘီယာလေစတော့",
       "bodyOdds": "-85",
       "goalTotalOdds": "3+45",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-80",
+      "currentGoalTotalOdds": "3+40",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "01:30",
@@ -2728,8 +2748,8 @@
         "upperTeam": "ဘီယာလေစတော့",
         "bodyOdds": "-85",
         "goalTotalOdds": "3+45",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-80",
+        "currentGoalTotalOdds": "3+40"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.88,
@@ -2753,9 +2773,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.65,
       "totalGoalsLine": 2.5,
       "underOdds": 2.14,
@@ -2875,7 +2893,10 @@
       "researchSources": [
         "https://fetchodds.com/football/predictions/jagiellonia-bia-ystok-vs-pogon-szczecin-qk50f7bn"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-16",
@@ -2892,8 +2913,8 @@
       "upperTeam": "ခိုလွတ်",
       "bodyOdds": "-25",
       "goalTotalOdds": "3+15",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-15",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "21:00",
@@ -2911,8 +2932,8 @@
         "upperTeam": "ခိုလွတ်",
         "bodyOdds": "-25",
         "goalTotalOdds": "3+15",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-15",
+        "currentGoalTotalOdds": "3+30"
       },
       "eligibleForPreview": false,
       "homeOdds": 2.7,
@@ -2936,9 +2957,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.5,
       "totalGoalsLine": 2.5,
       "underOdds": 2.44,
@@ -3058,7 +3077,10 @@
       "researchSources": [
         "https://oddsfilter.com/event/1001603108-al-fateh-al-kholood"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-17",
@@ -3075,8 +3097,8 @@
       "upperTeam": "ရီယတ်",
       "bodyOdds": "-85",
       "goalTotalOdds": "3+40",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-40",
+      "currentGoalTotalOdds": "3+50",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "21:15",
@@ -3094,8 +3116,8 @@
         "upperTeam": "ရီယတ်",
         "bodyOdds": "-85",
         "goalTotalOdds": "3+40",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-40",
+        "currentGoalTotalOdds": "3+50"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.98,
@@ -3119,9 +3141,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.66,
       "totalGoalsLine": 2.5,
       "underOdds": 2.13,
@@ -3241,7 +3261,10 @@
       "researchSources": [
         "https://oddsfilter.com/event/1001603114-al-shabab-neom"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-18",
@@ -3258,8 +3281,8 @@
       "upperTeam": "နာဆာ",
       "bodyOdds": "2+70",
       "goalTotalOdds": "3-55",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "2+85",
+      "currentGoalTotalOdds": "3-45",
       "internetPrediction": "0-3",
       "pdfLastColumn": "0-3",
       "sourceKickoff": "22:30",
@@ -3277,8 +3300,8 @@
         "upperTeam": "နာဆာ",
         "bodyOdds": "2+70",
         "goalTotalOdds": "3-55",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "2+85",
+        "currentGoalTotalOdds": "3-45"
       },
       "eligibleForPreview": false,
       "homeOdds": 8.31,
@@ -3302,9 +3325,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.42,
       "totalGoalsLine": 2.5,
       "underOdds": 2.73,
@@ -3424,7 +3445,10 @@
       "researchSources": [
         "https://oddsfilter.com/event/1001603109-al-fayha-al-nassr"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-19",
@@ -3441,8 +3465,8 @@
       "upperTeam": "မာဖီးယား",
       "bodyOdds": "-5",
       "goalTotalOdds": "2-70",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-20",
+      "currentGoalTotalOdds": "2-70",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "20:30",
@@ -3460,8 +3484,8 @@
         "upperTeam": "မာဖီးယား",
         "bodyOdds": "-5",
         "goalTotalOdds": "2-70",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-20",
+        "currentGoalTotalOdds": "2-70"
       },
       "eligibleForPreview": false,
       "homeOdds": 2.52,
@@ -3485,9 +3509,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 2.02,
       "totalGoalsLine": 2.5,
       "underOdds": 1.75,
@@ -3606,7 +3628,10 @@
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "researchSources": [
         "https://oddsfilter.com/event/1001651285-vianense-mafra"
-      ]
+      ],
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-20",
@@ -3623,8 +3648,8 @@
       "upperTeam": "မာရီတီမို",
       "bodyOdds": "-90",
       "goalTotalOdds": "2-90",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "1+85",
+      "currentGoalTotalOdds": "3+90",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "00:30",
@@ -3642,8 +3667,8 @@
         "upperTeam": "မာရီတီမို",
         "bodyOdds": "-90",
         "goalTotalOdds": "2-90",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "1+85",
+        "currentGoalTotalOdds": "3+90"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.92,
@@ -3667,9 +3692,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.88,
       "totalGoalsLine": 2.5,
       "underOdds": 1.87,
@@ -3788,7 +3811,10 @@
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "researchSources": [
         "https://oddsfilter.com/event/1001651283-maritimo-lusitania-lourosa"
-      ]
+      ],
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-21",
@@ -3805,8 +3831,8 @@
       "upperTeam": "စပို့တင်း",
       "bodyOdds": "3+70",
       "goalTotalOdds": "4+80",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "2-95",
+      "currentGoalTotalOdds": "4+100",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "03:15",
@@ -3824,8 +3850,8 @@
         "upperTeam": "စပို့တင်း",
         "bodyOdds": "3+70",
         "goalTotalOdds": "4+80",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "2-95",
+        "currentGoalTotalOdds": "4+100"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.09,
@@ -3849,9 +3875,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.3,
       "totalGoalsLine": 2.5,
       "underOdds": 3.21,
@@ -3970,7 +3994,10 @@
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "researchSources": [
         "https://oddsfilter.com/event/1001651286-sporting-cp-atletico-cp"
-      ]
+      ],
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-22",
@@ -3987,8 +4014,8 @@
       "upperTeam": "အေအီးသင်",
       "bodyOdds": "1-25",
       "goalTotalOdds": "3+35",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "1-45",
+      "currentGoalTotalOdds": "3+60",
       "internetPrediction": "0-3",
       "pdfLastColumn": "0-3",
       "sourceKickoff": "23:30",
@@ -4006,8 +4033,8 @@
         "upperTeam": "အေအီးသင်",
         "bodyOdds": "1-25",
         "goalTotalOdds": "3+35",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "1-45",
+        "currentGoalTotalOdds": "3+60"
       },
       "eligibleForPreview": false,
       "homeOdds": 6.1,
@@ -4031,9 +4058,7 @@
           "sourceUrl": "owner-upload:16(1).pdf"
         }
       },
-      "researchGaps": [
-        "current Myanmar odds not provided"
-      ],
+      "researchGaps": [],
       "overOdds": 1.7,
       "totalGoalsLine": 2.5,
       "underOdds": 2.08,
@@ -4153,8 +4178,14 @@
         "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj"
       ],
       "researchCheckedDate": "2026-12-16",
-      "leagueLogoUrl": "/api/team-crest/dec16-league-greece.png"
+      "leagueLogoUrl": "/api/team-crest/dec16-league-greece.png",
+      "currentOddsSourcePDF": "16 ေစျး.pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceDate": "2026-12-16"
     }
   ],
-  "previewScope": "England EFL Cup, Coppa Italia, Copa del Rey"
+  "previewScope": "England EFL Cup, Coppa Italia, Copa del Rey",
+  "currentOddsSourcePDF": "16 ေစျး.pdf",
+  "currentOddsSourceSha256": "5559987fbbf51e15d1d1d32f8caf2583376ceb9cd0f0c784f5d3d96a5f32e40e",
+  "currentOddsSourceDate": "2026-12-16"
 }
