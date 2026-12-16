@@ -34,7 +34,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-15T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Manchester City",
       "canonicalAway": "Bradford City",
       "homeTeamId": "382",
@@ -49,7 +49,13 @@
         "currentBodyOdds": "3+90",
         "currentGoalTotalOdds": "4+15"
       },
-      "eligibleForPreview": false
+      "eligibleForPreview": false,
+      "finalScore": "5-0",
+      "regulationScore": "5-0",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-01",
@@ -77,7 +83,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-15T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Bologna",
       "canonicalAway": "Palermo",
       "homeTeamId": "107",
@@ -271,7 +277,15 @@
       "previewV2EditorialDate": "2026-12-15",
       "previewV2SourcePreviewDate": "2026-12-15",
       "previewV2EditorialStatus": "AI revised editorial using current club/league and team-news sources; no human review claimed",
-      "previewStatus": "AI sourced editorial"
+      "previewStatus": "AI sourced editorial",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "PEN",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/italy/coppa-italia-round-of-16/bologna-vs-palermo/1862504/?tz=0",
+      "penaltyScore": "2-1",
+      "penaltyWinner": "home"
     },
     {
       "fixtureId": "fc-20261215-02",
@@ -299,7 +313,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "12:30 AM",
       "kickoffUtc": "2026-12-15T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "CE Europa",
       "canonicalAway": "Málaga",
       "homeTeamId": "21290",
@@ -494,7 +508,13 @@
       "previewV2EditorialDate": "2026-12-15",
       "previewV2SourcePreviewDate": "2026-12-15",
       "previewV2EditorialStatus": "AI revised editorial using current club/league and team-news sources; no human review claimed",
-      "previewStatus": "AI sourced editorial"
+      "previewStatus": "AI sourced editorial",
+      "finalScore": "1-0",
+      "regulationScore": "1-0",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-03",
@@ -522,7 +542,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "12:30 AM",
       "kickoffUtc": "2026-12-15T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Zamora CF",
       "canonicalAway": "Real Betis",
       "homeTeamId": "17565",
@@ -842,7 +862,13 @@
           "sourceUrl": "https://tipsterarea.com/match/zamora-cf-real-betis-copa-del-rey-spain-960155",
           "competitionScope": "competitive matches"
         }
-      ]
+      ],
+      "finalScore": "0-3",
+      "regulationScore": "0-3",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-04",
@@ -870,7 +896,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-15T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Antequera CF",
       "canonicalAway": "Villarreal",
       "homeTeamId": "9449",
@@ -1192,7 +1218,16 @@
           "sourceUrl": "https://tipsterarea.com/match/antequera-villarreal-copa-del-rey-spain-960156",
           "competitionScope": "competitive matches"
         }
-      ]
+      ],
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "PEN",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/spain/copa-del-rey-round-of-32-2024-2025/antequera-cf-vs-villarreal/1925243/?tz=0",
+      "penaltyScore": "4-2",
+      "penaltyWinner": "home",
+      "extraTimeScore": "1-1"
     },
     {
       "fixtureId": "fc-20261215-05",
@@ -1220,7 +1255,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-15T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "FC Cartagena",
       "canonicalAway": "Sevilla",
       "homeTeamId": "5419",
@@ -1415,7 +1450,16 @@
       "previewV2EditorialDate": "2026-12-15",
       "previewV2SourcePreviewDate": "2026-12-15",
       "previewV2EditorialStatus": "AI revised editorial using current club/league and team-news sources; no human review claimed",
-      "previewStatus": "AI sourced editorial"
+      "previewStatus": "AI sourced editorial",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "PEN",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/spain/copa-del-rey-round-of-32-2024-2025/cartagena-vs-sevilla/1925239/?tz=0",
+      "penaltyScore": "0-2",
+      "penaltyWinner": "away",
+      "extraTimeScore": "1-1"
     },
     {
       "fixtureId": "fc-20261215-06",
@@ -1443,7 +1487,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-15T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Real Zaragoza",
       "canonicalAway": "Barcelona",
       "homeTeamId": "91",
@@ -1638,7 +1682,13 @@
       "previewV2EditorialDate": "2026-12-15",
       "previewV2SourcePreviewDate": "2026-12-15",
       "previewV2EditorialStatus": "AI revised editorial using current club/league and team-news sources; no human review claimed",
-      "previewStatus": "AI sourced editorial"
+      "previewStatus": "AI sourced editorial",
+      "finalScore": "0-3",
+      "regulationScore": "0-3",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-07",
@@ -1666,7 +1716,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "9:20 PM",
       "kickoffUtc": "2026-12-15T14:50:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Al Hazem",
       "canonicalAway": "Al Qadsiah",
       "homeTeamId": "21964",
@@ -1845,7 +1895,13 @@
       "underOdds": 2.77,
       "overOdds": 1.39,
       "totalsOddsSourceUrl": "https://tipsterarea.com/match/al-hazem-al-qadsiah-khobar-professional-league-saudi-arabia-960166",
-      "totalsOddsProvider": "TipsterArea average"
+      "totalsOddsProvider": "TipsterArea average",
+      "finalScore": "1-6",
+      "regulationScore": "1-6",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-08",
@@ -1873,7 +1929,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "12:00 AM",
       "kickoffUtc": "2026-12-15T17:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Al Ahli",
       "canonicalAway": "Al Ettifaq",
       "homeTeamId": "8346",
@@ -2052,7 +2108,13 @@
       "underOdds": 2.85,
       "overOdds": 1.37,
       "totalsOddsSourceUrl": "https://tipsterarea.com/match/al-ahli-jeddah-al-ettifaq-dammam-professional-league-saudi-arabia-960167",
-      "totalsOddsProvider": "TipsterArea average"
+      "totalsOddsProvider": "TipsterArea average",
+      "finalScore": "3-1",
+      "regulationScore": "3-1",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-09",
@@ -2080,7 +2142,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "2:15 AM",
       "kickoffUtc": "2026-12-15T19:45:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Barnsley",
       "canonicalAway": "Milton Keynes Dons",
       "homeTeamId": "397",
@@ -2259,7 +2321,13 @@
       "underOdds": 2.57,
       "overOdds": 1.43,
       "totalsOddsSourceUrl": "https://tipsterarea.com/match/barnsley-milton-keynes-dons-league-one-england-960161",
-      "totalsOddsProvider": "TipsterArea average"
+      "totalsOddsProvider": "TipsterArea average",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-10",
@@ -2287,7 +2355,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "2:15 AM",
       "kickoffUtc": "2026-12-15T19:45:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Doncaster Rovers",
       "canonicalAway": "Oxford United",
       "homeTeamId": "279",
@@ -2466,7 +2534,13 @@
       "underOdds": 2.15,
       "overOdds": 1.62,
       "totalsOddsSourceUrl": "https://tipsterarea.com/match/doncaster-oxford-united-league-one-england-960162",
-      "totalsOddsProvider": "TipsterArea average"
+      "totalsOddsProvider": "TipsterArea average",
+      "finalScore": "1-0",
+      "regulationScore": "1-0",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-11",
@@ -2494,7 +2568,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "2:15 AM",
       "kickoffUtc": "2026-12-15T19:45:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Peterborough United",
       "canonicalAway": "Notts County",
       "homeTeamId": "342",
@@ -2673,7 +2747,13 @@
       "underOdds": 1.92,
       "overOdds": 1.81,
       "totalsOddsSourceUrl": "https://tipsterarea.com/match/peterborough-notts-county-league-one-england-960163",
-      "totalsOddsProvider": "TipsterArea average"
+      "totalsOddsProvider": "TipsterArea average",
+      "finalScore": "1-4",
+      "regulationScore": "1-4",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-12",
@@ -2701,7 +2781,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "9:30 PM",
       "kickoffUtc": "2026-12-15T15:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "El Gouna",
       "canonicalAway": "Abo Qir Semad",
       "homeTeamId": "gsa-16957",
@@ -2880,7 +2960,13 @@
       "underOdds": 1.44,
       "overOdds": 2.57,
       "totalsOddsSourceUrl": "https://tipsterarea.com/match/el-gouna-abou-qir-fertilizers-premier-league-egypt-960169",
-      "totalsOddsProvider": "TipsterArea average"
+      "totalsOddsProvider": "TipsterArea average",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-13",
@@ -2908,7 +2994,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "12:30 AM",
       "kickoffUtc": "2026-12-15T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "El Qanah",
       "canonicalAway": "Al Ittihad Alexandria",
       "homeTeamId": "gsa-12055",
@@ -3087,7 +3173,13 @@
       "underOdds": 1.42,
       "overOdds": 2.59,
       "totalsOddsSourceUrl": "https://tipsterarea.com/match/el-qanah-al-ittihad-alexandria-premier-league-egypt-960170",
-      "totalsOddsProvider": "TipsterArea average"
+      "totalsOddsProvider": "TipsterArea average",
+      "finalScore": "0-2",
+      "regulationScore": "0-2",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-14",
@@ -3115,7 +3207,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "12:30 AM",
       "kickoffUtc": "2026-12-15T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Wadi Degla",
       "canonicalAway": "Ceramica Cleopatra",
       "homeTeamId": "gsa-16956",
@@ -3294,7 +3386,13 @@
       "underOdds": 1.61,
       "overOdds": 2.17,
       "totalsOddsSourceUrl": "https://tipsterarea.com/match/wadi-degla-ceramica-cleopatra-premier-league-egypt-960171",
-      "totalsOddsProvider": "TipsterArea average"
+      "totalsOddsProvider": "TipsterArea average",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-15",
@@ -3322,7 +3420,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "2:15 AM",
       "kickoffUtc": "2026-12-15T19:45:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Colchester United",
       "canonicalAway": "Port Vale",
       "homeTeamId": "339",
@@ -3501,7 +3599,13 @@
       "underOdds": 1.76,
       "overOdds": 1.98,
       "totalsOddsSourceUrl": "https://tipsterarea.com/match/colchester-port-vale-league-two-england-960164",
-      "totalsOddsProvider": "TipsterArea average"
+      "totalsOddsProvider": "TipsterArea average",
+      "finalScore": "2-1",
+      "regulationScore": "2-1",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     },
     {
       "fixtureId": "fc-20261215-16",
@@ -3529,7 +3633,7 @@
       "nightEditorialDate": "2026-12-15",
       "kickoffDisplay": "2:15 AM",
       "kickoffUtc": "2026-12-15T19:45:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Dunfermline Athletic",
       "canonicalAway": "Greenock Morton",
       "homeTeamId": "265",
@@ -3691,7 +3795,13 @@
           "competitionScope": "competitive matches"
         }
       ],
-      "awayForm": "WLWLW"
+      "awayForm": "WLWLW",
+      "finalScore": "1-0",
+      "regulationScore": "1-0",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-16",
+      "resultSourceUrl": "https://tipsterarea.com/matches/date-15-12-2026",
+      "resultVerificationUrl": "https://www.livescores.com/football/2026-12-15/?tz=0"
     }
   ],
   "currentOddsSourcePDF": "15 စျေး(2).pdf",
