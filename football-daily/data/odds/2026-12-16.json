@@ -473,7 +473,118 @@
       "awayTeamId": "109",
       "awayCrestUrl": "/assets/team-logos/2026-12-07/109.png",
       "leagueLogoUrl": "/assets/league-logos/ita.cup.png",
-      "previewStatus": "withheld: incomplete current evidence"
+      "previewStatus": "withheld: incomplete current evidence",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "AC Milan",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "Club Brugge",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Lecce",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Sassuolo",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-24",
+          "opponent": "Manchester City",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Parma",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "Cagliari",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Udinese",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "Monza",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Juventus",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "homeForm": "DWLDD",
+      "awayForm": "LWLLD",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001639883-napoli-fiorentina"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-04",
@@ -547,7 +658,118 @@
       "awayTeamId": "2737",
       "awayCrestUrl": "/assets/team-logos/2026-12-01/2737.png",
       "leagueLogoUrl": "/assets/league-logos/esp.cup.png",
-      "previewStatus": "withheld: incomplete current evidence"
+      "previewStatus": "withheld: incomplete current evidence",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Cordoba",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654366-castellon-albacete",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "Eibar",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654366-castellon-albacete",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Almeria",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654366-castellon-albacete",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Cultural Leonesa",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654366-castellon-albacete",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Mallorca",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654366-castellon-albacete",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Almeria",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654366-castellon-albacete",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "AD Ceuta",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654366-castellon-albacete",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Las Palmas",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654366-castellon-albacete",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Tenerife",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654366-castellon-albacete",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Burgos",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654366-castellon-albacete",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "homeForm": "WWWWD",
+      "awayForm": "DDWWL",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001654366-castellon-albacete"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-05",
@@ -621,7 +843,118 @@
       "awayTeamId": "96",
       "awayCrestUrl": "/assets/team-logos/2026-11-21/96.png",
       "leagueLogoUrl": "/assets/league-logos/esp.cup.png",
-      "previewStatus": "withheld: incomplete current evidence"
+      "previewStatus": "withheld: incomplete current evidence",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Granada",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654367-girona-alaves",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Valladolid",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654367-girona-alaves",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Huesca",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654367-girona-alaves",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Eldense",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654367-girona-alaves",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Eibar",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654367-girona-alaves",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Levante",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654367-girona-alaves",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "Espanyol",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654367-girona-alaves",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Gimnastica Torrelavega",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654367-girona-alaves",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Real Madrid",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654367-girona-alaves",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Deportivo La Coruna",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654367-girona-alaves",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "homeForm": "DWWLW",
+      "awayForm": "DDWWW",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001654367-girona-alaves"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-06",
@@ -871,7 +1204,118 @@
       "awayTeamId": "90",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/90.png",
       "leagueLogoUrl": "/assets/league-logos/esp.cup.png",
-      "previewStatus": "withheld: incomplete current evidence"
+      "previewStatus": "withheld: incomplete current evidence",
+      "homeLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Deportivo La Coruna II",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "Extremadura",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Leganes",
+          "teamGoals": 5,
+          "opponentGoals": 4,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Real Aviles",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Athletic Club II",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Athletic Club",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Racing Santander",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Portugalete",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Barcelona",
+          "teamGoals": 1,
+          "opponentGoals": 5,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Alaves",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "homeForm": "LDWWL",
+      "awayForm": "DWWLL",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-09",
@@ -945,7 +1389,118 @@
       "awayTeamId": "97",
       "awayCrestUrl": "/assets/team-logos/2026-11-22/97.png",
       "leagueLogoUrl": "/assets/league-logos/esp.cup.png",
-      "previewStatus": "withheld: incomplete current evidence"
+      "previewStatus": "withheld: incomplete current evidence",
+      "homeLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Huesca",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "Atletico Madrid II",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Mallorca",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Real Madrid II",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Zaragoza",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Real Madrid",
+          "teamGoals": 0,
+          "opponentGoals": 5,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Elche",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Amorebieta",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Valencia",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Malaga",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "homeForm": "WLDDL",
+      "awayForm": "LWWDW",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-10",
@@ -1019,7 +1574,118 @@
       "awayTeamId": "94",
       "awayCrestUrl": "/assets/team-logos/2026-11-21/94.png",
       "leagueLogoUrl": "/assets/league-logos/esp.cup.png",
-      "previewStatus": "withheld: incomplete current evidence"
+      "previewStatus": "withheld: incomplete current evidence",
+      "homeLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Alcorcon",
+          "teamGoals": 0,
+          "opponentGoals": 6,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Algeciras",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Eibar",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Real Murcia",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Atletico Madrid II",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Atletico Madrid",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Getafe",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Real Jaen",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Osasuna",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Rayo Vallecano",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+          "competitionScope": "competitive matches; regulation/recorded score"
+        }
+      ],
+      "homeForm": "LWWWL",
+      "awayForm": "DWWDW",
+      "lastFiveScope": "competitive matches, newest first, team perspective",
+      "researchSources": [
+        "https://oddsfilter.com/event/1001654373-sant-andreu-valencia"
+      ],
+      "researchCheckedDate": "2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-11",
