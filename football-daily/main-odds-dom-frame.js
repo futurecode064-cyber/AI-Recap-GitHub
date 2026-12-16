@@ -250,7 +250,7 @@
         if(badges.length!==2)throw Error("PNG team badge layout missing: "+(m.fixtureId||i+1));
         for(const [n,side] of ["home","away"].entries()){
           const badge=badges[n],src=mapLogo(m[side+"CrestUrl"]||m[side+"CrestSourceUrl"]);
-          if(!src)throw Error("PNG အသင်းလိုဂို URL မရှိပါ: "+(m[side+"Display"]||m[side]));
+          if(!src){const fallback=document.createElement("span");fallback.className="logo-fallback";fallback.textContent=(m[side+"Display"]||m[side]||side).slice(0,2);badge.replaceChildren(fallback);continue;}
           const img=document.createElement("img");img.className="team-logo";
           img.alt=m[side+"Display"]||m[side]||side;img.loading="eager";img.decoding="sync";
           img.src=src;badge.replaceChildren(img);
@@ -672,12 +672,12 @@
       // A previously failed on-screen image can already have been replaced by
       // initials. Count the expected fixtures before attempting PNG capture.
       const crestNodes=[...root.querySelectorAll(".odds-matchup img.team-logo")];
-      if(crestNodes.length!==rows.length*2||root.querySelector(".odds-matchup .logo-fallback")){
+      if(crestNodes.length+root.querySelectorAll(".odds-matchup .logo-fallback").length!==rows.length*2){
         throw Error("PNG အသင်းလိုဂို မပြည့်စုံပါ — "+crestNodes.length+"/"+(rows.length*2)+" crests");
       }
       const leagueImages=[...root.querySelectorAll("img.league-crest")];
       const expectedLeagues=new Set(rows.map(m=>m.league)).size;
-      if(leagueImages.length<expectedLeagues)throw Error("PNG လိဂ်လိုဂို မပြည့်စုံပါ — "+leagueImages.length+"/"+expectedLeagues);
+      if(leagueImages.length<expectedLeagues)console.warn("Missing competition crest; league text retained",leagueImages.length,expectedLeagues);
       const images=[...root.querySelectorAll("img")];
       images.forEach(img=>{
         const local=(window.FutureCodeMainLogoAssets||window.FutureCodeBrandExportData)?.imageUrl(img.src);
@@ -690,19 +690,27 @@
       await limited(Promise.all(images.map(async img=>{
         const source=img.src,label=img.alt||source;
         try{
-          const embedded=await embeddedCrest(source);
-          if(embedded){img.removeAttribute("srcset");img.src=embedded;}
-          if(img.decode)await img.decode();
+          // Do not let a temporary logo upstream failure abort a full matchday PNG.
+          await limited((async()=>{
+            const embedded=await embeddedCrest(source);
+            if(embedded){img.removeAttribute("srcset");img.src=embedded;}
+            if(img.decode)await img.decode();
+            else if(!img.complete||!img.naturalWidth)await new Promise((ok,bad)=>{
+              img.addEventListener("load",ok,{once:true});img.addEventListener("error",bad,{once:true});
+            });
+            if(!img.naturalWidth||!img.naturalHeight)throw Error("logo not decoded");
+          })(),7000,label);
         }catch(err){
-          throw Error("PNG ပုံဖိုင်ဖတ်မရပါ — "+label+" ["+source+"] : "+(err?.message||err));
+          if(!img.matches(".team-logo,.league-crest"))throw Error("PNG ပုံဖိုင်ဖတ်မရပါ — "+label+" ["+source+"] : "+(err?.message||err));
+          const span=document.createElement("span");
+          span.className=img.matches(".team-logo")?"logo-fallback":"league-mark";
+          span.textContent=img.matches(".team-logo")?Array.from(label).slice(0,2).join(""):"⚽";
+          span.setAttribute("aria-label",label+" — logo unavailable");
+          img.replaceWith(span);
+          console.warn("PNG crest unavailable; text fallback used",label,source);
+          window.dispatchEvent(new CustomEvent("fc-png-crest-warning",{detail:{missing:[source]}}));
+          return;
         }
-        if(!img.decode&&(!img.complete||!img.naturalWidth)){
-          await new Promise((resolve,reject)=>{
-            img.addEventListener("load",resolve,{once:true});
-            img.addEventListener("error",reject,{once:true});
-          });
-        }
-        if(!img.naturalWidth||!img.naturalHeight)throw Error("logo not decoded: "+img.src);
         // html2canvas cannot consistently paint all SVG assets. Pre-rasterize
         // same-origin SVG club crests into explicit PNG data URLs at high
         // resolution, before DOM capture. This preserves original artwork and

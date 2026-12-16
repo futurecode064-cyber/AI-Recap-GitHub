@@ -2166,7 +2166,8 @@
       "researchSources": [
         "https://oddsfilter.com/event/1001648194-gvvv-veenendaal-feyenoord"
       ],
-      "homeCrestUrl": "/api/team-crest/dec16-gvvv-veenendaal.png"
+      "homeCrestUrl": "/api/team-crest/dec16-gvvv-veenendaal.png",
+      "homeCrestSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/GVVV-logo.png"
     },
     {
       "fixtureId": "fc-20261216-12",
@@ -2235,7 +2236,7 @@
       "underOdds": 4.01,
       "totalsOddsSourceUrl": "https://oddsfilter.com/event/1001648196-hoek-az-alkmaar",
       "homeCrestUrl": "/api/team-crest/dec16-hoek.png",
-      "homeCrestSourceUrl": "https://media.api-sports.io/football/teams/1276.png",
+      "homeCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/hsv-hoek.png",
       "awayTeamId": "140",
       "awayCrestUrl": "/assets/team-logos/2026-11-26/140.png",
       "leagueLogoUrl": "/assets/league-logos/ned.cup.png",
@@ -2590,7 +2591,6 @@
         }
       },
       "researchGaps": [
-        "competition crest unavailable",
         "current Myanmar odds not provided"
       ],
       "homeTeamId": "160",
@@ -2707,7 +2707,8 @@
       "researchSources": [
         "https://oddsfilter.com/event/1001657014-paris-saint-germain-mamelodi-sundowns"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "leagueLogoUrl": "/api/team-crest/dec16-league-intercontinental.png"
     },
     {
       "fixtureId": "fc-20261216-15",
@@ -3325,7 +3326,7 @@
       "underOdds": 2.73,
       "totalsOddsSourceUrl": "https://www.global.betmonitor.com/mobile/odds-comparison/football/saudi-arabia-professional-league/10000432",
       "homeCrestUrl": "/api/team-crest/dec16-al-fayha.png",
-      "homeCrestSourceUrl": "https://www.footylogos.com/dls/logo/al-fayha.png",
+      "homeCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/al-fayha.png",
       "awayCrestUrl": "/api/team-crest/dec16-al-nassr.png",
       "awayCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/al-nassr.png",
       "leagueLogoUrl": "/assets/league-logos/ksa.1.png",
@@ -3508,9 +3509,9 @@
       "underOdds": 1.75,
       "totalsOddsSourceUrl": "https://oddsfilter.com/event/1001651285-vianense-mafra",
       "homeCrestUrl": "/api/team-crest/dec16-vianense.png",
-      "homeCrestSourceUrl": "https://media.api-sports.io/football/teams/4809.png",
+      "homeCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/sc-vianense.png",
       "awayCrestUrl": "/api/team-crest/dec16-mafra.png",
-      "awayCrestSourceUrl": "https://media.api-sports.io/football/teams/245.png",
+      "awayCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/cd-mafra.png",
       "leagueLogoUrl": "/assets/league-logos/por.cup.png",
       "homeLastFive": [
         {
@@ -3692,7 +3693,7 @@
       "homeTeamId": "552",
       "homeCrestUrl": "/assets/team-logos/2026-12-04/552.png",
       "awayCrestUrl": "/api/team-crest/dec16-lusitania-lourosa.png",
-      "awayCrestSourceUrl": "https://media.api-sports.io/football/teams/6358.png",
+      "awayCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/lusitania-de-lourosa.png",
       "leagueLogoUrl": "/assets/league-logos/por.cup.png",
       "homeLastFive": [
         {
@@ -3874,7 +3875,7 @@
       "homeTeamId": "2250",
       "homeCrestUrl": "/assets/team-logos/2026-12-04/2250.png",
       "awayCrestUrl": "/api/team-crest/dec16-atletico-cp.png",
-      "awayCrestSourceUrl": "https://media.api-sports.io/football/teams/4872.png",
+      "awayCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/atletico-clube-de-portugal.png",
       "leagueLogoUrl": "/assets/league-logos/por.cup.png",
       "homeLastFive": [
         {
@@ -4047,7 +4048,6 @@
         }
       },
       "researchGaps": [
-        "competition crest unavailable",
         "current Myanmar odds not provided"
       ],
       "overOdds": 1.7,
@@ -4055,7 +4055,7 @@
       "underOdds": 2.08,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-16",
       "homeCrestUrl": "/api/team-crest/dec16-atromitos.png",
-      "homeCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png",
+      "homeCrestSourceUrl": "https://www.footylogos.com/dls/logo/rgba-v1/atromitos.png",
       "awayTeamId": "887",
       "awayCrestUrl": "/assets/team-logos/2026-11-24/887.png",
       "homeLastFive": [
@@ -4168,7 +4168,8 @@
       "researchSources": [
         "https://fetchodds.com/football/predictions/atromitos-athens-vs-aek-athens-qvmmz7nj"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "leagueLogoUrl": "/api/team-crest/dec16-league-greece.png"
     }
   ]
 }

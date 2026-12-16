@@ -1,10 +1,15 @@
 import { chromium } from 'playwright';
 import { readFile, stat } from 'node:fs/promises';
 const ROOT='https://future-code-football-daily.pages.dev';
-const brands=['ykz-family','kmm-sport-hub','ko-thet-family'];
+const brands=['ykz-family','kmm-sport-hub','ko-thet-family','bw-sport','future-code-journal'];
 const browser=await chromium.launch({headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
 const issues=[];
 const results=[];
+const assetIssues=[];
+const source=JSON.parse(await readFile(new URL('../data/today.json',import.meta.url),'utf8'));
+const assets=[...new Set(source.matches.flatMap(m=>[m.homeCrestUrl,m.awayCrestUrl,m.leagueLogoUrl]).filter(Boolean))];
+const request=await browser.newContext();
+try{for(const p of assets){try{const r=await request.request.get(new URL(p,ROOT).href,{timeout:20000});const b=await r.body();if(!r.ok()||b.length<100||!b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))||b.readUInt32BE(16)<20||b.readUInt32BE(20)<20)throw Error('HTTP '+r.status()+' / invalid PNG');console.log('CREST PASS '+p);}catch(e){assetIssues.push(p+': '+e.message);console.error('CREST FAIL '+p+': '+e.message);}}}finally{await request.close();}
 try {
  for (const brand of brands) for (const pageName of ['index.html','odds.html']) {
   const ctx=await browser.newContext({viewport:{width:460,height:900},acceptDownloads:true});
@@ -63,6 +68,6 @@ try {
   }finally{await ctx.close();}
  }
 }finally{await browser.close();}
-if(issues.length)throw Error(issues.join('\n'));
+if(issues.length||assetIssues.length)throw Error([...issues,...assetIssues].join('\n'));
 if(results.length<brands.length*2)throw Error('Incomplete test coverage');
-console.log('ALL YKZ, KMM, KO THET PREVIEW AND BOTH ODDS PNG PARTS VERIFIED');
+console.log('ALL FIVE ACTIVE BRAND PREVIEW AND ODDS PNG PARTS VERIFIED');

@@ -107,12 +107,13 @@
   const artworkUrl=fcjBranded?document.documentElement?.dataset?.footballBrandArtworkUrl:null;
   const missing=[];
   await Promise.all([...new Set([...urls,brandUrl,artworkUrl].filter(Boolean))].map(async url=>{
-   const im=await loadImage(url);
+   let im=await loadImage(url);
+   if(!im||!im.naturalWidth)im=await loadImage(url);
    resolved.set(url,im);
    // Refuse today's PNG when a locally bundled daily club crest did not load.
-   if(/\/assets\/team-logos\/\d{4}-\d{2}-\d{2}\//.test(String(url))&&(!im||!im.naturalWidth||!im.naturalHeight))missing.push(url);
+   if(/\/(?:assets\/(?:team-logos|league-logos)\/|api\/team-crest\/)/.test(String(url))&&(!im||!im.naturalWidth||!im.naturalHeight))missing.push(url);
   }));
-  if(missing.length)throw Error("PNG အသင်းလိုဂို မပြည့်စုံပါ — "+missing.map(url=>url.split("/").pop()).join(", "));
+  if(missing.length){console.warn("PNG crest unavailable; text fallback used",missing);window.dispatchEvent(new CustomEvent("fc-png-crest-warning",{detail:{missing}}));}
  }
 
  // Optional sourced photos are cropped to the visual hero area. Returns false when unavailable.

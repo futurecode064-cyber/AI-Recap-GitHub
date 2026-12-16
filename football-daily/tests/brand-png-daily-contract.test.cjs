@@ -11,6 +11,7 @@ const imageData=read("brand-export-data.js");
 const current=JSON.parse(read("data/today.json"));
 const odds=JSON.parse(read("data/odds/"+current.reportDate+".json"));
 const fixtures=[...current.matches,...odds.matches];
+const worker=read("_worker.js");
 
 function boot(brand){
  const host="https://journal-contract.example";
@@ -59,11 +60,15 @@ for(const brand of brandIds){
     assert(pos>last,brand+"/"+htmlName+" wrong script order or missing "+script);
     last=pos;
    }
-   assert.match(html,/brand-export-data\.js\?v=20261115-(?:complete-logos|ktf-export-js-crash-fix|daily-png-contract)/);
+   assert.match(html,/brand-export-data\.js\?v=2026\d{4}-[a-z0-9-]+/);
   }
  });
 }
 function assertLocalPng(urlPath,label){
+ if(/^\/api\/team-crest\/[a-z0-9.-]+\.png$/.test(urlPath)){
+  assert(worker.includes(JSON.stringify(urlPath)),"PNG relay not explicitly allowlisted: "+urlPath);
+  return; // Live script requires actual PNG response bytes and dimensions for every relay.
+ }
  assert(urlPath.startsWith("/assets/"),"unexpected PNG image path: "+urlPath);
  const file=path.join(root,urlPath.replace(/^\//,""));
  assert(fs.existsSync(file),label+" missing "+file);
