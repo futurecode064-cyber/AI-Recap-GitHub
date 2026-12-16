@@ -438,7 +438,7 @@
         "currentBodyOdds": null,
         "currentGoalTotalOdds": null
       },
-      "eligibleForPreview": false,
+      "eligibleForPreview": true,
       "homeOdds": 1.72,
       "drawOdds": 4.15,
       "awayOdds": 4.8,
@@ -461,8 +461,8 @@
         }
       },
       "researchGaps": [
-        "full preview evidence pending",
-        "current Myanmar odds not provided"
+        "current Myanmar odds not provided",
+        "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.66,
       "totalGoalsLine": 2.5,
@@ -473,7 +473,7 @@
       "awayTeamId": "109",
       "awayCrestUrl": "/assets/team-logos/2026-12-07/109.png",
       "leagueLogoUrl": "/assets/league-logos/ita.cup.png",
-      "previewStatus": "withheld: incomplete current evidence",
+      "previewStatus": "AI sourced editorial",
       "homeLastFive": [
         {
           "date": "2026-12-13",
@@ -582,9 +582,22 @@
       "awayForm": "LWLLD",
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "researchSources": [
-        "https://oddsfilter.com/event/1001639883-napoli-fiorentina"
+        "https://oddsfilter.com/event/1001639883-napoli-fiorentina",
+        "https://www.sportsmole.co.uk/football/napoli/coppa-italia/preview/napoli-vs-fiorentina-prediction-team-news-lineups_611187.html",
+        "https://www.rotascore.com/en/match/napoli-fiorentina/965mkyh8l347r1g",
+        "https://www.ansa.it/amp/sito/notizie/sport/calcio/2026/12/15/coppa-italia-napoli-fiorentina-in-campo-mercoledi-alle-21-diretta_d437b511-02cd-4f26-aaa1-c42c14db94a5.html"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "dailyPreviewText": "စီးရီးအေမှာ ထိပ်ဆုံးဆယ်သင်းအတွင်းသာ ရပ်တည်နိုင်နေတဲ့ နာပိုလီဟာ အယ်လီဂရီလက်ထက်မှာ ကိုပါအီတာလီယာဖလားကို အရေးထားကစားဖို့ အကြောင်းရှိပါတယ်။ မီလန်နဲ့ တစ်ဂိုးစီသရေကျခဲ့ပြီး နောက်ဆုံးငါးပွဲမှာ တစ်နိုင်သုံးသရေတစ်ရှုံး ရထားသလို ဒီဘရိုင်းနား၊ နီရက်စ်တို့ရဲ့ ဒဏ်ရာတွေက တိုက်စစ်အခွင့်အရေးဖန်တီးမှုအတွက် စိုးရိမ်စရာဖြစ်ပါတယ်။ ဗာနိုလီရဲ့ ဖီအိုရင်တီးနားဟာ ပါးမားကို ရှုံးခဲ့ပြီး နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားကာ အဝေးကွင်းနောက်ဆုံးသုံးပွဲလုံး ဂိုးမသွင်းနိုင်ခဲ့ပါဘူး။ နာပိုလီဘက်က အိမ်ကွင်းမှာ ကွင်းလယ်ကိုထိန်းပြီး တိုက်စစ်အခွင့်အရေးကို စိတ်ရှည်ရှည်ဖန်တီးနိုင်ရင် အသာရဖို့ရှိပေမယ့် ဂိုးပြတ်နိုင်မယ်လို့တော့ မသတ်မှတ်နိုင်ပါဘူး။ ဖီအိုရင်တီးနားရဲ့ အဝေးကွင်းတိုက်စစ်အားနည်းချက်နဲ့ ထိပ်တိုက်တွေ့ဆုံမှုအားသာချက်ကြောင့် နာပိုလီကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "နာပိုလီက မီလန်နဲ့ သရေကျပြီး ဒီဘရိုင်းနားနဲ့ နီရက်စ်တို့ ဒဏ်ရာပြဿနာရှိပါတယ်။ ဖီအိုရင်တီးနားက အဝေးကွင်းနောက်ဆုံးသုံးပွဲလုံး ဂိုးမရဘဲရှုံးထားပါတယ်။ နာပိုလီရဲ့ အိမ်ကွင်းနဲ့ ထိပ်တိုက်အားသာချက်ကို အလေးထားရမှာပါ။ နာပိုလီကို ရွေးချယ်ပါတယ်။",
+      "selection": "နာပိုလီ",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewV2Selection": "နာပိုလီ",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-16",
+      "previewV2SourcePreviewDate": "2026-12-16",
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
     },
     {
       "fixtureId": "fc-20261216-04",
@@ -623,7 +636,7 @@
         "currentBodyOdds": null,
         "currentGoalTotalOdds": null
       },
-      "eligibleForPreview": false,
+      "eligibleForPreview": true,
       "homeOdds": 1.56,
       "drawOdds": 4.4,
       "awayOdds": 5.65,
@@ -646,8 +659,8 @@
         }
       },
       "researchGaps": [
-        "full preview evidence pending",
-        "current Myanmar odds not provided"
+        "current Myanmar odds not provided",
+        "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.66,
       "totalGoalsLine": 2.5,
@@ -658,7 +671,7 @@
       "awayTeamId": "2737",
       "awayCrestUrl": "/assets/team-logos/2026-12-01/2737.png",
       "leagueLogoUrl": "/assets/league-logos/esp.cup.png",
-      "previewStatus": "withheld: incomplete current evidence",
+      "previewStatus": "AI sourced editorial",
       "homeLastFive": [
         {
           "date": "2026-12-13",
@@ -767,9 +780,20 @@
       "awayForm": "DDWWL",
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "researchSources": [
-        "https://oddsfilter.com/event/1001654366-castellon-albacete"
+        "https://oddsfilter.com/event/1001654366-castellon-albacete",
+        "https://www.rotascore.com/es/match/castellon-albacete-balompie-sad/2y8m4zhvjz9eql0"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "dailyPreviewText": "စပိန်ဒုတိယတန်းက အသင်းနှစ်သင်း ထိပ်တိုက်တွေ့ဆုံတဲ့ ဖလားပွဲမှာ ကတ်စတယ်လွန်က နောက်ဆုံးဆယ်ပွဲ ရှုံးပွဲမရှိဘဲ ရှစ်ပွဲနိုင်ထားပါတယ်။ နောက်ဆုံးငါးပွဲမှာ လေးနိုင်တစ်သရေနဲ့ သွင်းဂိုး ၁၂ ဂိုး၊ ပေးဂိုးတစ်ဂိုးသာရှိတာက တိုက်စစ်နဲ့ခံစစ် နှစ်ပိုင်းလုံး တည်ငြိမ်နေကြောင်း ပြသနေပါတယ်။ အယ်လ်ဘာဆီတီကလည်း နောက်ဆုံးလေးပွဲ မရှုံးထားပေမယ့် အယ်လ်မီရီယာနဲ့ သုံးဂိုးစီသရေကျခဲ့ပြီး အဝေးကွင်းခံစစ်ကို ပြင်ဆင်ဖို့လိုပါတယ်။ စက်တင်ဘာလက ကတ်စတယ်လွန် အိမ်ကွင်းမှာ နှစ်ဂိုးပြတ်နိုင်ခဲ့သလို ဒီပွဲမှာလည်း အိမ်ရှင်က ဘောလုံးပိုင်ဆိုင်မှုနဲ့ အခွင့်အရေးဖန်တီးမှုကို အသာစီးရယူနိုင်ဖို့ မျှော်လင့်ရပါတယ်။ လတ်တလော တိုက်စစ်အရှိန်နဲ့ ခံစစ်တည်ငြိမ်မှု ပိုကောင်းနေတဲ့ ကတ်စတယ်လွန်ကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "ကတ်စတယ်လွန်က နောက်ဆုံးငါးပွဲ လေးနိုင်တစ်သရေ ရထားပြီး ပေးဂိုးတစ်ဂိုးသာရှိပါတယ်။ အယ်လ်ဘာဆီတီက နောက်ဆုံးလေးပွဲမရှုံးထားလို့ လွယ်ကူမယ့်ပြိုင်ဘက်တော့ မဟုတ်ပါဘူး။ စက်တင်ဘာလထိပ်တိုက်ပွဲမှာ အိမ်ရှင်က နှစ်ဂိုးပြတ်အနိုင်ရခဲ့ပါတယ်။ ကတ်စတယ်လွန်ကို ရွေးချယ်ပါတယ်။",
+      "selection": "ကတ်စတယ်လွန်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewV2Selection": "ကတ်စတယ်လွန်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-16",
+      "previewV2SourcePreviewDate": "2026-12-16",
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
     },
     {
       "fixtureId": "fc-20261216-05",
@@ -808,7 +832,7 @@
         "currentBodyOdds": null,
         "currentGoalTotalOdds": null
       },
-      "eligibleForPreview": false,
+      "eligibleForPreview": true,
       "homeOdds": 2.85,
       "drawOdds": 3.46,
       "awayOdds": 2.46,
@@ -831,8 +855,8 @@
         }
       },
       "researchGaps": [
-        "full preview evidence pending",
-        "current Myanmar odds not provided"
+        "current Myanmar odds not provided",
+        "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.85,
       "totalGoalsLine": 2.5,
@@ -843,7 +867,7 @@
       "awayTeamId": "96",
       "awayCrestUrl": "/assets/team-logos/2026-11-21/96.png",
       "leagueLogoUrl": "/assets/league-logos/esp.cup.png",
-      "previewStatus": "withheld: incomplete current evidence",
+      "previewStatus": "AI sourced editorial",
       "homeLastFive": [
         {
           "date": "2026-12-13",
@@ -952,9 +976,21 @@
       "awayForm": "DDWWW",
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "researchSources": [
-        "https://oddsfilter.com/event/1001654367-girona-alaves"
+        "https://oddsfilter.com/event/1001654367-girona-alaves",
+        "https://www.gironafc.cat/es/noticias/el-girona-fc-recibira-al-alaves-en-los-116-de-final-de-la-copa-del-rey",
+        "https://news.bet365.es/es-es/article/girona-vs-alaves-alineaciones-estadisticas-horario-y-donde-ver/2026121512020313973"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "dailyPreviewText": "ဒုတိယတန်းမှာ ကစားနေတဲ့ ဂီရိုနာက ဗယ်လာဒိုးလစ်နဲ့ ဟွက်စ်ကာကို နိုင်ထားပြီး နောက်ဆုံးငါးပွဲမှာ သုံးနိုင်တစ်သရေတစ်ရှုံး ရထားပါတယ်။ ဗာနတ်ရဲ့ သွင်းဂိုးစွမ်းရည်နဲ့ မွန်တီလီဗီအိမ်ကွင်းအားသာချက်ဟာ အလာဗက်စ်အတွက် သတိထားစရာဖြစ်ပါတယ်။ လာလီဂါက အလာဗက်စ်ဟာ ရီးရဲလ်မက်ဒရစ်ကို အဝေးကွင်းမှာ နိုင်ခဲ့ပြီး နောက်ဆုံးငါးပွဲ ရှုံးပွဲမရှိပေမယ့် လီဗန်တေးနဲ့ သုံးဂိုးစီသရေကျခဲ့တာကြောင့် ခံစစ်အားနည်းချက်လည်း ရှိနေပါတယ်။ အသင်းရဲ့ ဂိုးသွင်းအားကို ထောက်ပံ့နေတဲ့ လူကပ်စ်ဘိုယေး ပါဝင်နိုင်ခြေက မသေချာသေးလို့ ဂီရိုနာက အိမ်ကွင်းမှာ တန်ပြန်တိုက်စစ်နဲ့ ဖိအားပေးနိုင်ပါတယ်။ အဆင့်မြင့်လိဂ်အတွေ့အကြုံနဲ့ လတ်တလော ရှုံးပွဲမရှိခြင်းကို ထည့်တွက်ပြီး အလာဗက်စ်ကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "ဂီရိုနာက နောက်ဆုံးငါးပွဲမှာ သုံးပွဲနိုင်ထားပြီး ဗာနတ်က တိုက်စစ်မှာ အရေးပါပါတယ်။ အလာဗက်စ်က ငါးပွဲဆက်မရှုံးပေမယ့် ဘိုယေးပါဝင်နိုင်ခြေ မသေချာပါဘူး။ နှစ်သင်းလုံး ဂိုးသွင်းနိုင်စွမ်းရှိလို့ ခံစစ်တည်ငြိမ်မှုက အဆုံးအဖြတ်ဖြစ်လာနိုင်ပါတယ်။ အလာဗက်စ်ကို ရွေးချယ်ပါတယ်။",
+      "selection": "အလာဗက်စ်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewV2Selection": "အလာဗက်စ်",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-16",
+      "previewV2SourcePreviewDate": "2026-12-16",
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
     },
     {
       "fixtureId": "fc-20261216-06",
@@ -1383,7 +1419,7 @@
         "currentBodyOdds": null,
         "currentGoalTotalOdds": null
       },
-      "eligibleForPreview": false,
+      "eligibleForPreview": true,
       "homeOdds": 3.94,
       "drawOdds": 3.72,
       "awayOdds": 1.909,
@@ -1406,8 +1442,8 @@
         }
       },
       "researchGaps": [
-        "full preview evidence pending",
-        "current Myanmar odds not provided"
+        "current Myanmar odds not provided",
+        "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.72,
       "totalGoalsLine": 2.5,
@@ -1418,7 +1454,7 @@
       "awayTeamId": "90",
       "awayCrestUrl": "/assets/team-logos/2026-12-05/90.png",
       "leagueLogoUrl": "/assets/league-logos/esp.cup.png",
-      "previewStatus": "withheld: incomplete current evidence",
+      "previewStatus": "AI sourced editorial",
       "homeLastFive": [
         {
           "date": "2026-12-12",
@@ -1527,9 +1563,20 @@
       "awayForm": "DWWLL",
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "researchSources": [
-        "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna"
+        "https://oddsfilter.com/event/1001654371-mirandes-deportivo-la-coruna",
+        "https://www.rcdeportivo.es/es/noticias/el-depor-se-juega-seguir-vivo-en-la-copa-en-anduva-ante-un-cd-mirandes-con-mucha-ilusion-y-sin-m"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "dailyPreviewText": "မီရန်ဒက်စ်က တတိယတန်းမှာ ကစားနေပြီး လီဂါနက်စ်ကို ဖလားမှာ ငါးဂိုးလေးဂိုးနဲ့ ကျော်ဖြတ်ခဲ့ပေမယ့် နောက်ဆုံးပွဲမှာ ဒီပို့တီဗိုအရန်အသင်းကို တစ်ဂိုးနဲ့ရှုံးခဲ့ပါတယ်။ အိမ်ကွင်းမှာ တိုက်စစ်ဆင်ကစားနိုင်စွမ်းရှိပေမယ့် နောက်ဆုံးငါးပွဲအတွင်း ပေးဂိုးခုနစ်ဂိုး ရှိထားပါတယ်။ အန်တိုနီယိုဟီဒါလ်ဂိုရဲ့ ဒီပို့တီဗိုက ရေးဆင်းဆန်တန်ဒါနဲ့ ပေါ်တူဂါလက်တီကို အဝေးကွင်းမှာ ဆက်တိုက်နိုင်ထားပြီး ဘရိုက်အီဒီ မပါနိုင်ကြောင်း အသင်းက အတည်ပြုထားပါတယ်။ မီရန်ဒက်စ်အနေနဲ့ အိမ်ကွင်းအရှိန်ကို အသုံးချနိုင်ပေမယ့် ဒီပို့တီဗိုရဲ့ မြင့်မားတဲ့ပြိုင်ပွဲအတွေ့အကြုံနဲ့ တိုက်စစ်အခွင့်အရေးဖန်တီးနိုင်မှုကို ခုခံဖို့ လိုပါမယ်။ မကြာသေးခင် ထိပ်တိုက်နှစ်ပွဲလုံး နိုင်ထားတဲ့ ဒီပို့တီဗိုကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "မီရန်ဒက်စ်က လီဂါနက်စ်ကို ဖလားမှာ နိုင်ခဲ့ပေမယ့် နောက်ဆုံးလိဂ်ပွဲ ရှုံးထားပါတယ်။ ဟီဒါလ်ဂိုရဲ့ ဒီပို့တီဗိုက နောက်ဆုံးအဝေးကွင်းနှစ်ပွဲ နိုင်ထားပြီး ဘရိုက်အီဒီ မပါနိုင်ပါဘူး။ အိမ်ရှင်တိုက်စစ်ကို သတိထားရပေမယ့် ဧည့်သည်ရဲ့ ထိပ်တိုက်အားသာချက် ပိုကောင်းပါတယ်။ ဒီပို့တီဗိုကို ရွေးချယ်ပါတယ်။",
+      "selection": "ဒီပို့တီဗို",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewV2Selection": "ဒီပို့တီဗို",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-16",
+      "previewV2SourcePreviewDate": "2026-12-16",
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
     },
     {
       "fixtureId": "fc-20261216-09",
@@ -1568,7 +1615,7 @@
         "currentBodyOdds": null,
         "currentGoalTotalOdds": null
       },
-      "eligibleForPreview": false,
+      "eligibleForPreview": true,
       "homeOdds": 4.25,
       "drawOdds": 3.84,
       "awayOdds": 1.82,
@@ -1591,8 +1638,8 @@
         }
       },
       "researchGaps": [
-        "full preview evidence pending",
-        "current Myanmar odds not provided"
+        "current Myanmar odds not provided",
+        "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.77,
       "totalGoalsLine": 2.5,
@@ -1603,7 +1650,7 @@
       "awayTeamId": "97",
       "awayCrestUrl": "/assets/team-logos/2026-11-22/97.png",
       "leagueLogoUrl": "/assets/league-logos/esp.cup.png",
-      "previewStatus": "withheld: incomplete current evidence",
+      "previewStatus": "AI sourced editorial",
       "homeLastFive": [
         {
           "date": "2026-12-11",
@@ -1712,9 +1759,20 @@
       "awayForm": "LWWDW",
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "researchSources": [
-        "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna"
+        "https://oddsfilter.com/event/1001654372-rayo-majadahonda-osasuna",
+        "https://oddsfilter.com/event/1001651675-rayo-majadahonda-mallorca"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "dailyPreviewText": "တတိယတန်းက အမ်ဂျာဒါဟွန်ဒါက မာယော့ကာကို တစ်ဂိုးစီသရေကျပြီး ပင်နယ်တီအဆုံးအဖြတ်နဲ့ ကျော်ဖြတ်ခဲ့သလို နောက်ဆုံးလိဂ်ပွဲမှာ ဟွက်စ်ကာကို နှစ်ဂိုးပြတ်နိုင်ထားပါတယ်။ သို့ပေမယ့် နောက်ဆုံးငါးပွဲမှာ တစ်ပွဲသာနိုင်ပြီး တိုက်စစ်သွင်းဂိုး လေးဂိုးသာရှိပါတယ်။ အိုဆာစူနာဟာ ရီးရဲလ်မက်ဒရစ်ကို ငါးဂိုးပြတ်ရှုံးခဲ့ပေမယ့် အဲဒီပွဲမတိုင်ခင် လေးပွဲမှာ သုံးနိုင်တစ်သရေ ရခဲ့ပြီး ဖလားမှာ အမိုရီဘီတာကို သုံးဂိုးပြတ်နိုင်ခဲ့ပါတယ်။ အိမ်ရှင်ဘက်က ခံစစ်ကိုစုစည်းပြီး အခွင့်အရေးရမှ တန်ပြန်ထိုးဖောက်ဖို့ လိုအပ်မှာဖြစ်သလို ဧည့်သည်ဘက်က အမြန်ဦးဆောင်ဂိုးရနိုင်ရေးက အရေးကြီးလာပါမယ်။ ပြိုင်ပွဲအဆင့်နဲ့ နောက်ဆုံးရလဒ်တွေကို ချိန်ဆပြီး အိုဆာစူနာကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "အမ်ဂျာဒါဟွန်ဒါက ဟွက်စ်ကာကို နိုင်ထားသလို မာယော့ကာကိုလည်း ဖလားမှာ ကျော်ဖြတ်ထားပါတယ်။ အိုဆာစူနာက ရီးရဲလ်မက်ဒရစ်ကို ရှုံးခဲ့ပေမယ့် အရင်လေးပွဲမှာ မရှုံးခဲ့ပါဘူး။ အိမ်ရှင်ရဲ့ စုစည်းခံစစ်ကို ဧည့်သည် ဖြိုခွဲနိုင်ရေးက အရေးကြီးပါတယ်။ အိုဆာစူနာကို ရွေးချယ်ပါတယ်။",
+      "selection": "အိုဆာစူနာ",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewV2Selection": "အိုဆာစူနာ",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-16",
+      "previewV2SourcePreviewDate": "2026-12-16",
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
     },
     {
       "fixtureId": "fc-20261216-10",
@@ -1753,7 +1811,7 @@
         "currentBodyOdds": null,
         "currentGoalTotalOdds": null
       },
-      "eligibleForPreview": false,
+      "eligibleForPreview": true,
       "homeOdds": 4.2,
       "drawOdds": 3.68,
       "awayOdds": 1.87,
@@ -1776,8 +1834,8 @@
         }
       },
       "researchGaps": [
-        "full preview evidence pending",
-        "current Myanmar odds not provided"
+        "current Myanmar odds not provided",
+        "full confirmed lineup and injury/suspension report not available"
       ],
       "overOdds": 1.89,
       "totalGoalsLine": 2.5,
@@ -1788,7 +1846,7 @@
       "awayTeamId": "94",
       "awayCrestUrl": "/assets/team-logos/2026-11-21/94.png",
       "leagueLogoUrl": "/assets/league-logos/esp.cup.png",
-      "previewStatus": "withheld: incomplete current evidence",
+      "previewStatus": "AI sourced editorial",
       "homeLastFive": [
         {
           "date": "2026-12-11",
@@ -1897,9 +1955,21 @@
       "awayForm": "DWWDW",
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "researchSources": [
-        "https://oddsfilter.com/event/1001654373-sant-andreu-valencia"
+        "https://oddsfilter.com/event/1001654373-sant-andreu-valencia",
+        "https://www.deportesvalencia.com/futbol/sant-andreu-valencia-copa-del-rey-dieciseisavos-miercoles-21-00-narcis-sala-aguirre-rotaciones/",
+        "https://as.com/futbol/copa_del_rey/aguirre-vamos-por-el-buen-camino-f202612-n/"
       ],
-      "researchCheckedDate": "2026-12-16"
+      "researchCheckedDate": "2026-12-16",
+      "dailyPreviewText": "အန်ဒရူးက တတိယတန်းမှာ ကစားနေပြီး အီဘာကို သုံးဂိုးပြတ်နိုင်ကာ ဒီအဆင့်ထိ ရောက်လာပေမယ့် နောက်ဆုံးလိဂ်ပွဲမှာ အယ်လ်ကော်ကွန်ကို ခြောက်ဂိုးပြတ် ရှုံးနိမ့်ခဲ့ပါတယ်။ အိမ်ကွင်းပရိသတ်အားပေးမှုနဲ့ ဖလားအရှိန်ကို အသုံးချနိုင်ပေမယ့် ခံစစ်ပိုင်းအမှားတွေကို ပြင်ဆင်ဖို့ လိုပါတယ်။ ဂျာဗီယာအာဂီရီရဲ့ ဗလင်စီယာက နောက်ဆုံးငါးပွဲ သုံးနိုင်နှစ်သရေ ရထားပြီး အဝေးကွင်းမှာ အေတီကိုနဲ့ နှစ်ဂိုးစီသရေကျခဲ့ပါတယ်။ အာဂီရီက လူစာရင်းအလှည့်ကျသုံးဖို့ ပြောထားသလို ဒီယန် မပါနိုင်သေးတာကြောင့် အရန်ကစားသမားတွေရဲ့ အခွင့်အရေးအသုံးချနိုင်မှုက အရေးပါလာပါမယ်။ လတ်တလော တည်ငြိမ်မှုနဲ့ အဆင့်မြင့်လိဂ်အတွေ့အကြုံကို အလေးထားပြီး ဗလင်စီယာကို ရွေးချယ်ပါတယ်။",
+      "previewV2Summary": "အန်ဒရူးက အီဘာကို သုံးဂိုးပြတ်နိုင်ခဲ့ပေမယ့် အယ်လ်ကော်ကွန်ကို ခြောက်ဂိုးပြတ်ရှုံးထားပါတယ်။ အာဂီရီရဲ့ ဗလင်စီယာက နောက်ဆုံးငါးပွဲ မရှုံးထားဘဲ လူစာရင်းအပြောင်းအလဲလုပ်ဖို့ရှိပါတယ်။ ဧည့်သည်ရဲ့ လတ်တလောခံစစ်နဲ့ အတွေ့အကြုံက အားသာချက်ဖြစ်ပါတယ်။ ဗလင်စီယာကို ရွေးချယ်ပါတယ်။",
+      "selection": "ဗလင်စီယာ",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewV2Selection": "ဗလင်စီယာ",
+      "previewV2FormatVersion": "2.1",
+      "previewV2EditorialDate": "2026-12-16",
+      "previewV2SourcePreviewDate": "2026-12-16",
+      "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted"
     },
     {
       "fixtureId": "fc-20261216-11",
@@ -4084,5 +4154,6 @@
       ],
       "researchCheckedDate": "2026-12-16"
     }
-  ]
+  ],
+  "previewScope": "England EFL Cup, Coppa Italia, Copa del Rey"
 }
