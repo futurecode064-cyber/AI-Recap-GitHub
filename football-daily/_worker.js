@@ -1158,6 +1158,18 @@ async function fcNotifyApi(request,env,path){
 async function serveTeamCrest(request, path){
  // Fixed-source December 15 PNG relay: no user-supplied upstream URLs.
  const dec15Crests={
+  "/api/team-crest/dec16-hoek.png": ["https://media.api-sports.io/football/teams/1276.png"],
+  "/api/team-crest/dec16-mamelodi-sundowns.png": ["https://www.footylogos.com/dls/logo/rgba-v1/mamelodi-sundowns.png"],
+  "/api/team-crest/dec16-pogon-szczecin.png": ["https://www.footylogos.com/dls/logo/rgba-v1/pogon-szczecin.png"],
+  "/api/team-crest/dec16-al-fateh.png": ["https://www.footylogos.com/dls/logo/rgba-v1/al-fateh.png"],
+  "/api/team-crest/dec16-neom-sc.png": ["https://www.footylogos.com/dls/logo/rgba-v1/neom-sc.png"],
+  "/api/team-crest/dec16-al-fayha.png": ["https://www.footylogos.com/dls/logo/al-fayha.png"],
+  "/api/team-crest/dec16-al-nassr.png": ["https://www.footylogos.com/dls/logo/rgba-v1/al-nassr.png"],
+  "/api/team-crest/dec16-vianense.png": ["https://media.api-sports.io/football/teams/4809.png"],
+  "/api/team-crest/dec16-mafra.png": ["https://media.api-sports.io/football/teams/245.png"],
+  "/api/team-crest/dec16-lusitania-lourosa.png": ["https://media.api-sports.io/football/teams/6358.png"],
+  "/api/team-crest/dec16-atletico-cp.png": ["https://media.api-sports.io/football/teams/4872.png"],
+  "/api/team-crest/dec16-atromitos.png": ["https://a.espncdn.com/i/teamlogos/soccer/500/6790.png"],
   "/api/team-crest/dec15-league-scottish-championship.png": [
     "https://spfl.co.uk/cms-content/images/shares/leagues/WH-SPFL-Championship-274.png"
   ],
