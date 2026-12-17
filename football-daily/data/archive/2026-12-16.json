@@ -35,7 +35,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "2:00 AM",
       "kickoffUtc": "2026-12-16T19:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Crystal Palace",
       "canonicalAway": "Sunderland",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -210,7 +210,13 @@
       ],
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "1-0",
+      "regulationScore": "1-0",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://www.goal.com/en/results/2026-12-16",
+      "resultVerificationUrl": "https://www.soccerbase.com/matches/results.sd?date=1"
     },
     {
       "fixtureId": "fc-20261216-02",
@@ -238,7 +244,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-16T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Liverpool",
       "canonicalAway": "AFC Bournemouth",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -413,7 +419,13 @@
       ],
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "4-2",
+      "regulationScore": "4-2",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://www.goal.com/en/results/2026-12-16",
+      "resultVerificationUrl": "https://www.soccerbase.com/matches/results.sd?date=1"
     },
     {
       "fixtureId": "fc-20261216-03",
@@ -441,7 +453,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-16T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Napoli",
       "canonicalAway": "Fiorentina",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -613,7 +625,15 @@
       "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "1-1",
+      "regulationScore": "1-1",
+      "resultPeriod": "PEN",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://www.soccerway.com/match/fiorentina-Q3A3IbXH/napoli-69Dxbc61/",
+      "resultVerificationUrl": "https://www.goal.com/en/results/2026-12-16",
+      "penaltyScore": "4-5",
+      "penaltyWinner": "away"
     },
     {
       "fixtureId": "fc-20261216-04",
@@ -641,7 +661,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "12:30 AM",
       "kickoffUtc": "2026-12-16T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Castellón",
       "canonicalAway": "Albacete",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -811,7 +831,13 @@
       "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "3-1",
+      "regulationScore": "3-1",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://colombia.as.com/resultados/futbol/copa_del_rey/jornada/",
+      "resultVerificationUrl": "https://www.goal.com/en/results/2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-05",
@@ -839,7 +865,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "12:30 AM",
       "kickoffUtc": "2026-12-16T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Girona",
       "canonicalAway": "Alavés",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -1010,7 +1036,13 @@
       "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "0-3",
+      "regulationScore": "0-3",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://colombia.as.com/resultados/futbol/copa_del_rey/jornada/",
+      "resultVerificationUrl": "https://www.goal.com/en/results/2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-06",
@@ -1038,7 +1070,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "12:30 AM",
       "kickoffUtc": "2026-12-16T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Reus FC Reddis",
       "canonicalAway": "Real Sociedad",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -1208,7 +1240,13 @@
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "1-2",
+      "regulationScore": "1-2",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://colombia.as.com/resultados/futbol/copa_del_rey/jornada/",
+      "resultVerificationUrl": "https://www.goal.com/en/results/2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-07",
@@ -1236,7 +1274,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-16T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Arosa",
       "canonicalAway": "Atlético Madrid",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -1406,7 +1444,13 @@
       "lastFiveScope": "competitive matches, newest first, team perspective",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "0-5",
+      "regulationScore": "0-5",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://www.laliga.com/es-NL/partido/temporada-2026-2027-copa-del-rey-arosa-atletico-de-madrid-5",
+      "resultVerificationUrl": "https://www.goal.com/en/results/2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-08",
@@ -1434,7 +1478,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-16T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Mirandés",
       "canonicalAway": "Deportivo La Coruña",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -1604,7 +1648,13 @@
       "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "1-2",
+      "regulationScore": "1-2",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://colombia.as.com/resultados/futbol/copa_del_rey/jornada/",
+      "resultVerificationUrl": "https://www.goal.com/en/results/2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-09",
@@ -1632,7 +1682,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-16T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Rayo Majadahonda",
       "canonicalAway": "Osasuna",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -1802,7 +1852,13 @@
       "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "2-1",
+      "regulationScore": "2-1",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://colombia.as.com/resultados/futbol/copa_del_rey/jornada/",
+      "resultVerificationUrl": "https://www.goal.com/en/results/2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-10",
@@ -1830,7 +1886,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-16T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Sant Andreu",
       "canonicalAway": "Valencia",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -2001,7 +2057,13 @@
       "previewV2EditorialStatus": "AI sourced editorial; unconfirmed lineup or injury details omitted",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "1-2",
+      "regulationScore": "1-2",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://www.laliga.com/en-FR/match/temporada-2026-2027-copa-del-rey-sant-andreu-valencia-cf-5",
+      "resultVerificationUrl": "https://www.goal.com/en/results/2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-11",
@@ -2029,7 +2091,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "12:15 AM",
       "kickoffUtc": "2026-12-16T17:45:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "GVVV Veenendaal",
       "canonicalAway": "Feyenoord Rotterdam",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -2184,7 +2246,13 @@
       "homeCrestSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/GVVV-logo.png",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "0-3",
+      "regulationScore": "0-3",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_KNVB_Cup",
+      "resultVerificationUrl": "https://media.sapphirebet.com/en/match-center/football/"
     },
     {
       "fixtureId": "fc-20261216-12",
@@ -2212,7 +2280,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "1:30 AM",
       "kickoffUtc": "2026-12-16T19:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Hoek",
       "canonicalAway": "AZ Alkmaar",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -2368,7 +2436,13 @@
       "researchCheckedDate": "2026-12-16",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "1-3",
+      "regulationScore": "1-3",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_KNVB_Cup",
+      "resultVerificationUrl": "https://media.sapphirebet.com/en/match-center/football/"
     },
     {
       "fixtureId": "fc-20261216-13",
@@ -2396,7 +2470,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "2:30 AM",
       "kickoffUtc": "2026-12-16T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "PSV Eindhoven",
       "canonicalAway": "Vitesse",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -2548,7 +2622,13 @@
       "researchCheckedDate": "2026-12-16",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "3-0",
+      "regulationScore": "3-0",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://tipsterarea.com/?a=inner",
+      "resultVerificationUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_KNVB_Cup"
     },
     {
       "fixtureId": "fc-20261216-14",
@@ -2576,7 +2656,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "10:30 PM",
       "kickoffUtc": "2026-12-16T16:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Paris Saint-Germain",
       "canonicalAway": "Mamelodi Sundowns",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -2728,7 +2808,13 @@
       "leagueLogoUrl": "/api/team-crest/dec16-league-intercontinental.png",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "2-0",
+      "regulationScore": "2-0",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/paris-saint-germain-mamelodi-sundowns-match-report",
+      "resultVerificationUrl": "https://www.cafonline.com/news/mamelodi-sundowns-finish-runners-up-after-spirited-display-in-fifa-intercontinental-cup-final/"
     },
     {
       "fixtureId": "fc-20261216-15",
@@ -2756,7 +2842,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "1:30 AM",
       "kickoffUtc": "2026-12-16T19:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Jagiellonia Bialystok",
       "canonicalAway": "Pogon Szczecin",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -2912,7 +2998,13 @@
       "researchCheckedDate": "2026-12-16",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "1-0",
+      "regulationScore": "1-0",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://www.soccerbase.com/matches/results.sd?date=1",
+      "resultVerificationUrl": "https://tipsterarea.com/?a=inner"
     },
     {
       "fixtureId": "fc-20261216-16",
@@ -2940,7 +3032,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "9:00 PM",
       "kickoffUtc": "2026-12-16T14:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Al Fateh",
       "canonicalAway": "Al Kholood",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -3096,7 +3188,13 @@
       "researchCheckedDate": "2026-12-16",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "1-2",
+      "regulationScore": "1-2",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://scoreslive.tz/en/football/saudi-arabia/saudi-professional-league/results",
+      "resultVerificationUrl": "https://footynomad.com/list?date=2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-17",
@@ -3124,7 +3222,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "9:15 PM",
       "kickoffUtc": "2026-12-16T14:45:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Al Shabab",
       "canonicalAway": "NEOM SC",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -3280,7 +3378,13 @@
       "researchCheckedDate": "2026-12-16",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "4-2",
+      "regulationScore": "4-2",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://scoreslive.tz/en/football/saudi-arabia/saudi-professional-league/results",
+      "resultVerificationUrl": "https://footynomad.com/list?date=2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-18",
@@ -3308,7 +3412,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "10:30 PM",
       "kickoffUtc": "2026-12-16T16:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Al Fayha",
       "canonicalAway": "Al Nassr",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -3464,7 +3568,13 @@
       "researchCheckedDate": "2026-12-16",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "2-4",
+      "regulationScore": "2-4",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://scoreslive.tz/en/football/saudi-arabia/saudi-professional-league/results",
+      "resultVerificationUrl": "https://footynomad.com/list?date=2026-12-16"
     },
     {
       "fixtureId": "fc-20261216-19",
@@ -3492,7 +3602,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "8:30 PM",
       "kickoffUtc": "2026-12-16T14:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Vianense",
       "canonicalAway": "Mafra",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -3647,7 +3757,16 @@
       ],
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "0-0",
+      "regulationScore": "0-0",
+      "resultPeriod": "PEN",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://www.flashscore.pt/noticias/futebol-taca-de-portugal-taca-de-portugal-mafra-segue-para-os-quartos-com-panenka-em-viana-0-0-3-5-a-g-p/WE7FwIQi/",
+      "resultVerificationUrl": "https://www.ysscores.com/en/match/6739521/SC-Vianense-vs-CD-Mafra",
+      "penaltyScore": "3-5",
+      "penaltyWinner": "away",
+      "extraTimeScore": "0-0"
     },
     {
       "fixtureId": "fc-20261216-20",
@@ -3675,7 +3794,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "12:30 AM",
       "kickoffUtc": "2026-12-16T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Maritimo",
       "canonicalAway": "Lusitania Lourosa",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -3830,7 +3949,13 @@
       ],
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "4-1",
+      "regulationScore": "4-1",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://tipsterarea.com/?a=inner",
+      "resultVerificationUrl": "https://footbleu.com/en/?date=2026-12-16&vue=calendrier"
     },
     {
       "fixtureId": "fc-20261216-21",
@@ -3858,7 +3983,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "3:15 AM",
       "kickoffUtc": "2026-12-16T20:45:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Sporting CP",
       "canonicalAway": "Atlético CP",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -4013,7 +4138,13 @@
       ],
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "7-1",
+      "regulationScore": "7-1",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://vsports.pt/mfc/competicao/taca-portugal/31/jornadas",
+      "resultVerificationUrl": "https://footbleu.com/en/?date=2026-12-16&vue=calendrier"
     },
     {
       "fixtureId": "fc-20261216-22",
@@ -4041,7 +4172,7 @@
       "nightEditorialDate": "2026-12-16",
       "kickoffDisplay": "11:30 PM",
       "kickoffUtc": "2026-12-16T17:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "canonicalHome": "Atromitos",
       "canonicalAway": "AEK Athens",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-16/?tz=1",
@@ -4197,7 +4328,13 @@
       "leagueLogoUrl": "/api/team-crest/dec16-league-greece.png",
       "currentOddsSourcePDF": "16 ေစျး.pdf",
       "currentOddsSourcePage": 1,
-      "currentOddsSourceDate": "2026-12-16"
+      "currentOddsSourceDate": "2026-12-16",
+      "finalScore": "0-3",
+      "regulationScore": "0-3",
+      "resultPeriod": "FT",
+      "resultVerifiedDate": "2026-12-17",
+      "resultSourceUrl": "https://www.soccerbase.com/matches/results.sd?date=1",
+      "resultVerificationUrl": "https://tipsterarea.com/?a=inner"
     }
   ],
   "currentOddsSourcePDF": "16 ေစျး.pdf",
