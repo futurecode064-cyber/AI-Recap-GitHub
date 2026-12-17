@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-17",
   "apps": [
     {
       "id": "riderent",
@@ -289,17 +289,17 @@
       "id": "master-creator",
       "name": "Future Code Master Swan Creator",
       "packageName": "mm.futurecode.mastercreator",
-      "versionName": "1.0.22",
-      "versionCode": 23,
+      "versionName": "1.0.23",
+      "versionCode": 24,
       "minSdk": 26,
-      "file": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/Future-Code-Master-Creator-1.0.22.apk",
-      "apkUrl": "https://downloads.futurecode.asia/apps/Future-Code-Master-Creator-1.0.22.apk",
-      "sizeBytes": 3471343,
-      "sha256": "ade88125979fbb60061c99585858fd70d8459dd4ad161430f902f96a3d68d9bc",
+      "file": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/Future-Code-Master-Creator-1.0.23.apk",
+      "apkUrl": "https://futurecode064-cyber.github.io/AI-Recap-GitHub/apps/Future-Code-Master-Creator-1.0.23.apk",
+      "sizeBytes": 3475439,
+      "sha256": "1fb953a031477055ebec1dc23e63c5eff07b0bf735065b913e5191a695ad766b",
       "certificateSha256": "f7ab248ad707a093d0f5ee9a76807ebbcbe321e0608ce7be90fff7328213a3a0",
       "releaseChannel": "stable",
-      "releasedAt": "2026-12-13",
-      "releaseNotes": "CRD ဝယ်ယူရန် နှိပ်ပြီး ငွေဖြည့်ဖောင်ဖွင့်မှ Telegram ဆက်သွယ်ရန်နှင့် သီးသန့် Group ဝင်ရန် ခလုတ်များကို မြင်ရပါမည်။"
+      "releasedAt": "2026-12-17",
+      "releaseNotes": "HTML နဲ့ ZIP ဖိုင်ရွေးရန် ခလုတ်များ၊ မြန်မာလို အမှားပြင်နည်း၊ UK/US အသံထွက်နှင့် Auto Update စနစ် ပြင်ဆင်ထားသည်။ Offline အသုံးပြုရန် ဖုန်းတွင် သက်ဆိုင်ရာ အသံဒေတာ ထည့်ထားရန်လိုသည်။"
     }
   ],
   "count": 21
