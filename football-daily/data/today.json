@@ -8,288 +8,11 @@
   "publicationStatus": "partial",
   "previewScope": "EFL Cup, Copa del Rey, UEFA Conference League",
   "publicationNotes": [
-    "All 27 owner PDF rows; eligible previews 23; verified external VIP forecasts 27. Latest current prices not supplied.",
-    "Unresolved crest, source coverage, photo, timing and news gaps remain; see per-fixture researchGaps. Download QA pending."
+    "27 PDF rows in odds; 23 eligible previews in this report; 27 independently published external VIP forecasts. Current prices not supplied.",
+    "22 prior-day results preserved; current news/photos not refreshed; dated source coverage limitations and PNG QA remain."
   ],
   "matchDateTimezone": "Asia/Yangon",
   "matches": [
-    {
-      "fixtureId": "fc-20261217-26",
-      "pdfRow": 26,
-      "sourcePage": 1,
-      "sourcePDF": "17(1).pdf",
-      "league": "Eliteserien Promotion/Relegation Playoff",
-      "leagueCode": "nor.1",
-      "leagueDisplay": "နော်ဝေ တန်းတက်တန်းဆင်း",
-      "home": "ကောင်စ်ဗင်ဂါ",
-      "away": "ဟမ်ကမ်",
-      "homeDisplay": "ကောင်စ်ဗင်ဂါ",
-      "awayDisplay": "ဟမ်ကမ်",
-      "upperTeam": "ဟမ်ကမ်",
-      "bodyOdds": "-65",
-      "goalTotalOdds": "3-10",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
-      "internetPrediction": "2-1",
-      "pdfLastColumn": "2-1",
-      "sourceKickoff": "23:30",
-      "kickoff": "23:30",
-      "kickoffCalendarDate": "2026-12-17",
-      "kickoffDate": "2026-12-17",
-      "nightEditorialDate": "2026-12-17",
-      "kickoffDisplay": "11:30 PM",
-      "kickoffUtc": "2026-12-17T17:00:00.000Z",
-      "status": "scheduled",
-      "canonicalHome": "Kongsvinger",
-      "canonicalAway": "HamKam",
-      "fixtureSourceUrl": "https://www.fotball.no/fotballdata/kamp/?fiksId=9256906",
-      "myanmarOdds": {
-        "upperTeam": "ဟမ်ကမ်",
-        "bodyOdds": "-65",
-        "goalTotalOdds": "3-10",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
-      },
-      "eligibleForPreview": false,
-      "homeOdds": 3.06,
-      "drawOdds": 3.82,
-      "awayOdds": 2.15,
-      "oddsProvider": "OddSeek best-available comparison (Pinnacle, 1xBet, Bet365)",
-      "oddsSourceUrl": "https://oddseek.com/football/kongsvinger-vs-hamkam-13702696",
-      "oddsVerifiedDate": "2026-12-17",
-      "tipPredictions": {
-        "ownerPdfInternet": {
-          "fixtureId": "fc-20261217-26",
-          "home": "Kongsvinger",
-          "away": "HamKam",
-          "score": "2-1",
-          "sourceType": "owner-pdf-internet",
-          "sourceName": "Owner PDF Internet column",
-          "sourcePDF": "17(1).pdf",
-          "sourcePage": 1,
-          "pdfRow": 26,
-          "sourceDate": "2026-12-17",
-          "sourceUrl": "owner-upload:17(1).pdf"
-        },
-        "vipInternet": {
-          "fixtureId": "fc-20261217-26",
-          "home": "Kongsvinger",
-          "away": "HamKam",
-          "score": "2-1",
-          "sourceType": "external-published-forecast",
-          "sourceName": "Vecta Score",
-          "sourceUrl": "https://vectascore.com/football/match/kongsvinger-il-vs-hamkam-99464/",
-          "sourceDate": "2026-12-17",
-          "checkedDate": "2026-12-17"
-        }
-      },
-      "researchGaps": [
-        "home recent results incomplete",
-        "away recent results incomplete",
-        "1X2 snapshot uses best prices across multiple bookmakers",
-        "home crest source identified; live PNG relay validation pending",
-        "away crest source identified; live PNG relay validation pending"
-      ],
-      "homeLastFive": [
-        {
-          "date": "2026-12-06",
-          "opponent": "Stabaek",
-          "teamGoals": 2,
-          "opponentGoals": 1,
-          "result": "W",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/kongsvinger",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        }
-      ],
-      "awayLastFive": [],
-      "homeForm": "W",
-      "awayForm": "",
-      "lastFiveScope": "Source-listed recent results; competition-specific form where indicated. Not claimed complete when latest coverage unavailable.",
-      "researchSources": [
-        "https://www.calcioiq.com/team/kongsvinger",
-        "https://norwegianleague.com/match/kongsvinger-vs-hamkam-2026-12-17",
-        "https://sportscore.com/blog/kongsvinger-vs-ham-kam-preview-norwegian-eliteserien-965mkyh84y2er1g/",
-        "https://footypulse.org/matches/eliteserien-play-offs/kongsvinger-vs-hamkam-2026-12-17",
-        "https://www.statfooty.com/fixtures/kongsvinger-vs-ham-kam-eliteserien-2026-final",
-        "https://punt-x.com/fixture/0c596dad-8209-4760-be48-7d69926d3c2a",
-        "https://clevertips.co.ke/football-predictions/kongsvinger-vs-ham-kam-1657301-2026-12-17/",
-        "https://www.banksbettips.com/predictions/kongsvinger-vs-ham-kam-prediction-2026-12-17",
-        "https://futbol24.mobi/football/norway/eliteserien/kongsvinger-vs-ham-kam/1657301/prediction",
-        "https://www.tiporacle.com/match/1657301-kongsvinger-vs-ham-kam",
-        "https://www.oddvora.com/match/1657301-kongsvinger-vs-ham-kam"
-      ],
-      "researchCheckedDate": "2026-12-17",
-      "leagueLogoUrl": "/assets/league-logos/nor.1.png",
-      "overOdds": 1.55,
-      "totalGoalsLine": 2.5,
-      "underOdds": 2.52,
-      "totalsOddsSourceUrl": "https://oddseek.com/football/kongsvinger-vs-hamkam-13702696",
-      "homeTeamId": "kongsvinger",
-      "homeCrestUrl": "/api/team-crest/dec17-kongsvinger.png",
-      "homeCrestSourceUrl": "https://cdn.prod.website-files.com/68f550992570ca0322737dc2/6a5a1b791c3047c4edc28582_kongsvinger-logo-footylogos.png",
-      "awayTeamId": "hamkam",
-      "awayCrestUrl": "/api/team-crest/dec17-hamkam.png",
-      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21380.png"
-    },
-    {
-      "fixtureId": "fc-20261217-27",
-      "pdfRow": 27,
-      "sourcePage": 1,
-      "sourcePDF": "17(1).pdf",
-      "league": "Türkiye 1. Lig",
-      "leagueCode": "tur.2",
-      "leagueDisplay": "တူရကီ လိဂ်ဝမ်း",
-      "home": "မာဒင် 1969",
-      "away": "ဆာရီယာ",
-      "homeDisplay": "မာဒင် 1969",
-      "awayDisplay": "ဆာရီယာ",
-      "upperTeam": "မာဒင် 1969",
-      "bodyOdds": "1+70",
-      "goalTotalOdds": "3+80",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
-      "internetPrediction": "2-0",
-      "pdfLastColumn": "2-0",
-      "sourceKickoff": "23:30",
-      "kickoff": "23:30",
-      "kickoffCalendarDate": "2026-12-17",
-      "kickoffDate": "2026-12-17",
-      "nightEditorialDate": "2026-12-17",
-      "kickoffDisplay": "11:30 PM",
-      "kickoffUtc": "2026-12-17T17:00:00.000Z",
-      "status": "scheduled",
-      "canonicalHome": "Mardin 1969",
-      "canonicalAway": "Sariyer",
-      "fixtureSourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-17",
-      "myanmarOdds": {
-        "upperTeam": "မာဒင် 1969",
-        "bodyOdds": "1+70",
-        "goalTotalOdds": "3+80",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
-      },
-      "eligibleForPreview": false,
-      "homeOdds": 1.727,
-      "drawOdds": 3.62,
-      "awayOdds": 3.8,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-17",
-      "oddsVerifiedDate": "2026-12-17",
-      "tipPredictions": {
-        "ownerPdfInternet": {
-          "fixtureId": "fc-20261217-27",
-          "home": "Mardin 1969",
-          "away": "Sariyer",
-          "score": "2-0",
-          "sourceType": "owner-pdf-internet",
-          "sourceName": "Owner PDF Internet column",
-          "sourcePDF": "17(1).pdf",
-          "sourcePage": 1,
-          "pdfRow": 27,
-          "sourceDate": "2026-12-17",
-          "sourceUrl": "owner-upload:17(1).pdf"
-        },
-        "vipInternet": {
-          "fixtureId": "fc-20261217-27",
-          "home": "Mardin 1969",
-          "away": "Sariyer",
-          "score": "1-0",
-          "sourceType": "external-published-forecast",
-          "sourceName": "ScoreOrion",
-          "sourceUrl": "https://scoreorion.com/predictions/2026-12-17",
-          "sourceDate": "2026-12-17",
-          "checkedDate": "2026-12-17"
-        }
-      },
-      "researchGaps": [
-        "away recent results incomplete",
-        "PDF kickoff differs from internet schedule; PDF time retained",
-        "home crest source identified; live PNG relay validation pending",
-        "away crest source identified; live PNG relay validation pending"
-      ],
-      "homeLastFive": [
-        {
-          "date": "2026-12-12",
-          "opponent": "Keçiörengücü",
-          "teamGoals": 0,
-          "opponentGoals": 1,
-          "result": "L",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/mardin-1969",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "Muğlaspor",
-          "teamGoals": 0,
-          "opponentGoals": 3,
-          "result": "L",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/mardin-1969",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-21",
-          "opponent": "Bandırmaspor",
-          "teamGoals": 1,
-          "opponentGoals": 2,
-          "result": "L",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/mardin-1969",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-08",
-          "opponent": "Batman Petrolspor",
-          "teamGoals": 1,
-          "opponentGoals": 1,
-          "result": "D",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/mardin-1969",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-01",
-          "opponent": "İstanbulspor",
-          "teamGoals": 2,
-          "opponentGoals": 1,
-          "result": "W",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/mardin-1969",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        }
-      ],
-      "awayLastFive": [],
-      "homeForm": "LLLDW",
-      "awayForm": "",
-      "lastFiveScope": "Source-listed recent results; competition-specific form where indicated. Not claimed complete when latest coverage unavailable.",
-      "researchSources": [
-        "https://www.calcioiq.com/team/mardin-1969",
-        "https://turkishleague.net/match/mardin-1969-vs-sariyer-2026-12-17",
-        "https://scorix.io/match-details.html?id=1585857",
-        "https://optimagoal.com/tff-1-lig/mardin-1969-vs-sariyer-2026-12-17/",
-        "https://statof.com/match/459347?stat=throwins",
-        "https://easy2bets.com/match/mardin-1969-spor-vs-sariyer-2026-12-17",
-        "https://wmrtips.com/en/preview/mardin-1969-sariyer-2026-12-17/",
-        "https://kickoffedge.app/predictions/2026-12-17/mardin-1969-vs-sariyer",
-        "https://www.copybet.com/football-tips/Football-Turkey-TFF-1-League-Mardin-1969-Spor-Sariyer-17-12-2026/31838613/",
-        "https://soccer24.mobi/football/turkey/1-lig/mardin-1969-vs-saryer/1585857/prediction",
-        "https://betimate.com/en/news/previews/mardin-1969-vs-sariyer-prediction-odds-betting-tips-12172026-3052085"
-      ],
-      "researchCheckedDate": "2026-12-17",
-      "overOdds": 1.78,
-      "totalGoalsLine": 2.5,
-      "underOdds": 1.89,
-      "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-17",
-      "leagueLogoUrl": "/assets/league-logos/tur.2.png",
-      "homeTeamId": "mardin-1969",
-      "homeCrestUrl": "/api/team-crest/dec17-mardin-1969.png",
-      "homeCrestSourceUrl": "https://images.seeklogo.com/logo-png/42/1/mardin-1969-spor-logo-png_seeklogo-423864.png",
-      "awayTeamId": "sariyer",
-      "awayCrestUrl": "/api/team-crest/dec17-sariyer.png",
-      "awayCrestSourceUrl": "https://cdn.prod.website-files.com/68f550992570ca0322737dc2/6a5a1c6243ec10633fd47d01_sariyer-logo-footylogos.png"
-    },
     {
       "fixtureId": "fc-20261217-02",
       "pdfRow": 2,
@@ -724,159 +447,6 @@
       "previewV2SourcePreviewDate": "2026-12-17",
       "previewV2EditorialStatus": "AI editorial reviewed for format and source consistency; human review not claimed",
       "previewStatus": "AI sourced editorial; source coverage partial"
-    },
-    {
-      "fixtureId": "fc-20261217-24",
-      "pdfRow": 24,
-      "sourcePage": 1,
-      "sourcePDF": "17(1).pdf",
-      "league": "Ekstraklasa",
-      "leagueCode": "pol.1",
-      "leagueDisplay": "ပိုလန် အက်စ်ထရာကလာဆာ",
-      "home": "ဝစ္စလာပလော့",
-      "away": "လပ်ပို့ဇန်",
-      "homeDisplay": "ဝစ္စလာပလော့",
-      "awayDisplay": "လပ်ပို့ဇန်",
-      "upperTeam": "လပ်ပို့ဇန်",
-      "bodyOdds": "1+90",
-      "goalTotalOdds": "3+5",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
-      "internetPrediction": "1-2",
-      "pdfLastColumn": "1-2",
-      "sourceKickoff": "00:30",
-      "kickoff": "00:30",
-      "kickoffCalendarDate": "2026-12-18",
-      "kickoffDate": "2026-12-18",
-      "nightEditorialDate": "2026-12-17",
-      "kickoffDisplay": "12:30 AM",
-      "kickoffUtc": "2026-12-17T18:00:00.000Z",
-      "status": "scheduled",
-      "canonicalHome": "Wisła Płock",
-      "canonicalAway": "Lech Poznan",
-      "fixtureSourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-17",
-      "myanmarOdds": {
-        "upperTeam": "လပ်ပို့ဇန်",
-        "bodyOdds": "1+90",
-        "goalTotalOdds": "3+5",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
-      },
-      "eligibleForPreview": false,
-      "homeOdds": 3.82,
-      "drawOdds": 3.8,
-      "awayOdds": 1.78,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-17",
-      "oddsVerifiedDate": "2026-12-17",
-      "tipPredictions": {
-        "ownerPdfInternet": {
-          "fixtureId": "fc-20261217-24",
-          "home": "Wisła Płock",
-          "away": "Lech Poznan",
-          "score": "1-2",
-          "sourceType": "owner-pdf-internet",
-          "sourceName": "Owner PDF Internet column",
-          "sourcePDF": "17(1).pdf",
-          "sourcePage": 1,
-          "pdfRow": 24,
-          "sourceDate": "2026-12-17",
-          "sourceUrl": "owner-upload:17(1).pdf"
-        },
-        "vipInternet": {
-          "fixtureId": "fc-20261217-24",
-          "home": "Wisła Płock",
-          "away": "Lech Poznan",
-          "score": "1-1",
-          "sourceType": "external-published-forecast",
-          "sourceName": "FootStats.pro",
-          "sourceUrl": "https://footstats.pro/en/match/pl.1/2026-12-17-joznfm/",
-          "sourceDate": "2026-12-17",
-          "checkedDate": "2026-12-17"
-        }
-      },
-      "researchGaps": [
-        "home recent results incomplete"
-      ],
-      "homeLastFive": [],
-      "awayLastFive": [
-        {
-          "date": "2026-12-13",
-          "opponent": "Cracovia Krakow",
-          "teamGoals": 4,
-          "opponentGoals": 1,
-          "result": "W",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/lech-poznan",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-12-10",
-          "opponent": "Ferencvaros",
-          "teamGoals": 2,
-          "opponentGoals": 1,
-          "result": "W",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/lech-poznan",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-12-05",
-          "opponent": "Motor Lublin",
-          "teamGoals": 2,
-          "opponentGoals": 2,
-          "result": "D",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/lech-poznan",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-29",
-          "opponent": "Pogon Szczecin",
-          "teamGoals": 0,
-          "opponentGoals": 3,
-          "result": "L",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/lech-poznan",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-26",
-          "opponent": "Union St.-Gilloise",
-          "teamGoals": 2,
-          "opponentGoals": 2,
-          "result": "D",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/lech-poznan",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        }
-      ],
-      "homeForm": "",
-      "awayForm": "WWDLD",
-      "lastFiveScope": "Source-listed recent results; competition-specific form where indicated. Not claimed complete when latest coverage unavailable.",
-      "researchSources": [
-        "https://www.calcioiq.com/team/lech-poznan",
-        "https://punt-x.com/fixture/c045c7fe-6724-4d2e-8d14-642ee2b2cc9e",
-        "https://sweetfootball.com/match/wisla-plock-vs-lech-poznan-2026-12-17",
-        "https://flashsportapp.com/en/football/match/wisla-plock-lech-poznan-2026-12-17-1553135/",
-        "https://tipsrex.com/soccer/matches/wisla-plock-lech-poznan-2026-12-17",
-        "https://bet.kodataltd.org/matches/153435",
-        "https://getsinyal.com/en/match/wisla-plock-lech-poznan-3454614/",
-        "https://matchavix.com/en/match/21951",
-        "https://www.oddvora.com/match/1553135-wisla-plock-vs-lech-poznan",
-        "https://soccer24.mobi/football/poland/ekstraklasa/wisla-plock-vs-lech-poznan/1553135/prediction",
-        "https://xg.football/matches/wisla-plock-lech-poznan-prediction-2026-12-17"
-      ],
-      "researchCheckedDate": "2026-12-17",
-      "overOdds": 2.33,
-      "totalGoalsLine": 3.5,
-      "underOdds": 1.48,
-      "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-17",
-      "homeTeamId": "wisla-plock",
-      "homeCrestUrl": "/assets/team-logos/2026-12-11/wisla-plock.png",
-      "awayTeamId": "2990",
-      "awayCrestUrl": "/assets/team-logos/2026-11-26/2990.png",
-      "leagueLogoUrl": "/assets/league-logos/pol.1.png"
     },
     {
       "fixtureId": "fc-20261217-01",
@@ -1390,11 +960,20 @@
         }
       },
       "researchGaps": [
-        "home form source may omit newer matches",
         "PDF last column retained verbatim; score orientation not independently verified",
         "Final lineup not confirmed; match photo not verified"
       ],
       "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "CD Guadalajara",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://m.dongqiudi.com/en/preview/54664571",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
         {
           "date": "2026-12-06",
           "opponent": "Atlético Tordesillas",
@@ -1402,8 +981,8 @@
           "opponentGoals": 0,
           "result": "W",
           "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/real-avila",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
+          "sourceUrl": "https://m.dongqiudi.com/en/preview/54664571",
+          "competitionScope": "source-listed competitive matches, newest first"
         },
         {
           "date": "2026-12-03",
@@ -1412,8 +991,8 @@
           "opponentGoals": 0,
           "result": "W",
           "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/real-avila",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
+          "sourceUrl": "https://m.dongqiudi.com/en/preview/54664571",
+          "competitionScope": "source-listed competitive matches, newest first"
         },
         {
           "date": "2026-11-28",
@@ -1422,8 +1001,8 @@
           "opponentGoals": 3,
           "result": "L",
           "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/real-avila",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
+          "sourceUrl": "https://m.dongqiudi.com/en/preview/54664571",
+          "competitionScope": "source-listed competitive matches, newest first"
         },
         {
           "date": "2026-11-22",
@@ -1432,18 +1011,8 @@
           "opponentGoals": 1,
           "result": "W",
           "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/real-avila",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-15",
-          "opponent": "Gimnástica Segoviana",
-          "teamGoals": 0,
-          "opponentGoals": 1,
-          "result": "L",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/real-avila",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
+          "sourceUrl": "https://m.dongqiudi.com/en/preview/54664571",
+          "competitionScope": "source-listed competitive matches, newest first"
         }
       ],
       "awayLastFive": [
@@ -1498,7 +1067,7 @@
           "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
         }
       ],
-      "homeForm": "WWLWL",
+      "homeForm": "DWWLW",
       "awayForm": "WWDWL",
       "lastFiveScope": "Source-listed recent results; competition-specific form where indicated. Not claimed complete when latest coverage unavailable.",
       "researchSources": [
@@ -1513,7 +1082,8 @@
         "https://www.fotmob.com/matches/real-madrid-vs-real-avila/918ktmc",
         "https://www.livescore.com/en/news/football/more/real-vila-vs-real-madrid-copa-del-rey-preview-predictions-team-news-and-tv-info-the-real-champs/",
         "https://rema-madrid.com/en/news/copa-del-rey-26-27-round-of-32-preview-real-avila-real-madrid/",
-        "https://compactstats.com/match/2026-12-17/real-avila-v-real-madrid/"
+        "https://compactstats.com/match/2026-12-17/real-avila-v-real-madrid/",
+        "https://m.dongqiudi.com/en/preview/54664571"
       ],
       "researchCheckedDate": "2026-12-17",
       "overOdds": 1.17,
@@ -3344,51 +2914,59 @@
         }
       },
       "researchGaps": [
-        "Verified totals odds unavailable",
-        "home recent results incomplete",
         "away form source may omit newer matches",
         "Final lineup not confirmed; match photo not verified"
       ],
       "homeLastFive": [
         {
+          "date": "2026-12-12",
+          "opponent": "Carroi",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://www.besoccer.com/team/matches/inter-club-d-escaldes",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Getafe",
+          "teamGoals": 1,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://www.besoccer.com/team/matches/inter-club-d-escaldes",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "FC Santa Coloma",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://www.besoccer.com/team/matches/inter-club-d-escaldes",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Casa de Portugal",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://www.besoccer.com/team/matches/inter-club-d-escaldes",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
           "date": "2026-11-26",
-          "opponent": "F.C. København",
+          "opponent": "FC Copenhagen",
           "teamGoals": 2,
           "opponentGoals": 0,
           "result": "W",
           "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/inter-d-escaldes",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-05",
-          "opponent": "Red Star Belgrade",
-          "teamGoals": 1,
-          "opponentGoals": 2,
-          "result": "L",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/inter-d-escaldes",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-10-22",
-          "opponent": "CSU Craiova",
-          "teamGoals": 1,
-          "opponentGoals": 3,
-          "result": "L",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/inter-d-escaldes",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-10-15",
-          "opponent": "Mjällby AIF",
-          "teamGoals": 0,
-          "opponentGoals": 2,
-          "result": "L",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/inter-d-escaldes",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
+          "sourceUrl": "https://www.besoccer.com/team/matches/inter-club-d-escaldes",
+          "competitionScope": "source-listed competitive matches, newest first"
         }
       ],
       "awayLastFive": [
@@ -3443,7 +3021,7 @@
           "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
         }
       ],
-      "homeForm": "WLLL",
+      "homeForm": "WLLDW",
       "awayForm": "DWWWW",
       "lastFiveScope": "Source-listed recent results; competition-specific form where indicated. Not claimed complete when latest coverage unavailable.",
       "researchSources": [
@@ -3458,7 +3036,8 @@
         "https://www.playmakerstats.com/news/preview-inter-escaldes-vs-agf-aarhus-team-news-lineups-predictions-europa-conference-league-17-12/1288428",
         "https://www.sportsmole.co.uk/football/europa-conference-league/inter-club-descaldes-vs-aarhus_game_264538.html",
         "https://previaxi.com/en/match/inter-club-d-escaldes-vs-aarhus-1636427/",
-        "https://footmines.com/match/uefa-europa-conference-league/inter-club-d-escaldes-vs-aarhus-1636427"
+        "https://footmines.com/match/uefa-europa-conference-league/inter-club-d-escaldes-vs-aarhus-1636427",
+        "https://www.besoccer.com/team/matches/inter-club-d-escaldes"
       ],
       "researchCheckedDate": "2026-12-17",
       "homeTeamId": "20703",
@@ -3476,7 +3055,14 @@
       "previewV2EditorialDate": "2026-12-17",
       "previewV2SourcePreviewDate": "2026-12-17",
       "previewV2EditorialStatus": "AI editorial reviewed for format and source consistency; human review not claimed",
-      "previewStatus": "AI sourced editorial; source coverage partial"
+      "previewStatus": "AI sourced editorial; source coverage partial",
+      "overOdds": 1.61,
+      "underOdds": 2.41,
+      "totalGoalsLine": 2.5,
+      "totalsOddsSourceUrl": "https://footypulse.org/matches/europa-conference-league/inter-club-d-escaldes-vs-agf-2026-12-17",
+      "totalsOddsProvider": "1xBet via FootyPulse",
+      "homeRank": 32,
+      "awayRank": 14
     },
     {
       "fixtureId": "fc-20261217-15",
@@ -4207,7 +3793,6 @@
         }
       },
       "researchGaps": [
-        "away form source may omit newer matches",
         "Final lineup not confirmed; match photo not verified"
       ],
       "homeLastFive": [
@@ -4264,14 +3849,44 @@
       ],
       "awayLastFive": [
         {
+          "date": "2026-12-13",
+          "opponent": "Rijeka",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://m.dongqiudi.com/en/preview/54579641",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "FC Nordsjaelland",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://m.dongqiudi.com/en/preview/54579641",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
           "date": "2026-11-29",
-          "opponent": "Rudes",
+          "opponent": "Rudeš",
           "teamGoals": 4,
           "opponentGoals": 1,
           "result": "W",
           "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/hnk-hajduk-split",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
+          "sourceUrl": "https://m.dongqiudi.com/en/preview/54579641",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Sint-Truidense",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://m.dongqiudi.com/en/preview/54579641",
+          "competitionScope": "source-listed competitive matches, newest first"
         },
         {
           "date": "2026-11-21",
@@ -4280,42 +3895,12 @@
           "opponentGoals": 1,
           "result": "W",
           "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/hnk-hajduk-split",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-08",
-          "opponent": "NK Osijek",
-          "teamGoals": 1,
-          "opponentGoals": 0,
-          "result": "W",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/hnk-hajduk-split",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-10-31",
-          "opponent": "HNK Gorica",
-          "teamGoals": 5,
-          "opponentGoals": 0,
-          "result": "W",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/hnk-hajduk-split",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-10-26",
-          "opponent": "Istra 1961",
-          "teamGoals": 2,
-          "opponentGoals": 2,
-          "result": "D",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/hnk-hajduk-split",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
+          "sourceUrl": "https://m.dongqiudi.com/en/preview/54579641",
+          "competitionScope": "source-listed competitive matches, newest first"
         }
       ],
       "homeForm": "WWLLD",
-      "awayForm": "WWWWD",
+      "awayForm": "LLWLW",
       "lastFiveScope": "Source-listed recent results; competition-specific form where indicated. Not claimed complete when latest coverage unavailable.",
       "researchSources": [
         "https://football-fixtures.co.uk/match/midtjylland-vs-hnk-hajduk-split-2026-12-17",
@@ -4328,7 +3913,8 @@
         "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-fc-midtjylland-v-hajduk-split/blt1a480af2b8b91366",
         "https://web-production-a0606.up.railway.app/blog/fc-midtjylland-vs-hnk-hajduk-split-prediction-preview-2026-12-17",
         "https://nilescore.com/football/fc-midtjylland-vs-hnk-hajduk-split-prediction-lineups-odds-1636450/?d=2026-12-17",
-        "https://freefootballaccumulators.co.uk/football-fixtures/fc-midtjylland-vs-hnk-hajduk-split-2026-12-17-1636450"
+        "https://freefootballaccumulators.co.uk/football-fixtures/fc-midtjylland-vs-hnk-hajduk-split-2026-12-17-1636450",
+        "https://m.dongqiudi.com/en/preview/54579641"
       ],
       "researchCheckedDate": "2026-12-17",
       "overOdds": 1.71,
@@ -4425,11 +4011,61 @@
         }
       },
       "researchGaps": [
-        "home recent results incomplete",
         "away form source may omit newer matches",
         "Final lineup not confirmed; match photo not verified"
       ],
-      "homeLastFive": [],
+      "homeLastFive": [
+        {
+          "date": "2026-12-14",
+          "opponent": "Lyngby",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://footmines.com/team/denmark/fc-nordsjaelland-398",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Hajduk Split",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://footmines.com/team/denmark/fc-nordsjaelland-398",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Lyngby",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://footmines.com/team/denmark/fc-nordsjaelland-398",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Lyngby",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://footmines.com/team/denmark/fc-nordsjaelland-398",
+          "competitionScope": "source-listed competitive matches, newest first"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Odense",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://footmines.com/team/denmark/fc-nordsjaelland-398",
+          "competitionScope": "source-listed competitive matches, newest first"
+        }
+      ],
       "awayLastFive": [
         {
           "date": "2026-11-26",
@@ -4482,7 +4118,7 @@
           "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
         }
       ],
-      "homeForm": "",
+      "homeForm": "LWDLL",
       "awayForm": "LDLLL",
       "lastFiveScope": "Source-listed recent results; competition-specific form where indicated. Not claimed complete when latest coverage unavailable.",
       "researchSources": [
@@ -4496,7 +4132,8 @@
         "https://footballpredictions.com/footballpredictions/europa-conference-league-predictions/nordsjaelland-vs-kups-prediction-17-12-2026/",
         "https://tipskick.com/world-uefa-europa-conference-league/fc-nordsjaelland-vs-kups-2026-12-17/",
         "https://www.footballbetbuilder.co.uk/match/fc-nordsjaelland-vs-kups-2026-12-17",
-        "https://www.sportsmole.co.uk/football/europa-conference-league/nordsjaelland-vs-kups_game_264544.html"
+        "https://www.sportsmole.co.uk/football/europa-conference-league/nordsjaelland-vs-kups_game_264544.html",
+        "https://footmines.com/team/denmark/fc-nordsjaelland-398"
       ],
       "researchCheckedDate": "2026-12-17",
       "overOdds": 1.81,
@@ -5389,217 +5026,6 @@
       "previewStatus": "AI sourced editorial; source coverage partial",
       "homeRank": 12,
       "awayRank": 24
-    },
-    {
-      "fixtureId": "fc-20261217-25",
-      "pdfRow": 25,
-      "sourcePage": 1,
-      "sourcePDF": "17(1).pdf",
-      "league": "League Two",
-      "leagueCode": "eng.4",
-      "leagueDisplay": "အင်္ဂလန် လိဂ်တူး",
-      "home": "ခရူဝီ",
-      "away": "ဆဲလ်ဖို့",
-      "homeDisplay": "ခရူဝီ",
-      "awayDisplay": "ဆဲလ်ဖို့",
-      "upperTeam": "ဆဲလ်ဖို့",
-      "bodyOdds": "-60",
-      "goalTotalOdds": "3+40",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
-      "internetPrediction": "1-2",
-      "pdfLastColumn": "1-2",
-      "sourceKickoff": "03:15",
-      "kickoff": "03:15",
-      "kickoffCalendarDate": "2026-12-18",
-      "kickoffDate": "2026-12-18",
-      "nightEditorialDate": "2026-12-17",
-      "kickoffDisplay": "3:15 AM",
-      "kickoffUtc": "2026-12-17T20:45:00.000Z",
-      "status": "scheduled",
-      "canonicalHome": "Crewe Alexandra",
-      "canonicalAway": "Salford City",
-      "fixtureSourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-17",
-      "myanmarOdds": {
-        "upperTeam": "ဆဲလ်ဖို့",
-        "bodyOdds": "-60",
-        "goalTotalOdds": "3+40",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
-      },
-      "eligibleForPreview": false,
-      "homeOdds": 3.02,
-      "drawOdds": 3.68,
-      "awayOdds": 2.07,
-      "oddsProvider": "24score",
-      "oddsSourceUrl": "https://m.24score.com/football/?date=2026-12-17",
-      "oddsVerifiedDate": "2026-12-17",
-      "tipPredictions": {
-        "ownerPdfInternet": {
-          "fixtureId": "fc-20261217-25",
-          "home": "Crewe Alexandra",
-          "away": "Salford City",
-          "score": "1-2",
-          "sourceType": "owner-pdf-internet",
-          "sourceName": "Owner PDF Internet column",
-          "sourcePDF": "17(1).pdf",
-          "sourcePage": 1,
-          "pdfRow": 25,
-          "sourceDate": "2026-12-17",
-          "sourceUrl": "owner-upload:17(1).pdf"
-        },
-        "vipInternet": {
-          "fixtureId": "fc-20261217-25",
-          "home": "Crewe Alexandra",
-          "away": "Salford City",
-          "score": "1-2",
-          "sourceType": "external-published-forecast",
-          "sourceName": "FootballPredict",
-          "sourceUrl": "https://footballpredict.com/england/efl-league-two/crewe-alexandra-vs-salford-city-prediction",
-          "sourceDate": "2026-12-17",
-          "checkedDate": "2026-12-17"
-        }
-      },
-      "researchGaps": [
-        "home form source may omit newer matches",
-        "away form source may omit newer matches",
-        "PDF kickoff 03:15 differs from internet schedule; PDF time retained",
-        "home crest source identified; live PNG relay validation pending",
-        "away crest source identified; live PNG relay validation pending"
-      ],
-      "homeLastFive": [
-        {
-          "date": "2026-12-01",
-          "opponent": "Accrington Stanley",
-          "teamGoals": 2,
-          "opponentGoals": 0,
-          "result": "W",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/crewe-alexandra",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "Grimsby Town",
-          "teamGoals": 2,
-          "opponentGoals": 3,
-          "result": "L",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/crewe-alexandra",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-21",
-          "opponent": "Gillingham",
-          "teamGoals": 3,
-          "opponentGoals": 3,
-          "result": "D",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/crewe-alexandra",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-14",
-          "opponent": "Newport County",
-          "teamGoals": 2,
-          "opponentGoals": 2,
-          "result": "D",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/crewe-alexandra",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-10-31",
-          "opponent": "Barnet",
-          "teamGoals": 1,
-          "opponentGoals": 1,
-          "result": "D",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/crewe-alexandra",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        }
-      ],
-      "awayLastFive": [
-        {
-          "date": "2026-12-05",
-          "opponent": "Tranmere Rovers",
-          "teamGoals": 1,
-          "opponentGoals": 2,
-          "result": "L",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/salford-city",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "Gillingham",
-          "teamGoals": 1,
-          "opponentGoals": 2,
-          "result": "L",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/salford-city",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-21",
-          "opponent": "Accrington Stanley",
-          "teamGoals": 1,
-          "opponentGoals": 1,
-          "result": "D",
-          "venue": "away",
-          "sourceUrl": "https://www.calcioiq.com/team/salford-city",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-11-14",
-          "opponent": "Northampton Town",
-          "teamGoals": 1,
-          "opponentGoals": 1,
-          "result": "D",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/salford-city",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        },
-        {
-          "date": "2026-10-31",
-          "opponent": "Exeter City",
-          "teamGoals": 2,
-          "opponentGoals": 1,
-          "result": "W",
-          "venue": "home",
-          "sourceUrl": "https://www.calcioiq.com/team/salford-city",
-          "competitionScope": "source-listed recent matches; latest coverage may be incomplete"
-        }
-      ],
-      "homeForm": "WLDDD",
-      "awayForm": "LLDDW",
-      "lastFiveScope": "Source-listed recent results; competition-specific form where indicated. Not claimed complete when latest coverage unavailable.",
-      "researchSources": [
-        "https://www.calcioiq.com/team/crewe-alexandra",
-        "https://www.calcioiq.com/team/salford-city",
-        "https://www.thestatszone.com/crewe-vs-salford-preview-prediction-251714",
-        "https://pythiafootball.com/crewe-vs-salford-prediction-and-stats/?d=2026-12-17",
-        "https://footballpredictions.com/footballpredictions/league-2-predictions/crewe-vs-salford-prediction-17-12-2026/",
-        "https://sport-news.co.uk/match/crewe-vs-salford",
-        "https://news.williamhill.com/football/league-two/crewe-v-salford-city-betting-tips-and-predictions-thursday-17-december-2026/",
-        "https://soccer24.mobi/football/england/league-two/crewe-vs-salford-city/1563913/prediction",
-        "https://footballbetbuilder.co.uk/match/crewe-vs-salford-city-2026-12-17",
-        "https://footmines.com/match/league-two/crewe-vs-salford-city-1563913",
-        "https://www.kingstoptips.co.uk/preview/crewe-vs-salford-city-2026-12-17",
-        "https://betalzer.com/match/1563913-crewe-vs-salford-city/"
-      ],
-      "researchCheckedDate": "2026-12-17",
-      "overOdds": 1.666,
-      "totalGoalsLine": 2.5,
-      "underOdds": 2.11,
-      "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-17",
-      "homeTeamId": "crewe-alexandra",
-      "homeCrestUrl": "/api/team-crest/dec17-crewe-alexandra.png",
-      "homeCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-      "awayTeamId": "salford-city",
-      "awayCrestUrl": "/api/team-crest/dec17-salford-city.png",
-      "awayCrestSourceUrl": "https://zeeon-main.s3.amazonaws.com/103a74d5-6896-4027-b792-0abe530fce86.png",
-      "leagueLogoUrl": "/api/team-crest/dec15-league-eng4.png"
     }
   ]
 }
