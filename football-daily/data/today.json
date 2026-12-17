@@ -84,11 +84,11 @@
         }
       },
       "researchGaps": [
-        "home local PNG crest unavailable",
         "home recent results incomplete",
-        "away local PNG crest unavailable",
         "away recent results incomplete",
-        "1X2 snapshot uses best prices across multiple bookmakers"
+        "1X2 snapshot uses best prices across multiple bookmakers",
+        "home crest source identified; live PNG relay validation pending",
+        "away crest source identified; live PNG relay validation pending"
       ],
       "homeLastFive": [
         {
@@ -124,7 +124,13 @@
       "overOdds": 1.55,
       "totalGoalsLine": 2.5,
       "underOdds": 2.52,
-      "totalsOddsSourceUrl": "https://oddseek.com/football/kongsvinger-vs-hamkam-13702696"
+      "totalsOddsSourceUrl": "https://oddseek.com/football/kongsvinger-vs-hamkam-13702696",
+      "homeTeamId": "kongsvinger",
+      "homeCrestUrl": "/api/team-crest/dec17-kongsvinger.png",
+      "homeCrestSourceUrl": "https://cdn.prod.website-files.com/68f550992570ca0322737dc2/6a5a1b791c3047c4edc28582_kongsvinger-logo-footylogos.png",
+      "awayTeamId": "hamkam",
+      "awayCrestUrl": "/api/team-crest/dec17-hamkam.png",
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21380.png"
     },
     {
       "fixtureId": "fc-20261217-27",
@@ -197,10 +203,10 @@
         }
       },
       "researchGaps": [
-        "home local PNG crest unavailable",
-        "away local PNG crest unavailable",
         "away recent results incomplete",
-        "PDF kickoff differs from internet schedule; PDF time retained"
+        "PDF kickoff differs from internet schedule; PDF time retained",
+        "home crest source identified; live PNG relay validation pending",
+        "away crest source identified; live PNG relay validation pending"
       ],
       "homeLastFive": [
         {
@@ -276,7 +282,13 @@
       "totalGoalsLine": 2.5,
       "underOdds": 1.89,
       "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-17",
-      "leagueLogoUrl": "/assets/league-logos/tur.2.png"
+      "leagueLogoUrl": "/assets/league-logos/tur.2.png",
+      "homeTeamId": "mardin-1969",
+      "homeCrestUrl": "/api/team-crest/dec17-mardin-1969.png",
+      "homeCrestSourceUrl": "https://images.seeklogo.com/logo-png/42/1/mardin-1969-spor-logo-png_seeklogo-423864.png",
+      "awayTeamId": "sariyer",
+      "awayCrestUrl": "/api/team-crest/dec17-sariyer.png",
+      "awayCrestSourceUrl": "https://cdn.prod.website-files.com/68f550992570ca0322737dc2/6a5a1c6243ec10633fd47d01_sariyer-logo-footylogos.png"
     },
     {
       "fixtureId": "fc-20261217-02",
@@ -937,10 +949,10 @@
         }
       },
       "researchGaps": [
-        "home local PNG crest unavailable",
         "home form source may omit newer matches",
         "away form source may omit newer matches",
-        "Final lineup not confirmed; match photo not verified"
+        "Final lineup not confirmed; match photo not verified",
+        "home crest source identified; live PNG relay validation pending"
       ],
       "homeLastFive": [
         {
@@ -1083,7 +1095,10 @@
       "previewV2EditorialStatus": "AI editorial reviewed for format and source consistency; human review not claimed",
       "previewStatus": "AI sourced editorial; source coverage partial",
       "homeRank": 9,
-      "awayRank": 13
+      "awayRank": 13,
+      "homeTeamId": "fleetwood-town",
+      "homeCrestUrl": "/api/team-crest/dec17-fleetwood-town.png",
+      "homeCrestSourceUrl": "https://tuploads.s3.eu-west-1.amazonaws.com/production/uploads/branding/header_logo_image/45541/Full_Colour_Logo.png"
     },
     {
       "fixtureId": "fc-20261217-04",
@@ -5446,12 +5461,11 @@
         }
       },
       "researchGaps": [
-        "home local PNG crest unavailable",
         "home form source may omit newer matches",
-        "away local PNG crest unavailable",
         "away form source may omit newer matches",
-        "League Two verified league logo unavailable",
-        "PDF kickoff 03:15 differs from internet schedule; PDF time retained"
+        "PDF kickoff 03:15 differs from internet schedule; PDF time retained",
+        "home crest source identified; live PNG relay validation pending",
+        "away crest source identified; live PNG relay validation pending"
       ],
       "homeLastFive": [
         {
@@ -5578,7 +5592,14 @@
       "overOdds": 1.666,
       "totalGoalsLine": 2.5,
       "underOdds": 2.11,
-      "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-17"
+      "totalsOddsSourceUrl": "https://m.24score.com/football/?date=2026-12-17",
+      "homeTeamId": "crewe-alexandra",
+      "homeCrestUrl": "/api/team-crest/dec17-crewe-alexandra.png",
+      "homeCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
+      "awayTeamId": "salford-city",
+      "awayCrestUrl": "/api/team-crest/dec17-salford-city.png",
+      "awayCrestSourceUrl": "https://zeeon-main.s3.amazonaws.com/103a74d5-6896-4027-b792-0abe530fce86.png",
+      "leagueLogoUrl": "/api/team-crest/dec15-league-eng4.png"
     }
   ]
 }

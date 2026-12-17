@@ -1158,6 +1158,13 @@ async function fcNotifyApi(request,env,path){
 async function serveTeamCrest(request, path){
  // Fixed-source December 15 PNG relay: no user-supplied upstream URLs.
  const dec15Crests={
+  "/api/team-crest/dec17-fleetwood-town.png": ["https://tuploads.s3.eu-west-1.amazonaws.com/production/uploads/branding/header_logo_image/45541/Full_Colour_Logo.png"],
+  "/api/team-crest/dec17-crewe-alexandra.png": ["https://a.espncdn.com/i/teamlogos/soccer/500/396.png"],
+  "/api/team-crest/dec17-salford-city.png": ["https://zeeon-main.s3.amazonaws.com/103a74d5-6896-4027-b792-0abe530fce86.png"],
+  "/api/team-crest/dec17-kongsvinger.png": ["https://cdn.prod.website-files.com/68f550992570ca0322737dc2/6a5a1b791c3047c4edc28582_kongsvinger-logo-footylogos.png"],
+  "/api/team-crest/dec17-hamkam.png": ["https://a.espncdn.com/i/teamlogos/soccer/500/21380.png"],
+  "/api/team-crest/dec17-mardin-1969.png": ["https://images.seeklogo.com/logo-png/42/1/mardin-1969-spor-logo-png_seeklogo-423864.png"],
+  "/api/team-crest/dec17-sariyer.png": ["https://cdn.prod.website-files.com/68f550992570ca0322737dc2/6a5a1c6243ec10633fd47d01_sariyer-logo-footylogos.png"],
   "/api/team-crest/dec16-league-greece.png": ["https://upload.wikimedia.org/wikipedia/commons/6/63/Stoiximan_Super_League_Official_New_Logo.png"],
   "/api/team-crest/dec16-league-intercontinental.png": ["https://assets.footylogos.com/logos/fifa-intercontinental-cup/fifa-intercontinental-cup-logo-footylogos.png","https://www.footylogos.com/logos/fifa-intercontinental-cup?download=png"],
   "/api/team-crest/dec16-gvvv-veenendaal.png": ["https://upload.wikimedia.org/wikipedia/commons/8/86/GVVV-logo.png"],
