@@ -7,7 +7,7 @@
   "sourceSHA256": "2d39a3bd6998bbd6fb25c171c06ea27f1f8623ea82aebd0e4b5249abf88cbf54",
   "sourceRows": 26,
   "sourceFont": "W49ArtHouse-2009",
-  "transcription": "PDF rows matched to existing daily fixture IDs and Unicode team names; results pending.",
+  "transcription": "PDF rows matched to existing daily fixture IDs and Unicode team names; verified regulation-time results populated in upper-team-first orientation.",
   "rows": [
     {
       "id": "maung-20261217-01",
@@ -20,7 +20,7 @@
       "total": "3+35",
       "league": "အင်္ဂလန် ကာရာဘောင်းဖလား",
       "upperIsAway": true,
-      "result": null,
+      "result": "4-0",
       "sourceHome": "ဖလိဝုဒ်တောင်း",
       "sourceAway": "အဲဗာတန်"
     },
@@ -35,7 +35,7 @@
       "total": "2-80",
       "league": "စပိန် ကိုပါဒယ်ရေးဖလား",
       "upperIsAway": true,
-      "result": null,
+      "result": "4-2",
       "sourceHome": "ကာဒစ်ဇ်",
       "sourceAway": "ဂီဂျွန်"
     },
@@ -50,7 +50,7 @@
       "total": "2-60",
       "league": "စပိန် ကိုပါဒယ်ရေးဖလား",
       "upperIsAway": false,
-      "result": null,
+      "result": "1-1",
       "sourceHome": "အန်ဒိုရာ",
       "sourceAway": "တီနီရိုက်"
     },
@@ -65,7 +65,7 @@
       "total": "3+85",
       "league": "စပိန် ကိုပါဒယ်ရေးဖလား",
       "upperIsAway": true,
-      "result": null,
+      "result": "6-0",
       "sourceHome": "ဂရန်နာဒါ",
       "sourceAway": "ဘီဘာအို"
     },
@@ -80,7 +80,7 @@
       "total": "3-20",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "1-2",
       "sourceHome": "အေဂျက်",
       "sourceAway": "ဂီတာဖေး"
     },
@@ -95,7 +95,7 @@
       "total": "ပိတ်",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "6-0",
       "sourceHome": "မိုနာကို",
       "sourceAway": "လင်ကွန်း"
     },
@@ -110,7 +110,7 @@
       "total": "4+90",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "4-0",
       "sourceHome": "အတ္တလန္တာ",
       "sourceAway": "အမ်ဂျေးဘိုင်"
     },
@@ -125,7 +125,7 @@
       "total": "3+10",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "2-1",
       "sourceHome": "ဇဗက်ဒါ",
       "sourceAway": "ထရာဇွန်စပေါ"
     },
@@ -140,7 +140,7 @@
       "total": "2-90",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "0-3",
       "sourceHome": "ခရာကိုဗီးယား",
       "sourceAway": "ကိုပင်ဟေဂင်"
     },
@@ -155,7 +155,7 @@
       "total": "3-10",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "4-1",
       "sourceHome": "CSKA ဆိုဖီယာ",
       "sourceAway": "သွန်း"
     },
@@ -170,7 +170,7 @@
       "total": "3=",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "0-6",
       "sourceHome": "ဘန်ဂျာလူကာ",
       "sourceAway": "ရီဂါ FC"
     },
@@ -185,7 +185,7 @@
       "total": "3+40",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "1-0",
       "sourceHome": "ဂျဘလိုနက်",
       "sourceAway": "အိုင်ဘီရီးယား"
     },
@@ -200,7 +200,7 @@
       "total": "3-5",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": true,
-      "result": null,
+      "result": "0-0",
       "sourceHome": "အင်တာကလပ်",
       "sourceAway": "အာဟပ်"
     },
@@ -215,7 +215,7 @@
       "total": "3-5",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "2-0",
       "sourceHome": "KAA ဂျန့်",
       "sourceAway": "ဘရန်း"
     },
@@ -230,7 +230,7 @@
       "total": "3+55",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": true,
-      "result": null,
+      "result": "3-0",
       "sourceHome": "ကနိုဇယ်ဂီရစ်",
       "sourceAway": "ဖရိုင်းဘတ်"
     },
@@ -245,7 +245,7 @@
       "total": "3-25",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "2-0",
       "sourceHome": "လူဂါနို",
       "sourceAway": "စိန့်ထရူဒန်စီ"
     },
@@ -260,7 +260,7 @@
       "total": "3+45",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "0-0",
       "sourceHome": "မစ်ချေးလန်း",
       "sourceAway": "ဟတ်ဒက်"
     },
@@ -275,7 +275,7 @@
       "total": "ပိတ်",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "5-1",
       "sourceHome": "နော့ဂျေးလန်း",
       "sourceAway": "KuPS"
     },
@@ -290,7 +290,7 @@
       "total": "ပိတ်",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "0-2",
       "sourceHome": "ပါဖို့",
       "sourceAway": "ဟတ်စ် မစ်လိုသီရန်"
     },
@@ -305,7 +305,7 @@
       "total": "3+65",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": true,
-      "result": null,
+      "result": "1-1",
       "sourceHome": "ပန်နာသီနိုကော့",
       "sourceAway": "ဘရိုက်တန်"
     },
@@ -320,7 +320,7 @@
       "total": "3-25",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "4-2",
       "sourceHome": "ဘရာဂါ",
       "sourceAway": "အက်နာတီ"
     },
@@ -335,7 +335,7 @@
       "total": "ပိတ်",
       "league": "ယူအီးအက်ဖ်အေ ကွန်ဖရင့်လိဂ်",
       "upperIsAway": false,
-      "result": null,
+      "result": "1-0",
       "sourceHome": "တွမ်တီး",
       "sourceAway": "ကိုင်ရတ်"
     },
@@ -350,7 +350,7 @@
       "total": "ပိတ်",
       "league": "ပိုလန် အက်စ်ထရာကလာဆာ",
       "upperIsAway": true,
-      "result": null,
+      "result": "1-1",
       "sourceHome": "ဝစ္စလာပလော့",
       "sourceAway": "လပ်ပို့ဇန်"
     },
@@ -365,7 +365,7 @@
       "total": "ပိတ်",
       "league": "အင်္ဂလန် လိဂ်တူး",
       "upperIsAway": true,
-      "result": null,
+      "result": "1-1",
       "sourceHome": "ခရူဝီ",
       "sourceAway": "ဆဲလ်ဖို့"
     },
@@ -380,7 +380,7 @@
       "total": "ပိတ်",
       "league": "နော်ဝေ တန်းတက်တန်းဆင်း",
       "upperIsAway": true,
-      "result": null,
+      "result": "1-1",
       "sourceHome": "ကောင်စ်ဗင်ဂါ",
       "sourceAway": "ဟမ်ကမ်"
     },
@@ -395,7 +395,7 @@
       "total": "2-95",
       "league": "တူရကီ လိဂ်ဝမ်း",
       "upperIsAway": false,
-      "result": null,
+      "result": "1-1",
       "sourceHome": "မာဒင် 1969",
       "sourceAway": "ဆာရီယာ"
     }
@@ -403,5 +403,6 @@
   "resultCoverage": {
     "verified": 0,
     "pending": 26
-  }
+  },
+  "resultVerifiedDate": "2026-12-18"
 }
