@@ -1198,733 +1198,733 @@
     "claude": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:20+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "perplexity": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:20+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "chatgpt": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:20+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "copilot": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:20+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "gemini": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:20+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "poe": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:20+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "deepseek": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:20+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "grok": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "consensus": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "elicit": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "chatpdf": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "openrouter": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "midjourney": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "notebooklm": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "mistral": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "leonardo": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "recraft": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "ideogram": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "krea": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "canva": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:51+00:00",
       "source": "external-https"
     },
     "firefly": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "openart": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "pika": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "heygen": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "runway": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "synthesia": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "freepik": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "luma": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "invideo": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "veed": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:21+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "suno": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "capcut": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "elevenlabs": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "adobepodcast": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "cursor": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "replit": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "udio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "otter": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "lovable": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "descript": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "githubcopilot": {
       "status": "unknown",
       "http": 406,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "huggingface": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "v0": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "googleaistudio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "n8n": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "make": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "kling": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:52+00:00",
       "source": "external-https"
     },
     "lmstudio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "gamma": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "zapier": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "bardeen": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "napkin": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "beautifulai": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "grammarly": {
       "status": "unknown",
       "http": 405,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "quillbot": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "bolt": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "characterai": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "wordtune": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "notion": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "phind": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "tactiq": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "deepl": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "youcom": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:22+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "metaai": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "huggingchat": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "typingmind": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "fathom": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "anythingllm": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "microsoftdesigner": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "jan": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "qwen": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "photoroom": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "clipdrop": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "kimi": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "picwish": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "fotor": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "pixlr": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:53+00:00",
       "source": "external-https"
     },
     "removebg": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-08T06:47:24+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "cleanup": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-08T06:47:23+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "topaz": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "upscayl": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "tensorart": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "civitai": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "blackforest": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "getimg": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "dreamstudio": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "adobeexpress": {
       "status": "unknown",
       "http": 403,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "mage": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "artbreeder": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "picsart": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "kaiber": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "pixverse": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "nightcafe": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:14+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "genmo": {
       "status": "unknown",
       "http": 429,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "opusclip": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "vidu": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "did": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "colossyan": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "captions": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "hailuo": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "qodo": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "sourcegraph": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "submagic": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:54+00:00",
       "source": "external-https"
     },
     "amazonq": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "windsurf": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "blackbox": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "aider": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "jetbrains": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "coderabbit": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "pieces": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "continue": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "flutterflow": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "stackblitz": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "bubble": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "tabnine": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:15+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "framer": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "adalo": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "glide": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "figma": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "uizard": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "webflow": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "speechify": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "murf": {
@@ -1948,13 +1948,13 @@
     "softr": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "durable": {
       "status": "ok",
       "http": 200,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "playht": {
@@ -1966,7 +1966,7 @@
     "wisecut": {
       "status": "unknown",
       "http": 406,
-      "checkedAt": "2026-12-09T04:52:16+00:00",
+      "checkedAt": "2026-12-18T23:44:55+00:00",
       "source": "external-https"
     },
     "kits": {
@@ -7203,7 +7203,7 @@
     }
   },
   "batchSize": 125,
-  "checkedAt": "2026-12-17T23:41:25+00:00",
+  "checkedAt": "2026-12-18T23:44:55+00:00",
   "summary": {
     "ok": 1161,
     "broken": 2,
