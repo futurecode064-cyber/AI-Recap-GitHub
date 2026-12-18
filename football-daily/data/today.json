@@ -4,11 +4,11 @@
   "sourcePDF": "18.pdf",
   "sourceSha256": "aa34c82f691b8b0c94425cc8b2b8624ac2ae98694b107a5e79a35713ee21d209",
   "sourceRows": 21,
-  "currentPricesAvailable": false,
+  "currentPricesAvailable": true,
   "publicationStatus": "partial",
   "previewScope": "Serie A, Bundesliga, Coupe de France, Championship",
   "publicationNotes": [
-    "All 21 morning PDF rows, 6 eligible previews, 2 Special Choices, 21 current independent VIP forecasts and 21 sourced 1X2 quotes. Current Myanmar prices remain blank until a separate afternoon PDF.",
+    "All 21 morning PDF rows, 6 eligible previews, 2 Special Choices, 21 current independent VIP forecasts and 21 sourced 1X2 quotes. Current Myanmar prices updated from owner-provided 18 စျေး(1).pdf; 21 rows identity-matched.",
     "Yesterday archive preserved; news refresh, non-eligible last five, some crest assets and exact download QA outstanding.",
     "PDF legacy font text manually decoded; actual French fixtures verified as Coupe de France although PDF listed Ligue 1."
   ],
@@ -29,8 +29,8 @@
       "upperTeam": "နိုက်စ်",
       "bodyOdds": "-65",
       "goalTotalOdds": "3+30",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-50",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "23:30",
@@ -48,8 +48,8 @@
         "upperTeam": "နိုက်စ်",
         "bodyOdds": "-65",
         "goalTotalOdds": "3+30",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-50",
+        "currentGoalTotalOdds": "3+30"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.13,
@@ -232,7 +232,10 @@
         "review": "AI editorial only"
       },
       "homeStandingRank": 11,
-      "awayStandingRank": 12
+      "awayStandingRank": 12,
+      "currentOddsSourcePDF": "18 စျေး(1).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 4
     },
     {
       "fixtureId": "fc-20261218-01",
@@ -249,8 +252,8 @@
       "upperTeam": "လာဇီယို",
       "bodyOdds": "-60",
       "goalTotalOdds": "4+85",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-60",
+      "currentGoalTotalOdds": "4+85",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "00:00",
@@ -268,8 +271,8 @@
         "upperTeam": "လာဇီယို",
         "bodyOdds": "-60",
         "goalTotalOdds": "4+85",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-60",
+        "currentGoalTotalOdds": "4+85"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.95,
@@ -477,7 +480,10 @@
       "awayDraws": 3,
       "awayLosses": 0,
       "awayGoalsFor": 34,
-      "awayGoalsAgainst": 13
+      "awayGoalsAgainst": 13,
+      "currentOddsSourcePDF": "18 စျေး(1).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 1
     },
     {
       "fixtureId": "fc-20261218-03",
@@ -494,8 +500,8 @@
       "upperTeam": "ဘိုင်ယန်",
       "bodyOdds": "2+90",
       "goalTotalOdds": "4+40",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "2+85",
+      "currentGoalTotalOdds": "4+40",
       "internetPrediction": "3-1",
       "pdfLastColumn": "3-1",
       "sourceKickoff": "02:00",
@@ -513,8 +519,8 @@
         "upperTeam": "ဘိုင်ယန်",
         "bodyOdds": "2+90",
         "goalTotalOdds": "4+40",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "2+85",
+        "currentGoalTotalOdds": "4+40"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.33,
@@ -705,7 +711,10 @@
       "awayPoints": 19,
       "awayMatchesPlayed": 13,
       "homeGoalsFor": 32,
-      "homeGoalsAgainst": 13
+      "homeGoalsAgainst": 13,
+      "currentOddsSourcePDF": "18 စျေး(1).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 3
     },
     {
       "fixtureId": "fc-20261218-02",
@@ -722,8 +731,8 @@
       "upperTeam": "အင်တာမီလန်",
       "bodyOdds": "2+85",
       "goalTotalOdds": "3-60",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "2+80",
+      "currentGoalTotalOdds": "3-40",
       "internetPrediction": "0-3",
       "pdfLastColumn": "0-3",
       "sourceKickoff": "02:15",
@@ -741,8 +750,8 @@
         "upperTeam": "အင်တာမီလန်",
         "bodyOdds": "2+85",
         "goalTotalOdds": "3-60",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "2+80",
+        "currentGoalTotalOdds": "3-40"
       },
       "eligibleForPreview": true,
       "homeOdds": 10,
@@ -941,7 +950,10 @@
       "awayDraws": 4,
       "awayLosses": 1,
       "awayGoalsFor": 43,
-      "awayGoalsAgainst": 24
+      "awayGoalsAgainst": 24,
+      "currentOddsSourcePDF": "18 စျေး(1).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 2
     },
     {
       "fixtureId": "fc-20261218-05",
@@ -958,8 +970,8 @@
       "upperTeam": "ရက်စတား",
       "bodyOdds": "-55",
       "goalTotalOdds": "2-90",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-50",
+      "currentGoalTotalOdds": "2-70",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "02:15",
@@ -977,8 +989,8 @@
         "upperTeam": "ရက်စတား",
         "bodyOdds": "-55",
         "goalTotalOdds": "2-90",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-50",
+        "currentGoalTotalOdds": "2-70"
       },
       "eligibleForPreview": true,
       "homeOdds": 3.2,
@@ -1177,7 +1189,10 @@
       "awayDraws": 2,
       "awayLosses": 6,
       "awayGoalsFor": 19,
-      "awayGoalsAgainst": 21
+      "awayGoalsAgainst": 21,
+      "currentOddsSourcePDF": "18 စျေး(1).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 5
     },
     {
       "fixtureId": "fc-20261218-06",
@@ -1194,8 +1209,8 @@
       "upperTeam": "ဝက်ဘရွန်း",
       "bodyOdds": "-80",
       "goalTotalOdds": "2-65",
-      "currentBodyOdds": null,
-      "currentGoalTotalOdds": null,
+      "currentBodyOdds": "-60",
+      "currentGoalTotalOdds": "2-60",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "02:30",
@@ -1213,8 +1228,8 @@
         "upperTeam": "ဝက်ဘရွန်း",
         "bodyOdds": "-80",
         "goalTotalOdds": "2-65",
-        "currentBodyOdds": null,
-        "currentGoalTotalOdds": null
+        "currentBodyOdds": "-60",
+        "currentGoalTotalOdds": "2-60"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.87,
@@ -1417,7 +1432,13 @@
       "homeGoalsAgainst": 20,
       "awayStandingRank": 8,
       "awayPoints": 32,
-      "awayMatchesPlayed": 21
+      "awayMatchesPlayed": 21,
+      "currentOddsSourcePDF": "18 စျေး(1).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 6
     }
-  ]
+  ],
+  "currentSourcePDF": "18 စျေး(1).pdf",
+  "currentSourceSha256": "685c2bbc637aaf64a861de8c2ed219016d746b0701e2695b766ec8eca13a5a51",
+  "currentSourceRows": 21
 }
