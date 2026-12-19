@@ -4,12 +4,12 @@
   "sourcePDF": "19.pdf",
   "sourceSha256": "b4dd85b0c36fabaf6616af5d7574692ccc06311c53a83bb0e88cdeb0cedff3ee",
   "sourceRows": 28,
-  "currentPricesAvailable": false,
+  "currentPricesAvailable": true,
   "publicationStatus": "partial",
   "previewScope": "Premier League, Serie A, La Liga, Bundesliga, Championship",
   "publicationNotes": [
     "28 morning PDF fixtures, original local prices, 28 sourced 1X2 quotes, 28 independent VIP forecasts, 28 sourced editorial previews and 2 Special Choices.",
-    "All 56 teams have five source-listed completed results; 28 previews and independent shorter Version 2 summaries rewritten; two Special Choices rewritten. Confirmed starting XIs pending. News not refreshed. Current local prices not provided."
+    "All 56 teams have five source-listed completed results; 28 previews and independent shorter Version 2 summaries rewritten; two Special Choices rewritten. Confirmed starting XIs pending. News not refreshed. Current local prices provided and matched across all 28 fixtures from the separate owner PDF."
   ],
   "matchDateTimezone": "Asia/Yangon",
   "matches": [
@@ -28,8 +28,8 @@
       "upperTeam": "ဘရန့်ဖို့ဒ်",
       "bodyOdds": "-95",
       "goalTotalOdds": "3+5",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-80",
+      "currentGoalTotalOdds": "3+5",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "19:00",
@@ -47,8 +47,8 @@
         "upperTeam": "ဘရန့်ဖို့ဒ်",
         "bodyOdds": "-95",
         "goalTotalOdds": "3+5",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-80",
+        "currentGoalTotalOdds": "3+5"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.95,
@@ -243,7 +243,10 @@
           "https://www.skysports.com/football/brentford-vs-newcastle-united/stats/4746119379290857232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 1
     },
     {
       "fixtureId": "fc-20261219-18",
@@ -260,8 +263,8 @@
       "upperTeam": "ဝက်စ်ဟမ်း",
       "bodyOdds": "-5",
       "goalTotalOdds": "3+70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-10",
+      "currentGoalTotalOdds": "3+90",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "19:00",
@@ -279,8 +282,8 @@
         "upperTeam": "ဝက်စ်ဟမ်း",
         "bodyOdds": "-5",
         "goalTotalOdds": "3+70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-10",
+        "currentGoalTotalOdds": "3+90"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.74,
@@ -475,7 +478,10 @@
           "https://www.skysports.com/football/birmingham-city-vs-west-ham-united/stats/7716606245739864232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 18
     },
     {
       "fixtureId": "fc-20261219-19",
@@ -492,8 +498,8 @@
       "upperTeam": "ကာဒစ်",
       "bodyOdds": "-10",
       "goalTotalOdds": "3-40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-20",
+      "currentGoalTotalOdds": "3-40",
       "internetPrediction": "2-2",
       "pdfLastColumn": "2-2",
       "sourceKickoff": "19:00",
@@ -511,8 +517,8 @@
         "upperTeam": "ကာဒစ်",
         "bodyOdds": "-10",
         "goalTotalOdds": "3-40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-20",
+        "currentGoalTotalOdds": "3-40"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.55,
@@ -707,7 +713,10 @@
           "https://www.skysports.com/football/bristol-city-vs-cardiff-city/stats/560751"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 19
     },
     {
       "fixtureId": "fc-20261219-20",
@@ -724,8 +733,8 @@
       "upperTeam": "မီဝေါ",
       "bodyOdds": "1+70",
       "goalTotalOdds": "3+65",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+90",
+      "currentGoalTotalOdds": "3+60",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "19:00",
@@ -743,8 +752,8 @@
         "upperTeam": "မီဝေါ",
         "bodyOdds": "1+70",
         "goalTotalOdds": "3+65",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+90",
+        "currentGoalTotalOdds": "3+60"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.8,
@@ -939,7 +948,10 @@
           "https://www.skysports.com/football/millwall-vs-charlton-athletic/stats/7556444002234196232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 20
     },
     {
       "fixtureId": "fc-20261219-21",
@@ -956,8 +968,8 @@
       "upperTeam": "ဆွမ်ဆီး",
       "bodyOdds": "1=",
       "goalTotalOdds": "3+25",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-10",
+      "currentGoalTotalOdds": "3+25",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "19:00",
@@ -975,8 +987,8 @@
         "upperTeam": "ဆွမ်ဆီး",
         "bodyOdds": "1=",
         "goalTotalOdds": "3+25",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-10",
+        "currentGoalTotalOdds": "3+25"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.54,
@@ -1171,7 +1183,10 @@
           "https://www.skysports.com/football/swansea-city-vs-preston-north-end/stats/5654241112529342232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 21
     },
     {
       "fixtureId": "fc-20261219-22",
@@ -1188,8 +1203,8 @@
       "upperTeam": "ဝက်ဖို့ဒ်",
       "bodyOdds": "-30",
       "goalTotalOdds": "3+65",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-30",
+      "currentGoalTotalOdds": "3+70",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "19:00",
@@ -1207,8 +1222,8 @@
         "upperTeam": "ဝက်ဖို့ဒ်",
         "bodyOdds": "-30",
         "goalTotalOdds": "3+65",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-30",
+        "currentGoalTotalOdds": "3+70"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.36,
@@ -1401,7 +1416,10 @@
           "https://uk.sports.yahoo.com/news/predicted-xi-wanderers-could-line-155557467.html"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 22
     },
     {
       "fixtureId": "fc-20261219-09",
@@ -1418,8 +1436,8 @@
       "upperTeam": "ဆီဗီလာ",
       "bodyOdds": "1-30",
       "goalTotalOdds": "3-55",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-50",
+      "currentGoalTotalOdds": "3-65",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "19:30",
@@ -1437,8 +1455,8 @@
         "upperTeam": "ဆီဗီလာ",
         "bodyOdds": "1-30",
         "goalTotalOdds": "3-55",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-50",
+        "currentGoalTotalOdds": "3-65"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.54,
@@ -1633,7 +1651,10 @@
           "https://www.skysports.com/football/sevilla-vs-racing-santander/8303216240456096232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 9
     },
     {
       "fixtureId": "fc-20261219-06",
@@ -1650,8 +1671,8 @@
       "upperTeam": "ဆက်ဆူအိုလို",
       "bodyOdds": "1+90",
       "goalTotalOdds": "3+90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+85",
+      "currentGoalTotalOdds": "3+100",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "20:30",
@@ -1669,8 +1690,8 @@
         "upperTeam": "ဆက်ဆူအိုလို",
         "bodyOdds": "1+90",
         "goalTotalOdds": "3+90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+85",
+        "currentGoalTotalOdds": "3+100"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.83,
@@ -1865,7 +1886,10 @@
           "https://www.skysports.com/football/sassuolo-vs-parma/5601343628747180232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 6
     },
     {
       "fixtureId": "fc-20261219-13",
@@ -1882,8 +1906,8 @@
       "upperTeam": "အော့ဘတ်",
       "bodyOdds": "1-5",
       "goalTotalOdds": "4+95",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-10",
+      "currentGoalTotalOdds": "4+95",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "21:00",
@@ -1901,8 +1925,8 @@
         "upperTeam": "အော့ဘတ်",
         "bodyOdds": "1-5",
         "goalTotalOdds": "4+95",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-10",
+        "currentGoalTotalOdds": "4+95"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.66,
@@ -2097,7 +2121,10 @@
           "https://www.skysports.com/football/fc-augsburg-vs-sc-paderborn-07/5081869693083231232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 13
     },
     {
       "fixtureId": "fc-20261219-14",
@@ -2114,8 +2141,8 @@
       "upperTeam": "လေဗာကူဆင်",
       "bodyOdds": "1-80",
       "goalTotalOdds": "4-15",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-65",
+      "currentGoalTotalOdds": "4-10",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "21:00",
@@ -2133,8 +2160,8 @@
         "upperTeam": "လေဗာကူဆင်",
         "bodyOdds": "1-80",
         "goalTotalOdds": "4-15",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-65",
+        "currentGoalTotalOdds": "4-10"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.47,
@@ -2327,7 +2354,10 @@
           "https://www.skysports.com/football/bayer-leverkusen-vs-eintracht-frankfurt/stats/8547867293027822232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 14
     },
     {
       "fixtureId": "fc-20261219-15",
@@ -2344,8 +2374,8 @@
       "upperTeam": "မိန့်ဇ်",
       "bodyOdds": "-80",
       "goalTotalOdds": "3-10",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-75",
+      "currentGoalTotalOdds": "3-30",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "21:00",
@@ -2363,8 +2393,8 @@
         "upperTeam": "မိန့်ဇ်",
         "bodyOdds": "-80",
         "goalTotalOdds": "3-10",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-75",
+        "currentGoalTotalOdds": "3-30"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.91,
@@ -2559,7 +2589,10 @@
           "https://www.skysports.com/football/mainz-vs-cologne/563427"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 15
     },
     {
       "fixtureId": "fc-20261219-16",
@@ -2576,8 +2609,8 @@
       "upperTeam": "အဲဗားဘတ်",
       "bodyOdds": "1+45",
       "goalTotalOdds": "3-25",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+50",
+      "currentGoalTotalOdds": "3-20",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "21:00",
@@ -2595,8 +2628,8 @@
         "upperTeam": "အဲဗားဘတ်",
         "bodyOdds": "1+45",
         "goalTotalOdds": "3-25",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+50",
+        "currentGoalTotalOdds": "3-20"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.83,
@@ -2789,7 +2822,10 @@
           "https://sports.yahoo.com/soccer/articles/sv-elversberg-vs-hamburger-sv-154400446.html"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 16
     },
     {
       "fixtureId": "fc-20261219-02",
@@ -2806,8 +2842,8 @@
       "upperTeam": "ဘုန်းမောက်",
       "bodyOdds": "1-65",
       "goalTotalOdds": "3-10",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-55",
+      "currentGoalTotalOdds": "3-10",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "21:30",
@@ -2825,8 +2861,8 @@
         "upperTeam": "ဘုန်းမောက်",
         "bodyOdds": "1-65",
         "goalTotalOdds": "3-10",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-55",
+        "currentGoalTotalOdds": "3-10"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.4,
@@ -3021,7 +3057,10 @@
           "https://www.skysports.com/football/bournemouth-vs-coventry-city/stats/5977373586147046232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 2
     },
     {
       "fixtureId": "fc-20261219-03",
@@ -3038,8 +3077,8 @@
       "upperTeam": "လိဒ်",
       "bodyOdds": "1+75",
       "goalTotalOdds": "2-80",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+90",
+      "currentGoalTotalOdds": "2-60",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "21:30",
@@ -3057,8 +3096,8 @@
         "upperTeam": "လိဒ်",
         "bodyOdds": "1+75",
         "goalTotalOdds": "2-80",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+90",
+        "currentGoalTotalOdds": "2-60"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.83,
@@ -3272,7 +3311,10 @@
         "https://www.goal.com/en-gb/news/leeds-united-v-fulham-preview-team-news-injury-latest/blt22343376f7a0555b",
         "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
         "https://www.skysports.com/football/leeds-united-vs-fulham/8618156850924835232"
-      ]
+      ],
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 3
     },
     {
       "fixtureId": "fc-20261219-04",
@@ -3289,8 +3331,8 @@
       "upperTeam": "မန်စီးတီး",
       "bodyOdds": "2+30",
       "goalTotalOdds": "3-60",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+10",
+      "currentGoalTotalOdds": "3-55",
       "internetPrediction": "3-1",
       "pdfLastColumn": "3-1",
       "sourceKickoff": "21:30",
@@ -3308,8 +3350,8 @@
         "upperTeam": "မန်စီးတီး",
         "bodyOdds": "2+30",
         "goalTotalOdds": "3-60",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+10",
+        "currentGoalTotalOdds": "3-55"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.25,
@@ -3504,7 +3546,10 @@
           "https://www.skysports.com/football/manchester-city-vs-hull-city/stats/7406770667331740232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 4
     },
     {
       "fixtureId": "fc-20261219-23",
@@ -3521,8 +3566,8 @@
       "upperTeam": "ဘန်လေ",
       "bodyOdds": "-5",
       "goalTotalOdds": "3+95",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "ဒဲ့",
+      "currentGoalTotalOdds": "3+95",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "21:30",
@@ -3540,8 +3585,8 @@
         "upperTeam": "ဘန်လေ",
         "bodyOdds": "-5",
         "goalTotalOdds": "3+95",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "ဒဲ့",
+        "currentGoalTotalOdds": "3+95"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.48,
@@ -3736,7 +3781,10 @@
           "https://www.skysports.com/football/burnley-vs-stoke-city/560752"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 23
     },
     {
       "fixtureId": "fc-20261219-24",
@@ -3753,8 +3801,8 @@
       "upperTeam": "ဒါဘီ",
       "bodyOdds": "-25",
       "goalTotalOdds": "2-65",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-25",
+      "currentGoalTotalOdds": "2-60",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "21:30",
@@ -3772,8 +3820,8 @@
         "upperTeam": "ဒါဘီ",
         "bodyOdds": "-25",
         "goalTotalOdds": "2-65",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-25",
+        "currentGoalTotalOdds": "2-60"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.28,
@@ -3968,7 +4016,10 @@
           "https://www.skysports.com/football/derby-county-vs-lincoln-city/stats/4743340797197686232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 24
     },
     {
       "fixtureId": "fc-20261219-25",
@@ -3985,8 +4036,8 @@
       "upperTeam": "မစ်ဒယ်ဘရော့",
       "bodyOdds": "1-40",
       "goalTotalOdds": "3+65",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-40",
+      "currentGoalTotalOdds": "3+70",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "21:30",
@@ -4004,8 +4055,8 @@
         "upperTeam": "မစ်ဒယ်ဘရော့",
         "bodyOdds": "1-40",
         "goalTotalOdds": "3+65",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-40",
+        "currentGoalTotalOdds": "3+70"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.43,
@@ -4219,7 +4270,10 @@
         "https://www.thestatszone.com/middlesbrough-vs-portsmouth-preview-team-news-prediction-251371",
         "https://www.expressfm.com/news/football/this-weeks-opposition-middlesbrough4/",
         "https://www.skysports.com/football/middlesbrough-vs-portsmouth/stats/560754"
-      ]
+      ],
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 25
     },
     {
       "fixtureId": "fc-20261219-26",
@@ -4236,8 +4290,8 @@
       "upperTeam": "ဝုဗ်",
       "bodyOdds": "-50",
       "goalTotalOdds": "3+60",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-50",
+      "currentGoalTotalOdds": "3+60",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "21:30",
@@ -4255,8 +4309,8 @@
         "upperTeam": "ဝုဗ်",
         "bodyOdds": "-50",
         "goalTotalOdds": "3+60",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-50",
+        "currentGoalTotalOdds": "3+60"
       },
       "eligibleForPreview": true,
       "homeOdds": 3.09,
@@ -4451,7 +4505,10 @@
           "https://www.skysports.com/football/norwich-city-vs-wolverhampton-wanderers/560756"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 26
     },
     {
       "fixtureId": "fc-20261219-27",
@@ -4468,8 +4525,8 @@
       "upperTeam": "ဆောက်သမ်တန်",
       "bodyOdds": "1+10",
       "goalTotalOdds": "3=",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1=",
+      "currentGoalTotalOdds": "3=",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "21:30",
@@ -4487,8 +4544,8 @@
         "upperTeam": "ဆောက်သမ်တန်",
         "bodyOdds": "1+10",
         "goalTotalOdds": "3=",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1=",
+        "currentGoalTotalOdds": "3="
       },
       "eligibleForPreview": true,
       "homeOdds": 1.58,
@@ -4683,7 +4740,10 @@
           "https://www.skysports.com/football/southampton-vs-blackburn-rovers/stats/560757"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 27
     },
     {
       "fixtureId": "fc-20261219-28",
@@ -4700,8 +4760,8 @@
       "upperTeam": "ဝရက်ဟမ်",
       "bodyOdds": "-35",
       "goalTotalOdds": "2-50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-25",
+      "currentGoalTotalOdds": "2-45",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "21:30",
@@ -4719,8 +4779,8 @@
         "upperTeam": "ဝရက်ဟမ်",
         "bodyOdds": "-35",
         "goalTotalOdds": "2-50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-25",
+        "currentGoalTotalOdds": "2-45"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.33,
@@ -4915,7 +4975,10 @@
           "https://www.skysports.com/football/wrexham-vs-queens-park-rangers/stats/560761"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 28
     },
     {
       "fixtureId": "fc-20261219-10",
@@ -4932,8 +4995,8 @@
       "upperTeam": "ဗလင်စီယာ",
       "bodyOdds": "-60",
       "goalTotalOdds": "2-60",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-50",
+      "currentGoalTotalOdds": "2-60",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "21:45",
@@ -4951,8 +5014,8 @@
         "upperTeam": "ဗလင်စီယာ",
         "bodyOdds": "-60",
         "goalTotalOdds": "2-60",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-50",
+        "currentGoalTotalOdds": "2-60"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.18,
@@ -5147,7 +5210,10 @@
           "https://www.skysports.com/football/valencia-vs-espanyol/stats/563093"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 10
     },
     {
       "fixtureId": "fc-20261219-07",
@@ -5164,8 +5230,8 @@
       "upperTeam": "အေစီမီလန်",
       "bodyOdds": "-20",
       "goalTotalOdds": "3+70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "ဒဲ့",
+      "currentGoalTotalOdds": "3+80",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "23:30",
@@ -5183,8 +5249,8 @@
         "upperTeam": "အေစီမီလန်",
         "bodyOdds": "-20",
         "goalTotalOdds": "3+70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "ဒဲ့",
+        "currentGoalTotalOdds": "3+80"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.57,
@@ -5377,7 +5443,10 @@
           "https://www.skysports.com/football/ac-milan-vs-como/stats/556401"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 7
     },
     {
       "fixtureId": "fc-20261219-05",
@@ -5394,8 +5463,8 @@
       "upperTeam": "လီဗာပူးလ်",
       "bodyOdds": "1+90",
       "goalTotalOdds": "3=",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+100",
+      "currentGoalTotalOdds": "3-35",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "00:00",
@@ -5413,8 +5482,8 @@
         "upperTeam": "လီဗာပူးလ်",
         "bodyOdds": "1+90",
         "goalTotalOdds": "3=",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+100",
+        "currentGoalTotalOdds": "3-35"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.92,
@@ -5609,7 +5678,10 @@
           "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/stats/7118417785078576232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 5
     },
     {
       "fixtureId": "fc-20261219-11",
@@ -5626,8 +5698,8 @@
       "upperTeam": "ဗီလာရီးရဲလ်",
       "bodyOdds": "-55",
       "goalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-60",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "00:00",
@@ -5645,8 +5717,8 @@
         "upperTeam": "ဗီလာရီးရဲလ်",
         "bodyOdds": "-55",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-60",
+        "currentGoalTotalOdds": "3+30"
       },
       "eligibleForPreview": true,
       "homeOdds": 3,
@@ -5839,7 +5911,10 @@
           "https://www.skysports.com/football/osasuna-vs-villarreal/stats/6151778826491204232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 11
     },
     {
       "fixtureId": "fc-20261219-17",
@@ -5856,8 +5931,8 @@
       "upperTeam": "လိုက်ဇစ်",
       "bodyOdds": "-90",
       "goalTotalOdds": "4+70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+60",
+      "currentGoalTotalOdds": "4+5",
       "internetPrediction": "2-2",
       "pdfLastColumn": "2-2",
       "sourceKickoff": "00:00",
@@ -5875,8 +5950,8 @@
         "upperTeam": "လိုက်ဇစ်",
         "bodyOdds": "-90",
         "goalTotalOdds": "4+70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+60",
+        "currentGoalTotalOdds": "4+5"
       },
       "eligibleForPreview": true,
       "homeOdds": 2.25,
@@ -6071,7 +6146,10 @@
           "https://www.skysports.com/football/rb-leipzig-vs-borussia-dortmund/stats/4828673056723097232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 17
     },
     {
       "fixtureId": "fc-20261219-08",
@@ -6088,8 +6166,8 @@
       "upperTeam": "ရိုးမား",
       "bodyOdds": "-100",
       "goalTotalOdds": "3+40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-80",
+      "currentGoalTotalOdds": "3+45",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:15",
@@ -6107,8 +6185,8 @@
         "upperTeam": "ရိုးမား",
         "bodyOdds": "-100",
         "goalTotalOdds": "3+40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-80",
+        "currentGoalTotalOdds": "3+45"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.94,
@@ -6301,7 +6379,10 @@
           "https://www.reuters.com/sports/soccer/romas-gasperini-accepts-suspension-hits-out-derby-decisions-2026-12-18/"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 8
     },
     {
       "fixtureId": "fc-20261219-12",
@@ -6318,8 +6399,8 @@
       "upperTeam": "ဘာစီလိုနာ",
       "bodyOdds": "3+85",
       "goalTotalOdds": "4-100",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2-90",
+      "currentGoalTotalOdds": "4-60",
       "internetPrediction": "4-0",
       "pdfLastColumn": "4-0",
       "sourceKickoff": "02:30",
@@ -6337,8 +6418,8 @@
         "upperTeam": "ဘာစီလိုနာ",
         "bodyOdds": "3+85",
         "goalTotalOdds": "4-100",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2-90",
+        "currentGoalTotalOdds": "4-60"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.12,
@@ -6533,7 +6614,13 @@
           "https://www.skysports.com/football/barcelona-vs-real-sociedad/stats/7268489982878762232"
         ],
         "review": "AI editorial; source-checked form, standings and available team news; no human review claimed"
-      }
+      },
+      "currentOddsSourcePDF": "19 စျေး(2).pdf",
+      "currentOddsSourcePage": 1,
+      "currentOddsSourceRow": 12
     }
-  ]
+  ],
+  "currentSourcePDF": "19 စျေး(2).pdf",
+  "currentSourceSha256": "3a30ae37847db004182846ecfdfff993f42aba9a7c10884ac87f1a8524c17a85",
+  "currentSourceRows": 28
 }
