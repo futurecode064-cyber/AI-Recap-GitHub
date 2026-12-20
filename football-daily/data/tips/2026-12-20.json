@@ -3,83 +3,6 @@
   "timezone": "Asia/Yangon",
   "items": [
     {
-      "fixtureId": "fc-20261220-05",
-      "home": "Fiorentina",
-      "away": "Bologna",
-      "score": "1-2",
-      "sourceType": "external-published-forecast",
-      "sourceName": "GoalNumbers",
-      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-19",
-      "home": "SV Darmstadt 98",
-      "away": "SpVgg Greuther Fürth",
-      "score": "1-1",
-      "sourceType": "external-published-forecast",
-      "sourceName": "TrueProb",
-      "sourceUrl": "https://www.trueprob.com/event/darmstadt-vs-greuther-furth-2026-12-20",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-20",
-      "home": "1. FC Heidenheim 1846",
-      "away": "TSV Eintracht Braunschweig",
-      "score": "1-1",
-      "sourceType": "external-published-forecast",
-      "sourceName": "Forebet",
-      "sourceUrl": "https://www.forebet.com/en/football/matches/heidenheim-braunschweig-2490837",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-21",
-      "home": "Hannover 96",
-      "away": "Kaiserslautern",
-      "score": "2-2",
-      "sourceType": "external-published-forecast",
-      "sourceName": "Forebet",
-      "sourceUrl": "https://www.forebet.com/en/football/matches/hannover-96-kaiserslautern-2490836",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-10",
-      "home": "Rayo Vallecano",
-      "away": "Málaga",
-      "score": "2-1",
-      "sourceType": "external-published-forecast",
-      "sourceName": "GoalNumbers",
-      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-17",
-      "home": "Lyon",
-      "away": "AS Nancy Lorraine",
-      "score": "1-1",
-      "sourceType": "external-published-forecast",
-      "sourceName": "Afrik-Foot",
-      "sourceUrl": "https://www.afrik-foot.com/en-ng/correct-score-daily-tips",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-18",
-      "home": "Paris FC",
-      "away": "Sochaux",
-      "score": "2-0",
-      "sourceType": "external-published-forecast",
-      "sourceName": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/coupe-de-france/paris-fc-vs-sochaux_game_271358.html",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
       "fixtureId": "fc-20261220-01",
       "home": "Brighton & Hove Albion",
       "away": "Ipswich Town",
@@ -113,6 +36,28 @@
       "checkedDate": "2026-12-20"
     },
     {
+      "fixtureId": "fc-20261220-04",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "score": "2-1",
+      "sourceType": "external-published-forecast",
+      "sourceName": "GoalNumbers",
+      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-05",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": "1-2",
+      "sourceType": "external-published-forecast",
+      "sourceName": "GoalNumbers",
+      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
       "fixtureId": "fc-20261220-06",
       "home": "Torino",
       "away": "Cagliari",
@@ -135,75 +80,9 @@
       "checkedDate": "2026-12-20"
     },
     {
-      "fixtureId": "fc-20261220-14",
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "score": "2-1",
-      "sourceType": "external-published-forecast",
-      "sourceName": "GoalNumbers",
-      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-11",
-      "home": "Celta Vigo",
-      "away": "Atlético Madrid",
-      "score": "1-2",
-      "sourceType": "external-published-forecast",
-      "sourceName": "GoalNumbers",
-      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-04",
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "score": "2-1",
-      "sourceType": "external-published-forecast",
-      "sourceName": "GoalNumbers",
-      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-15",
-      "home": "1. FC Union Berlin",
-      "away": "TSG Hoffenheim",
-      "score": "1-2",
-      "sourceType": "external-published-forecast",
-      "sourceName": "GoalNumbers",
-      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
       "fixtureId": "fc-20261220-08",
       "home": "Genoa",
       "away": "Udinese",
-      "score": "2-1",
-      "sourceType": "external-published-forecast",
-      "sourceName": "GoalNumbers",
-      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-12",
-      "home": "Alavés",
-      "away": "Elche",
-      "score": "2-1",
-      "sourceType": "external-published-forecast",
-      "sourceName": "GoalNumbers",
-      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
-      "sourceDate": "2026-12-20",
-      "checkedDate": "2026-12-20"
-    },
-    {
-      "fixtureId": "fc-20261220-16",
-      "home": "Schalke 04",
-      "away": "Borussia Mönchengladbach",
       "score": "2-1",
       "sourceType": "external-published-forecast",
       "sourceName": "GoalNumbers",
@@ -223,6 +102,50 @@
       "checkedDate": "2026-12-20"
     },
     {
+      "fixtureId": "fc-20261220-10",
+      "home": "Rayo Vallecano",
+      "away": "Málaga",
+      "score": "2-1",
+      "sourceType": "external-published-forecast",
+      "sourceName": "GoalNumbers",
+      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-11",
+      "home": "Celta Vigo",
+      "away": "Atlético Madrid",
+      "score": "1-2",
+      "sourceType": "external-published-forecast",
+      "sourceName": "GoalNumbers",
+      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-12",
+      "home": "Alavés",
+      "away": "Elche",
+      "score": "2-1",
+      "sourceType": "external-published-forecast",
+      "sourceName": "GoalNumbers",
+      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-22",
+      "home": "Getafe",
+      "away": "Levante",
+      "score": "1-0",
+      "sourceType": "external-published-forecast",
+      "sourceName": "LeagueLane",
+      "sourceUrl": "https://leaguelane.com/predictions/getafe-vs-levante-2026-12-20/",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
       "fixtureId": "fc-20261220-13",
       "home": "Deportivo La Coruña",
       "away": "Real Madrid",
@@ -230,6 +153,94 @@
       "sourceType": "external-published-forecast",
       "sourceName": "GoalNumbers",
       "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-14",
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "score": "2-1",
+      "sourceType": "external-published-forecast",
+      "sourceName": "GoalNumbers",
+      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-15",
+      "home": "1. FC Union Berlin",
+      "away": "TSG Hoffenheim",
+      "score": "1-2",
+      "sourceType": "external-published-forecast",
+      "sourceName": "GoalNumbers",
+      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-16",
+      "home": "Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "score": "2-1",
+      "sourceType": "external-published-forecast",
+      "sourceName": "GoalNumbers",
+      "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-17",
+      "home": "Lyon",
+      "away": "AS Nancy Lorraine",
+      "score": "1-1",
+      "sourceType": "external-published-forecast",
+      "sourceName": "Afrik-Foot",
+      "sourceUrl": "https://www.afrik-foot.com/en-ng/correct-score-daily-tips",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-18",
+      "home": "Paris FC",
+      "away": "Sochaux",
+      "score": "2-0",
+      "sourceType": "external-published-forecast",
+      "sourceName": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/coupe-de-france/paris-fc-vs-sochaux_game_271358.html",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-19",
+      "home": "SV Darmstadt 98",
+      "away": "SpVgg Greuther Fürth",
+      "score": "1-1",
+      "sourceType": "external-published-forecast",
+      "sourceName": "TrueProb",
+      "sourceUrl": "https://www.trueprob.com/event/darmstadt-vs-greuther-furth-2026-12-20",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-20",
+      "home": "1. FC Heidenheim 1846",
+      "away": "TSV Eintracht Braunschweig",
+      "score": "1-1",
+      "sourceType": "external-published-forecast",
+      "sourceName": "Forebet",
+      "sourceUrl": "https://www.forebet.com/en/football/matches/heidenheim-braunschweig-2490837",
+      "sourceDate": "2026-12-20",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "fixtureId": "fc-20261220-21",
+      "home": "Hannover 96",
+      "away": "Kaiserslautern",
+      "score": "2-2",
+      "sourceType": "external-published-forecast",
+      "sourceName": "Forebet",
+      "sourceUrl": "https://www.forebet.com/en/football/matches/hannover-96-kaiserslautern-2490836",
       "sourceDate": "2026-12-20",
       "checkedDate": "2026-12-20"
     }
