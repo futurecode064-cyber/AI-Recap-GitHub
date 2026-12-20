@@ -6,10 +6,10 @@
   "sourceRows": 21,
   "currentPricesAvailable": false,
   "publicationStatus": "partial",
-  "previewScope": "Owner-prioritized first stage: opening odds, 1X2, fixtures and previous-night results; editorial pending",
+  "previewScope": "21 source-reviewed daily previews; independent forecasts 16/21 verified",
   "publicationNotes": [
-    "21 source PDF rows and sourced 1X2 markets, current prices intentionally blank; editorial and news pending.",
-    "PDF 3+100 equivalent displayed as 2-100 per owner standing market format; raw original stored."
+    "Opening prices and 1X2 from verified sources; current prices intentionally blank.",
+    "Daily previews source-checked, missing team news flagged. News and remaining external forecasts pending."
   ],
   "matchDateTimezone": "Asia/Yangon",
   "matches": [
@@ -160,13 +160,14 @@
       "homeForm": "DLWLL",
       "awayForm": "DLWDD",
       "researchSources": [
-        "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669",
+        "https://sport.sky.it/calcio/serie-a/2026/12/18/probabili-formazioni-serie-a-giornata-16-ultime-news"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-05",
@@ -180,12 +181,36 @@
           "pdfRow": 5,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-05",
+          "home": "Fiorentina",
+          "away": "Bologna",
+          "score": "1-2",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 17,
       "homeStandingPoints": 12,
       "awayStandingRank": 8,
-      "awayStandingPoints": 22
+      "awayStandingPoints": 22,
+      "dailyPreviewText": "ပေါ်လို ဗာနိုလီရဲ့ **ဖီအိုရင်တီးနား**က ၁၂ မှတ်သာရှိပြီး နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားတယ်။ နာပိုလီနဲ့ သရေကစားနိုင်ခဲ့ပေမဲ့ လိဂ်တိုက်စစ်တည်ငြိမ်မှု လိုနေဆဲပါ။ **ဘိုလော့နာ**က ပလာဒီနိုလက်ထက် ၂၂ မှတ်ရထားပြီး ရိုးမားကိုလည်း အနိုင်ယူခဲ့တယ်။ ပိုဘီဂါ ပွဲပယ်၊ ဖာဂူဆန်နဲ့ အော်ဆိုလီနီ ဒဏ်ရာတွေက ဧည့်သည်အတွက် ထိခိုက်မှုရှိနိုင်လို့ ဘာနာဒက်စ်ချီရဲ့ တောင်ပံအကူအညီ လိုလာမယ်။ လိဂ်မှာ ဘိုလော့နာ ပေးဂိုး ၁၇ ဂိုးသာရှိတာကြောင့် စနစ်တကျ ခံစစ်နဲ့ အိမ်ရှင်ကို တုံ့ပြန်နိုင်မယ်လို့ မြင်တယ်။ **ဘိုလော့နာ အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ဘိုလော့နာ",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669",
+          "https://sport.sky.it/calcio/serie-a/2026/12/18/probabili-formazioni-serie-a-giornata-16-ultime-news"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-19",
@@ -334,13 +359,15 @@
       "homeForm": "DWWLW",
       "awayForm": "LLDLW",
       "researchSources": [
-        "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707",
+        "https://datencenter.dfb.de/en/competitions/3/seasons/current/current_matchweek"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending",
+        "Some personnel availability not independently confirmed"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-19",
@@ -359,7 +386,20 @@
       "homeStandingRank": 15,
       "homeStandingPoints": 16,
       "awayStandingRank": 17,
-      "awayStandingPoints": 13
+      "awayStandingPoints": 13,
+      "dailyPreviewText": "**ဒန်းစတက်**က ၁၆ မှတ်နဲ့ နောက်ဆုံးငါးပွဲမှာ သုံးပွဲနိုင်ခဲ့တယ်။ ဘရောင်းဝှစ်ကို တစ်ဂိုးနဲ့ အနိုင်ယူခဲ့သလို ဂလာဘတ်နဲ့ ဟိုက်ဒန်ဟိမ်းတို့ကိုလည်း နိုင်ထားတာကြောင့် အမှတ်ပေးဇယားအောက်ပိုင်းကနေ တက်လာဖို့အခွင့်အရေးရှိတယ်။ **ဂရူးသာဖတ်**က ၁၃ မှတ်နဲ့ နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားပြီး ဝုဖ်ဘတ်ကို နှစ်ဂိုးပြတ်ရှုံးထားတယ်။ ဒန်းစတက်ရဲ့ အိမ်ကွင်းကွင်းလယ်ကစားပုံနဲ့ ဧည့်သည်ရဲ့ ခံစစ်တည်ငြိမ်မှုက အဆုံးအဖြတ်ဖြစ်မယ်။ လတ်တလောနည်းပြ၊ ကစားသမားနဲ့ ဒဏ်ရာစာရင်း အတည်မပြုနိုင်သေးတာကြောင့် အမည်တွေ မခန့်မှန်းထားပါဘူး။ **ဒန်းစတက် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ဒန်းစတက်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707",
+          "https://datencenter.dfb.de/en/competitions/3/seasons/current/current_matchweek"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-20",
@@ -508,13 +548,15 @@
       "homeForm": "LLWLD",
       "awayForm": "WLDWD",
       "researchSources": [
-        "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708",
+        "https://datencenter.dfb.de/en/competitions/3/seasons/current/current_matchweek"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending",
+        "Some personnel availability not independently confirmed"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-20",
@@ -533,7 +575,20 @@
       "homeStandingRank": 9,
       "homeStandingPoints": 19,
       "awayStandingRank": 12,
-      "awayStandingPoints": 18
+      "awayStandingPoints": 18,
+      "dailyPreviewText": "**ဟိုက်ဒန်ဟိမ်း**က ၁၉ မှတ်ရှိပေမဲ့ နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးခဲ့ပြီး ဘိုချမ်ကို လေးဂိုးပေးခဲ့ရတယ်။ နူရင်ဘတ်ကို သုံးဂိုးသွင်းနိုင်တာကြောင့် တိုက်စစ်တော့ အရည်အသွေးရှိပါတယ်။ **ဘရောင်းဝှစ်**က ၁၈ မှတ်နဲ့ နောက်ဆုံးငါးပွဲမှာ နှစ်ပွဲနိုင်၊ နှစ်ပွဲသရေ ရထားပြီး ကားလ်စ်ရူးကို လေးဂိုးသွင်းနိုင်ခဲ့တယ်။ အိမ်ရှင်ရဲ့ လိဂ်ပေးဂိုး ၃၀ ဂိုးနဲ့ ဧည့်သည်ရဲ့ ပေးဂိုး ၂၃ ဂိုးက ခြားနားချက်ဖြစ်နိုင်တယ်။ နည်းပြ၊ ဒဏ်ရာနှင့် ပွဲပယ်စာရင်းကို မအတည်ပြုနိုင်သေးလို့ ဂိုးသွင်းပုံနဲ့ ရလဒ်မှတ်တမ်းအပေါ် သုံးသပ်ထားပါတယ်။ **ဘရောင်းဝှစ် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ဘရောင်းဝှစ်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708",
+          "https://datencenter.dfb.de/en/competitions/3/seasons/current/current_matchweek"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-21",
@@ -682,13 +737,15 @@
       "homeForm": "LDWWW",
       "awayForm": "DWLLD",
       "researchSources": [
-        "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709",
+        "https://datencenter.dfb.de/en/competitions/3/seasons/current/current_matchweek"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending",
+        "Some personnel availability not independently confirmed"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-21",
@@ -707,7 +764,20 @@
       "homeStandingRank": 11,
       "homeStandingPoints": 19,
       "awayStandingRank": 5,
-      "awayStandingPoints": 26
+      "awayStandingPoints": 26,
+      "dailyPreviewText": "**ဟန်နိုဗာ**က ၁၉ မှတ်ရှိပြီး နောက်ဆုံးငါးပွဲမှာ သုံးပွဲနိုင်ခဲ့ပေမဲ့ နောက်ဆုံးကီရယ်နဲ့ပွဲမှာ လေးဂိုးပြတ် ရှုံးခဲ့ရတယ်။ **ကိုင်ဇာစလောက်တန်**က ၂၆ မှတ်နဲ့ နောက်ဆုံးငါးပွဲမှာ တစ်ပွဲနိုင်၊ နှစ်ပွဲသရေ ရထားတယ်။ ရလဒ်ပိုင်းမှာ ဧည့်သည်လည်း မတည်ငြိမ်သေးပေမဲ့ လိဂ် ၁၅ ပွဲမှာ ၁၆ ဂိုးသာပေးထားပြီး အိမ်ရှင်က ၂၆ ဂိုးပေးထားတယ်။ ဟန်နိုဗာရဲ့ တိုက်စစ်ကို ခံစစ်စုဖွဲ့ပြီး တုံ့ပြန်နိုင်လျှင် ဧည့်သည်ဘက်မှာ အခွင့်အရေးရှိမယ်။ လတ်တလောနည်းပြနှင့် အသင်းလူစာရင်းကို အတည်မပြုနိုင်သေးပါဘူး။ **ကိုင်ဇာစလောက်တန် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ကိုင်ဇာစလောက်တန်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709",
+          "https://datencenter.dfb.de/en/competitions/3/seasons/current/current_matchweek"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-10",
@@ -856,13 +926,14 @@
       "homeForm": "LLWDW",
       "awayForm": "LLLWL",
       "researchSources": [
-        "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661",
+        "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-10",
@@ -876,12 +947,36 @@
           "pdfRow": 10,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-10",
+          "home": "Rayo Vallecano",
+          "away": "Málaga",
+          "score": "2-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 14,
       "homeStandingPoints": 18,
       "awayStandingRank": 20,
-      "awayStandingPoints": 5
+      "awayStandingPoints": 5,
+      "dailyPreviewText": "ဘီနတ် ဆန်ဟိုဆေးရဲ့ **ဗယ်လီကာနို**က ၁၈ မှတ်နဲ့ ဘီလ်ဘာအို၊ ဗီလာရီးရဲလ်တို့ကို ဆက်တိုက်ရှုံးထားပေမဲ့ ကာမယ်လိုက လိဂ်ခုနစ်ဂိုးသွင်းထားတယ်။ ပက်ဒရိုဒီယက်ဇ် ပွဲပယ်ခံရပေမဲ့ အူနိုင်းလိုပက်ဇ် ပြန်ပါနိုင်မယ်။ **မာလာဂါ**က နည်းပြသစ် ပါကိုလိုပက်ဇ်ရဲ့ ပထမဆုံးပွဲဖြစ်ပြီး ၅ မှတ်သာရှိကာ လိဂ်အနိုင်မရသေးပါဘူး။ ဘာစီလိုနာကို ခြောက်ဂိုးပြတ်ရှုံးထားသလို ကားလို့စ် ပူဂါလည်း ပွဲပယ်ခံထားရတယ်။ နည်းပြအပြောင်းအလဲက ဧည့်သည်ကို တက်ကြွစေနိုင်သော်လည်း အိမ်ကွင်းမှာ ဗယ်လီကာနိုရဲ့ တိုက်စစ်ကို ထိန်းဖို့ခက်နိုင်တယ်။ **ဗယ်လီကာနို အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ဗယ်လီကာနို",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661",
+          "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-17",
@@ -1030,13 +1125,15 @@
       "homeForm": "LDWLD",
       "awayForm": "DDWWW",
       "researchSources": [
-        "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674",
+        "https://www.olympique-et-lyonnais.com/ol-nancy-descamps-finalement-absent-nuamah-plus-quincertain%2C417258.html"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending",
+        "Some personnel availability not independently confirmed"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-17",
@@ -1051,6 +1148,19 @@
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
         }
+      },
+      "dailyPreviewText": "ကားလို့စ် ဗီဆန်စ်ရဲ့ **လိုင်ယွန်**က မာဆေးကို ရှုံးခဲ့ပြီး နောက်ဆုံးငါးပွဲမှာ တစ်ပွဲသာနိုင်ခဲ့တယ်။ အိုပန်ဒါ၊ ဘစ်ဒရပ်နဲ့ ဒက်စကမ်းတို့ မပါနိုင်သလို နူအာမာလည်း မသေချာတာကြောင့် အသင်းလူစာရင်းအပြောင်းအလဲလိုနိုင်တယ်။ **နန်စီ**က နောက်ဆုံးငါးပွဲ မရှုံးဘဲ သုံးပွဲနိုင်ထားတဲ့အတွက် ဖလားပွဲမှာ တကယ်ယှဉ်ပြိုင်နိုင်မယ်။ လိုင်ယွန်အတွက် ဒူရန်ဗီးလ် ပြန်လည်ရရှိခြင်းက တိုက်စစ်ရွေးချယ်စရာတစ်ခုဖြစ်တယ်။ နန်စီရဲ့ နောက်ဆုံးလူစာရင်းနဲ့ နည်းပြအချက်အလက်ကို အတည်မပြုနိုင်သေးပေမဲ့ အိမ်ရှင်ရဲ့ အဆင့်မြင့်ပြိုင်ပွဲ အတွေ့အကြုံက အရေးပါနိုင်ပါတယ်။ **လိုင်ယွန် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "လိုင်ယွန်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674",
+          "https://www.olympique-et-lyonnais.com/ol-nancy-descamps-finalement-absent-nuamah-plus-quincertain%2C417258.html"
+        ],
+        "review": "AI editorial; no human review claimed"
       }
     },
     {
@@ -1200,13 +1310,15 @@
       "homeForm": "LDLWW",
       "awayForm": "DDLLL",
       "researchSources": [
-        "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675",
+        "https://parisfc.fr/match-center/men/133549/2026-12-20/paris-fc-vs-sochaux-coupe-de-france/"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending",
+        "Some personnel availability not independently confirmed"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-18",
@@ -1221,6 +1333,19 @@
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
         }
+      },
+      "dailyPreviewText": "လီယမ် ရိုစီနီယာရဲ့ **ပဲရစ်**က ပီအက်စ်ဂျီကို ရှုံးခဲ့သလို ဘရက်စ်ကိုလည်း ရှုံးထားပေမဲ့ အန်ဂျာနဲ့ အော်ဇေးကို အနိုင်ရခဲ့တယ်။ **ဆိုချော့**က နောက်ဆုံးငါးပွဲမှာ အနိုင်မရဘဲ သုံးပွဲရှုံးခဲ့သလို နောက်ဆုံးနှစ်ပွဲ သရေမှာ ဂိုးမသွင်းနိုင်ခဲ့ပါဘူး။ ဖလားပွဲဖြစ်တာကြောင့် လိုင်လက်ရွေးချယ်မှုတွေက ခြားနားနိုင်ပြီး ကစားသမားပျက်ကွက်စာရင်းကို အပြည့်အဝ မအတည်ပြုနိုင်သေးပါဘူး။ ပဲရစ်က ကွင်းလယ်ကို ထိန်းပြီး အစောပိုင်းအခွင့်အရေး အသုံးချနိုင်ရင် ဧည့်သည်ရဲ့ ခံစစ်စုဖွဲ့မှုကို ဖောက်ထွက်နိုင်မယ်။ **ပဲရစ် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ပဲရစ်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675",
+          "https://parisfc.fr/match-center/men/133549/2026-12-20/paris-fc-vs-sochaux-coupe-de-france/"
+        ],
+        "review": "AI editorial; no human review claimed"
       }
     },
     {
@@ -1370,13 +1495,14 @@
       "homeForm": "DWDDD",
       "awayForm": "LLLDL",
       "researchSources": [
-        "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657",
+        "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-01",
@@ -1390,12 +1516,36 @@
           "pdfRow": 1,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-01",
+          "home": "Brighton & Hove Albion",
+          "away": "Ipswich Town",
+          "score": "3-0",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 4,
       "homeStandingPoints": 27,
       "awayStandingRank": 18,
-      "awayStandingPoints": 12
+      "awayStandingPoints": 12,
+      "dailyPreviewText": "ဖေဘီယန် ဟာဇယ်လာရဲ့ **ဘရိုက်တန်**က ၂၇ မှတ်ရထားပြီး နောက်ဆုံးငါးပွဲမှာ ရှုံးပွဲမရှိပါဘူး။ အဲဗာတန်ကို အနိုင်ယူခဲ့သလို ဥရောပပွဲတွေမှာလည်း အမှတ်ယူနိုင်ခဲ့တယ်။ ဒန့်ခ်နဲ့ မီတိုမာ ဒဏ်ရာရှိနေတာက အားနည်းချက်ဖြစ်ပေမဲ့ ဂရော့စ်ရဲ့ ကွင်းလယ်ကစားပုံက အရေးပါမယ်။ ဂယ်ရီ အိုနေးလ်ရဲ့ **အစ်ဝှစ်တောင်း**က ၁၂ မှတ်သာရှိပြီး ငါးပွဲမှာ လေးပွဲရှုံးထားတယ်။ ပါလာစီယို့စ်၊ ဖာလောင်းတို့ မပါနိုင်တဲ့ ဧည့်သည်က ကွင်းလယ်ဖိအားကို ခံနိုင်ဖို့လိုမယ်။ အိမ်ရှင်ရဲ့ လိဂ်သွင်းဂိုး ၂၈ ဂိုးနဲ့ ပေးဂိုး ၁၁ ဂိုးဆိုတဲ့ ဟန်ချက်ညီမှုက အားသာချက်ပါ။ **ဘရိုက်တန် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ဘရိုက်တန်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657",
+          "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-02",
@@ -1544,13 +1694,14 @@
       "homeForm": "DDDWL",
       "awayForm": "WLDLD",
       "researchSources": [
-        "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658",
+        "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-02",
@@ -1564,12 +1715,36 @@
           "pdfRow": 2,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-02",
+          "home": "Nottingham Forest",
+          "away": "Everton",
+          "score": "2-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 15,
       "homeStandingPoints": 15,
       "awayStandingRank": 13,
-      "awayStandingPoints": 18
+      "awayStandingPoints": 18,
+      "dailyPreviewText": "အိုလီဗာ ဂလက်စ်နာရဲ့ **နော်တင်ဟမ်**က ၁၅ မှတ်နဲ့ ငါးပွဲအတွင်း သုံးပွဲသရေ၊ တစ်ပွဲနိုင်ထားတယ်။ ချဲလ်ဆီးကို ၃-၂ နဲ့နိုင်ခဲ့ပေမဲ့ မူရီလို ပွဲပယ်ခံရခြင်းက ဘောလုံးတင်ပို့တဲ့ ခံစစ်ပိုင်းအတွက် စိုးရိမ်စရာပါ။ ဒေးဗစ်မွိုက်စ်ရဲ့ **အဲဗာတန်**က ၁၈ မှတ်နဲ့ အနည်းငယ်သာပြီး ဖလိဝုဒ်ကို လေးဂိုးပြတ်နိုင်ခဲ့တယ်။ ဂိုးသွင်းရှင် ဘယ်ရီရဲ့ အမြင့်ဘောအသုံးချပုံနဲ့ ပြိုင်ဘက်ခံစစ်ကို ရင်ဆိုင်နိုင်စွမ်းက အရေးပါမယ်။ နော်ဂါ့ဒ် ဒဏ်ရာနဲ့ မပါနိုင်ပေမဲ့ အိမ်ရှင်ခံစစ် ကစားသမားပျက်ကွက်မှုကို ဧည့်သည်က အသုံးချနိုင်ဖွယ်ရှိတယ်။ **အဲဗာတန် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "အဲဗာတန်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658",
+          "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-03",
@@ -1718,13 +1893,14 @@
       "homeForm": "LDLWL",
       "awayForm": "WWDDL",
       "researchSources": [
-        "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659",
+        "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-03",
@@ -1738,12 +1914,36 @@
           "pdfRow": 3,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-03",
+          "home": "Sunderland",
+          "away": "Crystal Palace",
+          "score": "2-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 17,
       "homeStandingPoints": 13,
       "awayStandingRank": 20,
-      "awayStandingPoints": 11
+      "awayStandingPoints": 11,
+      "dailyPreviewText": "ရေးဂျစ် လီဘရစ်ရဲ့ **ဆန်းဒါးလန်း**က ၁၃ မှတ်ရထားပေမဲ့ နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးခဲ့တယ်။ ပဲလေ့စ်နဲ့ ဒီဇင်ဘာ ၁၆ ရက် တွေ့ဆုံမှုမှာလည်း တစ်ဂိုးနဲ့ ကပ်ရှုံးထားတယ်။ ဘဲလ်လတ်၊ အီစီဒေါနဲ့ ဇာကာတို့ ဒဏ်ရာစာရင်းဝင်နေလို့ တိုက်စစ်အပြောင်းအလဲ လိုနိုင်တယ်။ သောမတ်စ် ဖရန့်ရဲ့ **ပဲလေ့စ်**က လိဂ် ၁၁ မှတ်သာရှိပေမဲ့ နောက်ဆုံးငါးပွဲမှာ နှစ်ပွဲနိုင်၊ နှစ်ပွဲသရေ ရထားတယ်။ ဆားနဲ့ ရီယက် မပါနိုင်သော်လည်း မာတီတာရဲ့ အဆုံးသတ်မှုက ဧည့်သည်အတွက် အားကိုးစရာဖြစ်တယ်။ **ပဲလေ့စ် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ပဲလေ့စ်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659",
+          "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-06",
@@ -1892,13 +2092,14 @@
       "homeForm": "DDLLD",
       "awayForm": "DLLLW",
       "researchSources": [
-        "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670",
+        "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-06",
@@ -1912,12 +2113,36 @@
           "pdfRow": 6,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-06",
+          "home": "Torino",
+          "away": "Cagliari",
+          "score": "2-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 13,
       "homeStandingPoints": 16,
       "awayStandingRank": 12,
-      "awayStandingPoints": 17
+      "awayStandingPoints": 17,
+      "dailyPreviewText": "အစ်ဂ်နာဇီယို အဘာတေးရဲ့ **တိုရီနို**က ၁၆ မှတ်ရထားပြီး အင်တာကို ၃-၃ သရေခံခဲ့သလို ဂျီနိုအာနဲ့လည်း ၂-၂ ကစားခဲ့တယ်။ ကွန်မူဇို ပွဲပယ်ခံရပေမဲ့ ဆီမြွန်နီနဲ့ ချေ အဒမ်စ်တို့ တွဲဖက်တိုက်စစ်က အခွင့်အရေးရနိုင်တယ်။ ဖာဘီယို ပီဆာကာနီရဲ့ **ကတ်ဂလီယာရီ**က ၁၇ မှတ်ရထားသော်လည်း လိဂ်သွင်းဂိုး ၁၁ ဂိုးသာရှိပြီး နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားတယ်။ မန်ဒီလည်း ပွဲပယ်ကြောင့် မပါနိုင်ဘဲ နှစ်သင်းလုံး ကွင်းလယ်ငါးယောက်စနစ် သုံးလာနိုင်တဲ့အခါ အဆုံးသတ်ကွာခြားချက်က အရေးပါမယ်။ **တိုရီနို အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "တိုရီနို",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670",
+          "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-07",
@@ -2066,13 +2291,14 @@
       "homeForm": "DWDLW",
       "awayForm": "WWLWL",
       "researchSources": [
-        "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671",
+        "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-07",
@@ -2086,12 +2312,36 @@
           "pdfRow": 7,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-07",
+          "home": "Venezia",
+          "away": "Monza",
+          "score": "1-2",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 18,
       "homeStandingPoints": 11,
       "awayStandingRank": 14,
-      "awayStandingPoints": 16
+      "awayStandingPoints": 16,
+      "dailyPreviewText": "ဒါဗီဒေ နီကိုလာရဲ့ **ဗင်နီဇီးယား**က ၁၁ မှတ်နဲ့ လိဂ် ၁၅ ပွဲမှာ ၁၀ ဂိုးသာသွင်းထားတယ်။ ဆာဆူအိုလိုကို နိုင်ပြီး ဘိုလော့နာကို သရေခံခဲ့တာက အားတက်စရာပါ။ ယီဘိုအာနဲ့ အဒမ်စ်တိုက်စစ်တွဲ ရွေးချယ်ခံရနိုင်တယ်။ အိုင်ဗန် ယူရစ်ချ်ရဲ့ **မွန်ဇာ**က ၁၆ မှတ်နဲ့ ဂျူဗင်တပ်၊ ကိုမိုတို့ကို ဆက်တိုက်နိုင်ထားပြီး မိုတာနဲ့ ရော်ဘင်ဆန်က တိုက်စစ်အထောက်အပံ့ ပေးနိုင်မယ်။ ဘီရင်ဒယ်လီနဲ့ ငွန်ဂျီတို့ ကြံ့ခိုင်မှု စစ်ဆေးရဦးမှာဖြစ်ပေမဲ့ ဧည့်သည်ရဲ့ လိဂ်သွင်းဂိုး ၂၄ ဂိုးက အိမ်ရှင်ထက် ပိုထိရောက်မှုရှိကြောင်း ပြထားတယ်။ **မွန်ဇာ အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "မွန်ဇာ",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671",
+          "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-14",
@@ -2240,13 +2490,14 @@
       "homeForm": "WWWDW",
       "awayForm": "WLLWD",
       "researchSources": [
-        "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
+        "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-14",
@@ -2260,12 +2511,36 @@
           "pdfRow": 14,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-14",
+          "home": "SC Freiburg",
+          "away": "VfB Stuttgart",
+          "score": "2-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 4,
       "homeStandingPoints": 27,
       "awayStandingRank": 11,
-      "awayStandingPoints": 17
+      "awayStandingPoints": 17,
+      "dailyPreviewText": "ဂျူလီယန် ရှူးစတာရဲ့ **ဖရိုင်းဘတ်**က လိဂ် ၂၇ မှတ်ရထားပြီး နောက်ဆုံးငါးပွဲမှာ လေးပွဲနိုင်၊ တစ်ပွဲသရေ ရထားတယ်။ ဂရီဖိုနဲ့ မာတာနိုဗစ်တို့ရဲ့ တိုက်စစ်မှာ မူဆလီယာ၊ ရှာဟန့်တို့ ဒဏ်ရာရှိနေတာ သတိထားရမယ်။ ဆီဘတ်စတီယန် ဟိုးနက်စ်ရဲ့ **စတုဂတ်**က ၁၇ မှတ်ရှိပြီး ယူနီယံဘာလင်ကို အနိုင်ရခဲ့ပေမဲ့ ခြေစွမ်းမတည်ငြိမ်သေးပါဘူး။ ချာဘော့နဲ့ ဟန်ဒရစ်တို့ မပါနိုင်ချိန် ဒီမီရိုဗစ်ရဲ့ အဆုံးသတ်ကို အားကိုးရမယ်။ အိမ်ရှင်က လိဂ် ၂၈ ဂိုးသွင်းထားပြီး ခံစစ်အင်အားပါ ကောင်းမွန်တာကြောင့် အသာရနိုင်တယ်။ **ဖရိုင်းဘတ် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ဖရိုင်းဘတ်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
+          "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-11",
@@ -2414,13 +2689,14 @@
       "homeForm": "DDLLL",
       "awayForm": "DDLLW",
       "researchSources": [
-        "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662",
+        "https://www.sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-11",
@@ -2434,12 +2710,36 @@
           "pdfRow": 11,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-11",
+          "home": "Celta Vigo",
+          "away": "Atlético Madrid",
+          "score": "1-2",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 16,
       "homeStandingPoints": 14,
       "awayStandingRank": 3,
-      "awayStandingPoints": 35
+      "awayStandingPoints": 35,
+      "dailyPreviewText": "ကလော်ဒီယို ဂျီရာလ်ဒက်ဇ်ရဲ့ **ဆဲလ်တာဗီဂို**က ၁၄ မှတ်နဲ့ နောက်ဆုံးငါးပွဲ အနိုင်မရှိခဲ့ဘူး။ အက်စ်ပန်ညိုနဲ့ သရေကစားချိန် ဖီဘတ်စ် အနီကတ်ထိထားပြီး အီယာဂို အက်စ်ပတ်စ်လည်း မပါနိုင်ပါဘူး။ ဒီယေဂို ဆီမြွန်နီရဲ့ **အေတီကို**က ၃၅ မှတ်နဲ့ လိဂ်ဂိုး ၃၇ ဂိုးသွင်းထားတယ်။ အယ်လ်ဗာရက်ဇ်၊ ဆော်လော့သ်တို့ ပျက်ကွက်မှုရှိနေသော်လည်း ဂျိုနသန် ဒေးဗစ်နဲ့ ဂျူလီယာနို ဆီမြွန်နီတို့ အစားထိုးတိုက်စစ်ဆင်နိုင်မယ်။ အိမ်ရှင်ရဲ့ နေရာကျစ်လျစ်မှုကို ကျော်ဖြတ်ဖို့ မလွယ်ပေမဲ့ အေတီကိုရဲ့ ကွင်းလယ်စွမ်းအားက ပိုယုံကြည်ရတယ်။ **အေတီကို အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "အေတီကို",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662",
+          "https://www.sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-04",
@@ -2588,13 +2888,14 @@
       "homeForm": "WLDDD",
       "awayForm": "LDWLL",
       "researchSources": [
-        "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660",
+        "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-04",
@@ -2608,12 +2909,36 @@
           "pdfRow": 4,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-04",
+          "home": "Arsenal",
+          "away": "Manchester United",
+          "score": "2-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 1,
       "homeStandingPoints": 34,
       "awayStandingRank": 19,
-      "awayStandingPoints": 11
+      "awayStandingPoints": 11,
+      "dailyPreviewText": "မီခယ် အာတီတာရဲ့ **အာဆင်နယ်**က ၃၄ မှတ်နဲ့ ထိပ်ဆုံးမှာရှိပြီး ဘုန်းမောက်ကို ၄-၁ နဲ့ အနိုင်ရတဲ့ပွဲက တိုက်စစ်အလားအလာ ပြသခဲ့တယ်။ ဆာကာ ဒဏ်ရာရှိပြီး ဇူဘီမန်ဒီရဲ့ ကြံ့ခိုင်မှုလည်း မသေချာပေမဲ့ ဟာဗတ်ဇ်နဲ့ အိုဒီဂတ်တို့က လိဂ်ဂိုး ငါးဂိုးစီရှိထားကြတယ်။ ပိုချက်တီနိုရဲ့ **မန်ယူ**က ၁၁ မှတ်ရထားပြီး နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားတယ်။ ယိုရို၊ ဘာလီဘာ၊ ဆက်စ်ကို ဒဏ်ရာရှိနေချိန် ဖာနန်ဒက်စ်နဲ့ အမ်ဘူမိုရဲ့ တန်ပြန်ထိုးဖောက်မှုကို အိမ်ရှင်က ထိန်းဖို့လိုမယ်။ ကွင်းလယ်ထိန်းချုပ်မှုနဲ့ အိမ်ကွင်းအားသာချက်ကြောင့် အာဆင်နယ်ဘက်က အလားအလာပိုကောင်းတယ်။ **အာဆင်နယ် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "အာဆင်နယ်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660",
+          "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-15",
@@ -2762,13 +3087,14 @@
       "homeForm": "LLLLL",
       "awayForm": "WWDLW",
       "researchSources": [
-        "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667",
+        "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-15",
@@ -2782,12 +3108,36 @@
           "pdfRow": 15,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-15",
+          "home": "1. FC Union Berlin",
+          "away": "TSG Hoffenheim",
+          "score": "1-2",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 17,
       "homeStandingPoints": 7,
       "awayStandingRank": 14,
-      "awayStandingPoints": 16
+      "awayStandingPoints": 16,
+      "dailyPreviewText": "ဂျက်စ် သောရပ်ရဲ့ **ယူနီယံဘာလင်**က ၇ မှတ်သာရထားပြီး နောက်ဆုံးငါးပွဲစလုံး ရှုံးထားတယ်။ ကွန်း ပွဲပယ်ခံရသလို ဂျူရာနိုဗစ်လည်း နေမကောင်းတာကြောင့် တောင်ပံအင်အား လျော့နိုင်ပါတယ်။ ခရစ်ရှန် အီလ်ဇာရဲ့ **ဟော့ဖန်ဟိမ်း**က ၁၆ မှတ်နဲ့ ဘိုင်ယန်ကို ၃-၁ နဲ့ အနိုင်ရခဲ့ပြီး နောက်ဆုံးငါးပွဲမှာ သုံးပွဲနိုင်ထားတယ်။ ဘာဂါနဲ့ ကာဘက် ပွဲပယ်ခံရပေမဲ့ အက်စ်လာနီနဲ့ ဟလိုဇက်တို့ရဲ့ တိုက်စစ်က အိမ်ရှင်ခံစစ်ကို ဖိအားပေးနိုင်မယ်။ **ဟော့ဖန်ဟိမ်း အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ဟော့ဖန်ဟိမ်း",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667",
+          "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-08",
@@ -2936,13 +3286,15 @@
       "homeForm": "LDLLW",
       "awayForm": "LLWDL",
       "researchSources": [
-        "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672",
+        "https://www.eurosport.it/calcio/serie-a/2026-2027/probabili-formazioni-16a-giornata-serie-a-202627-titolari-indisponibili-squalificati-consigli-dubbi-ultime-sulle-scelte-in-ottica-fantacalcio_sto23365620/story.shtml"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending",
+        "Some personnel availability not independently confirmed"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-08",
@@ -2956,12 +3308,36 @@
           "pdfRow": 8,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-08",
+          "home": "Genoa",
+          "away": "Udinese",
+          "score": "2-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 11,
       "homeStandingPoints": 17,
       "awayStandingRank": 20,
-      "awayStandingPoints": 9
+      "awayStandingPoints": 9,
+      "dailyPreviewText": "ဒန်နီယဲလ် ဒီရော့ဆီရဲ့ **ဂျီနိုအာ**က ၁၇ မှတ်ရှိပြီး အတ္တလန္တာနဲ့ အင်တာတို့ကို ရင်ဆိုင်ခဲ့ရတဲ့ ကာလမှာ ရလဒ်မကောင်းခဲ့ဘူး။ မက်စီယက်စ်၊ ထရာအိုရေး၊ အော့စ်မာဂျစ်တို့ရဲ့ တိုက်စစ်တွဲက အိမ်ကွင်းမှာ ပြန်လည်နိုးထဖို့ အရေးပါမယ်။ ပေါ်လို ဇာနက်တီရဲ့ **အူဒီးနီး**က ၉ မှတ်သာရပြီး နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားသလို လိဂ်ပေးဂိုး ၃၃ ဂိုးရှိတယ်။ ဘာယိုနဲ့ ဇာနီယိုလိုတို့ရဲ့ တန်ပြန်တိုက်စစ်ကို သတိထားရမှာဖြစ်ပေမဲ့ အိမ်ရှင်က ပွဲကို ပိုမိုထိန်းထားနိုင်ဖွယ်ရှိတယ်။ နှစ်သင်းလုံးရဲ့ နောက်ဆုံးဒဏ်ရာစာရင်း အပြည့်အစုံကို အတည်မပြုနိုင်သေးပါဘူး။ **ဂျီနိုအာ အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ဂျီနိုအာ",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672",
+          "https://www.eurosport.it/calcio/serie-a/2026-2027/probabili-formazioni-16a-giornata-serie-a-202627-titolari-indisponibili-squalificati-consigli-dubbi-ultime-sulle-scelte-in-ottica-fantacalcio_sto23365620/story.shtml"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-12",
@@ -3110,13 +3486,14 @@
       "homeForm": "WDDWW",
       "awayForm": "DLDLD",
       "researchSources": [
-        "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663",
+        "https://www.sportsmole.co.uk/football/elche/preview/alaves-vs-elche-prediction-team-news-lineups_611474.html"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-12",
@@ -3130,12 +3507,36 @@
           "pdfRow": 12,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-12",
+          "home": "Alavés",
+          "away": "Elche",
+          "score": "2-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 10,
       "homeStandingPoints": 21,
       "awayStandingRank": 19,
-      "awayStandingPoints": 12
+      "awayStandingPoints": 12,
+      "dailyPreviewText": "ကွီကီ ဆန်းချက်ဇ် ဖလောရက်စ်ရဲ့ **အလာဗက်စ်**က ၂၁ မှတ်နဲ့ နောက်ဆုံးငါးပွဲ ရှုံးပွဲမရှိဘဲ ဂျီရိုနာကို ၃-၀ နဲ့ အနိုင်ယူခဲ့တယ်။ ဂိုးသမား အန်တိုနီယို ဆီဗီရာ ပွဲပယ်ရှိပေမဲ့ အလီညာနဲ့ လူးကပ်စ် ဘိုယေးတို့က တိုက်စစ်ဖန်တီးနိုင်တယ်။ ယာယီနည်းပြ ပီပီ ကွန်ထရားရက်စ်ရဲ့ **အဲလ်ချီ**က ၁၂ မှတ်သာရှိပြီး နောက်ဆုံးငါးပွဲ အနိုင်မရသေးဘူး။ ရီဒွန်ဒိုနဲ့ ဘူအိုနာနော့တေးတို့ ပွဲပယ်ရှိသော်လည်း ဖာနီညိုကို သတိထားရမယ်။ အိမ်ရှင်ရဲ့ အရှိန်ရနေတဲ့ တိုက်စစ်က ဒီပွဲမှာ အားသာနိုင်ပါတယ်။ **အလာဗက်စ် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "အလာဗက်စ်",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663",
+          "https://www.sportsmole.co.uk/football/elche/preview/alaves-vs-elche-prediction-team-news-lineups_611474.html"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-16",
@@ -3284,13 +3685,14 @@
       "homeForm": "WLLDL",
       "awayForm": "DLLDL",
       "researchSources": [
-        "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668",
+        "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-16",
@@ -3304,12 +3706,36 @@
           "pdfRow": 16,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-16",
+          "home": "Schalke 04",
+          "away": "Borussia Mönchengladbach",
+          "score": "2-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 16,
       "homeStandingPoints": 10,
       "awayStandingRank": 18,
-      "awayStandingPoints": 6
+      "awayStandingPoints": 6,
+      "dailyPreviewText": "မီရွန် မွတ်စ်လစ်ရဲ့ **ရှော့ကေး**က ၁၀ မှတ်နဲ့ ဟမ်းဘတ်ကို ၃-၁ အနိုင်ရထားပေမဲ့ နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားတယ်။ ကာရာမန်နဲ့ ဆီလာတို့ ဦးဆောင်နိုင်ပေမဲ့ ဒီနာ အီဘင်ဘီနဲ့ ဟွိုင်လန်းဒဏ်ရာတွေ ရှိနေတယ်။ အလက်ဇန်းဒါး ဘလက်စ်ဆင်ရဲ့ **ဂလာဘတ်**က ၆ မှတ်သာရှိပြီး လိဂ် ၃၄ ဂိုးပေးထားတယ်။ အူလ်ရစ်ချ် ဒဏ်ရာရှိသော်လည်း ကလိုင်းဒီးန်စ်နဲ့ မိုဟ်ယာရဲ့ တိုက်စစ်က သတိထားရမယ်။ နှစ်သင်းစလုံး ရုန်းကန်ရတဲ့ပွဲဖြစ်ပေမဲ့ နောက်ဆုံးအနိုင်ပွဲရထားတဲ့ အိမ်ရှင်ကို အနည်းငယ်ပိုယုံကြည်တယ်။ **ရှော့ကေး အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ရှော့ကေး",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668",
+          "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-09",
@@ -3458,13 +3884,14 @@
       "homeForm": "WWWDW",
       "awayForm": "DDWLD",
       "researchSources": [
-        "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673",
+        "https://www.eurosport.it/calcio/serie-a/2026-2027/probabili-formazioni-16a-giornata-serie-a-202627-titolari-indisponibili-squalificati-consigli-dubbi-ultime-sulle-scelte-in-ottica-fantacalcio_sto23365620/story.shtml"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-09",
@@ -3478,12 +3905,36 @@
           "pdfRow": 9,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-09",
+          "home": "Atalanta",
+          "away": "Napoli",
+          "score": "2-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 9,
       "homeStandingPoints": 22,
       "awayStandingRank": 10,
-      "awayStandingPoints": 20
+      "awayStandingPoints": 20,
+      "dailyPreviewText": "မာရီဇီယို ဆာရီရဲ့ **အတ္တလန္တာ**က ၂၂ မှတ်နဲ့ နောက်ဆုံးငါးပွဲမှာ လေးပွဲနိုင်ထားပြီး ဂျီနိုအာကို သုံးဂိုးပြတ်နိုင်ခဲ့တယ်။ အယ်လ်မတ်စ်နဲ့ ကာစတိုဗစ်တို့ရဲ့ တွဲဖက်ထိုးဖောက်မှုကို အိမ်ရှင်အသုံးချနိုင်မယ်။ အယ်လီဂရီရဲ့ **နာပိုလီ**က ၂၀ မှတ်ရထားပြီး ခံစစ်ပိုတည်ငြိမ်ပေမဲ့ နောက်ဆုံးငါးပွဲမှာ တစ်ပွဲသာနိုင်ခဲ့တယ်။ နေရက်စ်နဲ့ ဘူကီမာတို့ မပါနိုင်သလို ဒီဘရိုင်းနားလည်း ကြံ့ခိုင်မှု စစ်ဆေးရဦးမယ်။ လိုဘော့ကာနဲ့ ပိုလီတာနိုက တုံ့ပြန်နိုင်ပေမဲ့ အိမ်ရှင်ရဲ့ လတ်တလောဂိုးသွင်းအားနဲ့ အိမ်ကွင်းက အနည်းငယ် အသာရှိတယ်။ **အတ္တလန္တာ အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "အတ္တလန္တာ",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673",
+          "https://www.eurosport.it/calcio/serie-a/2026-2027/probabili-formazioni-16a-giornata-serie-a-202627-titolari-indisponibili-squalificati-consigli-dubbi-ultime-sulle-scelte-in-ottica-fantacalcio_sto23365620/story.shtml"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     },
     {
       "fixtureId": "fc-20261220-13",
@@ -3632,13 +4083,14 @@
       "homeForm": "WDWWL",
       "awayForm": "WWDWL",
       "researchSources": [
-        "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665",
+        "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/deportivo-vs-real-madrid-prediction-team-news-lineups_611468.html"
       ],
       "researchCheckedDate": "2026-12-20",
       "researchGaps": [
-        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+        "Confirmed starting XI pending"
       ],
-      "previewStatus": "pending",
+      "previewStatus": "Source-reviewed AI editorial",
       "tipPredictions": {
         "ownerPdfInternet": {
           "fixtureId": "fc-20261220-13",
@@ -3652,12 +4104,36 @@
           "pdfRow": 13,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-13",
+          "home": "Deportivo La Coruña",
+          "away": "Real Madrid",
+          "score": "1-2",
+          "sourceType": "external-published-forecast",
+          "sourceName": "GoalNumbers",
+          "sourceUrl": "https://www.goalnumbers.com/predictions/correct-score/tomorrow",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 12,
       "homeStandingPoints": 19,
       "awayStandingRank": 2,
-      "awayStandingPoints": 40
+      "awayStandingPoints": 40,
+      "dailyPreviewText": "အန်တိုနီယို ဟီဒါလ်ဂိုရဲ့ **ကော်ရူနာ**က ၁၉ မှတ်ရထားပြီး နောက်ဆုံးငါးပွဲမှာ သုံးပွဲနိုင်ထားတာကြောင့် အိမ်ကွင်းမှာ ပေါ့ဆလို့မရပါဘူး။ ဟိုဆေး ဂျီမီနက်ဇ် ပွဲပယ်ခံရပြီး အူဘာမီယန်ရဲ့ တိုက်စစ်ကို အားကိုးလာနိုင်တယ်။ ဟိုဆေး မော်ရင်ညိုရဲ့ **ရီးရဲလ်မက်ဒရစ်**က ၄၀ မှတ်နဲ့ လိဂ်သွင်းဂိုး ၄၄ ဂိုး၊ ပေးဂိုး ၁၄ ဂိုးဆိုတဲ့ ဟန်ချက်ကောင်းရှိတယ်။ ရိုဒရီဂိုနဲ့ ဟွိုင်ဆင် ဒဏ်ရာကြောင့် မပါနိုင်သော်လည်း ဘယ်လင်ဂမ်နဲ့ အမ်ဘာပေရဲ့ အတွဲက ကော်ရူနာခံစစ်ကို အခက်တွေ့စေနိုင်တယ်။ **ရီးရဲလ်မက်ဒရစ် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ရီးရဲလ်မက်ဒရစ်",
+      "selectionSide": "away",
+      "selectionMarket": "handicap",
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665",
+          "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/deportivo-vs-real-madrid-prediction-team-news-lineups_611468.html"
+        ],
+        "review": "AI editorial; no human review claimed"
+      }
     }
   ]
 }
