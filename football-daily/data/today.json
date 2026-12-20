@@ -6,10 +6,10 @@
   "sourceRows": 21,
   "currentPricesAvailable": false,
   "publicationStatus": "partial",
-  "previewScope": "21 source-reviewed daily previews; independent forecasts 16/21 verified",
+  "previewScope": "21 source-reviewed daily previews; two special choices; independent forecasts 21/21 verified",
   "publicationNotes": [
-    "Opening prices and 1X2 from verified sources; current prices intentionally blank.",
-    "Daily previews source-checked, missing team news flagged. News and remaining external forecasts pending."
+    "Opening prices and 1X2 sourced; current prices intentionally blank.",
+    "Daily previews source-checked; missing personnel facts flagged. News pending."
   ],
   "matchDateTimezone": "Asia/Yangon",
   "matches": [
@@ -381,6 +381,17 @@
           "pdfRow": 19,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-19",
+          "home": "SV Darmstadt 98",
+          "away": "SpVgg Greuther Fürth",
+          "score": "1-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "TrueProb",
+          "sourceUrl": "https://www.trueprob.com/event/darmstadt-vs-greuther-furth-2026-12-20",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 15,
@@ -570,6 +581,17 @@
           "pdfRow": 20,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-20",
+          "home": "1. FC Heidenheim 1846",
+          "away": "TSV Eintracht Braunschweig",
+          "score": "1-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "Forebet",
+          "sourceUrl": "https://www.forebet.com/en/football/matches/heidenheim-braunschweig-2490837",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 9,
@@ -759,6 +781,17 @@
           "pdfRow": 21,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-21",
+          "home": "Hannover 96",
+          "away": "Kaiserslautern",
+          "score": "2-2",
+          "sourceType": "external-published-forecast",
+          "sourceName": "Forebet",
+          "sourceUrl": "https://www.forebet.com/en/football/matches/hannover-96-kaiserslautern-2490836",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "homeStandingRank": 11,
@@ -1147,6 +1180,17 @@
           "pdfRow": 17,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-17",
+          "home": "Lyon",
+          "away": "AS Nancy Lorraine",
+          "score": "1-1",
+          "sourceType": "external-published-forecast",
+          "sourceName": "Afrik-Foot",
+          "sourceUrl": "https://www.afrik-foot.com/en-ng/correct-score-daily-tips",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
       "dailyPreviewText": "ကားလို့စ် ဗီဆန်စ်ရဲ့ **လိုင်ယွန်**က မာဆေးကို ရှုံးခဲ့ပြီး နောက်ဆုံးငါးပွဲမှာ တစ်ပွဲသာနိုင်ခဲ့တယ်။ အိုပန်ဒါ၊ ဘစ်ဒရပ်နဲ့ ဒက်စကမ်းတို့ မပါနိုင်သလို နူအာမာလည်း မသေချာတာကြောင့် အသင်းလူစာရင်းအပြောင်းအလဲလိုနိုင်တယ်။ **နန်စီ**က နောက်ဆုံးငါးပွဲ မရှုံးဘဲ သုံးပွဲနိုင်ထားတဲ့အတွက် ဖလားပွဲမှာ တကယ်ယှဉ်ပြိုင်နိုင်မယ်။ လိုင်ယွန်အတွက် ဒူရန်ဗီးလ် ပြန်လည်ရရှိခြင်းက တိုက်စစ်ရွေးချယ်စရာတစ်ခုဖြစ်တယ်။ နန်စီရဲ့ နောက်ဆုံးလူစာရင်းနဲ့ နည်းပြအချက်အလက်ကို အတည်မပြုနိုင်သေးပေမဲ့ အိမ်ရှင်ရဲ့ အဆင့်မြင့်ပြိုင်ပွဲ အတွေ့အကြုံက အရေးပါနိုင်ပါတယ်။ **လိုင်ယွန် အသင်းကို ရွေးချယ်ပါတယ်။**",
@@ -1332,9 +1376,20 @@
           "pdfRow": 18,
           "sourceDate": "2026-12-20",
           "sourceUrl": "owner-upload:20(2).pdf"
+        },
+        "vipInternet": {
+          "fixtureId": "fc-20261220-18",
+          "home": "Paris FC",
+          "away": "Sochaux",
+          "score": "2-0",
+          "sourceType": "external-published-forecast",
+          "sourceName": "Sports Mole",
+          "sourceUrl": "https://www.sportsmole.co.uk/football/coupe-de-france/paris-fc-vs-sochaux_game_271358.html",
+          "sourceDate": "2026-12-20",
+          "checkedDate": "2026-12-20"
         }
       },
-      "dailyPreviewText": "လီယမ် ရိုစီနီယာရဲ့ **ပဲရစ်**က ပီအက်စ်ဂျီကို ရှုံးခဲ့သလို ဘရက်စ်ကိုလည်း ရှုံးထားပေမဲ့ အန်ဂျာနဲ့ အော်ဇေးကို အနိုင်ရခဲ့တယ်။ **ဆိုချော့**က နောက်ဆုံးငါးပွဲမှာ အနိုင်မရဘဲ သုံးပွဲရှုံးခဲ့သလို နောက်ဆုံးနှစ်ပွဲ သရေမှာ ဂိုးမသွင်းနိုင်ခဲ့ပါဘူး။ ဖလားပွဲဖြစ်တာကြောင့် လိုင်လက်ရွေးချယ်မှုတွေက ခြားနားနိုင်ပြီး ကစားသမားပျက်ကွက်စာရင်းကို အပြည့်အဝ မအတည်ပြုနိုင်သေးပါဘူး။ ပဲရစ်က ကွင်းလယ်ကို ထိန်းပြီး အစောပိုင်းအခွင့်အရေး အသုံးချနိုင်ရင် ဧည့်သည်ရဲ့ ခံစစ်စုဖွဲ့မှုကို ဖောက်ထွက်နိုင်မယ်။ **ပဲရစ် အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "dailyPreviewText": "လီယမ် ရိုစီနီယာရဲ့ **ပဲရစ်**က ပီအက်စ်ဂျီကို ရှုံးခဲ့သလို ဘရက်စ်ကိုလည်း ရှုံးထားပေမဲ့ အန်ဂျာနဲ့ အော်ဇေးကို အနိုင်ရခဲ့တယ်။ **ဆိုချော့**က နောက်ဆုံးငါးပွဲမှာ အနိုင်မရဘဲ သုံးပွဲရှုံးခဲ့သလို နောက်ဆုံးနှစ်ပွဲ သရေမှာ ဂိုးမသွင်းနိုင်ခဲ့ပါဘူး။ ဖလားပွဲဖြစ်တာကြောင့် လူစာရင်းရွေးချယ်မှုတွေက ခြားနားနိုင်ပြီး ကစားသမားပျက်ကွက်စာရင်းကို အပြည့်အဝ မအတည်ပြုနိုင်သေးပါဘူး။ ပဲရစ်က ကွင်းလယ်ကို ထိန်းပြီး အစောပိုင်းအခွင့်အရေး အသုံးချနိုင်ရင် ဧည့်သည်ရဲ့ ခံစစ်စုဖွဲ့မှုကို ဖောက်ထွက်နိုင်မယ်။ **ပဲရစ် အသင်းကို ရွေးချယ်ပါတယ်။**",
       "selection": "ပဲရစ်",
       "selectionSide": "home",
       "selectionMarket": "handicap",
@@ -2540,7 +2595,17 @@
           "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
         ],
         "review": "AI editorial; no human review claimed"
-      }
+      },
+      "specialChoice": true,
+      "specialChoiceRank": 1,
+      "specialAnalysisParagraphs": [
+        "ဖရိုင်းဘတ်ရဲ့ နောက်ဆုံးငါးပွဲမှာ လေးပွဲနိုင်၊ တစ်ပွဲသရေဆိုတဲ့ မှတ်တမ်းထဲမှာ မိန့်ဇ်ကို ၄-၁၊ ကောင်နိုကို ၃-၀ နဲ့ အနိုင်ရခဲ့တဲ့ပွဲတွေ ပါဝင်ပါတယ်။ စတုဂတ်က ယူနီယံကို နိုင်ခဲ့ပေမဲ့ လိုင်လီနဲ့ အယ်လ်ဗာစ်ဘတ်ကို ရှုံးခဲ့တာကြောင့် တည်ငြိမ်မှုအားနည်းနေဆဲပါ။ ရှူးစတာရဲ့ အသင်းက လိဂ်မှာ ၁၄ ဂိုးသာပေးထားပြီး စတုဂတ်က ၂၃ ဂိုးပေးထားပါတယ်။ ဟိုးနက်စ်ရဲ့ ခံစစ်မှာ ချာဘော့နဲ့ ဟန်ဒရစ်တို့ ဒဏ်ရာရှိနေချိန် ဂရီဖိုရဲ့ ဖန်တီးမှုနဲ့ မာတာနိုဗစ်ရဲ့ အဆုံးသတ်က ပိုအရေးပါလာနိုင်တယ်။ ဧည့်သည်ရဲ့ ဒီမီရိုဗစ်ကို ထိန်းထားနိုင်လျှင် **ဖရိုင်းဘတ် အသင်းကို ရွေးချယ်ပါတယ်။**"
+      ],
+      "specialPreparedDate": "2026-12-20",
+      "specialResearchSources": [
+        "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
+        "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+      ]
     },
     {
       "fixtureId": "fc-20261220-11",
@@ -3137,7 +3202,17 @@
           "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
         ],
         "review": "AI editorial; no human review claimed"
-      }
+      },
+      "specialChoice": true,
+      "specialChoiceRank": 2,
+      "specialAnalysisParagraphs": [
+        "ယူနီယံဘာလင်ဟာ နောက်ဆုံးငါးပွဲတိုင်း ရှုံးထားပြီး လိဂ် ၁၃ ပွဲအတွင်း ၃၂ ဂိုးပေးထားပါတယ်။ ဟော့ဖန်ဟိမ်းက ဘိုင်ယန်ကို အနိုင်ရခဲ့ပြီး ဥရောပပွဲမှာ အန်ဒါလက်ချ်ကိုလည်း လေးဂိုးသွင်းထားတာက တိုက်စစ် အရှိန်ပြန်ရလာတဲ့ လက္ခဏာပါ။ နှစ်သင်းစလုံး ပွဲပယ်နဲ့ ဒဏ်ရာတွေရှိနေပြီး ယူနီယံရဲ့ standard အခြေအနေတွေကို ဧည့်သည်က သတိထားရမယ်။ အီလ်ဇာရဲ့ အသင်းက ဘောလုံးတင်ပို့မှု မြန်ဆန်စေပြီး အက်စ်လာနီနဲ့ ဟလိုဇက်ကို အသုံးချနိုင်မယ်ဆိုရင် ရလဒ်ကောင်း ရနိုင်တာကြောင့် **ဟော့ဖန်ဟိမ်း အသင်းကို ရွေးချယ်ပါတယ်။**"
+      ],
+      "specialPreparedDate": "2026-12-20",
+      "specialResearchSources": [
+        "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667",
+        "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+      ]
     },
     {
       "fixtureId": "fc-20261220-08",
