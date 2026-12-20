@@ -12,7 +12,7 @@ function sourcePicks(match){
  return names.filter(name=>{
   const short=name.split(/\s+/u).at(-1);
   const variants=[name,short].filter(v=>v&&!/^\d+$/u.test(v));
-  return variants.some(n=>tail.includes(n+"ကို ရွေး")||tail.includes(n+"အား ရွေး")||tail.includes(n+"ကို ရွေးချယ်"));
+  return variants.some(n=>tail.includes(n+"ကို ရွေး")||tail.includes(n+"အား ရွေး")||tail.includes(n+" အသင်းကို ရွေး"));
  });
 }
 function validateReport(report){
@@ -35,7 +35,7 @@ function validateReport(report){
   if(short.length<CONFIG.content.summaryMinLength||short.length>CONFIG.content.summaryMaxLength)error(who,"V2 summary length outside readable card bounds");
   if((short.match(/။/gu)||[]).length<CONFIG.content.minSentences)error(who,"V2 summary lacks cohesive complete sentences");
   if(!short.includes(m.homeDisplay)||!short.includes(m.awayDisplay))error(who,"V2 summary must cover both Myanmar teams");
-  if(!short.endsWith(m.previewV2Selection+"ကို ရွေးချယ်ပါတယ်။"))error(who,"V2 summary must end with the approved market choice");
+  if(![m.previewV2Selection+"ကို ရွေးချယ်ပါတယ်။",m.previewV2Selection+" အသင်းကို ရွေးချယ်ပါတယ်။"].some(ending=>short.endsWith(ending)))error(who,"V2 summary must end with the approved market choice");
   if((short.match(/။/gu)||[]).length>6)warnings.push(who+": V2 summary may be too long for a readable four-point card");
   if(short&&long.startsWith(short.slice(0,Math.min(110,short.length))))error(who,"mechanically copied opening of full preview");
   if(seenSummaries.has(short))error(who,"duplicate generic summary");

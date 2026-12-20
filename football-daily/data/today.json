@@ -6,11 +6,12 @@
   "sourceRows": 22,
   "currentPricesAvailable": true,
   "publicationStatus": "partial",
-  "previewScope": "21 earlier previews preserved; newly supplied Getafe–Levante odds verified, separate preview pending",
+  "previewScope": "22 eligible fixtures: 22 original previews and 22 separately composed V2 editorials",
   "publicationNotes": [
     "Owner afternoon PDF: all 22 rows in exact PDF league/fixture order, original prices corrected, current prices transcribed.",
     "3+100 totals displayed as 2-100 per standing owner format; exact raw values retained.",
-    "New Getafe–Levante fixture verified from RFEF; both market pairs identical as printed in PDF, pending owner clarification. Separate preview review pending. Existing editorial and results preserved."
+    "22 original previews and independently composed V2 editorials; 21 previously published full articles retained. New Getafe–Levante preview has official last-five data. Identical Getafe–Levante markets as printed pending owner clarification.",
+    "V2 licensed match photographs unavailable; existing crest-based layout retained. No unrelated changes."
   ],
   "matchDateTimezone": "Asia/Yangon",
   "matches": [
@@ -219,7 +220,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "2+85",
       "rawPdfCurrentBodyOdds": "2+95",
-      "rawPdfCurrentGoalTotalOdds": "3-5"
+      "rawPdfCurrentGoalTotalOdds": "3-5",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဘရိုက်တန်ဟာ နောက်ဆုံးငါးပွဲမှာ ရှုံးပွဲမရှိဘဲ လိဂ်ပေးဂိုး ၁၁ ဂိုးသာရှိတဲ့ ဟန်ချက်ညီသော အသင်းဖြစ်ပါတယ်။ အစ်ဝှစ်တောင်းမှာ ၁၂ မှတ်သာရှိပြီး နောက်ဆုံးငါးပွဲအနက် လေးပွဲရှုံးထားတာကြောင့် အိမ်ကွင်းပြင်ပမှာ ခံစစ်ကို အရင်တည်ဆောက်ရနိုင်ပါတယ်။ ဂရော့စ်ရဲ့ ဘောလုံးဖြန့်ဝေနိုင်စွမ်းက ဧည့်သည်ရဲ့ ကွင်းလယ်နဲ့ခံစစ်ကြား နေရာလွတ်ကို ဖန်တီးပေးနိုင်ပါတယ်။ တိုက်စစ်ဖန်တီးမှုနဲ့ ခံစစ်ဟန်ချက် ပိုတည်ငြိမ်တဲ့ ဘရိုက်တန် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဘရိုက်တန်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-02",
@@ -426,7 +434,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-60",
       "rawPdfCurrentBodyOdds": "-50",
-      "rawPdfCurrentGoalTotalOdds": "2-60"
+      "rawPdfCurrentGoalTotalOdds": "2-60",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "နော်တင်ဟမ်က ချဲလ်ဆီးကို အနိုင်ယူထားပေမဲ့ နောက်ဆုံးငါးပွဲမှာ သရေသုံးပွဲရှိပြီး မူရီလို ပွဲပယ်ကြောင့် ခံစစ်စုဖွဲ့မှု ပြင်ဆင်ရပါမယ်။ အဲဗာတန်က ၁၈ မှတ်ရထားပြီး ဖလိဝုဒ်နဲ့ပွဲမှာ တိုက်စစ်ကောင်းခဲ့သလို ဘယ်ရီရဲ့ အမြင့်ဘောအသုံးချမှုက အားသာချက်ဖြစ်ပါတယ်။ အိမ်ရှင်နောက်တန်း အပြောင်းအလဲလုပ်ရချိန်မှာ ဧည့်သည်ရဲ့ ဖြတ်တင်ဘောနဲ့ ဒုတိယဘောလုံးရယူမှုက အရေးပါတဲ့ လမ်းကြောင်းဖြစ်လာနိုင်ပါတယ်။ အဲဒီအားနည်းချက်ကို အသုံးချနိုင်မယ့် အဲဗာတန် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "အဲဗာတန်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-03",
@@ -633,7 +648,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-30",
       "rawPdfCurrentBodyOdds": "-25",
-      "rawPdfCurrentGoalTotalOdds": "2-70"
+      "rawPdfCurrentGoalTotalOdds": "2-70",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဆန်းဒါးလန်းမှာ နောက်ဆုံးငါးပွဲအတွင်း သုံးပွဲရှုံးထားတဲ့အပြင် ကစားသမားပျက်ကွက်မှုတွေကြောင့် လူစာရင်းအပြောင်းအလဲ လုပ်ရနိုင်ပါတယ်။ ပဲလေ့စ်က လိဂ်အမှတ်နည်းသေးပေမဲ့ လတ်တလော နှစ်ပွဲနိုင်နှစ်ပွဲသရေနဲ့ ရလဒ်ပိုမိုကောင်းမွန်ခဲ့ပါတယ်။ ဒီဇင်ဘာ ၁၆ ရက် တွေ့ဆုံမှုမှာလည်း ဧည့်သည်ဘက်က အနိုင်ရခဲ့တာကြောင့် မာတီတာကို ဗဟိုပြုပြီး အိမ်ရှင်ခံစစ်ကို စိန်ခေါ်နိုင်မယ်လို့ မြင်ပါတယ်။ လတ်တလော တည်ငြိမ်မှုအသာရတဲ့ ပဲလေ့စ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ပဲလေ့စ်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-04",
@@ -840,7 +862,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "1-80",
       "rawPdfCurrentBodyOdds": "1-80",
-      "rawPdfCurrentGoalTotalOdds": "3-45"
+      "rawPdfCurrentGoalTotalOdds": "3-45",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "အာဆင်နယ်ဟာ ၃၄ မှတ်နဲ့ အမှတ်ပေးဇယားထိပ်မှာ ရပ်တည်နေပြီး ဘုန်းမောက်ကို လေးဂိုးသွင်းခဲ့တဲ့ တိုက်စစ်အားကို ပြသထားပါတယ်။ မန်ယူက နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားသလို အဓိကခံစစ်နဲ့တိုက်စစ် ကစားသမားအချို့ ပျက်ကွက်နေပါတယ်။ ဖာနန်ဒက်စ်နဲ့ အမ်ဘူမိုရဲ့ တန်ပြန်တိုက်စစ်ကို ကွင်းလယ်ကတည်းက တားဆီးနိုင်ရင် အိုဒီဂတ်နဲ့ ဟာဗတ်ဇ်တို့အတွက် တိုက်စစ်ဖန်တီးခွင့် ပိုများလာနိုင်ပါတယ်။ ဘောလုံးပိုင်ဆိုင်မှုနဲ့ အိမ်ကွင်းအားသာချက်ရှိတဲ့ အာဆင်နယ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "အာဆင်နယ်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-05",
@@ -1047,7 +1076,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-60",
       "rawPdfCurrentBodyOdds": "-55",
-      "rawPdfCurrentGoalTotalOdds": "3+90"
+      "rawPdfCurrentGoalTotalOdds": "3+90",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဖီအိုရင်တီးနားက နာပိုလီနဲ့ သရေရခဲ့ပေမဲ့ ၁၂ မှတ်သာရထားပြီး လိဂ်တိုက်စစ်တည်ငြိမ်မှု အားနည်းနေဆဲဖြစ်ပါတယ်။ ဘိုလော့နာဟာ ၂၂ မှတ်ရရှိထားပြီး လိဂ်မှာ ၁၇ ဂိုးသာပေးထားတဲ့ ခံစစ်မှတ်တမ်းက ယုံကြည်စရာရှိပါတယ်။ ဧည့်သည်မှာ အော်ဆိုလီနီနဲ့ ဖာဂူဆန်တို့ ပျက်ကွက်မှုရှိနိုင်သော်လည်း စနစ်တကျနေရာယူပြီး အိမ်ရှင်ရဲ့ ထိုးဖောက်မှုကို ကန့်သတ်နိုင်ဖွယ်ရှိပါတယ်။ ခံစစ်စုဖွဲ့မှု ပိုအားကောင်းတဲ့ ဘိုလော့နာ အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဘိုလော့နာ",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-06",
@@ -1254,7 +1290,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-80",
       "rawPdfCurrentBodyOdds": "-70",
-      "rawPdfCurrentGoalTotalOdds": "2-55"
+      "rawPdfCurrentGoalTotalOdds": "2-55",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "တိုရီနိုက နိုင်ပွဲဝေးနေပေမဲ့ အင်တာနဲ့ ဂျီနိုအာတို့ကို ရင်ဆိုင်ရာမှာ တိုက်စစ်က ဂိုးတွေထုတ်ပေးနိုင်ခဲ့ပါတယ်။ ကတ်ဂလီယာရီက တစ်မှတ်သာပိုရထားပြီး လိဂ်သွင်းဂိုး ၁၁ ဂိုးသာရှိသလို နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားပါတယ်။ ကွင်းလယ်စုဖွဲ့မှုချင်း နီးစပ်လာရင် ဆီမြွန်နီနဲ့ ချေ အဒမ်စ်တို့ ဖန်တီးနိုင်တဲ့ ဂိုးရှေ့အခွင့်အရေးတွေက ပွဲရဲ့အရေးကြီးဆုံး ကွာခြားချက်ဖြစ်နိုင်ပါတယ်။ အိမ်ကွင်းမှာ အဆုံးသတ်အခွင့်အရေး ပိုဖန်တီးနိုင်မယ့် တိုရီနို အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "တိုရီနို",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-07",
@@ -1461,7 +1504,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-35",
       "rawPdfCurrentBodyOdds": "-30",
-      "rawPdfCurrentGoalTotalOdds": "3+60"
+      "rawPdfCurrentGoalTotalOdds": "3+60",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဗင်နီဇီးယားဟာ ဆာဆူအိုလိုကို နိုင်ခဲ့ပေမဲ့ လိဂ် ၁၅ ပွဲမှာ ၁၀ ဂိုးသာသွင်းထားတာက တိုက်စစ်ပိုင်းအတွက် စိုးရိမ်စရာဖြစ်ပါတယ်။ မွန်ဇာက ဂျူဗင်တပ်နဲ့ ကိုမိုတို့ကို အနိုင်ယူထားပြီး လိဂ်သွင်းဂိုး ၂၄ ဂိုးနဲ့ ထိရောက်မှုပိုရှိပါတယ်။ အိမ်ရှင်က ခံစစ်ကနေ ပွဲကိုတည်ဆောက်လာရင် မိုတာနဲ့ ရော်ဘင်ဆန်တို့ရဲ့ ရွေ့လျားမှုက နေရာလွတ်ကို အသုံးချနိုင်ပါတယ်။ လတ်တလော တိုက်စစ်အဆုံးသတ်မှု ပိုကောင်းနေတဲ့ မွန်ဇာ အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "မွန်ဇာ",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-08",
@@ -1669,7 +1719,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-50",
       "rawPdfCurrentBodyOdds": "-50",
-      "rawPdfCurrentGoalTotalOdds": "2-30"
+      "rawPdfCurrentGoalTotalOdds": "2-30",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဂျီနိုအာက အတ္တလန္တာနဲ့ အင်တာတို့ကို ဆက်တိုက်ရင်ဆိုင်ခဲ့ရတဲ့ ခက်ခဲသောကာလအပြီး အိမ်ကွင်းမှာ ပြန်လည်ရုန်းထွက်ဖို့ လိုပါတယ်။ အူဒီးနီးဟာ ၉ မှတ်သာရှိပြီး လိဂ်ပေးဂိုး ၃၃ ဂိုးအထိရှိနေတာကြောင့် နောက်တန်းဖိအားကို ခံနိုင်ဖို့ အရေးကြီးပါတယ်။ အိမ်ရှင်ရဲ့ မက်စီယက်စ်နဲ့ ထရာအိုရေးတို့က ဧည့်သည်နောက်တန်းကြား နေရာလွတ်ကို အသုံးချဖို့ အခွင့်အရေးရနိုင်ပါတယ်။ ကွင်းလယ်ကနေ ပွဲကိုဦးဆောင်နိုင်မယ့် ဂျီနိုအာ အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဂျီနိုအာ",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-09",
@@ -1876,7 +1933,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-15",
       "rawPdfCurrentBodyOdds": "-5",
-      "rawPdfCurrentGoalTotalOdds": "3-45"
+      "rawPdfCurrentGoalTotalOdds": "3-45",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "အတ္တလန္တာက နောက်ဆုံးငါးပွဲမှာ လေးပွဲနိုင်ထားပြီး ဂျီနိုအာကိုလည်း သုံးဂိုးပြတ်နိုင်ခဲ့တဲ့ တိုက်စစ်အရှိန်ကောင်းကို ပိုင်ဆိုင်ထားပါတယ်။ နာပိုလီက ခံစစ်တည်ငြိမ်သော်လည်း နောက်ဆုံးငါးပွဲမှာ တစ်ပွဲသာနိုင်ခဲ့ပြီး တိုက်စစ်ပိုင်းပျက်ကွက်မှုတွေ ရှိနေပါတယ်။ အိမ်ရှင်ရဲ့ အယ်လ်မတ်စ်နဲ့ ကာစတိုဗစ်တို့ ကွင်းလယ်ကနေ ရှေ့တန်းဆီ အမြန်ချိတ်ဆက်နိုင်ရင် ဧည့်သည်ရဲ့ ခံစစ်စနစ်ကို စမ်းသပ်နိုင်ပါလိမ့်မယ်။ လတ်တလော ပွဲရလဒ်နဲ့ တိုက်စစ်အရှိန် အသာရတဲ့ အတ္တလန္တာ အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "အတ္တလန္တာ",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-10",
@@ -2083,7 +2147,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "1-5",
       "rawPdfCurrentBodyOdds": "1-15",
-      "rawPdfCurrentGoalTotalOdds": "3+25"
+      "rawPdfCurrentGoalTotalOdds": "3+25",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဗယ်လီကာနိုက ဘီလ်ဘာအိုနဲ့ ဗီလာရီးရဲလ်တို့ကို ရှုံးထားပေမဲ့ လိဂ်ခုနစ်ဂိုးသွင်းထားတဲ့ ကာမယ်လိုက အိမ်ရှင်တိုက်စစ်ရဲ့ အားကိုးရာဖြစ်ပါတယ်။ မာလာဂါက လိဂ်နိုင်ပွဲမရသေးဘဲ နည်းပြသစ်လက်ထက် ပထမဆုံးပွဲကို ရင်ဆိုင်ရမှာဖြစ်ပါတယ်။ ဧည့်သည်အနေနဲ့ နည်းစနစ်သစ်ကို ကွင်းထဲမှာ ချက်ချင်းအသားကျဖို့ လိုသလို အိမ်ရှင်က တောင်ပံနဲ့ ဂိုးရှေ့ဖိအားကို အားပြုနိုင်ပါတယ်။ အိမ်ကွင်းမှာ ပွဲကို ပိုထိန်းချုပ်နိုင်ဖွယ်ရှိတဲ့ ဗယ်လီကာနို အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဗယ်လီကာနို",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-11",
@@ -2290,7 +2361,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-70",
       "rawPdfCurrentBodyOdds": "-70",
-      "rawPdfCurrentGoalTotalOdds": "2-40"
+      "rawPdfCurrentGoalTotalOdds": "2-40",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဆဲလ်တာဗီဂိုက နောက်ဆုံးငါးပွဲ အနိုင်မရှိဘဲ အီယာဂို အက်စ်ပတ်စ် ပျက်ကွက်မှုက တိုက်စစ်ဖန်တီးမှုအပေါ် သက်ရောက်နိုင်ပါတယ်။ အေတီကိုက ၃၅ မှတ်နဲ့ လိဂ်သွင်းဂိုး ၃၇ ဂိုးရှိပြီး တိုက်စစ်အစားထိုးရွေးချယ်စရာ ရှိနေပါတယ်။ အိမ်ရှင်က ခံစစ်ကို ကျစ်လျစ်စွာစုဖွဲ့ရင် ဧည့်သည်ရဲ့ ကွင်းလယ်ထိန်းချုပ်မှုနဲ့ ဂျိုနသန်ဒေးဗစ်တို့ရဲ့ ရွေ့လျားမှုက အရေးပါလာပါမယ်။ တိုက်စစ်ဖန်တီးမှုအရင်းအမြစ် ပိုစုံလင်တဲ့ အေတီကို အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "အေတီကို",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-12",
@@ -2497,7 +2575,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "1+80",
       "rawPdfCurrentBodyOdds": "1+75",
-      "rawPdfCurrentGoalTotalOdds": "3+95"
+      "rawPdfCurrentGoalTotalOdds": "3+95",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "အလာဗက်စ်က နောက်ဆုံးငါးပွဲ ရှုံးပွဲမရှိဘဲ ဂျီရိုနာကို သုံးဂိုးသွင်းနိုင်ခဲ့တာကြောင့် တိုက်စစ်ပိုင်း ယုံကြည်မှုကောင်းနေပါတယ်။ အဲလ်ချီမှာ ၁၂ မှတ်သာရှိပြီး ငါးပွဲဆက် နိုင်ပွဲကင်းမဲ့နေသလို ကွင်းလယ်ပွဲပယ်မှုတွေ ရှိပါတယ်။ အိမ်ရှင်ရဲ့ အလီညာနဲ့ လူးကပ်စ်ဘိုယေးတို့ ပေါင်းစပ်ကစားမှုက ဧည့်သည်ခံစစ်ကို အကြိမ်ကြိမ်စမ်းသပ်နိုင်ပြီး အစောပိုင်းဂိုးရဖို့ အထောက်အကူဖြစ်ပါမယ်။ ကစားဟန်နဲ့ ပွဲရလဒ် ပိုမိုတည်ငြိမ်နေတဲ့ အလာဗက်စ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "အလာဗက်စ်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-22",
@@ -2535,10 +2620,10 @@
       "internetPrediction": "2-0",
       "pdfLastColumn": "2-0",
       "eligibleForPreview": true,
-      "previewStatus": "Pending separate editorial review — added by owner current-price PDF",
+      "previewStatus": "Source-reviewed AI editorial",
       "researchGaps": [
-        "New fixture; last-five and editorial review pending",
-        "PDF repeats both body and total odds; transcribed verbatim pending owner clarification"
+        "Confirmed starting XI pending",
+        "PDF body and total markets identical pending owner confirmation"
       ],
       "researchCheckedDate": "2026-12-20",
       "homeStandingRank": 18,
@@ -2594,7 +2679,131 @@
         "currentBodyOdds": "2-60",
         "currentGoalTotalOdds": "2-60"
       },
-      "marketSourceNote": "Both markets are identical in owner PDF; preserved as printed pending confirmation."
+      "marketSourceNote": "Both markets are identical in owner PDF; preserved as printed pending confirmation.",
+      "homeLastFive": [
+        {
+          "date": "2026-12-17",
+          "opponent": "Ajax",
+          "teamGoals": 2,
+          "oppGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://www.laliga.com/en-GB/clubs/getafe-cf/results"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Real Sociedad",
+          "teamGoals": 0,
+          "oppGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://www.laliga.com/en-GB/clubs/getafe-cf/results"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Inter Club d'Escaldes",
+          "teamGoals": 4,
+          "oppGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://www.laliga.com/en-GB/clubs/getafe-cf/results"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Valencia",
+          "teamGoals": 0,
+          "oppGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://www.laliga.com/en-GB/clubs/getafe-cf/results"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Real Ávila",
+          "teamGoals": 0,
+          "oppGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://www.laliga.com/en-GB/clubs/getafe-cf/results"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Alavés",
+          "teamGoals": 3,
+          "oppGoals": 3,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://www.laliga.com/en-US/clubs/levante-ud/results"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Rayo Vallecano",
+          "teamGoals": 1,
+          "oppGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://www.laliga.com/en-US/clubs/levante-ud/results"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Antequera",
+          "teamGoals": 0,
+          "oppGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://www.laliga.com/en-US/clubs/levante-ud/results"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Racing Santander",
+          "teamGoals": 1,
+          "oppGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://www.laliga.com/en-US/clubs/levante-ud/results"
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "Elche",
+          "teamGoals": 1,
+          "oppGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://www.laliga.com/en-US/clubs/levante-ud/results"
+        }
+      ],
+      "homeForm": "WLWLL",
+      "awayForm": "DLLLD",
+      "dailyPreviewText": "ဟိုဆေး ဘော်ဒါလက်စ်ရဲ့ **ဂီတာဖေး**က လိဂ် ၁၈ နေရာမှာ ၁၃ မှတ်နဲ့ ရပ်တည်နေပြီး နောက်ဆုံးလိဂ်ငါးပွဲစလုံး ဂိုးမသွင်းနိုင်ခဲ့ပါဘူး။ ဒါပေမဲ့ ကွန်ဖရင့်လိဂ်မှာ အေဂျက်ကို အဝေးကွင်း ၂-၁ နဲ့ နိုင်ခဲ့ခြင်းက အိမ်ရှင်အတွက် အားတက်စရာဖြစ်ပါတယ်။ ဒါဗင်ချီ ပွဲပယ်နဲ့ ဟွမ်မီ၊ အူချီတို့ ဒဏ်ရာရှိလို့ အူနယ်ရဲ့ အဆုံးသတ်နိုင်စွမ်းက အရေးပါလာနိုင်တယ်။ လူးဝစ် ကက်စထရိုရဲ့ **လီဗန်တေး**ကလည်း ၁၃ မှတ်နဲ့ အဆင့် ၁၇ မှာရှိပြီး အလာဗက်စ်ကို သုံးဂိုးဦးဆောင်ထားရာက သရေကျခဲ့သလို ပြိုင်ပွဲစုံ နောက်ဆုံးငါးပွဲမှာ နိုင်ပွဲမရှိပါဘူး။ ဧည့်သည်ရဲ့ ဂိုးဦးဆောင်မှု မထိန်းနိုင်ခြင်းနဲ့ အိမ်ရှင်ရဲ့ ဥရောပအနိုင်ရလဒ်တို့ကို နှိုင်းယှဉ်ရင် ကွင်းလယ်ကနေ ပွဲကို ကျစ်လျစ်စွာထိန်းချုပ်နိုင်မယ့် အိမ်ရှင်ကို ပိုယုံကြည်တယ်။ **ဂီတာဖေး အသင်းကို ရွေးချယ်ပါတယ်။**",
+      "selection": "ဂီတာဖေး",
+      "selectionSide": "home",
+      "selectionMarket": "handicap",
+      "researchSources": [
+        "https://www.laliga.com/en-GB/clubs/getafe-cf/results",
+        "https://www.laliga.com/en-US/clubs/levante-ud/results",
+        "https://www.sportsmole.co.uk/football/levante/preview/getafe-vs-levante-prediction-team-news-lineups_611448.html",
+        "https://www.thestatszone.com/getafe-vs-levante-preview-team-news-prediction-251621"
+      ],
+      "previewJournalist": {
+        "status": "source_review_rewritten",
+        "reportDate": "2026-12-20",
+        "researchSources": [
+          "https://www.laliga.com/en-GB/clubs/getafe-cf/results",
+          "https://www.laliga.com/en-US/clubs/levante-ud/results",
+          "https://www.sportsmole.co.uk/football/levante/preview/getafe-vs-levante-prediction-team-news-lineups_611448.html",
+          "https://www.thestatszone.com/getafe-vs-levante-preview-team-news-prediction-251621"
+        ],
+        "review": "AI editorial; no human review claimed"
+      },
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဂီတာဖေးက လိဂ်ငါးပွဲဆက် ဂိုးမသွင်းနိုင်ခဲ့ပေမဲ့ ကွန်ဖရင့်လိဂ်မှာ အေဂျက်ကို အဝေးကွင်းအနိုင်ယူခဲ့တာက စိတ်ဓာတ်ပိုင်း အားတက်စရာဖြစ်ပါတယ်။ လီဗန်တေးဟာ အလာဗက်စ်နဲ့ သုံးဂိုးစီသရေကျခဲ့ပြီး ပြိုင်ပွဲစုံ နောက်ဆုံးငါးပွဲမှာ နိုင်ပွဲမရှိသေးပါဘူး။ အမှတ်တူနေတဲ့ နှစ်သင်းကြား အိမ်ရှင်က ဧည့်သည်ရဲ့ ဂိုးဦးဆောင်မှု မထိန်းနိုင်တဲ့ အားနည်းချက်ကို ခံစစ်ကျစ်လျစ်စွာနဲ့ အသုံးချနိုင်ပါတယ်။ အိမ်ကွင်းနဲ့ ဥရောပနိုင်ပွဲက အရှိန်ကို အခြေခံပြီး ဂီတာဖေး အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဂီတာဖေး",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-13",
@@ -2801,7 +3010,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "2=",
       "rawPdfCurrentBodyOdds": "2=",
-      "rawPdfCurrentGoalTotalOdds": "4+95"
+      "rawPdfCurrentGoalTotalOdds": "4+95",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ကော်ရူနာက နောက်ဆုံးငါးပွဲမှာ သုံးပွဲနိုင်ထားတဲ့အတွက် အိမ်ကွင်းမှာ အူဘာမီယန်ဦးဆောင်တဲ့ တိုက်စစ်ကို ပေါ့ဆလို့မရပါဘူး။ ရီးရဲလ်မက်ဒရစ်က လိဂ်သွင်းဂိုး ၄၄ ဂိုးနဲ့ ပေးဂိုး ၁၄ ဂိုးဆိုတဲ့ နှစ်ဖက်စလုံး ဟန်ချက်ညီမှုကို ပြသထားပါတယ်။ အိမ်ရှင်က တန်ပြန်တိုက်စစ်အတွက် နေရာဖွင့်လာရင် ဘယ်လင်ဂမ်နဲ့ အမ်ဘာပေရဲ့ အမြန်ရွေ့လျားမှုတွေက ခံစစ်နောက်ကျောကို အခက်တွေ့စေပါမယ်။ တိုက်စစ်အရည်အသွေးနဲ့ ခံစစ်တည်ငြိမ်မှု နှစ်ဖက်စလုံးအသာရတဲ့ ရီးရဲလ်မက်ဒရစ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ရီးရဲလ်မက်ဒရစ်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-14",
@@ -3018,7 +3234,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-80",
       "rawPdfCurrentBodyOdds": "-80",
-      "rawPdfCurrentGoalTotalOdds": "3+15"
+      "rawPdfCurrentGoalTotalOdds": "3+15",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဖရိုင်းဘတ်က နောက်ဆုံးငါးပွဲအတွင်း လေးပွဲနိုင်ပြီး ၂၇ မှတ်ရထားသလို တိုက်စစ်နဲ့ ခံစစ်နှစ်ပိုင်းစလုံး ပုံစံကောင်းနေပါတယ်။ စတုဂတ်က ယူနီယံဘာလင်ကို နိုင်ခဲ့ပေမဲ့ ရလဒ်ဆက်တိုက်ကောင်းမွန်မှုမရှိသေးဘဲ လူစာရင်းပျက်ကွက်မှုလည်း ရှိပါတယ်။ ဒီမီရိုဗစ်ရဲ့ အဆုံးသတ်မှုကို ကန့်သတ်ပြီး ဂရီဖိုရဲ့ ဖန်တီးမှုကို အသုံးချနိုင်ရင် အိမ်ရှင်က ပွဲရဲ့အရှိန်ကို ထိန်းထားနိုင်ပါမယ်။ လတ်တလော ခြေစွမ်းနဲ့ ကစားဟန်တည်ငြိမ်မှု ပိုကောင်းတဲ့ ဖရိုင်းဘတ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဖရိုင်းဘတ်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-15",
@@ -3235,7 +3458,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "1+75",
       "rawPdfCurrentBodyOdds": "1+60",
-      "rawPdfCurrentGoalTotalOdds": "3-60"
+      "rawPdfCurrentGoalTotalOdds": "3-60",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ယူနီယံဘာလင်က နောက်ဆုံးငါးပွဲစလုံး ရှုံးထားပြီး လိဂ်မှာ ၇ မှတ်သာရရှိထားတာကြောင့် ခံစစ်ပိုင်းကို အရင်ပြန်တည်ဆောက်ဖို့လိုပါတယ်။ ဟော့ဖန်ဟိမ်းက ဘိုင်ယန်ကို အနိုင်ရခဲ့သလို နောက်ဆုံးငါးပွဲမှာ သုံးပွဲနိုင်ထားတဲ့ ပုံစံကောင်းရှိပါတယ်။ အိမ်ရှင်တောင်ပံကစားသမား ပျက်ကွက်မှုကြောင့် ဧည့်သည်ရဲ့ အက်စ်လာနီနဲ့ ဟလိုဇက်တို့က တောင်ပံမှတစ်ဆင့် ထိုးဖောက်နိုင်ပါတယ်။ တိုက်စစ်ကို ပုံစံမျိုးစုံနဲ့ ဖန်တီးနိုင်စွမ်း ပိုကောင်းတဲ့ ဟော့ဖန်ဟိမ်း အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဟော့ဖန်ဟိမ်း",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-16",
@@ -3442,7 +3672,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-45",
       "rawPdfCurrentBodyOdds": "-35",
-      "rawPdfCurrentGoalTotalOdds": "3+5"
+      "rawPdfCurrentGoalTotalOdds": "3+5",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ရှော့ကေးက နောက်ဆုံးငါးပွဲမှာ သုံးပွဲရှုံးထားပေမဲ့ ဟမ်းဘတ်ကို နှစ်ဂိုးအသာနဲ့ နိုင်ခဲ့တာက အသင်းအတွက် စိတ်ဓာတ်တက်ကြွစေပါတယ်။ ဂလာဘတ်ဟာ ၆ မှတ်သာရှိပြီး လိဂ်ပေးဂိုး ၃၄ ဂိုးအထိ ရှိနေတာကြောင့် ခံစစ်စုဖွဲ့မှု အားနည်းနေပါတယ်။ ဧည့်သည်ရဲ့ တန်ပြန်တိုက်စစ်ကို သတိထားပြီး ကာရာမန်နဲ့ ဆီလာတို့ရဲ့ ချိတ်ဆက်မှုကောင်းလာရင် အိမ်ရှင်က ဂိုးရှေ့အသာစီးရဖို့ အခွင့်ရှိပါတယ်။ နောက်ဆုံးနိုင်ပွဲကရလာတဲ့ အရှိန်ကို အသုံးချနိုင်မယ့် ရှော့ကေး အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ရှော့ကေး",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-17",
@@ -3646,7 +3883,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "1-90",
       "rawPdfCurrentBodyOdds": "1-100",
-      "rawPdfCurrentGoalTotalOdds": "3+35"
+      "rawPdfCurrentGoalTotalOdds": "3+35",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "လိုင်ယွန်က လတ်တလောရလဒ် မတည်ငြိမ်ဘဲ တိုက်စစ်ကစားသမားအချို့ မပါနိုင်တဲ့အတွက် ဖလားပွဲမှာ လူစာရင်းပြောင်းလဲရနိုင်ပါတယ်။ နန်စီက နောက်ဆုံးငါးပွဲ မရှုံးဘဲ သုံးပွဲနိုင်ထားတာကြောင့် ပွဲအစပိုင်းမှာ အိမ်ရှင်ကို စိန်ခေါ်နိုင်ပါတယ်။ ဒူရန်ဗီးလ်ပြန်လည်ရရှိမှုက အိမ်ရှင်အတွက် တိုက်စစ်လမ်းကြောင်းသစ်ဖြစ်ပြီး ဘောလုံးပိုင်ဆိုင်မှုကနေ ဧည့်သည်ခံစစ်ကို ဖြိုခွဲဖို့ ကူညီနိုင်ပါတယ်။ အဆင့်မြင့်ပွဲ အတွေ့အကြုံနဲ့ အိမ်ကွင်းအားသာချက်ရှိတဲ့ လိုင်ယွန် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "လိုင်ယွန်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-18",
@@ -3850,7 +4094,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "2+20",
       "rawPdfCurrentBodyOdds": "2+10",
-      "rawPdfCurrentGoalTotalOdds": "3-55"
+      "rawPdfCurrentGoalTotalOdds": "3-55",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ပဲရစ်က လတ်တလော ရလဒ်အတက်အကျရှိပေမဲ့ အန်ဂျာနဲ့ အော်ဇေးကို အနိုင်ယူနိုင်ခဲ့တဲ့ အတွေ့အကြုံရှိပါတယ်။ ဆိုချော့က နောက်ဆုံးငါးပွဲ နိုင်ပွဲမရှိဘဲ နောက်ဆုံးနှစ်ပွဲမှာ ဂိုးမသွင်းနိုင်တာကြောင့် တိုက်စစ်ဖန်တီးမှု အားနည်းနေပါတယ်။ ဖလားပွဲရဲ့ လူစာရင်းအပြောင်းအလဲတွေကြားမှာ အိမ်ရှင်က ကွင်းလယ်ထိန်းပြီး တောင်ပံကနေ ဧည့်သည်ခံစစ်ကို ဖိအားပေးနိုင်ရင် ပွဲကိုဦးဆောင်နိုင်ပါတယ်။ တိုက်စစ်ဖန်တီးမှု အလားအလာပိုရှိတဲ့ ပဲရစ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ပဲရစ်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-19",
@@ -4058,7 +4309,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-40",
       "rawPdfCurrentBodyOdds": "-45",
-      "rawPdfCurrentGoalTotalOdds": "3+80"
+      "rawPdfCurrentGoalTotalOdds": "3+80",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဒန်းစတက်က နောက်ဆုံးငါးပွဲမှာ သုံးပွဲနိုင်ထားပြီး ဘရောင်းဝှစ်နဲ့ ဟိုက်ဒန်ဟိမ်းတို့ကို အနိုင်ယူခဲ့တာက အမှတ်ပေးဇယား တက်လှမ်းဖို့ အားတက်စရာဖြစ်ပါတယ်။ ဂရူးသာဖတ်က ငါးပွဲမှာ သုံးပွဲရှုံးထားသလို ဝုဖ်ဘတ်ကို နှစ်ဂိုးပြတ်ရှုံးခဲ့ပါတယ်။ အိမ်ရှင်က ကွင်းလယ်မှာ ဘောလုံးပြန်ရယူပြီး ဧည့်သည်ခံစစ် ပြန်လည်နေရာမယူမီ တိုက်စစ်ဆင်နိုင်ရင် အခွင့်အရေး ပိုရနိုင်ပါတယ်။ လတ်တလောနိုင်ပွဲများနဲ့ အိမ်ကွင်းအသာစီးရှိတဲ့ ဒန်းစတက် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဒန်းစတက်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-20",
@@ -4266,7 +4524,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "1+90",
       "rawPdfCurrentBodyOdds": "1+90",
-      "rawPdfCurrentGoalTotalOdds": "3-40"
+      "rawPdfCurrentGoalTotalOdds": "3-40",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဟိုက်ဒန်ဟိမ်းဟာ နူရင်ဘတ်ကို သုံးဂိုးသွင်းနိုင်ခဲ့ပေမဲ့ ဘိုချမ်နဲ့ပွဲမှာ လေးဂိုးပေးခဲ့ရတာက ခံစစ်ပိုင်းပြဿနာကို ဖော်ပြနေပါတယ်။ ဘရောင်းဝှစ်က နောက်ဆုံးငါးပွဲမှာ နှစ်ပွဲနိုင်နှစ်ပွဲသရေ ရရှိထားပြီး ကားလ်စ်ရူးကို လေးဂိုးသွင်းနိုင်ခဲ့ပါတယ်။ လိဂ်ပေးဂိုး ၃၀ နဲ့ ၂၃ ဂိုးကြား ကွာခြားချက်အရ အိမ်ရှင်တိုက်စစ်ဆင်ချိန် ဧည့်သည်က နောက်ကျောနေရာလွတ်ကနေ တုံ့ပြန်နိုင်ပါတယ်။ လတ်တလော ပွဲရလဒ်နဲ့ ခံစစ်ဟန်ချက် ပိုကောင်းတဲ့ ဘရောင်းဝှစ် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ဘရောင်းဝှစ်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     },
     {
       "fixtureId": "fc-20261220-21",
@@ -4474,7 +4739,14 @@
       "currentPriceSourceSha256": "aa5beb82f8ab250a51e1a92c588c4affb066fbbc17daec96335ba49c162e6786",
       "rawPdfBodyOdds": "-45",
       "rawPdfCurrentBodyOdds": "-45",
-      "rawPdfCurrentGoalTotalOdds": "3-10"
+      "rawPdfCurrentGoalTotalOdds": "3-10",
+      "previewV2FormatVersion": "2.1",
+      "previewV2Summary": "ဟန်နိုဗာဟာ နောက်ဆုံးငါးပွဲမှာ သုံးပွဲနိုင်ထားပေမဲ့ ကီရယ်ကို လေးဂိုးပြတ်ရှုံးခဲ့တာကြောင့် ခံစစ်ပြန်လည်စုဖွဲ့ဖို့ လိုနေပါတယ်။ ကိုင်ဇာစလောက်တန်က ၂၆ မှတ်ရထားပြီး လိဂ် ၁၅ ပွဲမှာ ၁၆ ဂိုးသာပေးထားတဲ့ ခံစစ်မှတ်တမ်းရှိပါတယ်။ အိမ်ရှင်တိုက်စစ်ကို နေရာကျစ်လျစ်စွာ ထိန်းချုပ်ပြီး ဘောလုံးပြန်ရချိန် မြန်မြန်တုံ့ပြန်နိုင်ရင် ဧည့်သည်ရဲ့ ခံစစ်စနစ်က အကျိုးရှိလာပါမယ်။ လိဂ်ရာသီတစ်လျှောက် ခံစစ်တည်ငြိမ်မှုပိုရှိတဲ့ ကိုင်ဇာစလောက်တန် အသင်းကို ရွေးချယ်ပါတယ်။",
+      "previewV2Selection": "ကိုင်ဇာစလောက်တန်",
+      "previewV2EditorialDate": "2026-12-20",
+      "previewV2SourcePreviewDate": "2026-12-20",
+      "previewV2EditorialStatus": "reviewed — AI editorial, source-based 2026-12-20; no human review claimed",
+      "previewV2MediaStatus": "unavailable — no newly verified licensed fixture photograph; existing logo-only V2 card layout retained"
     }
   ],
   "morningSourcePDF": "20(2).pdf",
