@@ -58,11 +58,12 @@
   // A blocked third-party crest must not cancel every fixture's PNG export.
   // Preserve verified crests that load; show an honest neutral mark otherwise.
   const settled=await Promise.all(rows.map(m=>Promise.allSettled([load(m.homeCrestUrl,m.home),load(m.awayCrestUrl,m.away)])));
-  const missing=[];const icons=settled.map((pair,i)=>pair.map((r,j)=>{
+  // Bind each loaded crest pair to its fixture, not its position before league grouping.
+  const missing=[];const icons=new Map(rows.map((m,i)=>[m,settled[i].map((r,j)=>{
    if(r.status==="fulfilled")return r.value;
-   missing.push((j===0?rows[i].home:rows[i].away)+": "+r.reason?.message);
+   missing.push((j===0?m.home:m.away)+": "+r.reason?.message);
    return null;
-  }));
+  })]));
   if(missing.length)console.warn("Reference red poster: unavailable verified club crests",missing);
   await document.fonts?.ready;
   const W=1200,H=100+[...grouped.values()].reduce((n,a)=>n+72+a.length*104+10,0)+24;
@@ -71,7 +72,7 @@
   const g=c.getContext("2d");if(!g)throw Error("Canvas မရပါ");g.scale(2,2);
   g.fillStyle=shade(red,.36);g.fillRect(0,0,W,H);
   label(g,date+" · "+(mode==="current"?"ယခုကြေး":"မူလကြေး")+" · "+(settings.part||1)+"/"+(settings.total||1),W/2,53,30,"#fff",W-50);
-  let y=104,i=0;
+  let y=104;
   for(const [key,group] of grouped){
    g.fillStyle=shade(red,.7);g.fillRect(24,y,W-48,60);
    label(g,league(group[0]),W/2,y+30,28,"#fff",W-65);
@@ -81,13 +82,14 @@
     // Trapezoidal cream strip, like the supplied sample poster.
     g.fillStyle="#f6f3ed";g.beginPath();g.moveTo(24,y);g.lineTo(W-24,y);
     g.lineTo(W-42,y+86);g.lineTo(42,y+86);g.closePath();g.fill();
-    badge(g,icons[i][0],75,mid);badge(g,icons[i][1],1125,mid);
+    const pair=icons.get(m);
+    badge(g,pair[0],75,mid);badge(g,pair[1],1125,mid);
     label(g,m.home,244,mid,30,"#10222b",244);
     label(g,m.away,956,mid,30,"#10222b",242);
     block(g,385,y+8,upperAway?"ဂိုးပေါင်းကြေး":"ဘော်ဒီကြေး",upperAway?p.goal:p.body,red);
     label(g,time(m),600,mid,24,"#10222b",85);
     block(g,649,y+8,upperAway?"ဘော်ဒီကြေး":"ဂိုးပေါင်းကြေး",upperAway?p.body:p.goal,red);
-    i++;y+=104;
+    y+=104;
    }
    y+=10;
   }
