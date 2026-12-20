@@ -1,0 +1,3663 @@
+{
+  "reportDate": "2026-12-20",
+  "published": true,
+  "sourcePDF": "20(2).pdf",
+  "sourceSha256": "6cbde846117e6288a808cd95a8c38a4e45be851afc4e91f44268bc4652a1842d",
+  "sourceRows": 21,
+  "currentPricesAvailable": false,
+  "publicationStatus": "partial",
+  "previewScope": "Owner-prioritized first stage: opening odds, 1X2, fixtures and previous-night results; editorial pending",
+  "publicationNotes": [
+    "21 source PDF rows and sourced 1X2 markets, current prices intentionally blank; editorial and news pending.",
+    "PDF 3+100 equivalent displayed as 2-100 per owner standing market format; raw original stored."
+  ],
+  "timezone": "Asia/Yangon",
+  "matches": [
+    {
+      "fixtureId": "fc-20261220-05",
+      "pdfRow": 5,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Serie A",
+      "leagueCode": "ita.1",
+      "leagueDisplay": "အီတလီ စီးရီးအေ",
+      "home": "ဖီအိုရင်တီးနား",
+      "away": "ဘိုလော့နာ",
+      "homeDisplay": "ဖီအိုရင်တီးနား",
+      "awayDisplay": "ဘိုလော့နာ",
+      "canonicalHome": "Fiorentina",
+      "canonicalAway": "Bologna",
+      "upperTeam": "ဖီအိုရင်တီးနား",
+      "bodyOdds": "-60",
+      "goalTotalOdds": "2-100",
+      "rawPdfGoalTotalOdds": "3+100",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "2-1",
+      "pdfLastColumn": "2-1",
+      "sourceKickoff": "18:00",
+      "kickoff": "18:00",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "6:00 PM",
+      "kickoffUtc": "2026-12-20T11:30:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669",
+      "myanmarOdds": {
+        "upperTeam": "ဖီအိုရင်တီးနား",
+        "bodyOdds": "-60",
+        "goalTotalOdds": "2-100",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.23,
+      "drawOdds": 3.36,
+      "awayOdds": 3.36,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-12-07/109.png",
+      "awayCrestUrl": "/assets/team-logos/2026-11-22/107.png",
+      "homeTeamId": "109",
+      "awayTeamId": "107",
+      "leagueLogoUrl": "/assets/league-logos/ita.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-16",
+          "opponent": "Napoli",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Parma",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "Cagliari",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Udinese",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "Monza",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-15",
+          "opponent": "Palermo",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "Como",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "Roma",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Venezia",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Udinese",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+        }
+      ],
+      "homeForm": "DLWLL",
+      "awayForm": "DLWDD",
+      "researchSources": [
+        "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-05",
+          "home": "Fiorentina",
+          "away": "Bologna",
+          "score": "2-1",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 5,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 17,
+      "homeStandingPoints": 12,
+      "awayStandingRank": 8,
+      "awayStandingPoints": 22
+    },
+    {
+      "fixtureId": "fc-20261220-19",
+      "pdfRow": 19,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "2. Bundesliga",
+      "leagueCode": "ger.2",
+      "leagueDisplay": "ဂျာမန် ဘွန်ဒက်စ်လီဂါ 2",
+      "home": "ဒန်းစတက်",
+      "away": "ဂရူးသာဖတ်",
+      "homeDisplay": "ဒန်းစတက်",
+      "awayDisplay": "ဂရူးသာဖတ်",
+      "canonicalHome": "SV Darmstadt 98",
+      "canonicalAway": "SpVgg Greuther Fürth",
+      "upperTeam": "ဒန်းစတက်",
+      "bodyOdds": "-40",
+      "goalTotalOdds": "3+80",
+      "rawPdfGoalTotalOdds": "3+80",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "2-1",
+      "pdfLastColumn": "2-1",
+      "sourceKickoff": "19:00",
+      "kickoff": "19:00",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "7:00 PM",
+      "kickoffUtc": "2026-12-20T12:30:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707",
+      "myanmarOdds": {
+        "upperTeam": "ဒန်းစတက်",
+        "bodyOdds": "-40",
+        "goalTotalOdds": "3+80",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.27,
+      "drawOdds": 3.51,
+      "awayOdds": 2.96,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-12-01/3812.png",
+      "awayCrestUrl": "/api/team-crest/3070.png",
+      "homeTeamId": "3812",
+      "awayTeamId": "3070",
+      "leagueLogoUrl": "/assets/league-logos/ger.2.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Hertha Berlin",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Eintracht Braunschweig",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Borussia M'gladbach",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Bochum",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Heidenheim",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Wolfsburg",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Kaiserslautern",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Arminia Bielefeld",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Hannover",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Wurzburger Kickers",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+        }
+      ],
+      "homeForm": "DWWLW",
+      "awayForm": "LLDLW",
+      "researchSources": [
+        "https://tipsterarea.com/match/darmstadt-greuther-furth-2-bundesliga-germany-960707"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-19",
+          "home": "SV Darmstadt 98",
+          "away": "SpVgg Greuther Fürth",
+          "score": "2-1",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 19,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 15,
+      "homeStandingPoints": 16,
+      "awayStandingRank": 17,
+      "awayStandingPoints": 13
+    },
+    {
+      "fixtureId": "fc-20261220-20",
+      "pdfRow": 20,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "2. Bundesliga",
+      "leagueCode": "ger.2",
+      "leagueDisplay": "ဂျာမန် ဘွန်ဒက်စ်လီဂါ 2",
+      "home": "ဟိုက်ဒန်ဟိမ်း",
+      "away": "ဘရောင်းဝှစ်",
+      "homeDisplay": "ဟိုက်ဒန်ဟိမ်း",
+      "awayDisplay": "ဘရောင်းဝှစ်",
+      "canonicalHome": "1. FC Heidenheim 1846",
+      "canonicalAway": "TSV Eintracht Braunschweig",
+      "upperTeam": "ဟိုက်ဒန်ဟိမ်း",
+      "bodyOdds": "1+90",
+      "goalTotalOdds": "3-40",
+      "rawPdfGoalTotalOdds": "3-40",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "2-0",
+      "pdfLastColumn": "2-0",
+      "sourceKickoff": "19:00",
+      "kickoff": "19:00",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "7:00 PM",
+      "kickoffUtc": "2026-12-20T12:30:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708",
+      "myanmarOdds": {
+        "upperTeam": "ဟိုက်ဒန်ဟိမ်း",
+        "bodyOdds": "1+90",
+        "goalTotalOdds": "3-40",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 1.8,
+      "drawOdds": 4.04,
+      "awayOdds": 3.85,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-27/6418.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-06/3067.png",
+      "homeTeamId": "6418",
+      "awayTeamId": "3067",
+      "leagueLogoUrl": "/assets/league-logos/ger.2.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Bochum",
+          "teamGoals": 2,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Sankt Pauli",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Nurnberg",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Darmstadt",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Hannover",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Karlsruher",
+          "teamGoals": 4,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Darmstadt",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Wolfsburg",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Nurnberg",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Energie Cottbus",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+        }
+      ],
+      "homeForm": "LLWLD",
+      "awayForm": "WLDWD",
+      "researchSources": [
+        "https://tipsterarea.com/match/heidenheim-eintracht-braunschweig-2-bundesliga-germany-960708"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-20",
+          "home": "1. FC Heidenheim 1846",
+          "away": "TSV Eintracht Braunschweig",
+          "score": "2-0",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 20,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 9,
+      "homeStandingPoints": 19,
+      "awayStandingRank": 12,
+      "awayStandingPoints": 18
+    },
+    {
+      "fixtureId": "fc-20261220-21",
+      "pdfRow": 21,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "2. Bundesliga",
+      "leagueCode": "ger.2",
+      "leagueDisplay": "ဂျာမန် ဘွန်ဒက်စ်လီဂါ 2",
+      "home": "ဟန်နိုဗာ",
+      "away": "ကိုင်ဇာစလောက်တန်",
+      "homeDisplay": "ဟန်နိုဗာ",
+      "awayDisplay": "ကိုင်ဇာစလောက်တန်",
+      "canonicalHome": "Hannover 96",
+      "canonicalAway": "Kaiserslautern",
+      "upperTeam": "ဟန်နိုဗာ",
+      "bodyOdds": "-45",
+      "goalTotalOdds": "3-5",
+      "rawPdfGoalTotalOdds": "3-5",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "2-1",
+      "pdfLastColumn": "2-1",
+      "sourceKickoff": "19:00",
+      "kickoff": "19:00",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "7:00 PM",
+      "kickoffUtc": "2026-12-20T12:30:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709",
+      "myanmarOdds": {
+        "upperTeam": "ဟန်နိုဗာ",
+        "bodyOdds": "-45",
+        "goalTotalOdds": "3-5",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.2,
+      "drawOdds": 3.71,
+      "awayOdds": 2.96,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2428.png",
+      "awayCrestUrl": "/assets/team-logos/2026-11-22/130.png",
+      "homeTeamId": "2428",
+      "awayTeamId": "130",
+      "leagueLogoUrl": "/assets/league-logos/ger.2.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Holstein Kiel",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Hertha Berlin",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Osnabruck",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Greuther Furth",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Havelse",
+          "teamGoals": 6,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Arminia Bielefeld",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Greuther Furth",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Freiburg",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Holstein Kiel",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Dynamo Dresden",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+        }
+      ],
+      "homeForm": "LDWWW",
+      "awayForm": "DWLLD",
+      "researchSources": [
+        "https://tipsterarea.com/match/hannover-kaiserslautern-2-bundesliga-germany-960709"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-21",
+          "home": "Hannover 96",
+          "away": "Kaiserslautern",
+          "score": "2-1",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 21,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 11,
+      "homeStandingPoints": 19,
+      "awayStandingRank": 5,
+      "awayStandingPoints": 26
+    },
+    {
+      "fixtureId": "fc-20261220-10",
+      "pdfRow": 10,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "La Liga",
+      "leagueCode": "esp.1",
+      "leagueDisplay": "စပိန် လာလီဂါ",
+      "home": "ဗယ်လီကာနို",
+      "away": "မာလာဂါ",
+      "homeDisplay": "ဗယ်လီကာနို",
+      "awayDisplay": "မာလာဂါ",
+      "canonicalHome": "Rayo Vallecano",
+      "canonicalAway": "Málaga",
+      "upperTeam": "ဗယ်လီကာနို",
+      "bodyOdds": "1-5",
+      "goalTotalOdds": "3+20",
+      "rawPdfGoalTotalOdds": "3+20",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "2-0",
+      "pdfLastColumn": "2-0",
+      "sourceKickoff": "19:30",
+      "kickoff": "19:30",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "7:30 PM",
+      "kickoffUtc": "2026-12-20T13:00:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661",
+      "myanmarOdds": {
+        "upperTeam": "ဗယ်လီကာနို",
+        "bodyOdds": "1-5",
+        "goalTotalOdds": "3+20",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 1.59,
+      "drawOdds": 4.3,
+      "awayOdds": 5.49,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-21/101.png",
+      "awayCrestUrl": "/assets/team-logos/2026-11-22/99.png",
+      "homeTeamId": "101",
+      "awayTeamId": "99",
+      "leagueLogoUrl": "/assets/league-logos/esp.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Villarreal",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "Athletic Bilbao",
+          "teamGoals": 0,
+          "opponentGoals": 5,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Levante",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "CE Europa",
+          "teamGoals": 4,
+          "opponentGoals": 4,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Real Betis",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-15",
+          "opponent": "CE Europa",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "Barcelona",
+          "teamGoals": 0,
+          "opponentGoals": 6,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "Sevilla",
+          "teamGoals": 1,
+          "opponentGoals": 6,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Coria",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Athletic Bilbao",
+          "teamGoals": 3,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+        }
+      ],
+      "homeForm": "LLWDW",
+      "awayForm": "LLLWL",
+      "researchSources": [
+        "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-10",
+          "home": "Rayo Vallecano",
+          "away": "Málaga",
+          "score": "2-0",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 10,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 14,
+      "homeStandingPoints": 18,
+      "awayStandingRank": 20,
+      "awayStandingPoints": 5
+    },
+    {
+      "fixtureId": "fc-20261220-17",
+      "pdfRow": 17,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Coupe de France",
+      "leagueCode": "fra.cup",
+      "leagueDisplay": "ပြင်သစ် ဖလား",
+      "home": "လိုင်ယွန်",
+      "away": "နန်စီ",
+      "homeDisplay": "လိုင်ယွန်",
+      "awayDisplay": "နန်စီ",
+      "canonicalHome": "Lyon",
+      "canonicalAway": "AS Nancy Lorraine",
+      "upperTeam": "လိုင်ယွန်",
+      "bodyOdds": "1-90",
+      "goalTotalOdds": "3+30",
+      "rawPdfGoalTotalOdds": "3+30",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "3-1",
+      "pdfLastColumn": "3-1",
+      "sourceKickoff": "20:15",
+      "kickoff": "20:15",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "8:15 PM",
+      "kickoffUtc": "2026-12-20T13:45:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674",
+      "myanmarOdds": {
+        "upperTeam": "လိုင်ယွန်",
+        "bodyOdds": "1-90",
+        "goalTotalOdds": "3+30",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 1.35,
+      "drawOdds": 5.17,
+      "awayOdds": 8.18,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-26/167.png",
+      "awayCrestUrl": "/assets/team-logos/2026-11-20/3267.png",
+      "homeTeamId": "167",
+      "awayTeamId": "3267",
+      "leagueLogoUrl": "https://media.api-sports.io/football/leagues/66.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Marseille",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Union Saint-Gilloise",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Troyes",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Monaco",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Lillestrom",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Clermont Foot",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Saint Etienne",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Dijon",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Sochaux",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        },
+        {
+          "date": "2026-11-02",
+          "opponent": "Red Star Paris",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+        }
+      ],
+      "homeForm": "LDWLD",
+      "awayForm": "DDWWW",
+      "researchSources": [
+        "https://tipsterarea.com/match/lyonnais-nancy-coupe-de-france-960674"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-17",
+          "home": "Lyon",
+          "away": "AS Nancy Lorraine",
+          "score": "3-1",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 17,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      }
+    },
+    {
+      "fixtureId": "fc-20261220-18",
+      "pdfRow": 18,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Coupe de France",
+      "leagueCode": "fra.cup",
+      "leagueDisplay": "ပြင်သစ် ဖလား",
+      "home": "ပဲရစ်",
+      "away": "ဆိုချော့",
+      "homeDisplay": "ပဲရစ်",
+      "awayDisplay": "ဆိုချော့",
+      "canonicalHome": "Paris FC",
+      "canonicalAway": "Sochaux",
+      "upperTeam": "ပဲရစ်",
+      "bodyOdds": "2+20",
+      "goalTotalOdds": "3-60",
+      "rawPdfGoalTotalOdds": "3-60",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "3-0",
+      "pdfLastColumn": "3-0",
+      "sourceKickoff": "20:15",
+      "kickoff": "20:15",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "8:15 PM",
+      "kickoffUtc": "2026-12-20T13:45:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675",
+      "myanmarOdds": {
+        "upperTeam": "ပဲရစ်",
+        "bodyOdds": "2+20",
+        "goalTotalOdds": "3-60",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 1.2,
+      "drawOdds": 7.13,
+      "awayOdds": 12.9,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-12-05/6851.png",
+      "awayCrestUrl": "https://media.api-sports.io/football/teams/115.png",
+      "homeTeamId": "6851",
+      "awayTeamId": "api-115",
+      "leagueLogoUrl": "https://media.api-sports.io/football/leagues/66.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Paris Saint Germain",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Le Mans",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Brest",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Angers",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Auxerre",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-14",
+          "opponent": "Montpellier",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "Dijon",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "Dunkerque",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Nancy",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        },
+        {
+          "date": "2026-11-02",
+          "opponent": "Reims",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+        }
+      ],
+      "homeForm": "LDLWW",
+      "awayForm": "DDLLL",
+      "researchSources": [
+        "https://tipsterarea.com/match/paris-fc-sochaux-coupe-de-france-960675"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-18",
+          "home": "Paris FC",
+          "away": "Sochaux",
+          "score": "3-0",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 18,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      }
+    },
+    {
+      "fixtureId": "fc-20261220-01",
+      "pdfRow": 1,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Premier League",
+      "leagueCode": "eng.1",
+      "leagueDisplay": "အင်္ဂလန် ပရီးမီးယားလိဂ်",
+      "home": "ဘရိုက်တန်",
+      "away": "အစ်ဝှစ်တောင်း",
+      "homeDisplay": "ဘရိုက်တန်",
+      "awayDisplay": "အစ်ဝှစ်တောင်း",
+      "canonicalHome": "Brighton & Hove Albion",
+      "canonicalAway": "Ipswich Town",
+      "upperTeam": "ဘရိုက်တန်",
+      "bodyOdds": "2+85",
+      "goalTotalOdds": "3=",
+      "rawPdfGoalTotalOdds": "3=",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "3-0",
+      "pdfLastColumn": "3-0",
+      "sourceKickoff": "20:30",
+      "kickoff": "20:30",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "8:30 PM",
+      "kickoffUtc": "2026-12-20T14:00:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657",
+      "myanmarOdds": {
+        "upperTeam": "ဘရိုက်တန်",
+        "bodyOdds": "2+85",
+        "goalTotalOdds": "3=",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 1.32,
+      "drawOdds": 5.62,
+      "awayOdds": 9.24,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-26/331.png",
+      "awayCrestUrl": "/assets/team-logos/2026-11-21/373.png",
+      "homeTeamId": "331",
+      "awayTeamId": "373",
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-17",
+          "opponent": "Panathinaikos",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Everton",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Monaco",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Nottingham",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Bournemouth",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Newcastle",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Leeds",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Coventry",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Aston Villa",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Tottenham",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+        }
+      ],
+      "homeForm": "DWDDD",
+      "awayForm": "LLLDL",
+      "researchSources": [
+        "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-960657"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-01",
+          "home": "Brighton & Hove Albion",
+          "away": "Ipswich Town",
+          "score": "3-0",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 1,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 4,
+      "homeStandingPoints": 27,
+      "awayStandingRank": 18,
+      "awayStandingPoints": 12
+    },
+    {
+      "fixtureId": "fc-20261220-02",
+      "pdfRow": 2,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Premier League",
+      "leagueCode": "eng.1",
+      "leagueDisplay": "အင်္ဂလန် ပရီးမီးယားလိဂ်",
+      "home": "နော်တင်ဟမ်",
+      "away": "အဲဗာတန်",
+      "homeDisplay": "နော်တင်ဟမ်",
+      "awayDisplay": "အဲဗာတန်",
+      "canonicalHome": "Nottingham Forest",
+      "canonicalAway": "Everton",
+      "upperTeam": "နော်တင်ဟမ်",
+      "bodyOdds": "-60",
+      "goalTotalOdds": "2-60",
+      "rawPdfGoalTotalOdds": "2-60",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "1-0",
+      "pdfLastColumn": "1-0",
+      "sourceKickoff": "20:30",
+      "kickoff": "20:30",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "8:30 PM",
+      "kickoffUtc": "2026-12-20T14:00:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658",
+      "myanmarOdds": {
+        "upperTeam": "နော်တင်ဟမ်",
+        "bodyOdds": "-60",
+        "goalTotalOdds": "2-60",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.15,
+      "drawOdds": 3.42,
+      "awayOdds": 3.56,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-12-05/393.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-06/368.png",
+      "homeTeamId": "393",
+      "awayTeamId": "368",
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Sunderland",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Brighton",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Hull City",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Chelsea",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Bournemouth",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-17",
+          "opponent": "Fleetwood",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Brighton",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Fulham",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Aston Villa",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Liverpool",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+        }
+      ],
+      "homeForm": "DDDWL",
+      "awayForm": "WLDLD",
+      "researchSources": [
+        "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-02",
+          "home": "Nottingham Forest",
+          "away": "Everton",
+          "score": "1-0",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 2,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 15,
+      "homeStandingPoints": 15,
+      "awayStandingRank": 13,
+      "awayStandingPoints": 18
+    },
+    {
+      "fixtureId": "fc-20261220-03",
+      "pdfRow": 3,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Premier League",
+      "leagueCode": "eng.1",
+      "leagueDisplay": "အင်္ဂလန် ပရီးမီးယားလိဂ်",
+      "home": "ဆန်းဒါးလန်း",
+      "away": "ပဲလေ့စ်",
+      "homeDisplay": "ဆန်းဒါးလန်း",
+      "awayDisplay": "ပဲလေ့စ်",
+      "canonicalHome": "Sunderland",
+      "canonicalAway": "Crystal Palace",
+      "upperTeam": "ဆန်းဒါးလန်း",
+      "bodyOdds": "-30",
+      "goalTotalOdds": "2-70",
+      "rawPdfGoalTotalOdds": "2-70",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "1-0",
+      "pdfLastColumn": "1-0",
+      "sourceKickoff": "20:30",
+      "kickoff": "20:30",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "8:30 PM",
+      "kickoffUtc": "2026-12-20T14:00:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659",
+      "myanmarOdds": {
+        "upperTeam": "ဆန်းဒါးလန်း",
+        "bodyOdds": "-30",
+        "goalTotalOdds": "2-70",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.34,
+      "drawOdds": 3.42,
+      "awayOdds": 3.11,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-26/366.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-05/384.png",
+      "homeTeamId": "366",
+      "awayTeamId": "384",
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-16",
+          "opponent": "Crystal Palace",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Nottingham",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Milan",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Newcastle",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Liverpool",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-16",
+          "opponent": "Sunderland",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Manchester United",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Jagiellonia Bialystok",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Aston Villa",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Chelsea",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+        }
+      ],
+      "homeForm": "LDLWL",
+      "awayForm": "WWDDL",
+      "researchSources": [
+        "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-03",
+          "home": "Sunderland",
+          "away": "Crystal Palace",
+          "score": "1-0",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 3,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 17,
+      "homeStandingPoints": 13,
+      "awayStandingRank": 20,
+      "awayStandingPoints": 11
+    },
+    {
+      "fixtureId": "fc-20261220-06",
+      "pdfRow": 6,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Serie A",
+      "leagueCode": "ita.1",
+      "leagueDisplay": "အီတလီ စီးရီးအေ",
+      "home": "တိုရီနို",
+      "away": "ကတ်ဂလီယာရီ",
+      "homeDisplay": "တိုရီနို",
+      "awayDisplay": "ကတ်ဂလီယာရီ",
+      "canonicalHome": "Torino",
+      "canonicalAway": "Cagliari",
+      "upperTeam": "တိုရီနို",
+      "bodyOdds": "-80",
+      "goalTotalOdds": "2-60",
+      "rawPdfGoalTotalOdds": "2-60",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "1-0",
+      "pdfLastColumn": "1-0",
+      "sourceKickoff": "20:30",
+      "kickoff": "20:30",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "8:30 PM",
+      "kickoffUtc": "2026-12-20T14:00:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670",
+      "myanmarOdds": {
+        "upperTeam": "တိုရီနို",
+        "bodyOdds": "-80",
+        "goalTotalOdds": "2-60",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.04,
+      "drawOdds": 3.25,
+      "awayOdds": 4.03,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-21/239.png",
+      "awayCrestUrl": "/assets/team-logos/2026-11-30/64bf69dcac0b.png",
+      "homeTeamId": "239",
+      "awayTeamId": "2925",
+      "leagueLogoUrl": "/assets/league-logos/ita.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Inter",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Genoa",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Lazio",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Napoli",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Lecce",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Venezia",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "Fiorentina",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Milan",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Como",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Frosinone",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+        }
+      ],
+      "homeForm": "DDLLD",
+      "awayForm": "DLLLW",
+      "researchSources": [
+        "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-06",
+          "home": "Torino",
+          "away": "Cagliari",
+          "score": "1-0",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 6,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 13,
+      "homeStandingPoints": 16,
+      "awayStandingRank": 12,
+      "awayStandingPoints": 17
+    },
+    {
+      "fixtureId": "fc-20261220-07",
+      "pdfRow": 7,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Serie A",
+      "leagueCode": "ita.1",
+      "leagueDisplay": "အီတလီ စီးရီးအေ",
+      "home": "ဗင်နီဇီးယား",
+      "away": "မွန်ဇာ",
+      "homeDisplay": "ဗင်နီဇီးယား",
+      "awayDisplay": "မွန်ဇာ",
+      "canonicalHome": "Venezia",
+      "canonicalAway": "Monza",
+      "upperTeam": "ဗင်နီဇီးယား",
+      "bodyOdds": "-35",
+      "goalTotalOdds": "2-100",
+      "rawPdfGoalTotalOdds": "3+100",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "1-0",
+      "pdfLastColumn": "1-0",
+      "sourceKickoff": "20:30",
+      "kickoff": "20:30",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "8:30 PM",
+      "kickoffUtc": "2026-12-20T14:00:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671",
+      "myanmarOdds": {
+        "upperTeam": "ဗင်နီဇီးယား",
+        "bodyOdds": "-35",
+        "goalTotalOdds": "2-100",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.32,
+      "drawOdds": 3.36,
+      "awayOdds": 3.15,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-27/17530.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-05/4007.png",
+      "homeTeamId": "17530",
+      "awayTeamId": "4007",
+      "leagueLogoUrl": "/assets/league-logos/ita.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Cagliari",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "Sassuolo",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Bologna",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Juventus",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Udinese",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-14",
+          "opponent": "Juventus",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Como",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Roma",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "Fiorentina",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Atalanta",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+        }
+      ],
+      "homeForm": "DWDLW",
+      "awayForm": "WWLWL",
+      "researchSources": [
+        "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-07",
+          "home": "Venezia",
+          "away": "Monza",
+          "score": "1-0",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 7,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 18,
+      "homeStandingPoints": 11,
+      "awayStandingRank": 14,
+      "awayStandingPoints": 16
+    },
+    {
+      "fixtureId": "fc-20261220-14",
+      "pdfRow": 14,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Bundesliga",
+      "leagueCode": "ger.1",
+      "leagueDisplay": "ဂျာမန် ဘွန်ဒက်စ်လီဂါ",
+      "home": "ဖရိုင်းဘတ်",
+      "away": "စတုဂတ်",
+      "homeDisplay": "ဖရိုင်းဘတ်",
+      "awayDisplay": "စတုဂတ်",
+      "canonicalHome": "SC Freiburg",
+      "canonicalAway": "VfB Stuttgart",
+      "upperTeam": "ဖရိုင်းဘတ်",
+      "bodyOdds": "-80",
+      "goalTotalOdds": "3=",
+      "rawPdfGoalTotalOdds": "3=",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "2-1",
+      "pdfLastColumn": "2-1",
+      "sourceKickoff": "21:00",
+      "kickoff": "21:00",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "9:00 PM",
+      "kickoffUtc": "2026-12-20T14:30:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
+      "myanmarOdds": {
+        "upperTeam": "ဖရိုင်းဘတ်",
+        "bodyOdds": "-80",
+        "goalTotalOdds": "3=",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.02,
+      "drawOdds": 3.71,
+      "awayOdds": 3.59,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-26/126.png",
+      "awayCrestUrl": "/assets/team-logos/2026-11-21/134.png",
+      "homeTeamId": "126",
+      "awayTeamId": "134",
+      "leagueLogoUrl": "/assets/league-logos/ger.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-17",
+          "opponent": "Kauno Zalgiris",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Mainz",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Panathinaikos",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Hoffenheim",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Kaiserslautern",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Union Berlin",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "Lille",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Elversberg",
+          "teamGoals": 2,
+          "opponentGoals": 5,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Dynamo Dresden",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Eintracht Frankfurt",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+        }
+      ],
+      "homeForm": "WWWDW",
+      "awayForm": "WLLWD",
+      "researchSources": [
+        "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-14",
+          "home": "SC Freiburg",
+          "away": "VfB Stuttgart",
+          "score": "2-1",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 14,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 4,
+      "homeStandingPoints": 27,
+      "awayStandingRank": 11,
+      "awayStandingPoints": 17
+    },
+    {
+      "fixtureId": "fc-20261220-11",
+      "pdfRow": 11,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "La Liga",
+      "leagueCode": "esp.1",
+      "leagueDisplay": "စပိန် လာလီဂါ",
+      "home": "ဆဲလ်တာဗီဂို",
+      "away": "အေတီကို",
+      "homeDisplay": "ဆဲလ်တာဗီဂို",
+      "awayDisplay": "အေတီကို",
+      "canonicalHome": "Celta Vigo",
+      "canonicalAway": "Atlético Madrid",
+      "upperTeam": "အေတီကို",
+      "bodyOdds": "-70",
+      "goalTotalOdds": "2-70",
+      "rawPdfGoalTotalOdds": "2-70",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "0-1",
+      "pdfLastColumn": "0-1",
+      "sourceKickoff": "21:45",
+      "kickoff": "21:45",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "9:45 PM",
+      "kickoffUtc": "2026-12-20T15:15:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662",
+      "myanmarOdds": {
+        "upperTeam": "အေတီကို",
+        "bodyOdds": "-70",
+        "goalTotalOdds": "2-70",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 3.71,
+      "drawOdds": 3.47,
+      "awayOdds": 2.06,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-12-05/85.png",
+      "awayCrestUrl": "/assets/team-logos/2026-11-22/1068.png",
+      "homeTeamId": "85",
+      "awayTeamId": "1068",
+      "leagueLogoUrl": "/assets/league-logos/esp.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-14",
+          "opponent": "Espanyol",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Marseille",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Barcelona",
+          "teamGoals": 1,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Villarreal",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Bournemouth",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Valencia",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "PSV Eindhoven",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Real Betis",
+          "teamGoals": 5,
+          "opponentGoals": 6,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Barcelona",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Elche",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+        }
+      ],
+      "homeForm": "DDLLL",
+      "awayForm": "DDLLW",
+      "researchSources": [
+        "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-11",
+          "home": "Celta Vigo",
+          "away": "Atlético Madrid",
+          "score": "0-1",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 11,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 16,
+      "homeStandingPoints": 14,
+      "awayStandingRank": 3,
+      "awayStandingPoints": 35
+    },
+    {
+      "fixtureId": "fc-20261220-04",
+      "pdfRow": 4,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Premier League",
+      "leagueCode": "eng.1",
+      "leagueDisplay": "အင်္ဂလန် ပရီးမီးယားလိဂ်",
+      "home": "အာဆင်နယ်",
+      "away": "မန်ယူ",
+      "homeDisplay": "အာဆင်နယ်",
+      "awayDisplay": "မန်ယူ",
+      "canonicalHome": "Arsenal",
+      "canonicalAway": "Manchester United",
+      "upperTeam": "အာဆင်နယ်",
+      "bodyOdds": "1-80",
+      "goalTotalOdds": "3-40",
+      "rawPdfGoalTotalOdds": "3-40",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "3-1",
+      "pdfLastColumn": "3-1",
+      "sourceKickoff": "23:00",
+      "kickoff": "23:00",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "11:00 PM",
+      "kickoffUtc": "2026-12-20T16:30:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660",
+      "myanmarOdds": {
+        "upperTeam": "အာဆင်နယ်",
+        "bodyOdds": "1-80",
+        "goalTotalOdds": "3-40",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 1.39,
+      "drawOdds": 5.42,
+      "awayOdds": 7.22,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-24/359.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-05/360.png",
+      "homeTeamId": "359",
+      "awayTeamId": "360",
+      "leagueLogoUrl": "/assets/league-logos/eng.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Bournemouth",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "Real Madrid",
+          "teamGoals": 2,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Tottenham",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Brentford",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Manchester City",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Crystal Palace",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "RB Leipzig",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Coventry",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Newcastle",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Brentford",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+        }
+      ],
+      "homeForm": "WLDDD",
+      "awayForm": "LDWLL",
+      "researchSources": [
+        "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-04",
+          "home": "Arsenal",
+          "away": "Manchester United",
+          "score": "3-1",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 4,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 1,
+      "homeStandingPoints": 34,
+      "awayStandingRank": 19,
+      "awayStandingPoints": 11
+    },
+    {
+      "fixtureId": "fc-20261220-15",
+      "pdfRow": 15,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Bundesliga",
+      "leagueCode": "ger.1",
+      "leagueDisplay": "ဂျာမန် ဘွန်ဒက်စ်လီဂါ",
+      "home": "ယူနီယံဘာလင်",
+      "away": "ဟော့ဖန်ဟိမ်း",
+      "homeDisplay": "ယူနီယံဘာလင်",
+      "awayDisplay": "ဟော့ဖန်ဟိမ်း",
+      "canonicalHome": "1. FC Union Berlin",
+      "canonicalAway": "TSG Hoffenheim",
+      "upperTeam": "ဟော့ဖန်ဟိမ်း",
+      "bodyOdds": "1+75",
+      "goalTotalOdds": "3-45",
+      "rawPdfGoalTotalOdds": "3-45",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "1-2",
+      "pdfLastColumn": "1-2",
+      "sourceKickoff": "23:00",
+      "kickoff": "23:00",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "11:00 PM",
+      "kickoffUtc": "2026-12-20T16:30:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667",
+      "myanmarOdds": {
+        "upperTeam": "ဟော့ဖန်ဟိမ်း",
+        "bodyOdds": "1+75",
+        "goalTotalOdds": "3-45",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 3.91,
+      "drawOdds": 4.23,
+      "awayOdds": 1.82,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-21/598.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-05/7911.png",
+      "homeTeamId": "598",
+      "awayTeamId": "7911",
+      "leagueLogoUrl": "/assets/league-logos/ger.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Stuttgart",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Hamburger",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Mainz",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "RB Leipzig",
+          "teamGoals": 1,
+          "opponentGoals": 5,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Wolfsburg",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Bayern Munchen",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Anderlecht",
+          "teamGoals": 4,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Freiburg",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Augsburg",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        },
+        {
+          "date": "2026-11-26",
+          "opponent": "Sturm Graz",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+        }
+      ],
+      "homeForm": "LLLLL",
+      "awayForm": "WWDLW",
+      "researchSources": [
+        "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-15",
+          "home": "1. FC Union Berlin",
+          "away": "TSG Hoffenheim",
+          "score": "1-2",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 15,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 17,
+      "homeStandingPoints": 7,
+      "awayStandingRank": 14,
+      "awayStandingPoints": 16
+    },
+    {
+      "fixtureId": "fc-20261220-08",
+      "pdfRow": 8,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Serie A",
+      "leagueCode": "ita.1",
+      "leagueDisplay": "အီတလီ စီးရီးအေ",
+      "home": "ဂျီနိုအာ",
+      "away": "အူဒီးနီး",
+      "homeDisplay": "ဂျီနိုအာ",
+      "awayDisplay": "အူဒီးနီး",
+      "canonicalHome": "Genoa",
+      "canonicalAway": "Udinese",
+      "upperTeam": "ဂျီနိုအာ",
+      "bodyOdds": "2-30",
+      "goalTotalOdds": "2-30",
+      "rawPdfGoalTotalOdds": "2-30",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "3-0",
+      "pdfLastColumn": "3-0",
+      "sourceKickoff": "23:30",
+      "kickoff": "23:30",
+      "kickoffCalendarDate": "2026-12-20",
+      "kickoffDate": "2026-12-20",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "11:30 PM",
+      "kickoffUtc": "2026-12-20T17:00:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672",
+      "myanmarOdds": {
+        "upperTeam": "ဂျီနိုအာ",
+        "bodyOdds": "2-30",
+        "goalTotalOdds": "2-30",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.29,
+      "drawOdds": 3.14,
+      "awayOdds": 3.44,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-12-01/3263.png",
+      "awayCrestUrl": "/assets/team-logos/2026-11-22/118.png",
+      "homeTeamId": "3263",
+      "awayTeamId": "118",
+      "leagueLogoUrl": "/assets/league-logos/ita.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-14",
+          "opponent": "Atalanta",
+          "teamGoals": 0,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Torino",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Inter",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Inter",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Sassuolo",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Frosinone",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Juventus",
+          "teamGoals": 0,
+          "opponentGoals": 4,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Fiorentina",
+          "teamGoals": 1,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Bologna",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Venezia",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+        }
+      ],
+      "homeForm": "LDLLW",
+      "awayForm": "LLWDL",
+      "researchSources": [
+        "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-08",
+          "home": "Genoa",
+          "away": "Udinese",
+          "score": "3-0",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 8,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 11,
+      "homeStandingPoints": 17,
+      "awayStandingRank": 20,
+      "awayStandingPoints": 9
+    },
+    {
+      "fixtureId": "fc-20261220-12",
+      "pdfRow": 12,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "La Liga",
+      "leagueCode": "esp.1",
+      "leagueDisplay": "စပိန် လာလီဂါ",
+      "home": "အလာဗက်စ်",
+      "away": "အဲလ်ချီ",
+      "homeDisplay": "အလာဗက်စ်",
+      "awayDisplay": "အဲလ်ချီ",
+      "canonicalHome": "Alavés",
+      "canonicalAway": "Elche",
+      "upperTeam": "အလာဗက်စ်",
+      "bodyOdds": "1+80",
+      "goalTotalOdds": "3+90",
+      "rawPdfGoalTotalOdds": "3+90",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "2-0",
+      "pdfLastColumn": "2-0",
+      "sourceKickoff": "00:00",
+      "kickoff": "00:00",
+      "kickoffCalendarDate": "2026-12-21",
+      "kickoffDate": "2026-12-21",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "12:00 AM",
+      "kickoffUtc": "2026-12-20T17:30:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663",
+      "myanmarOdds": {
+        "upperTeam": "အလာဗက်စ်",
+        "bodyOdds": "1+80",
+        "goalTotalOdds": "3+90",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 1.81,
+      "drawOdds": 3.76,
+      "awayOdds": 4.52,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-21/96.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-01/3751.png",
+      "homeTeamId": "96",
+      "awayTeamId": "3751",
+      "leagueLogoUrl": "/assets/league-logos/esp.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-16",
+          "opponent": "Girona",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "Levante",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "Espanyol",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Gimnastica de T.",
+          "teamGoals": 2,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Real Madrid",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Sevilla",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Osasuna",
+          "teamGoals": 0,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Cartagena",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Atletico Madrid",
+          "teamGoals": 2,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "Levante",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+        }
+      ],
+      "homeForm": "WDDWW",
+      "awayForm": "DLDLD",
+      "researchSources": [
+        "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-12",
+          "home": "Alavés",
+          "away": "Elche",
+          "score": "2-0",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 12,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 10,
+      "homeStandingPoints": 21,
+      "awayStandingRank": 19,
+      "awayStandingPoints": 12
+    },
+    {
+      "fixtureId": "fc-20261220-16",
+      "pdfRow": 16,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Bundesliga",
+      "leagueCode": "ger.1",
+      "leagueDisplay": "ဂျာမန် ဘွန်ဒက်စ်လီဂါ",
+      "home": "ရှော့ကေး",
+      "away": "ဂလာဘတ်",
+      "homeDisplay": "ရှော့ကေး",
+      "awayDisplay": "ဂလာဘတ်",
+      "canonicalHome": "Schalke 04",
+      "canonicalAway": "Borussia Mönchengladbach",
+      "upperTeam": "ရှော့ကေး",
+      "bodyOdds": "-45",
+      "goalTotalOdds": "3+5",
+      "rawPdfGoalTotalOdds": "3+5",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "2-1",
+      "pdfLastColumn": "2-1",
+      "sourceKickoff": "01:00",
+      "kickoff": "01:00",
+      "kickoffCalendarDate": "2026-12-21",
+      "kickoffDate": "2026-12-21",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "1:00 AM",
+      "kickoffUtc": "2026-12-20T18:30:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668",
+      "myanmarOdds": {
+        "upperTeam": "ရှော့ကေး",
+        "bodyOdds": "-45",
+        "goalTotalOdds": "3+5",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.19,
+      "drawOdds": 3.74,
+      "awayOdds": 3.14,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-21/133.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-05/268.png",
+      "homeTeamId": "133",
+      "awayTeamId": "268",
+      "leagueLogoUrl": "/assets/league-logos/ger.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-11",
+          "opponent": "Hamburger",
+          "teamGoals": 3,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Borussia Dortmund",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Paderborn",
+          "teamGoals": 1,
+          "opponentGoals": 8,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Stuttgart",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Hoffenheim",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-12",
+          "opponent": "Eintracht Frankfurt",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Bayer Leverkusen",
+          "teamGoals": 1,
+          "opponentGoals": 3,
+          "result": "L",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Darmstadt",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "Werder Bremen",
+          "teamGoals": 3,
+          "opponentGoals": 3,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Borussia Dortmund",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+        }
+      ],
+      "homeForm": "WLLDL",
+      "awayForm": "DLLDL",
+      "researchSources": [
+        "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-16",
+          "home": "Schalke 04",
+          "away": "Borussia Mönchengladbach",
+          "score": "2-1",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 16,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 16,
+      "homeStandingPoints": 10,
+      "awayStandingRank": 18,
+      "awayStandingPoints": 6
+    },
+    {
+      "fixtureId": "fc-20261220-09",
+      "pdfRow": 9,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "Serie A",
+      "leagueCode": "ita.1",
+      "leagueDisplay": "အီတလီ စီးရီးအေ",
+      "home": "အတ္တလန္တာ",
+      "away": "နာပိုလီ",
+      "homeDisplay": "အတ္တလန္တာ",
+      "awayDisplay": "နာပိုလီ",
+      "canonicalHome": "Atalanta",
+      "canonicalAway": "Napoli",
+      "upperTeam": "အတ္တလန္တာ",
+      "bodyOdds": "-15",
+      "goalTotalOdds": "3-45",
+      "rawPdfGoalTotalOdds": "3-45",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "2-1",
+      "pdfLastColumn": "2-1",
+      "sourceKickoff": "02:15",
+      "kickoff": "02:15",
+      "kickoffCalendarDate": "2026-12-21",
+      "kickoffDate": "2026-12-21",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "2:15 AM",
+      "kickoffUtc": "2026-12-20T19:45:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673",
+      "myanmarOdds": {
+        "upperTeam": "အတ္တလန္တာ",
+        "bodyOdds": "-15",
+        "goalTotalOdds": "3-45",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 2.51,
+      "drawOdds": 3.8,
+      "awayOdds": 2.61,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-11-26/105.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-05/114.png",
+      "homeTeamId": "105",
+      "awayTeamId": "114",
+      "leagueLogoUrl": "/assets/league-logos/ita.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-17",
+          "opponent": "Mjallby",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        },
+        {
+          "date": "2026-12-14",
+          "opponent": "Genoa",
+          "teamGoals": 3,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "Riga FC",
+          "teamGoals": 6,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Lazio",
+          "teamGoals": 2,
+          "opponentGoals": 2,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "Lecce",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-16",
+          "opponent": "Fiorentina",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Milan",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "Club Brugge",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Lecce",
+          "teamGoals": 0,
+          "opponentGoals": 1,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Sassuolo",
+          "teamGoals": 0,
+          "opponentGoals": 0,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+        }
+      ],
+      "homeForm": "WWWDW",
+      "awayForm": "DDWLD",
+      "researchSources": [
+        "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-09",
+          "home": "Atalanta",
+          "away": "Napoli",
+          "score": "2-1",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 9,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 9,
+      "homeStandingPoints": 22,
+      "awayStandingRank": 10,
+      "awayStandingPoints": 20
+    },
+    {
+      "fixtureId": "fc-20261220-13",
+      "pdfRow": 13,
+      "sourcePage": 1,
+      "sourcePDF": "20(2).pdf",
+      "league": "La Liga",
+      "leagueCode": "esp.1",
+      "leagueDisplay": "စပိန် လာလီဂါ",
+      "home": "ကော်ရူနာ",
+      "away": "ရီးရဲလ်မက်ဒရစ်",
+      "homeDisplay": "ကော်ရူနာ",
+      "awayDisplay": "ရီးရဲလ်မက်ဒရစ်",
+      "canonicalHome": "Deportivo La Coruña",
+      "canonicalAway": "Real Madrid",
+      "upperTeam": "ရီးရဲလ်မက်ဒရစ်",
+      "bodyOdds": "1=",
+      "goalTotalOdds": "4+90",
+      "rawPdfGoalTotalOdds": "4+90",
+      "currentBodyOdds": "",
+      "currentGoalTotalOdds": "",
+      "internetPrediction": "0-4",
+      "pdfLastColumn": "0-4",
+      "sourceKickoff": "02:30",
+      "kickoff": "02:30",
+      "kickoffCalendarDate": "2026-12-21",
+      "kickoffDate": "2026-12-21",
+      "nightEditorialDate": "2026-12-20",
+      "kickoffDisplay": "2:30 AM",
+      "kickoffUtc": "2026-12-20T20:00:00.000Z",
+      "status": "scheduled",
+      "fixtureSourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665",
+      "myanmarOdds": {
+        "upperTeam": "ရီးရဲလ်မက်ဒရစ်",
+        "bodyOdds": "1=",
+        "goalTotalOdds": "4+90",
+        "currentBodyOdds": "",
+        "currentGoalTotalOdds": ""
+      },
+      "eligibleForPreview": true,
+      "homeOdds": 11.32,
+      "drawOdds": 6.91,
+      "awayOdds": 1.24,
+      "oddsProvider": "TipsterArea",
+      "oddsSourceUrl": "https://tipsterarea.com/matches/date-20-12-2026",
+      "oddsVerifiedDate": "2026-12-20",
+      "homeCrestUrl": "/assets/team-logos/2026-12-05/90.png",
+      "awayCrestUrl": "/assets/team-logos/2026-11-24/86.png",
+      "homeTeamId": "90",
+      "awayTeamId": "86",
+      "leagueLogoUrl": "/assets/league-logos/esp.1.png",
+      "homeLastFive": [
+        {
+          "date": "2026-12-16",
+          "opponent": "Mirandes",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Athletic Bilbao",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Racing Santander",
+          "teamGoals": 2,
+          "opponentGoals": 1,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Portugalete",
+          "teamGoals": 3,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Barcelona",
+          "teamGoals": 1,
+          "opponentGoals": 5,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        }
+      ],
+      "awayLastFive": [
+        {
+          "date": "2026-12-13",
+          "opponent": "Osasuna",
+          "teamGoals": 5,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "Arsenal",
+          "teamGoals": 4,
+          "opponentGoals": 2,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Athletic Bilbao",
+          "teamGoals": 1,
+          "opponentGoals": 1,
+          "result": "D",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "Real Sociedad",
+          "teamGoals": 4,
+          "opponentGoals": 0,
+          "result": "W",
+          "venue": "away",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Deportivo Alaves",
+          "teamGoals": 1,
+          "opponentGoals": 2,
+          "result": "L",
+          "venue": "home",
+          "sourceUrl": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+        }
+      ],
+      "homeForm": "WDWWL",
+      "awayForm": "WWDWL",
+      "researchSources": [
+        "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+      ],
+      "researchCheckedDate": "2026-12-20",
+      "researchGaps": [
+        "Editorial preview, personnel availability and match tactics pending owner-prioritized first-stage release."
+      ],
+      "previewStatus": "pending",
+      "tipPredictions": {
+        "ownerPdfInternet": {
+          "fixtureId": "fc-20261220-13",
+          "home": "Deportivo La Coruña",
+          "away": "Real Madrid",
+          "score": "0-4",
+          "sourceType": "owner-pdf-internet",
+          "sourceName": "Owner PDF Internet column",
+          "sourcePDF": "20(2).pdf",
+          "sourcePage": 1,
+          "pdfRow": 13,
+          "sourceDate": "2026-12-20",
+          "sourceUrl": "owner-upload:20(2).pdf"
+        }
+      },
+      "homeStandingRank": 12,
+      "homeStandingPoints": 19,
+      "awayStandingRank": 2,
+      "awayStandingPoints": 40
+    }
+  ]
+}
