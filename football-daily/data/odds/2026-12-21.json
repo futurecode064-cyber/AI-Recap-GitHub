@@ -1,14 +1,14 @@
 {
   "reportDate": "2026-12-21",
   "published": true,
-  "sourcePDF": "21(2).pdf",
-  "sourceSha256": "91362f395fe639343dc35df62b504a4b70c8638974995b4b74a094bb0e8897b7",
+  "sourcePDF": "21 စျေး(2).pdf",
+  "sourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
   "sourceRows": 12,
-  "currentPricesAvailable": false,
+  "currentPricesAvailable": true,
   "publicationStatus": "partial",
   "previewScope": "2 eligible fixtures; remaining 10 outside standing preview scope; 2 separate V2 and Special Choice articles",
   "publicationNotes": [
-    "All 12 rows transcribed in owner PDF order. Current-price columns intentionally blank, no current-price PDF supplied.",
+    "Owner afternoon PDF: all 12 matches joined by canonical home/away and printed kickoff; original quotes agree, all 24 current quotes transcribed and verified against page 1.",
     "Owner PDF Manisa–Sariyer printed 01:30; verified 23:30 Myanmar, original printed time retained. Final two Turkish fixtures in TFF First League.",
     "Independent 1X2: 6 Bet365, 2 GoalNumbers, 4 TipsterArea dated snapshot; not all live odds.",
     "External VIP forecasts independently sourced for 12 matches; published forecasts, not final scores.",
@@ -23,7 +23,7 @@
       "fixtureId": "fc-20261221-01",
       "pdfRow": 1,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "Premier League",
       "leagueCode": "eng.1",
       "leagueDisplay": "အင်္ဂလန် ပရီးမီးယားလိဂ်",
@@ -38,8 +38,8 @@
       "goalTotalOdds": "3-20",
       "rawPdfBodyOdds": "-75",
       "rawPdfGoalTotalOdds": "3-20",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-65",
+      "currentGoalTotalOdds": "3-15",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:30",
@@ -55,8 +55,8 @@
         "upperTeam": "ချဲလ်ဆီး",
         "bodyOdds": "-75",
         "goalTotalOdds": "3-20",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-65",
+        "currentGoalTotalOdds": "3-15"
       },
       "eligibleForPreview": true,
       "homeOdds": 2,
@@ -285,13 +285,18 @@
         "https://www.premierleague.com/en/news/4797508/team-news-for-chelsea-clash",
         "https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026",
         "https://www.sportsmole.co.uk/football/chelsea/top-four-race/preview/chelsea-vs-aston-villa-prediction-team-news-lineups_611527.html"
-      ]
+      ],
+      "eveningPdfRow": 1,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "-65",
+      "rawPdfCurrentGoalTotalOdds": "3-15"
     },
     {
       "fixtureId": "fc-20261221-02",
       "pdfRow": 2,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "LaLiga",
       "leagueCode": "esp.1",
       "leagueDisplay": "စပိန် လာလီဂါ",
@@ -306,8 +311,8 @@
       "goalTotalOdds": "3+25",
       "rawPdfBodyOdds": "1+100",
       "rawPdfGoalTotalOdds": "3+25",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+95",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "2-0",
       "pdfLastColumn": "2-0",
       "sourceKickoff": "02:30",
@@ -323,8 +328,8 @@
         "upperTeam": "ဘီဘာအို",
         "bodyOdds": "1+100",
         "goalTotalOdds": "3+25",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+95",
+        "currentGoalTotalOdds": "3+30"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.9,
@@ -556,13 +561,18 @@
         "https://www.sportsmole.co.uk/football/athletic-bilbao/preview/athletic-bilbao-vs-betis-prediction-team-news-lineups_611539.html",
         "https://as.com/futbol/alineacion-posible-del-athletic-ante-el-betis-de-laliga-ea-sports-f202612-n/",
         "https://www.thestatszone.com/athletic-bilbao-vs-real-betis-preview-team-news-prediction-251712"
-      ]
+      ],
+      "eveningPdfRow": 2,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "1+95",
+      "rawPdfCurrentGoalTotalOdds": "3+30"
     },
     {
       "fixtureId": "fc-20261221-03",
       "pdfRow": 3,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "Primeira Liga",
       "leagueCode": "por.1",
       "leagueDisplay": "ပေါ်တူဂီ ပရီမီယာလိဂ်",
@@ -577,8 +587,8 @@
       "goalTotalOdds": "4+60",
       "rawPdfBodyOdds": "2-90",
       "rawPdfGoalTotalOdds": "4+60",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "3+95",
+      "currentGoalTotalOdds": "4+30",
       "internetPrediction": "0-3",
       "pdfLastColumn": "0-3",
       "sourceKickoff": "01:15",
@@ -594,8 +604,8 @@
         "upperTeam": "ဘင်ဖီကာ",
         "bodyOdds": "2-90",
         "goalTotalOdds": "4+60",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "3+95",
+        "currentGoalTotalOdds": "4+30"
       },
       "eligibleForPreview": false,
       "homeOdds": 19,
@@ -773,13 +783,18 @@
         }
       },
       "morningPdfRow": 3,
-      "morningSourcePDF": "21(2).pdf"
+      "morningSourcePDF": "21(2).pdf",
+      "eveningPdfRow": 3,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "3+95",
+      "rawPdfCurrentGoalTotalOdds": "4+30"
     },
     {
       "fixtureId": "fc-20261221-04",
       "pdfRow": 4,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "Primeira Liga",
       "leagueCode": "por.1",
       "leagueDisplay": "ပေါ်တူဂီ ပရီမီယာလိဂ်",
@@ -794,8 +809,8 @@
       "goalTotalOdds": "3+90",
       "rawPdfBodyOdds": "1-40",
       "rawPdfGoalTotalOdds": "3+90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-45",
+      "currentGoalTotalOdds": "3+75",
       "internetPrediction": "0-3",
       "pdfLastColumn": "0-3",
       "sourceKickoff": "03:15",
@@ -811,8 +826,8 @@
         "upperTeam": "ပေါ်တို",
         "bodyOdds": "1-40",
         "goalTotalOdds": "3+90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-45",
+        "currentGoalTotalOdds": "3+75"
       },
       "eligibleForPreview": false,
       "homeOdds": 7.5,
@@ -989,13 +1004,18 @@
         }
       },
       "morningPdfRow": 4,
-      "morningSourcePDF": "21(2).pdf"
+      "morningSourcePDF": "21(2).pdf",
+      "eveningPdfRow": 4,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "1-45",
+      "rawPdfCurrentGoalTotalOdds": "3+75"
     },
     {
       "fixtureId": "fc-20261221-05",
       "pdfRow": 5,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "LaLiga 2",
       "leagueCode": "esp.2",
       "leagueDisplay": "စပိန် လာလီဂါ ၂",
@@ -1010,8 +1030,8 @@
       "goalTotalOdds": "3+95",
       "rawPdfBodyOdds": "-5",
       "rawPdfGoalTotalOdds": "3+95",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-10",
+      "currentGoalTotalOdds": "3+90",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "02:00",
@@ -1027,8 +1047,8 @@
         "upperTeam": "ဖော်ကျူနာ",
         "bodyOdds": "-5",
         "goalTotalOdds": "3+95",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-10",
+        "currentGoalTotalOdds": "3+90"
       },
       "eligibleForPreview": false,
       "homeOdds": 2.7,
@@ -1206,13 +1226,18 @@
         }
       },
       "morningPdfRow": 5,
-      "morningSourcePDF": "21(2).pdf"
+      "morningSourcePDF": "21(2).pdf",
+      "eveningPdfRow": 5,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "-10",
+      "rawPdfCurrentGoalTotalOdds": "3+90"
     },
     {
       "fixtureId": "fc-20261221-06",
       "pdfRow": 6,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "Süper Lig",
       "leagueCode": "tur.1",
       "leagueDisplay": "တူရကီ စူပါလိဂ်",
@@ -1227,8 +1252,8 @@
       "goalTotalOdds": "3+50",
       "rawPdfBodyOdds": "1-30",
       "rawPdfGoalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-20",
+      "currentGoalTotalOdds": "3+50",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "23:30",
@@ -1244,8 +1269,8 @@
         "upperTeam": "ထရာဇွန်စပေါ",
         "bodyOdds": "1-30",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-20",
+        "currentGoalTotalOdds": "3+50"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.45,
@@ -1423,13 +1448,18 @@
         }
       },
       "morningPdfRow": 6,
-      "morningSourcePDF": "21(2).pdf"
+      "morningSourcePDF": "21(2).pdf",
+      "eveningPdfRow": 6,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "1-20",
+      "rawPdfCurrentGoalTotalOdds": "3+50"
     },
     {
       "fixtureId": "fc-20261221-07",
       "pdfRow": 7,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "Saudi Pro League",
       "leagueCode": "ksa.1",
       "leagueDisplay": "ဆော်ဒီ ပရိုလိဂ်",
@@ -1444,8 +1474,8 @@
       "goalTotalOdds": "4+70",
       "rawPdfBodyOdds": "2-70",
       "rawPdfGoalTotalOdds": "4+70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "3+85",
+      "currentGoalTotalOdds": "3-95",
       "internetPrediction": "1-3",
       "pdfLastColumn": "1-3",
       "sourceKickoff": "21:15",
@@ -1461,8 +1491,8 @@
         "upperTeam": "ဟီလဲ",
         "bodyOdds": "2-70",
         "goalTotalOdds": "4+70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "3+85",
+        "currentGoalTotalOdds": "3-95"
       },
       "eligibleForPreview": false,
       "homeOdds": 15,
@@ -1640,13 +1670,18 @@
         }
       },
       "morningPdfRow": 7,
-      "morningSourcePDF": "21(2).pdf"
+      "morningSourcePDF": "21(2).pdf",
+      "eveningPdfRow": 7,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "3+85",
+      "rawPdfCurrentGoalTotalOdds": "3-95"
     },
     {
       "fixtureId": "fc-20261221-08",
       "pdfRow": 8,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "Saudi Pro League",
       "leagueCode": "ksa.1",
       "leagueDisplay": "ဆော်ဒီ ပရိုလိဂ်",
@@ -1661,8 +1696,8 @@
       "goalTotalOdds": "3-20",
       "rawPdfBodyOdds": "-60",
       "rawPdfGoalTotalOdds": "3-20",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-70",
+      "currentGoalTotalOdds": "3-25",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "23:30",
@@ -1678,8 +1713,8 @@
         "upperTeam": "အီတီဟတ်",
         "bodyOdds": "-60",
         "goalTotalOdds": "3-20",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-70",
+        "currentGoalTotalOdds": "3-25"
       },
       "eligibleForPreview": false,
       "homeOdds": 2.05,
@@ -1797,13 +1832,18 @@
         }
       },
       "morningPdfRow": 8,
-      "morningSourcePDF": "21(2).pdf"
+      "morningSourcePDF": "21(2).pdf",
+      "eveningPdfRow": 8,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "-70",
+      "rawPdfCurrentGoalTotalOdds": "3-25"
     },
     {
       "fixtureId": "fc-20261221-09",
       "pdfRow": 9,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "Romania Liga I",
       "leagueCode": "rom.1",
       "leagueDisplay": "ရိုမေးနီးယား လီဂါ ၁",
@@ -1818,8 +1858,8 @@
       "goalTotalOdds": "3+55",
       "rawPdfBodyOdds": "2+80",
       "rawPdfGoalTotalOdds": "3+55",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2+90",
+      "currentGoalTotalOdds": "3+65",
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
       "sourceKickoff": "00:30",
@@ -1835,8 +1875,8 @@
         "upperTeam": "ခရိုင်အိုဗာ",
         "bodyOdds": "2+80",
         "goalTotalOdds": "3+55",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2+90",
+        "currentGoalTotalOdds": "3+65"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.38,
@@ -1956,13 +1996,18 @@
         }
       },
       "morningPdfRow": 9,
-      "morningSourcePDF": "21(2).pdf"
+      "morningSourcePDF": "21(2).pdf",
+      "eveningPdfRow": 9,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "2+90",
+      "rawPdfCurrentGoalTotalOdds": "3+65"
     },
     {
       "fixtureId": "fc-20261221-10",
       "pdfRow": 10,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "Norway Playoff",
       "leagueCode": "nor.1",
       "leagueDisplay": "နော်ဝေ ပလေးအော့ဖ်",
@@ -1977,8 +2022,8 @@
       "goalTotalOdds": "3-40",
       "rawPdfBodyOdds": "1+20",
       "rawPdfGoalTotalOdds": "3-40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+5",
+      "currentGoalTotalOdds": "3-40",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "23:30",
@@ -1994,8 +2039,8 @@
         "upperTeam": "ဟမ်ကမ်",
         "bodyOdds": "1+20",
         "goalTotalOdds": "3-40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+5",
+        "currentGoalTotalOdds": "3-40"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.77,
@@ -2115,13 +2160,18 @@
         }
       },
       "morningPdfRow": 10,
-      "morningSourcePDF": "21(2).pdf"
+      "morningSourcePDF": "21(2).pdf",
+      "eveningPdfRow": 10,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "1+5",
+      "rawPdfCurrentGoalTotalOdds": "3-40"
     },
     {
       "fixtureId": "fc-20261221-11",
       "pdfRow": 11,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "TFF First League",
       "leagueCode": "tur.2",
       "leagueDisplay": "တူရကီ လိဂ် ၁",
@@ -2136,8 +2186,8 @@
       "goalTotalOdds": "3+85",
       "rawPdfBodyOdds": "1+90",
       "rawPdfGoalTotalOdds": "3+85",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+90",
+      "currentGoalTotalOdds": "3+45",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "20:30",
@@ -2153,8 +2203,8 @@
         "upperTeam": "မာဒင်",
         "bodyOdds": "1+90",
         "goalTotalOdds": "3+85",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+90",
+        "currentGoalTotalOdds": "3+45"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.85,
@@ -2334,13 +2384,18 @@
         }
       },
       "morningPdfRow": 11,
-      "morningSourcePDF": "21(2).pdf"
+      "morningSourcePDF": "21(2).pdf",
+      "eveningPdfRow": 11,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "1+90",
+      "rawPdfCurrentGoalTotalOdds": "3+45"
     },
     {
       "fixtureId": "fc-20261221-12",
       "pdfRow": 12,
       "sourcePage": 1,
-      "sourcePDF": "21(2).pdf",
+      "sourcePDF": "21 စျေး(2).pdf",
       "league": "TFF First League",
       "leagueCode": "tur.2",
       "leagueDisplay": "တူရကီ လိဂ် ၁",
@@ -2355,8 +2410,8 @@
       "goalTotalOdds": "3+50",
       "rawPdfBodyOdds": "1+100",
       "rawPdfGoalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-90",
+      "currentGoalTotalOdds": "3+90",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "01:30",
@@ -2372,8 +2427,8 @@
         "upperTeam": "မန်နီဆာ",
         "bodyOdds": "1+100",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-90",
+        "currentGoalTotalOdds": "3+90"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.89,
@@ -2554,7 +2609,14 @@
       },
       "morningPdfRow": 12,
       "morningSourcePDF": "21(2).pdf",
-      "fixtureVerificationNote": "Owner PDF prints 01:30; independent schedule 23:30 Myanmar (17:00 UTC), used for kickoff sorting. Original printed time retained."
+      "fixtureVerificationNote": "Owner PDF prints 01:30; independent schedule 23:30 Myanmar (17:00 UTC), used for kickoff sorting. Original printed time retained.",
+      "eveningPdfRow": 12,
+      "currentPriceSourcePDF": "21 စျေး(2).pdf",
+      "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350",
+      "rawPdfCurrentBodyOdds": "-90",
+      "rawPdfCurrentGoalTotalOdds": "3+90"
     }
-  ]
+  ],
+  "currentPriceSourcePDF": "21 စျေး(2).pdf",
+  "currentPriceSourceSha256": "70cb2365cfba8a457168c1dc1e039caf3f4940889a45bf00265d2c2f36e46350"
 }
