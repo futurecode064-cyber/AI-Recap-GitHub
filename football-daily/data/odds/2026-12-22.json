@@ -4,13 +4,14 @@
   "sourcePDF": "22(3).pdf",
   "sourceSha256": "e2c180a61d144cc5ef5a3c48c05617536b27f2ce277a7b5ffe32b4b5034767f0",
   "sourceRows": 15,
-  "currentPricesAvailable": false,
+  "currentPricesAvailable": true,
   "publicationStatus": "partial",
   "previewScope": "3 eligible cups; 12 other competitions outside standing preview scope",
   "publicationNotes": [
     "All source rows retained in PDF order; original printed kickoff retained, Sporting corrected from 01:15 to 03:15 against LiveScore.",
     "All 1X2 values are sourced comparison snapshots, not guaranteed current live quotes.",
-    "All 30 team and seven competition crest references populated using verified local assets; some last-five/team news remains unavailable. Latest news refreshed to 2026-12-22."
+    "All 30 team and seven competition crest references populated using verified local assets; some last-five/team news remains unavailable. Latest news refreshed to 2026-12-22.",
+    "Current prices: matched all 15 rows to owner current-price PDF by both team identities, upper team, original printed kickoff, original prices and PDF forecast. Original odds, verified schedule and unrelated editorial data preserved."
   ],
   "morningSourcePDF": "22(3).pdf",
   "morningSourceSha256": "e2c180a61d144cc5ef5a3c48c05617536b27f2ce277a7b5ffe32b4b5034767f0",
@@ -34,8 +35,8 @@
       "goalTotalOdds": "3-15",
       "rawPdfBodyOdds": "1+65",
       "rawPdfGoalTotalOdds": "3-15",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+65",
+      "currentGoalTotalOdds": "3-25",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "02:30",
@@ -51,8 +52,8 @@
         "upperTeam": "အင်တာမီလန်",
         "bodyOdds": "1+65",
         "goalTotalOdds": "3-15",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+65",
+        "currentGoalTotalOdds": "3-25"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.73,
@@ -271,7 +272,12 @@
         "https://www.inter.it/en/news/inter-lazio-previous-supercoppa-italiana-2026",
         "https://www.flashscore.co.uk/match/football/inter-Iw7eKK25/lazio-URcSl02h/odds/?mid=MoCb0y5S",
         "https://rg.org/news/soccer/inter-vs-lazio-odds-prediction-supercoppa-italiana-best-bets"
-      ]
+      ],
+      "eveningPdfRow": 1,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "1+65",
+      "rawPdfCurrentGoalTotalOdds": "3-25"
     },
     {
       "fixtureId": "fc-20261222-02",
@@ -292,8 +298,8 @@
       "goalTotalOdds": "3+50",
       "rawPdfBodyOdds": "1-50",
       "rawPdfGoalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-45",
+      "currentGoalTotalOdds": "3+20",
       "internetPrediction": "2-0",
       "pdfLastColumn": "2-0",
       "sourceKickoff": "01:15",
@@ -309,8 +315,8 @@
         "upperTeam": "ဘရာဂါ",
         "bodyOdds": "1-50",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-45",
+        "currentGoalTotalOdds": "3+20"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.42,
@@ -474,7 +480,12 @@
       },
       "homeForm": "WLLWD",
       "awayForm": "WWDDD",
-      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
+      "eveningPdfRow": 2,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "1-45",
+      "rawPdfCurrentGoalTotalOdds": "3+20"
     },
     {
       "fixtureId": "fc-20261222-03",
@@ -495,8 +506,8 @@
       "goalTotalOdds": "3-90",
       "rawPdfBodyOdds": "2-20",
       "rawPdfGoalTotalOdds": "3-90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "2-10",
+      "currentGoalTotalOdds": "3-90",
       "internetPrediction": "3-1",
       "pdfLastColumn": "3-1",
       "sourceKickoff": "01:15",
@@ -512,8 +523,8 @@
         "upperTeam": "စပို့တင်း",
         "bodyOdds": "2-20",
         "goalTotalOdds": "3-90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "2-10",
+        "currentGoalTotalOdds": "3-90"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.2,
@@ -667,7 +678,12 @@
       },
       "homeForm": "WWDWL",
       "awayForm": "WDLL",
-      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png"
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
+      "eveningPdfRow": 3,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "2-10",
+      "rawPdfCurrentGoalTotalOdds": "3-90"
     },
     {
       "fixtureId": "fc-20261222-04",
@@ -688,8 +704,8 @@
       "goalTotalOdds": "3+30",
       "rawPdfBodyOdds": "-90",
       "rawPdfGoalTotalOdds": "3+30",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-70",
+      "currentGoalTotalOdds": "3+30",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "02:15",
@@ -705,8 +721,8 @@
         "upperTeam": "မန်ဖီးလ်",
         "bodyOdds": "-90",
         "goalTotalOdds": "3+30",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-70",
+        "currentGoalTotalOdds": "3+30"
       },
       "eligibleForPreview": false,
       "homeOdds": 2,
@@ -871,7 +887,12 @@
       "homeForm": "DLWLL",
       "awayForm": "LLDWW",
       "homeCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png",
-      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png"
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png",
+      "eveningPdfRow": 4,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "-70",
+      "rawPdfCurrentGoalTotalOdds": "3+30"
     },
     {
       "fixtureId": "fc-20261222-05",
@@ -892,8 +913,8 @@
       "goalTotalOdds": "3+50",
       "rawPdfBodyOdds": "1+80",
       "rawPdfGoalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+90",
+      "currentGoalTotalOdds": "3+55",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "00:30",
@@ -909,8 +930,8 @@
         "upperTeam": "စပို့တင်း ဘီ",
         "bodyOdds": "1+80",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+90",
+        "currentGoalTotalOdds": "3+55"
       },
       "eligibleForPreview": false,
       "homeOdds": 3.7,
@@ -1075,7 +1096,12 @@
       "homeForm": "LWLDL",
       "awayForm": "LLDWW",
       "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/86rrtg1628850959.png",
-      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/tipn5b1783138299.png"
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/tipn5b1783138299.png",
+      "eveningPdfRow": 5,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "1+90",
+      "rawPdfCurrentGoalTotalOdds": "3+55"
     },
     {
       "fixtureId": "fc-20261222-06",
@@ -1096,8 +1122,8 @@
       "goalTotalOdds": "2-100",
       "rawPdfBodyOdds": "-95",
       "rawPdfGoalTotalOdds": "2-100",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-90",
+      "currentGoalTotalOdds": "2-90",
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
       "sourceKickoff": "00:30",
@@ -1113,8 +1139,8 @@
         "upperTeam": "လိုင်ရီယာ",
         "bodyOdds": "-95",
         "goalTotalOdds": "2-100",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-90",
+        "currentGoalTotalOdds": "2-90"
       },
       "eligibleForPreview": false,
       "homeOdds": 2,
@@ -1278,7 +1304,12 @@
       },
       "homeForm": "LDLDL",
       "awayForm": "DDDWD",
-      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png"
+      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png",
+      "eveningPdfRow": 6,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "-90",
+      "rawPdfCurrentGoalTotalOdds": "2-90"
     },
     {
       "fixtureId": "fc-20261222-07",
@@ -1299,8 +1330,8 @@
       "goalTotalOdds": "2-10",
       "rawPdfBodyOdds": "-60",
       "rawPdfGoalTotalOdds": "2-10",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-50",
+      "currentGoalTotalOdds": "2-10",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "21:30",
@@ -1316,8 +1347,8 @@
         "upperTeam": "ဒီဂလာ",
         "bodyOdds": "-60",
         "goalTotalOdds": "2-10",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-50",
+        "currentGoalTotalOdds": "2-10"
       },
       "eligibleForPreview": false,
       "homeOdds": 3.4,
@@ -1462,7 +1493,12 @@
       "homeForm": "DWWD",
       "awayForm": "DDDD",
       "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
-      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png"
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
+      "eveningPdfRow": 7,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "-50",
+      "rawPdfCurrentGoalTotalOdds": "2-10"
     },
     {
       "fixtureId": "fc-20261222-08",
@@ -1483,8 +1519,8 @@
       "goalTotalOdds": "2-20",
       "rawPdfBodyOdds": "-100",
       "rawPdfGoalTotalOdds": "2-20",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-95",
+      "currentGoalTotalOdds": "2-15",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "21:30",
@@ -1500,8 +1536,8 @@
         "upperTeam": "ENPPI",
         "bodyOdds": "-100",
         "goalTotalOdds": "2-20",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-95",
+        "currentGoalTotalOdds": "2-15"
       },
       "eligibleForPreview": false,
       "homeOdds": 4,
@@ -1656,7 +1692,12 @@
       "homeForm": "LLLLL",
       "awayForm": "WDWW",
       "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
-      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png"
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
+      "eveningPdfRow": 8,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "-95",
+      "rawPdfCurrentGoalTotalOdds": "2-15"
     },
     {
       "fixtureId": "fc-20261222-09",
@@ -1677,8 +1718,8 @@
       "goalTotalOdds": "2+30",
       "rawPdfBodyOdds": "-30",
       "rawPdfGoalTotalOdds": "2+30",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-40",
+      "currentGoalTotalOdds": "2+30",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "00:30",
@@ -1694,8 +1735,8 @@
         "upperTeam": "ကွန်ထရက်တာ",
         "bodyOdds": "-30",
         "goalTotalOdds": "2+30",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-40",
+        "currentGoalTotalOdds": "2+30"
       },
       "eligibleForPreview": false,
       "homeOdds": 3.4,
@@ -1850,7 +1891,12 @@
       "homeForm": "DLLW",
       "awayForm": "LDWWD",
       "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
-      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png"
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
+      "eveningPdfRow": 9,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "-40",
+      "rawPdfCurrentGoalTotalOdds": "2+30"
     },
     {
       "fixtureId": "fc-20261222-10",
@@ -1871,8 +1917,8 @@
       "goalTotalOdds": "2-70",
       "rawPdfBodyOdds": "1+60",
       "rawPdfGoalTotalOdds": "2-70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+75",
+      "currentGoalTotalOdds": "2-60",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "00:30",
@@ -1888,8 +1934,8 @@
         "upperTeam": "နေရှင်နယ်ဘဏ်",
         "bodyOdds": "1+60",
         "goalTotalOdds": "2-70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+75",
+        "currentGoalTotalOdds": "2-60"
       },
       "eligibleForPreview": false,
       "homeOdds": 1.75,
@@ -2044,7 +2090,12 @@
       "homeForm": "LWDDW",
       "awayForm": "LDLD",
       "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
-      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png"
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
+      "eveningPdfRow": 10,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "1+75",
+      "rawPdfCurrentGoalTotalOdds": "2-60"
     },
     {
       "fixtureId": "fc-20261222-11",
@@ -2065,8 +2116,8 @@
       "goalTotalOdds": "3-65",
       "rawPdfBodyOdds": "1+30",
       "rawPdfGoalTotalOdds": "3-65",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+25",
+      "currentGoalTotalOdds": "3-5",
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
       "sourceKickoff": "01:30",
@@ -2082,8 +2133,8 @@
         "upperTeam": "လက်စတာစီးတီး",
         "bodyOdds": "1+30",
         "goalTotalOdds": "3-65",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+25",
+        "currentGoalTotalOdds": "3-5"
       },
       "eligibleForPreview": true,
       "homeOdds": 4.5,
@@ -2271,7 +2322,12 @@
       "homeForm": "DWWWL",
       "awayForm": "LWWLW",
       "homeCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png"
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
+      "eveningPdfRow": 11,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "1+25",
+      "rawPdfCurrentGoalTotalOdds": "3-5"
     },
     {
       "fixtureId": "fc-20261222-12",
@@ -2292,8 +2348,8 @@
       "goalTotalOdds": "3+15",
       "rawPdfBodyOdds": "-90",
       "rawPdfGoalTotalOdds": "3+15",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-85",
+      "currentGoalTotalOdds": "3+70",
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
       "sourceKickoff": "01:30",
@@ -2309,8 +2365,8 @@
         "upperTeam": "နော့ကောင်တီ",
         "bodyOdds": "-90",
         "goalTotalOdds": "3+15",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-85",
+        "currentGoalTotalOdds": "3+70"
       },
       "eligibleForPreview": true,
       "homeOdds": 1.91,
@@ -2509,7 +2565,12 @@
         "https://www.blackpoolfc.co.uk/news/2026/december/08/ticket-details--notts-county--a-/",
         "https://www.sportsmole.co.uk/football/efl-trophy/notts-county-vs-blackpool_game_271298.html"
       ],
-      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png"
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
+      "eveningPdfRow": 12,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "-85",
+      "rawPdfCurrentGoalTotalOdds": "3+70"
     },
     {
       "fixtureId": "fc-20261222-13",
@@ -2530,8 +2591,8 @@
       "goalTotalOdds": "3+90",
       "rawPdfBodyOdds": "1+40",
       "rawPdfGoalTotalOdds": "3+90",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+55",
+      "currentGoalTotalOdds": "3+95",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "19:15",
@@ -2547,8 +2608,8 @@
         "upperTeam": "အိုမန်ကလပ်",
         "bodyOdds": "1+40",
         "goalTotalOdds": "3+90",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+55",
+        "currentGoalTotalOdds": "3+95"
       },
       "eligibleForPreview": false,
       "homeOdds": 4.5,
@@ -2703,7 +2764,12 @@
       "homeForm": "LLLL",
       "awayForm": "LWLWL",
       "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/2a5twa1754026526.png",
-      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/gery6n1724606099.png"
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/gery6n1724606099.png",
+      "eveningPdfRow": 13,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "1+55",
+      "rawPdfCurrentGoalTotalOdds": "3+95"
     },
     {
       "fixtureId": "fc-20261222-14",
@@ -2724,8 +2790,8 @@
       "goalTotalOdds": "2-50",
       "rawPdfBodyOdds": "-10",
       "rawPdfGoalTotalOdds": "2-50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-5",
+      "currentGoalTotalOdds": "2-55",
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
       "sourceKickoff": "19:40",
@@ -2741,8 +2807,8 @@
         "upperTeam": "ဘလာ",
         "bodyOdds": "-10",
         "goalTotalOdds": "2-50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-5",
+        "currentGoalTotalOdds": "2-55"
       },
       "eligibleForPreview": false,
       "homeOdds": 2.6,
@@ -2887,7 +2953,12 @@
       "homeForm": "WWLD",
       "awayForm": "LLLW",
       "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/y7qt4x1754026732.png",
-      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/g6p9zo1754027057.png"
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/g6p9zo1754027057.png",
+      "eveningPdfRow": 14,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "-5",
+      "rawPdfCurrentGoalTotalOdds": "2-55"
     },
     {
       "fixtureId": "fc-20261222-15",
@@ -2908,8 +2979,8 @@
       "goalTotalOdds": "2-80",
       "rawPdfBodyOdds": "1+20",
       "rawPdfGoalTotalOdds": "2-80",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+20",
+      "currentGoalTotalOdds": "2-80",
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
       "sourceKickoff": "22:00",
@@ -2925,8 +2996,8 @@
         "upperTeam": "အေအိုင်စီ",
         "bodyOdds": "1+20",
         "goalTotalOdds": "2-80",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+20",
+        "currentGoalTotalOdds": "2-80"
       },
       "eligibleForPreview": false,
       "homeOdds": 6.5,
@@ -3081,8 +3152,15 @@
       "homeForm": "LDLD",
       "awayForm": "WLLDW",
       "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/rwx3kr1787785758.png",
-      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/xlskhy1693027251.png"
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/xlskhy1693027251.png",
+      "eveningPdfRow": 15,
+      "currentPriceSourcePDF": "22 စျေး(2).pdf",
+      "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc",
+      "rawPdfCurrentBodyOdds": "1+20",
+      "rawPdfCurrentGoalTotalOdds": "2-80"
     }
   ],
-  "timezone": "Asia/Yangon"
+  "timezone": "Asia/Yangon",
+  "currentPriceSourcePDF": "22 စျေး(2).pdf",
+  "currentPriceSourceSha256": "04dfcb68886dd650f809fd9d7fb1d01c50e1cff662266fb29ecea1e0023366fc"
 }
