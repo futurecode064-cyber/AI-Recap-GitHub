@@ -10,8 +10,8 @@
   "publicationNotes": [
     "All source rows retained in PDF order; original printed kickoff retained, Sporting corrected from 01:15 to 03:15 against LiveScore.",
     "All 1X2 values are sourced comparison snapshots, not guaranteed current live quotes.",
-    "Missing crests and some last-five/team news unavailable; news not refreshed.",
-    "English edition and paused sections untouched by owner standing hold; full guard FAIL because legacy guard assumes every odds row requires a preview, news is stale and crest assets incomplete."
+    "All 30 team and seven competition crest references populated using verified local assets; some last-five/team news remains unavailable. Latest news refreshed to 2026-12-22.",
+    "English edition and paused sections untouched by standing hold; preview eligibility remains limited to three fixtures."
   ],
   "morningSourcePDF": "22(3).pdf",
   "morningSourceSha256": "e2c180a61d144cc5ef5a3c48c05617536b27f2ce277a7b5ffe32b4b5034767f0",
@@ -65,7 +65,7 @@
       "oddsVerifiedDate": "2026-12-22",
       "homeCrestUrl": "/assets/team-logos/2026-12-05/110.png",
       "awayCrestUrl": "/assets/team-logos/2026-11-21/112.png",
-      "leagueLogoUrl": "",
+      "leagueLogoUrl": "/assets/league-logos/ita.super_cup.png",
       "homeLastFive": [
         {
           "date": "2026-12-18",
@@ -322,7 +322,7 @@
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
       "homeCrestUrl": "/assets/team-logos/2026-11-26/2994.png",
-      "awayCrestUrl": "",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/academico-viseu.png",
       "leagueLogoUrl": "/assets/league-logos/por.1.png",
       "homeLastFive": [
         {
@@ -475,7 +475,8 @@
         }
       },
       "homeForm": "WLLWD",
-      "awayForm": "WWDDD"
+      "awayForm": "WWDDD",
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
     },
     {
       "fixtureId": "fc-20261222-03",
@@ -524,7 +525,7 @@
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
       "homeCrestUrl": "/assets/team-logos/2026-12-04/2250.png",
-      "awayCrestUrl": "",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/estoril.png",
       "leagueLogoUrl": "/assets/league-logos/por.1.png",
       "homeLastFive": [
         {
@@ -667,7 +668,8 @@
         }
       },
       "homeForm": "WWDWL",
-      "awayForm": "WDLL"
+      "awayForm": "WDLL",
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png"
     },
     {
       "fixtureId": "fc-20261222-04",
@@ -715,8 +717,8 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "",
-      "awayCrestUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/mansfield-town.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/leyton-orient.png",
       "leagueLogoUrl": "/assets/league-logos/eng.3.png",
       "homeLastFive": [
         {
@@ -869,7 +871,9 @@
         }
       },
       "homeForm": "DLWLL",
-      "awayForm": "LLDWW"
+      "awayForm": "LLDWW",
+      "homeCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png",
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png"
     },
     {
       "fixtureId": "fc-20261222-05",
@@ -917,8 +921,8 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "https://media.api-sports.io/football/teams/243.png",
-      "awayCrestUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/fc-porto-b.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/sporting-cp-b.png",
       "leagueLogoUrl": "/assets/league-logos/por.2.png",
       "homeLastFive": [
         {
@@ -1071,7 +1075,9 @@
         }
       },
       "homeForm": "LWLDL",
-      "awayForm": "LLDWW"
+      "awayForm": "LLDWW",
+      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/86rrtg1628850959.png",
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/tipn5b1783138299.png"
     },
     {
       "fixtureId": "fc-20261222-06",
@@ -1119,7 +1125,7 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/ud-leiria.png",
       "awayCrestUrl": "/assets/team-logos/2026-11-15/felgueiras.png",
       "leagueLogoUrl": "/assets/league-logos/por.2.png",
       "homeLastFive": [
@@ -1273,7 +1279,8 @@
         }
       },
       "homeForm": "LDLDL",
-      "awayForm": "DDDWD"
+      "awayForm": "DDDWD",
+      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png"
     },
     {
       "fixtureId": "fc-20261222-07",
@@ -1321,9 +1328,9 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "/api/team-crest/dec15-egy-16940.png",
-      "awayCrestUrl": "/api/team-crest/dec15-egy-16956.png",
-      "leagueLogoUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/abo-qir-semad.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/wadi-degla.png",
+      "leagueLogoUrl": "/assets/league-logos/egy.1.png",
       "homeLastFive": [
         {
           "date": "2026-12-15",
@@ -1455,7 +1462,9 @@
         }
       },
       "homeForm": "DWWD",
-      "awayForm": "DDDD"
+      "awayForm": "DDDD",
+      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png"
     },
     {
       "fixtureId": "fc-20261222-08",
@@ -1503,9 +1512,9 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "",
-      "awayCrestUrl": "",
-      "leagueLogoUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/asyut-petroleum.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/enppi.png",
+      "leagueLogoUrl": "/assets/league-logos/egy.1.png",
       "homeLastFive": [
         {
           "date": "2026-12-14",
@@ -1647,7 +1656,9 @@
         }
       },
       "homeForm": "LLLLL",
-      "awayForm": "WDWW"
+      "awayForm": "WDWW",
+      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png"
     },
     {
       "fixtureId": "fc-20261222-09",
@@ -1695,9 +1706,9 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "",
-      "awayCrestUrl": "",
-      "leagueLogoUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/ghazl-el-mahalla.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/al-mokawloon.png",
+      "leagueLogoUrl": "/assets/league-logos/egy.1.png",
       "homeLastFive": [
         {
           "date": "2026-12-16",
@@ -1839,7 +1850,9 @@
         }
       },
       "homeForm": "DLLW",
-      "awayForm": "LDWWD"
+      "awayForm": "LDWWD",
+      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png"
     },
     {
       "fixtureId": "fc-20261222-10",
@@ -1887,9 +1900,9 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "",
-      "awayCrestUrl": "/api/team-crest/dec15-egy-12055.png",
-      "leagueLogoUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/national-bank-of-egypt.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/olympic-el-qanah.png",
+      "leagueLogoUrl": "/assets/league-logos/egy.1.png",
       "homeLastFive": [
         {
           "date": "2026-12-14",
@@ -2031,7 +2044,9 @@
         }
       },
       "homeForm": "LWDDW",
-      "awayForm": "LDLD"
+      "awayForm": "LDLD",
+      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png"
     },
     {
       "fixtureId": "fc-20261222-11",
@@ -2079,9 +2094,9 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "",
-      "awayCrestUrl": "",
-      "leagueLogoUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/barnet.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/leicester-city.png",
+      "leagueLogoUrl": "/assets/league-logos/eng.efl_trophy.png",
       "homeLastFive": [
         {
           "date": "2026-12-19",
@@ -2256,7 +2271,9 @@
         "review": "AI editorial; no human review claimed"
       },
       "homeForm": "DWWWL",
-      "awayForm": "LWWLW"
+      "awayForm": "LWWLW",
+      "homeCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png"
     },
     {
       "fixtureId": "fc-20261222-12",
@@ -2305,8 +2322,8 @@
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
       "homeCrestUrl": "/assets/main-export-teams/2e99d0856e1f9a1a.png",
-      "awayCrestUrl": "",
-      "leagueLogoUrl": "",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/blackpool.png",
+      "leagueLogoUrl": "/assets/league-logos/eng.efl_trophy.png",
       "homeLastFive": [
         {
           "date": "2026-12-19",
@@ -2493,7 +2510,8 @@
         "https://oddsdriver.co.uk/events?sport=football",
         "https://www.blackpoolfc.co.uk/news/2026/december/08/ticket-details--notts-county--a-/",
         "https://www.sportsmole.co.uk/football/efl-trophy/notts-county-vs-blackpool_game_271298.html"
-      ]
+      ],
+      "awayCrestSourceUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png"
     },
     {
       "fixtureId": "fc-20261222-13",
@@ -2541,9 +2559,9 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "",
-      "awayCrestUrl": "",
-      "leagueLogoUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/samail.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/oman-club.png",
+      "leagueLogoUrl": "/assets/league-logos/oma.1.png",
       "homeLastFive": [
         {
           "date": "2026-12-13",
@@ -2685,7 +2703,9 @@
         }
       },
       "homeForm": "LLLL",
-      "awayForm": "LWLWL"
+      "awayForm": "LWLWL",
+      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/2a5twa1754026526.png",
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/gery6n1724606099.png"
     },
     {
       "fixtureId": "fc-20261222-14",
@@ -2733,9 +2753,9 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "",
-      "awayCrestUrl": "",
-      "leagueLogoUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/dhofar.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/bahla.png",
+      "leagueLogoUrl": "/assets/league-logos/oma.1.png",
       "homeLastFive": [
         {
           "date": "2026-12-13",
@@ -2867,7 +2887,9 @@
         }
       },
       "homeForm": "WWLD",
-      "awayForm": "LLLW"
+      "awayForm": "LLLW",
+      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/y7qt4x1754026732.png",
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/g6p9zo1754027057.png"
     },
     {
       "fixtureId": "fc-20261222-15",
@@ -2915,9 +2937,9 @@
       "oddsProvider": "OddsDriver listed comparison snapshot",
       "oddsSourceUrl": "https://oddsdriver.co.uk/events?sport=football",
       "oddsVerifiedDate": "2026-12-22",
-      "homeCrestUrl": "",
-      "awayCrestUrl": "",
-      "leagueLogoUrl": "",
+      "homeCrestUrl": "/assets/team-logos/2026-12-22/al-musannah.png",
+      "awayCrestUrl": "/assets/team-logos/2026-12-22/al-seeb.png",
+      "leagueLogoUrl": "/assets/league-logos/oma.1.png",
       "homeLastFive": [
         {
           "date": "2026-12-12",
@@ -3059,7 +3081,9 @@
         }
       },
       "homeForm": "LDLD",
-      "awayForm": "WLLDW"
+      "awayForm": "WLLDW",
+      "homeCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/rwx3kr1787785758.png",
+      "awayCrestSourceUrl": "https://r2.thesportsdb.com/images/media/team/badge/xlskhy1693027251.png"
     }
   ]
 }

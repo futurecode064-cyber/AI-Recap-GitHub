@@ -49,7 +49,7 @@ Object.assign(leagueNames,{"Danish Cup":"ဒိန်းမတ် ဖလား",
  const singleOptions=(frame,scope)=>({
   date:report.reportDate,part:1,total:1,scope,frame,
   predict:predict,leagueLabel:labelLeague,
-  leagueLogo:l=>window.FutureCodeMainLogoAssets?.leagueCrest(l)||leagueIcons[l],
+  leagueLogo:l=>leagueCrestFor(l),
   teamName:team,teamLogo:teamCrest,displayTime
  });
  function selectedSinglePage(){
@@ -100,6 +100,7 @@ Object.assign(leagueNames,{"Danish Cup":"ဒိန်းမတ် ဖလား",
  }
  onePngBtn?.addEventListener("click",()=>specialDownload(onePngBtn,"one"));
  zipFramesBtn?.addEventListener("click",()=>specialDownload(zipFramesBtn,"zip"));
+ const leagueCrestFor=l=>safeUrl(report?.matches?.find(m=>m.league===l&&m.leagueLogoUrl)?.leagueLogoUrl)||window.FutureCodeMainLogoAssets?.leagueCrest(l)||leagueIcons[l];
  const labelLeague=s=>report?.matches?.find(m=>m.league===s&&m.leagueDisplay)?.leagueDisplay||leagueNames[s]||"အခြားလိဂ်";
  const team=(m,s)=>String(m[s+"Display"]||m[s]||"").trim();
  const crestFallbackIds={
@@ -126,7 +127,8 @@ Object.assign(leagueNames,{"Danish Cup":"ဒိန်းမတ် ဖလား",
   return n;
  };
  const safeUrl=url=>{
-  try{const u=new URL(url);return u.protocol==="https:"?u.href:null;}catch{return null;}
+  if(typeof url!=="string"||!url.trim())return null;
+  try{const u=new URL(url,document.baseURI);return u.protocol==="https:"?u.href:null;}catch{return null;}
  };
  const addImage=(box,url,alt,cls)=>{
   const good=safeUrl(url);
@@ -175,7 +177,7 @@ Object.assign(leagueNames,{"Danish Cup":"ဒိန်းမတ် ဖလား",
      await exporter.savePage(page,{
       date:report.reportDate,part:i+1,total:pages.length,scope,
       predict:predict,leagueLabel:labelLeague,
-      leagueLogo:l=>window.FutureCodeMainLogoAssets?.leagueCrest(l)||leagueIcons[l],
+      leagueLogo:l=>leagueCrestFor(l),
       teamName:team,teamLogo:teamCrest,displayTime,
       frame:document.getElementById("fcAiFrameStyle")?.value||"standard"
      });
@@ -263,7 +265,7 @@ Object.assign(leagueNames,{"Danish Cup":"ဒိန်းမတ် ဖလား",
    const iconBox=make("span","fc-ai-league-icon-frame");
    const fallback=make("span","fc-ai-league-icon-fallback","⚽");
    iconBox.appendChild(fallback);
-   const logo=safeUrl(window.FutureCodeMainLogoAssets?.leagueCrest(league)||leagueIcons[league]);
+   const logo=safeUrl(leagueCrestFor(league));
    if(logo){
     const image=make("img","fc-ai-league-icon");
     image.src=logo;image.alt=labelLeague(league)+" လိဂ်လိုဂို";
@@ -312,7 +314,7 @@ Object.assign(leagueNames,{"Danish Cup":"ဒိန်းမတ် ဖလား",
        const page=window.FutureCodeAiBulkExport.planPages([match])[0];
        await window.FutureCodeAiBulkExport.savePage(page,{
         date:report.reportDate,scope:"single",frame,fileSuffix:match.fixtureId||match.home+"-"+match.away,predict:predict,leagueLabel:labelLeague,
-        leagueLogo:l=>window.FutureCodeMainLogoAssets?.leagueCrest(l)||leagueIcons[l],
+        leagueLogo:l=>leagueCrestFor(l),
         teamName:team,teamLogo:teamCrest,displayTime
        });
       }else{
@@ -422,7 +424,7 @@ Object.assign(leagueNames,{"Danish Cup":"ဒိန်းမတ် ဖလား",
   ctx.fillStyle=blue;ctx.fillRect(0,60,1080,152);
   rounded(ctx,10,69,116,132,10,"#ffffff");
   const [leagueImg,homeImg,awayImg]=await Promise.all([
-   picture(window.FutureCodeMainLogoAssets?.leagueCrest(match.league)||leagueIcons[match.league]),picture(match.homeCrestUrl),picture(match.awayCrestUrl)
+   picture(leagueCrestFor(match.league)),picture(match.homeCrestUrl),picture(match.awayCrestUrl)
   ]);
   if(leagueImg)ctx.drawImage(leagueImg,20,81,96,108);
   else{ctx.fillStyle="#1325a7";ctx.font="900 60px sans-serif";ctx.textAlign="center";ctx.fillText("⚽",68,152);}
