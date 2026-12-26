@@ -194,7 +194,7 @@
    }
    y+=12;
   }
-  text(ctx,"ပေါက်ကြေးများသည် အိုင်ဘတ် ခွန်ရှစ်ကိုး ဆိုဒ်မှာ မနက်ပိုင်း ဖွင့် ထားသော မြန်မာကြေး များဖြစ်ပါသည်။",W/2,H-37,18,palette.bodyText,false,"center",W-75);
+  if(data.matches[0]?.marketFormat!=="line-decimal")text(ctx,"ပေါက်ကြေးများသည် အိုင်ဘတ် ခွန်ရှစ်ကိုး ဆိုဒ်မှာ မနက်ပိုင်း ဖွင့် ထားသော မြန်မာကြေး များဖြစ်ပါသည်။",W/2,H-37,18,palette.bodyText,false,"center",W-75);
   const leagueSuffix=options.league?"-"+String(options.league).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,60):"";
   const partSuffix=options.total>1?"-"+Number(options.part||1)+"-of-"+Number(options.total):"";
   const filename=brand+"-odds-"+kit.day(data.reportDate)+leagueSuffix+partSuffix+".png";

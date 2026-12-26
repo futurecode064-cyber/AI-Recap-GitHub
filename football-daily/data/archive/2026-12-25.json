@@ -1,0 +1,11 @@
+{
+ "reportDate": "2026-12-25",
+ "matchDateTimezone": "Asia/Yangon",
+ "published": true,
+ "matches": [],
+ "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?dates=20261225&limit=200",
+ "scope": [
+  "eng.1",
+  "eng.2"
+ ]
+}

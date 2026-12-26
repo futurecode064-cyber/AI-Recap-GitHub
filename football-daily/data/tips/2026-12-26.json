@@ -1,0 +1,215 @@
+{
+ "reportDate": "2026-12-26",
+ "timezone": "Asia/Yangon",
+ "items": [
+  {
+   "fixtureId": "fc-20261226-01",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/",
+   "score": "1-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-02",
+   "home": "Everton",
+   "away": "Sunderland",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/",
+   "score": "1-0",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-03",
+   "home": "Fulham",
+   "away": "Brighton & Hove Albion",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/",
+   "score": "0-2",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-04",
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/",
+   "score": "1-2",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-05",
+   "home": "Tottenham Hotspur",
+   "away": "AFC Bournemouth",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/",
+   "score": "2-2",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-06",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/",
+   "score": "1-2",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-07",
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/",
+   "score": "2-2",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-08",
+   "home": "Bolton Wanderers",
+   "away": "Burnley",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "2-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-09",
+   "home": "Sheffield United",
+   "away": "Middlesbrough",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "1-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-10",
+   "home": "Blackburn Rovers",
+   "away": "Birmingham City",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "1-2",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-11",
+   "home": "Cardiff City",
+   "away": "Millwall",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "3-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-12",
+   "home": "Charlton Athletic",
+   "away": "Southampton",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "1-2",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-13",
+   "home": "Lincoln City",
+   "away": "West Bromwich Albion",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "0-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-14",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "1-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-15",
+   "home": "Preston North End",
+   "away": "Derby County",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "0-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-16",
+   "home": "Queens Park Rangers",
+   "away": "Bristol City",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "2-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-17",
+   "home": "Stoke City",
+   "away": "Wrexham",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "2-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-18",
+   "home": "West Ham United",
+   "away": "Norwich City",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "2-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  },
+  {
+   "fixtureId": "fc-20261226-19",
+   "home": "Wolverhampton Wanderers",
+   "away": "Swansea City",
+   "sourceDate": "2026-12-25",
+   "sourceName": "FootballPredictions.com",
+   "sourceUrl": "https://footballpredictions.com/footballpredictions/championshippredictions/",
+   "score": "2-1",
+   "checkedDate": "2026-12-26",
+   "sourceType": "external-published-forecast"
+  }
+ ]
+}
