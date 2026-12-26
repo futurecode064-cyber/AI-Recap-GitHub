@@ -203,18 +203,18 @@
      "homePrice": 1.952,
      "awayPrice": 1.862
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "အေဗီလာ",
-    "bodyOdds": "-50",
-    "goalTotalOdds": "3+100",
+    "bodyOdds": "-40",
+    "goalTotalOdds": "3+95",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "အေဗီလာ",
-   "bodyOdds": "-50",
-   "goalTotalOdds": "3+100",
+   "bodyOdds": "-40",
+   "goalTotalOdds": "3+95",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "1-1",
@@ -484,18 +484,18 @@
      "homePrice": 1.97,
      "awayPrice": 1.854
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "အဲဗာတန်",
-    "bodyOdds": "1+100",
-    "goalTotalOdds": "2-50",
+    "bodyOdds": "-90",
+    "goalTotalOdds": "2-45",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "အဲဗာတန်",
-   "bodyOdds": "1+100",
-   "goalTotalOdds": "2-50",
+   "bodyOdds": "-90",
+   "goalTotalOdds": "2-45",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "1-0",
@@ -765,18 +765,18 @@
      "homePrice": 1.99,
      "awayPrice": 1.833
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ဘရိုက်တန်",
-    "bodyOdds": "-50",
-    "goalTotalOdds": "3+50",
+    "bodyOdds": "-65",
+    "goalTotalOdds": "3+65",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဘရိုက်တန်",
-   "bodyOdds": "-50",
-   "goalTotalOdds": "3+50",
+   "bodyOdds": "-65",
+   "goalTotalOdds": "3+65",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "0-2",
@@ -1059,18 +1059,18 @@
      "homePrice": 2.02,
      "awayPrice": 1.813
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ဘရန့်ဖို့ဒ်",
-    "bodyOdds": "1+100",
-    "goalTotalOdds": "3+50",
+    "bodyOdds": "1+75",
+    "goalTotalOdds": "3+25",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဘရန့်ဖို့ဒ်",
-   "bodyOdds": "1+100",
-   "goalTotalOdds": "3+50",
+   "bodyOdds": "1+75",
+   "goalTotalOdds": "3+25",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "1-2",
@@ -1340,18 +1340,18 @@
      "homePrice": 1.854,
      "awayPrice": 1.961
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "စပါး",
-    "bodyOdds": "-50",
-    "goalTotalOdds": "3+50",
+    "bodyOdds": "-60",
+    "goalTotalOdds": "3+65",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "စပါး",
-   "bodyOdds": "-50",
-   "goalTotalOdds": "3+50",
+   "bodyOdds": "-60",
+   "goalTotalOdds": "3+65",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "2-2",
@@ -1621,18 +1621,18 @@
      "homePrice": 1.961,
      "awayPrice": 1.862
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "လီဗာပူးလ်",
-    "bodyOdds": "1=",
-    "goalTotalOdds": "3=",
+    "bodyOdds": "1-10",
+    "goalTotalOdds": "3+15",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "လီဗာပူးလ်",
-   "bodyOdds": "1=",
-   "goalTotalOdds": "3=",
+   "bodyOdds": "1-10",
+   "goalTotalOdds": "3+15",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "1-2",
@@ -1903,18 +1903,18 @@
      "homePrice": 1.826,
      "awayPrice": 1.98
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "မန်စီးတီး",
-    "bodyOdds": "1+50",
-    "goalTotalOdds": "3=",
+    "bodyOdds": "1+65",
+    "goalTotalOdds": "3-20",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "မန်စီးတီး",
-   "bodyOdds": "1+50",
-   "goalTotalOdds": "3=",
+   "bodyOdds": "1+65",
+   "goalTotalOdds": "3-20",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "2-2",
@@ -2184,18 +2184,18 @@
      "homePrice": 1.869,
      "awayPrice": 1.943
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ဘော်တန်",
-    "bodyOdds": "-50",
-    "goalTotalOdds": "3+50",
+    "bodyOdds": "-55",
+    "goalTotalOdds": "3+30",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဘော်တန်",
-   "bodyOdds": "-50",
-   "goalTotalOdds": "3+50",
+   "bodyOdds": "-55",
+   "goalTotalOdds": "3+30",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "2-1",
@@ -2464,18 +2464,18 @@
      "homePrice": 1.877,
      "awayPrice": 1.943
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "မစ်ဒယ်ဘရော့",
-    "bodyOdds": "-50",
-    "goalTotalOdds": "3+100",
+    "bodyOdds": "-45",
+    "goalTotalOdds": "3+85",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "မစ်ဒယ်ဘရော့",
-   "bodyOdds": "-50",
-   "goalTotalOdds": "3+100",
+   "bodyOdds": "-45",
+   "goalTotalOdds": "3+85",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "1-1",
@@ -2744,18 +2744,18 @@
      "homePrice": 1.862,
      "awayPrice": 1.961
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ဘာမင်ဂမ်",
-    "bodyOdds": "-50",
-    "goalTotalOdds": "3+100",
+    "bodyOdds": "-40",
+    "goalTotalOdds": "3+90",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဘာမင်ဂမ်",
-   "bodyOdds": "-50",
-   "goalTotalOdds": "3+100",
+   "bodyOdds": "-40",
+   "goalTotalOdds": "3+90",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "1-2",
@@ -3023,17 +3023,17 @@
      "homePrice": 1.847,
      "awayPrice": 1.97
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ကာဒစ်",
-    "bodyOdds": "-50",
+    "bodyOdds": "-65",
     "goalTotalOdds": "3-50",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ကာဒစ်",
-   "bodyOdds": "-50",
+   "bodyOdds": "-65",
    "goalTotalOdds": "3-50",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
@@ -3314,18 +3314,18 @@
      "homePrice": 1.826,
      "awayPrice": 2.0
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ဆောက်သမ်တန်",
-    "bodyOdds": "1+100",
-    "goalTotalOdds": "3+100",
+    "bodyOdds": "-80",
+    "goalTotalOdds": "3+75",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဆောက်သမ်တန်",
-   "bodyOdds": "1+100",
-   "goalTotalOdds": "3+100",
+   "bodyOdds": "-80",
+   "goalTotalOdds": "3+75",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "1-2",
@@ -3593,18 +3593,18 @@
      "homePrice": 1.819,
      "awayPrice": 2.0
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ဝက်ဘရွန်း",
-    "bodyOdds": "1+100",
-    "goalTotalOdds": "3+100",
+    "bodyOdds": "-80",
+    "goalTotalOdds": "2-90",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဝက်ဘရွန်း",
-   "bodyOdds": "1+100",
-   "goalTotalOdds": "3+100",
+   "bodyOdds": "-80",
+   "goalTotalOdds": "2-90",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "0-1",
@@ -3872,18 +3872,18 @@
      "homePrice": 1.869,
      "awayPrice": 1.952
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ပို့စ်မောက်",
-    "bodyOdds": "1+100",
-    "goalTotalOdds": "3+100",
+    "bodyOdds": "1+90",
+    "goalTotalOdds": "2-85",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ပို့စ်မောက်",
-   "bodyOdds": "1+100",
-   "goalTotalOdds": "3+100",
+   "bodyOdds": "1+90",
+   "goalTotalOdds": "2-85",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "1-1",
@@ -4151,18 +4151,18 @@
      "homePrice": 2.03,
      "awayPrice": 1.8
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ဒါဘီ",
-    "bodyOdds": "ဒဲ့",
-    "goalTotalOdds": "3+100",
+    "bodyOdds": "-15",
+    "goalTotalOdds": "2-100",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဒါဘီ",
-   "bodyOdds": "ဒဲ့",
-   "goalTotalOdds": "3+100",
+   "bodyOdds": "-15",
+   "goalTotalOdds": "2-100",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "0-1",
@@ -4430,18 +4430,18 @@
      "homePrice": 2.0,
      "awayPrice": 1.826
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ကျူပီအာ",
-    "bodyOdds": "1+50",
-    "goalTotalOdds": "3+100",
+    "bodyOdds": "1+65",
+    "goalTotalOdds": "3+75",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ကျူပီအာ",
-   "bodyOdds": "1+50",
-   "goalTotalOdds": "3+100",
+   "bodyOdds": "1+65",
+   "goalTotalOdds": "3+75",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "2-1",
@@ -4709,18 +4709,18 @@
      "homePrice": 1.793,
      "awayPrice": 2.04
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "စတုတ်စီးတီး",
-    "bodyOdds": "ဒဲ့",
-    "goalTotalOdds": "2=",
+    "bodyOdds": "-15",
+    "goalTotalOdds": "2-15",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "စတုတ်စီးတီး",
-   "bodyOdds": "ဒဲ့",
-   "goalTotalOdds": "2=",
+   "bodyOdds": "-15",
+   "goalTotalOdds": "2-15",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "2-1",
@@ -4989,18 +4989,18 @@
      "homePrice": 1.943,
      "awayPrice": 1.877
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ဝက်စ်ဟမ်း",
-    "bodyOdds": "1+50",
-    "goalTotalOdds": "3+50",
+    "bodyOdds": "1+55",
+    "goalTotalOdds": "3+30",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဝက်စ်ဟမ်း",
-   "bodyOdds": "1+50",
-   "goalTotalOdds": "3+50",
+   "bodyOdds": "1+55",
+   "goalTotalOdds": "3+30",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "2-1",
@@ -5269,18 +5269,18 @@
      "homePrice": 1.833,
      "awayPrice": 1.99
     },
-    "format": "Myanmar settlement line only; no decimal payout conversion"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
    },
    "myanmarOdds": {
     "upperTeam": "ဝုဗ်",
-    "bodyOdds": "1=",
-    "goalTotalOdds": "3+50",
+    "bodyOdds": "1-15",
+    "goalTotalOdds": "3+40",
     "currentBodyOdds": "",
     "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဝုဗ်",
-   "bodyOdds": "1=",
-   "goalTotalOdds": "3+50",
+   "bodyOdds": "1-15",
+   "goalTotalOdds": "3+40",
    "currentBodyOdds": "",
    "currentGoalTotalOdds": "",
    "internetPrediction": "2-1",
