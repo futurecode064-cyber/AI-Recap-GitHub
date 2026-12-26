@@ -3,7 +3,7 @@
  "published": true,
  "matchDateTimezone": "Asia/Yangon",
  "sourceRows": 19,
- "currentPricesAvailable": false,
+ "currentPricesAvailable": true,
  "marketFormat": "myanmar-line",
  "matches": [
   {
@@ -203,20 +203,31 @@
      "homePrice": 1.952,
      "awayPrice": 1.862
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": -0.25,
+     "homePrice": 1.869,
+     "awayPrice": 2.06,
+     "goals": 2.75,
+     "overPrice": 2.02,
+     "underPrice": 1.869,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/premier-league.json",
+     "key": "2026-12-26-aston-villa-vs-leeds-united"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "အေဗီလာ",
     "bodyOdds": "-40",
     "goalTotalOdds": "3+95",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-65",
+    "currentGoalTotalOdds": "3+65"
    },
    "upperTeam": "အေဗီလာ",
    "bodyOdds": "-40",
    "goalTotalOdds": "3+95",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-65",
+   "currentGoalTotalOdds": "3+65",
    "internetPrediction": "1-1",
    "tipPredictions": {
     "vipInternet": {
@@ -484,20 +495,31 @@
      "homePrice": 1.97,
      "awayPrice": 1.854
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": -0.5,
+     "homePrice": 1.98,
+     "awayPrice": 1.943,
+     "goals": 2.5,
+     "overPrice": 2.07,
+     "underPrice": 1.826,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/premier-league.json",
+     "key": "2026-12-26-everton-vs-sunderland"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "အဲဗာတန်",
     "bodyOdds": "-90",
     "goalTotalOdds": "2-45",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-95",
+    "currentGoalTotalOdds": "2-75"
    },
    "upperTeam": "အဲဗာတန်",
    "bodyOdds": "-90",
    "goalTotalOdds": "2-45",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-95",
+   "currentGoalTotalOdds": "2-75",
    "internetPrediction": "1-0",
    "tipPredictions": {
     "vipInternet": {
@@ -765,20 +787,31 @@
      "homePrice": 1.99,
      "awayPrice": 1.833
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": 0.75,
+     "homePrice": 1.84,
+     "awayPrice": 2.08,
+     "goals": 2.5,
+     "overPrice": 1.847,
+     "underPrice": 2.05,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/premier-league.json",
+     "key": "2026-12-26-fulham-vs-brighton-hove-albion"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ဘရိုက်တန်",
     "bodyOdds": "-65",
     "goalTotalOdds": "3+65",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "1+75",
+    "currentGoalTotalOdds": "3+75"
    },
    "upperTeam": "ဘရိုက်တန်",
    "bodyOdds": "-65",
    "goalTotalOdds": "3+65",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "1+75",
+   "currentGoalTotalOdds": "3+75",
    "internetPrediction": "0-2",
    "tipPredictions": {
     "vipInternet": {
@@ -1059,20 +1092,31 @@
      "homePrice": 2.02,
      "awayPrice": 1.813
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": 0.75,
+     "homePrice": 1.98,
+     "awayPrice": 1.943,
+     "goals": 3.0,
+     "overPrice": 1.925,
+     "underPrice": 1.98,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/premier-league.json",
+     "key": "2026-12-26-ipswich-town-vs-brentford"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ဘရန့်ဖို့ဒ်",
     "bodyOdds": "1+75",
     "goalTotalOdds": "3+25",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "1+45",
+    "currentGoalTotalOdds": "3-5"
    },
    "upperTeam": "ဘရန့်ဖို့ဒ်",
    "bodyOdds": "1+75",
    "goalTotalOdds": "3+25",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "1+45",
+   "currentGoalTotalOdds": "3-5",
    "internetPrediction": "1-2",
    "tipPredictions": {
     "vipInternet": {
@@ -1340,20 +1384,31 @@
      "homePrice": 1.854,
      "awayPrice": 1.961
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": -0.25,
+     "homePrice": 2.0,
+     "awayPrice": 1.917,
+     "goals": 2.75,
+     "overPrice": 1.952,
+     "underPrice": 1.952,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/premier-league.json",
+     "key": "2026-12-26-tottenham-hotspur-vs-afc-bournemouth"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "စပါး",
     "bodyOdds": "-60",
     "goalTotalOdds": "3+65",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-40",
+    "currentGoalTotalOdds": "3+50"
    },
    "upperTeam": "စပါး",
    "bodyOdds": "-60",
    "goalTotalOdds": "3+65",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-40",
+   "currentGoalTotalOdds": "3+50",
    "internetPrediction": "2-2",
    "tipPredictions": {
     "vipInternet": {
@@ -1621,20 +1676,31 @@
      "homePrice": 1.961,
      "awayPrice": 1.862
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": 1.25,
+     "homePrice": 1.934,
+     "awayPrice": 1.99,
+     "goals": 3.25,
+     "overPrice": 1.862,
+     "underPrice": 2.05,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/premier-league.json",
+     "key": "2026-12-26-hull-city-vs-liverpool"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "လီဗာပူးလ်",
     "bodyOdds": "1-10",
     "goalTotalOdds": "3+15",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "1-45",
+    "currentGoalTotalOdds": "3-70"
    },
    "upperTeam": "လီဗာပူးလ်",
    "bodyOdds": "1-10",
    "goalTotalOdds": "3+15",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "1-45",
+   "currentGoalTotalOdds": "3-70",
    "internetPrediction": "1-2",
    "tipPredictions": {
     "vipInternet": {
@@ -1903,20 +1969,31 @@
      "homePrice": 1.826,
      "awayPrice": 1.98
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": 0.5,
+     "homePrice": 1.877,
+     "awayPrice": 2.06,
+     "goals": 3.0,
+     "overPrice": 1.892,
+     "underPrice": 2.02,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/premier-league.json",
+     "key": "2026-12-26-newcastle-united-vs-manchester-city"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "မန်စီးတီး",
     "bodyOdds": "1+65",
     "goalTotalOdds": "3-20",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-80",
+    "currentGoalTotalOdds": "3-10"
    },
    "upperTeam": "မန်စီးတီး",
    "bodyOdds": "1+65",
    "goalTotalOdds": "3-20",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-80",
+   "currentGoalTotalOdds": "3-10",
    "internetPrediction": "2-2",
    "tipPredictions": {
     "vipInternet": {
@@ -2184,20 +2261,31 @@
      "homePrice": 1.869,
      "awayPrice": 1.943
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": -0.25,
+     "homePrice": 2.06,
+     "awayPrice": 1.854,
+     "goals": 3.0,
+     "overPrice": 1.98,
+     "underPrice": 1.909,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-bolton-wanderers-vs-burnley"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ဘော်တန်",
     "bodyOdds": "-55",
     "goalTotalOdds": "3+30",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-30",
+    "currentGoalTotalOdds": "3+5"
    },
    "upperTeam": "ဘော်တန်",
    "bodyOdds": "-55",
    "goalTotalOdds": "3+30",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-30",
+   "currentGoalTotalOdds": "3+5",
    "internetPrediction": "2-1",
    "tipPredictions": {
     "vipInternet": {
@@ -2464,20 +2552,31 @@
      "homePrice": 1.877,
      "awayPrice": 1.943
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": 0.25,
+     "homePrice": 2.01,
+     "awayPrice": 1.9,
+     "goals": 2.5,
+     "overPrice": 1.961,
+     "underPrice": 1.925,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-sheffield-united-vs-middlesbrough"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "မစ်ဒယ်ဘရော့",
     "bodyOdds": "-45",
     "goalTotalOdds": "3+85",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-60",
+    "currentGoalTotalOdds": "2-95"
    },
    "upperTeam": "မစ်ဒယ်ဘရော့",
    "bodyOdds": "-45",
    "goalTotalOdds": "3+85",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-60",
+   "currentGoalTotalOdds": "2-95",
    "internetPrediction": "1-1",
    "tipPredictions": {
     "vipInternet": {
@@ -2744,20 +2843,31 @@
      "homePrice": 1.862,
      "awayPrice": 1.961
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": 0.25,
+     "homePrice": 2.05,
+     "awayPrice": 1.862,
+     "goals": 2.5,
+     "overPrice": 1.943,
+     "underPrice": 1.943,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-blackburn-rovers-vs-birmingham-city"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ဘာမင်ဂမ်",
     "bodyOdds": "-40",
     "goalTotalOdds": "3+90",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-65",
+    "currentGoalTotalOdds": "2-100"
    },
    "upperTeam": "ဘာမင်ဂမ်",
    "bodyOdds": "-40",
    "goalTotalOdds": "3+90",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-65",
+   "currentGoalTotalOdds": "2-100",
    "internetPrediction": "1-2",
    "tipPredictions": {
     "vipInternet": {
@@ -3023,20 +3133,31 @@
      "homePrice": 1.847,
      "awayPrice": 1.97
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": -0.5,
+     "homePrice": 2.01,
+     "awayPrice": 1.892,
+     "goals": 3.25,
+     "overPrice": 1.847,
+     "underPrice": 2.05,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-cardiff-city-vs-millwall"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ကာဒစ်",
     "bodyOdds": "-65",
     "goalTotalOdds": "3-50",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-85",
+    "currentGoalTotalOdds": "3-70"
    },
    "upperTeam": "ကာဒစ်",
    "bodyOdds": "-65",
    "goalTotalOdds": "3-50",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-85",
+   "currentGoalTotalOdds": "3-70",
    "internetPrediction": "3-1",
    "tipPredictions": {
     "vipInternet": {
@@ -3314,20 +3435,31 @@
      "homePrice": 1.826,
      "awayPrice": 2.0
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": 0.5,
+     "homePrice": 1.98,
+     "awayPrice": 1.925,
+     "goals": 3.0,
+     "overPrice": 2.05,
+     "underPrice": 1.847,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-charlton-athletic-vs-southampton"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ဆောက်သမ်တန်",
     "bodyOdds": "-80",
     "goalTotalOdds": "3+75",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "1+95",
+    "currentGoalTotalOdds": "3+20"
    },
    "upperTeam": "ဆောက်သမ်တန်",
    "bodyOdds": "-80",
    "goalTotalOdds": "3+75",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "1+95",
+   "currentGoalTotalOdds": "3+20",
    "internetPrediction": "1-2",
    "tipPredictions": {
     "vipInternet": {
@@ -3593,20 +3725,31 @@
      "homePrice": 1.819,
      "awayPrice": 2.0
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": 0.5,
+     "homePrice": 1.877,
+     "awayPrice": 2.03,
+     "goals": 2.25,
+     "overPrice": 2.06,
+     "underPrice": 1.833,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-lincoln-city-vs-west-bromwich-albion"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ဝက်ဘရွန်း",
     "bodyOdds": "-80",
     "goalTotalOdds": "2-90",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-85",
+    "currentGoalTotalOdds": "2-30"
    },
    "upperTeam": "ဝက်ဘရွန်း",
    "bodyOdds": "-80",
    "goalTotalOdds": "2-90",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-85",
+   "currentGoalTotalOdds": "2-30",
    "internetPrediction": "0-1",
    "tipPredictions": {
     "vipInternet": {
@@ -3872,20 +4015,31 @@
      "homePrice": 1.869,
      "awayPrice": 1.952
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": -0.5,
+     "homePrice": 1.952,
+     "awayPrice": 1.952,
+     "goals": 2.5,
+     "overPrice": 2.08,
+     "underPrice": 1.819,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-portsmouth-vs-watford"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ပို့စ်မောက်",
     "bodyOdds": "1+90",
     "goalTotalOdds": "2-85",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-100",
+    "currentGoalTotalOdds": "2-75"
    },
    "upperTeam": "ပို့စ်မောက်",
    "bodyOdds": "1+90",
    "goalTotalOdds": "2-85",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-100",
+   "currentGoalTotalOdds": "2-75",
    "internetPrediction": "1-1",
    "tipPredictions": {
     "vipInternet": {
@@ -4151,20 +4305,33 @@
      "homePrice": 2.03,
      "awayPrice": 1.8
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": 0.0,
+     "homePrice": 1.934,
+     "awayPrice": 1.97,
+     "goals": 2.5,
+     "overPrice": 2.07,
+     "underPrice": 1.833,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-preston-north-end-vs-derby-county",
+     "oppositeTeam": "ပရက်စ်တန်",
+     "oppositeLine": "-5"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ဒါဘီ",
     "bodyOdds": "-15",
     "goalTotalOdds": "2-100",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "0+5",
+    "currentGoalTotalOdds": "2-75"
    },
    "upperTeam": "ဒါဘီ",
    "bodyOdds": "-15",
    "goalTotalOdds": "2-100",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "0+5",
+   "currentGoalTotalOdds": "2-75",
    "internetPrediction": "0-1",
    "tipPredictions": {
     "vipInternet": {
@@ -4430,20 +4597,31 @@
      "homePrice": 2.0,
      "awayPrice": 1.826
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": -0.75,
+     "homePrice": 1.854,
+     "awayPrice": 2.06,
+     "goals": 2.75,
+     "overPrice": 1.952,
+     "underPrice": 1.934,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-queens-park-rangers-vs-bristol-city"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ကျူပီအာ",
     "bodyOdds": "1+65",
     "goalTotalOdds": "3+75",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "1+30",
+    "currentGoalTotalOdds": "3+50"
    },
    "upperTeam": "ကျူပီအာ",
    "bodyOdds": "1+65",
    "goalTotalOdds": "3+75",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "1+30",
+   "currentGoalTotalOdds": "3+50",
    "internetPrediction": "2-1",
    "tipPredictions": {
     "vipInternet": {
@@ -4709,20 +4887,31 @@
      "homePrice": 1.793,
      "awayPrice": 2.04
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": -0.25,
+     "homePrice": 1.892,
+     "awayPrice": 2.02,
+     "goals": 2.0,
+     "overPrice": 1.892,
+     "underPrice": 1.99,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-stoke-city-vs-wrexham"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "စတုတ်စီးတီး",
     "bodyOdds": "-15",
     "goalTotalOdds": "2-15",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "-60",
+    "currentGoalTotalOdds": "2-5"
    },
    "upperTeam": "စတုတ်စီးတီး",
    "bodyOdds": "-15",
    "goalTotalOdds": "2-15",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "-60",
+   "currentGoalTotalOdds": "2-5",
    "internetPrediction": "2-1",
    "tipPredictions": {
     "vipInternet": {
@@ -4989,20 +5178,31 @@
      "homePrice": 1.943,
      "awayPrice": 1.877
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": -0.75,
+     "homePrice": 1.943,
+     "awayPrice": 1.961,
+     "goals": 2.75,
+     "overPrice": 1.847,
+     "underPrice": 2.05,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-west-ham-united-vs-norwich-city"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ဝက်စ်ဟမ်း",
     "bodyOdds": "1+55",
     "goalTotalOdds": "3+30",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "1+50",
+    "currentGoalTotalOdds": "3+30"
    },
    "upperTeam": "ဝက်စ်ဟမ်း",
    "bodyOdds": "1+55",
    "goalTotalOdds": "3+30",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "1+50",
+   "currentGoalTotalOdds": "3+30",
    "internetPrediction": "2-1",
    "tipPredictions": {
     "vipInternet": {
@@ -5269,20 +5469,31 @@
      "homePrice": 1.833,
      "awayPrice": 1.99
     },
-    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5"
+    "format": "Myanmar line from margin-normalized opening prices, Poisson total and Skellam margin, nearest 5",
+    "current": {
+     "homeHandicap": -1.0,
+     "homePrice": 2.0,
+     "awayPrice": 1.909,
+     "goals": 3.0,
+     "overPrice": 2.04,
+     "underPrice": 1.854,
+     "asOfUtc": "2026-12-26T08:36:49+00:00",
+     "url": "https://live.oddshistory.io/live/championship.json",
+     "key": "2026-12-26-wolverhampton-wanderers-vs-swansea-city"
+    }
    },
    "myanmarOdds": {
     "upperTeam": "ဝုဗ်",
     "bodyOdds": "1-15",
     "goalTotalOdds": "3+40",
-    "currentBodyOdds": "",
-    "currentGoalTotalOdds": ""
+    "currentBodyOdds": "1+10",
+    "currentGoalTotalOdds": "3+15"
    },
    "upperTeam": "ဝုဗ်",
    "bodyOdds": "1-15",
    "goalTotalOdds": "3+40",
-   "currentBodyOdds": "",
-   "currentGoalTotalOdds": "",
+   "currentBodyOdds": "1+10",
+   "currentGoalTotalOdds": "3+15",
    "internetPrediction": "2-1",
    "tipPredictions": {
     "vipInternet": {
@@ -5352,5 +5563,6 @@
    "underOdds": 1.952,
    "totalGoalsLine": 2.75
   }
- ]
+ ],
+ "currentPriceSource": "Pinnacle via OddsHistory, converted Myanmar estimates using the opening model. Signs relative to original upperTeam. Not local bookmaker quotes."
 }
