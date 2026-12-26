@@ -3,8 +3,8 @@
  "published": true,
  "matchDateTimezone": "Asia/Yangon",
  "sourceRows": 19,
- "currentPricesAvailable": true,
- "marketFormat": "line-decimal",
+ "currentPricesAvailable": false,
+ "marketFormat": "myanmar-line",
  "matches": [
   {
    "fixtureId": "fc-20261226-01",
@@ -23,8 +23,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878737/leeds-united-aston-villa",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-aston-villa-vs-leeds-united",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401878737/leeds-united-aston-villa",
@@ -192,39 +192,31 @@
     }
    ],
    "awayForm": "WDWLW",
-   "homeOdds": 2.15,
-   "drawOdds": 3.5,
-   "awayOdds": 3.35,
-   "marketFormat": "line-decimal",
+   "homeOdds": 2.26,
+   "drawOdds": 3.43,
+   "awayOdds": 3.09,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@2.10",
-     "goals": "2.5@1.83",
-     "side": "home",
-     "under": 1.87,
-     "other": 1.59
+     "homeHandicap": -0.25,
+     "goals": 2.5,
+     "homePrice": 1.952,
+     "awayPrice": 1.862
     },
-    "latest": {
-     "body": "0.5@2.05",
-     "goals": "2.5@1.83",
-     "side": "home",
-     "under": 1.95,
-     "other": 1.69
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "အေဗီလာ",
-    "bodyOdds": "0.5@2.10",
-    "goalTotalOdds": "2.5@1.83",
-    "currentBodyOdds": "0.5@2.05",
-    "currentGoalTotalOdds": "2.5@1.83"
+    "bodyOdds": "-50",
+    "goalTotalOdds": "3+100",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "အေဗီလာ",
-   "bodyOdds": "0.5@2.10",
-   "goalTotalOdds": "2.5@1.83",
-   "currentBodyOdds": "0.5@2.05",
-   "currentGoalTotalOdds": "2.5@1.83",
+   "bodyOdds": "-50",
+   "goalTotalOdds": "3+100",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "1-1",
    "tipPredictions": {
     "vipInternet": {
@@ -291,8 +283,8 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.83,
-   "underOdds": 1.95,
+   "overOdds": 1.877,
+   "underOdds": 1.925,
    "totalGoalsLine": 2.5
   },
   {
@@ -312,8 +304,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879197/sunderland-everton",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-everton-vs-sunderland",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401879197/sunderland-everton",
@@ -481,39 +473,31 @@
     }
    ],
    "awayForm": "DLDLW",
-   "homeOdds": 1.91,
-   "drawOdds": 3.4,
-   "awayOdds": 4.3,
-   "marketFormat": "line-decimal",
+   "homeOdds": 1.961,
+   "drawOdds": 3.32,
+   "awayOdds": 4.01,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.83",
-     "goals": "2.5@2.05",
-     "side": "home",
-     "under": 1.69,
-     "other": 1.77
+     "homeHandicap": -0.5,
+     "goals": 2.25,
+     "homePrice": 1.97,
+     "awayPrice": 1.854
     },
-    "latest": {
-     "body": "0.5@1.83",
-     "goals": "2.5@2.15",
-     "side": "home",
-     "under": 1.71,
-     "other": 1.87
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "အဲဗာတန်",
-    "bodyOdds": "0.5@1.83",
-    "goalTotalOdds": "2.5@2.05",
-    "currentBodyOdds": "0.5@1.83",
-    "currentGoalTotalOdds": "2.5@2.15"
+    "bodyOdds": "1+100",
+    "goalTotalOdds": "2-50",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "အဲဗာတန်",
-   "bodyOdds": "0.5@1.83",
-   "goalTotalOdds": "2.5@2.05",
-   "currentBodyOdds": "0.5@1.83",
-   "currentGoalTotalOdds": "2.5@2.15",
+   "bodyOdds": "1+100",
+   "goalTotalOdds": "2-50",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "1-0",
    "tipPredictions": {
     "vipInternet": {
@@ -580,9 +564,9 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 2.15,
-   "underOdds": 1.71,
-   "totalGoalsLine": 2.5
+   "overOdds": 1.934,
+   "underOdds": 1.869,
+   "totalGoalsLine": 2.25
   },
   {
    "fixtureId": "fc-20261226-03",
@@ -601,8 +585,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878734/brighton-hove-albion-fulham",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-fulham-vs-brighton-hove-albion",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401878734/brighton-hove-albion-fulham",
@@ -770,39 +754,31 @@
     }
    ],
    "awayForm": "WDWDD",
-   "homeOdds": 4.2,
-   "drawOdds": 3.75,
-   "awayOdds": 1.87,
-   "marketFormat": "line-decimal",
+   "homeOdds": 3.35,
+   "drawOdds": 3.48,
+   "awayOdds": 2.12,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.83",
-     "goals": "2.5@1.71",
-     "side": "away",
-     "under": 2.0,
-     "other": 1.77
+     "homeHandicap": 0.25,
+     "goals": 2.75,
+     "homePrice": 1.99,
+     "awayPrice": 1.833
     },
-    "latest": {
-     "body": "0.5@1.77",
-     "goals": "2.5@1.83",
-     "side": "away",
-     "under": 2.0,
-     "other": 1.91
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ဘရိုက်တန်",
-    "bodyOdds": "0.5@1.83",
-    "goalTotalOdds": "2.5@1.71",
-    "currentBodyOdds": "0.5@1.77",
-    "currentGoalTotalOdds": "2.5@1.83"
+    "bodyOdds": "-50",
+    "goalTotalOdds": "3+50",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဘရိုက်တန်",
-   "bodyOdds": "0.5@1.83",
-   "goalTotalOdds": "2.5@1.71",
-   "currentBodyOdds": "0.5@1.77",
-   "currentGoalTotalOdds": "2.5@1.83",
+   "bodyOdds": "-50",
+   "goalTotalOdds": "3+50",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "0-2",
    "tipPredictions": {
     "vipInternet": {
@@ -882,9 +858,9 @@
     "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
     "https://footballpredictions.com/footballpredictions/premierleaguepredictions/"
    ],
-   "overOdds": 1.83,
-   "underOdds": 2.0,
-   "totalGoalsLine": 2.5
+   "overOdds": 1.97,
+   "underOdds": 1.84,
+   "totalGoalsLine": 2.75
   },
   {
    "fixtureId": "fc-20261226-04",
@@ -903,8 +879,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879196/brentford-ipswich-town",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-ipswich-town-vs-brentford",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401879196/brentford-ipswich-town",
@@ -1072,39 +1048,31 @@
     }
    ],
    "awayForm": "LWDDW",
-   "homeOdds": 4.7,
-   "drawOdds": 4.3,
-   "awayOdds": 1.67,
-   "marketFormat": "line-decimal",
+   "homeOdds": 3.87,
+   "drawOdds": 4.0,
+   "awayOdds": 1.806,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.71",
-     "goals": "2.5@1.61",
-     "side": "away",
-     "under": 2.2,
-     "other": 1.91
+     "homeHandicap": 0.5,
+     "goals": 2.75,
+     "homePrice": 2.02,
+     "awayPrice": 1.813
     },
-    "latest": {
-     "body": "0.5@1.61",
-     "goals": "2.5@1.59",
-     "side": "away",
-     "under": 2.35,
-     "other": 2.2
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ဘရန့်ဖို့ဒ်",
-    "bodyOdds": "0.5@1.71",
-    "goalTotalOdds": "2.5@1.61",
-    "currentBodyOdds": "0.5@1.61",
-    "currentGoalTotalOdds": "2.5@1.59"
+    "bodyOdds": "1+100",
+    "goalTotalOdds": "3+50",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဘရန့်ဖို့ဒ်",
-   "bodyOdds": "0.5@1.71",
-   "goalTotalOdds": "2.5@1.61",
-   "currentBodyOdds": "0.5@1.61",
-   "currentGoalTotalOdds": "2.5@1.59",
+   "bodyOdds": "1+100",
+   "goalTotalOdds": "3+50",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "1-2",
    "tipPredictions": {
     "vipInternet": {
@@ -1171,9 +1139,9 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.59,
-   "underOdds": 2.35,
-   "totalGoalsLine": 2.5
+   "overOdds": 1.8,
+   "underOdds": 2.02,
+   "totalGoalsLine": 2.75
   },
   {
    "fixtureId": "fc-20261226-05",
@@ -1192,8 +1160,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878731/afc-bournemouth-tottenham-hotspur",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-tottenham-hotspur-vs-afc-bournemouth",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401878731/afc-bournemouth-tottenham-hotspur",
@@ -1361,39 +1329,31 @@
     }
    ],
    "awayForm": "DLLLL",
-   "homeOdds": 2.25,
-   "drawOdds": 3.5,
-   "awayOdds": 3.2,
-   "marketFormat": "line-decimal",
+   "homeOdds": 2.14,
+   "drawOdds": 3.51,
+   "awayOdds": 3.28,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.95",
-     "goals": "2.5@1.80",
-     "side": "home",
-     "under": 1.95,
-     "other": 1.67
+     "homeHandicap": -0.25,
+     "goals": 2.75,
+     "homePrice": 1.854,
+     "awayPrice": 1.961
     },
-    "latest": {
-     "body": "0.5@2.15",
-     "goals": "2.5@1.74",
-     "side": "home",
-     "under": 2.1,
-     "other": 1.65
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "စပါး",
-    "bodyOdds": "0.5@1.95",
-    "goalTotalOdds": "2.5@1.80",
-    "currentBodyOdds": "0.5@2.15",
-    "currentGoalTotalOdds": "2.5@1.74"
+    "bodyOdds": "-50",
+    "goalTotalOdds": "3+50",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "စပါး",
-   "bodyOdds": "0.5@1.95",
-   "goalTotalOdds": "2.5@1.80",
-   "currentBodyOdds": "0.5@2.15",
-   "currentGoalTotalOdds": "2.5@1.74",
+   "bodyOdds": "-50",
+   "goalTotalOdds": "3+50",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "2-2",
    "tipPredictions": {
     "vipInternet": {
@@ -1460,9 +1420,9 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.74,
-   "underOdds": 2.1,
-   "totalGoalsLine": 2.5
+   "overOdds": 1.97,
+   "underOdds": 1.84,
+   "totalGoalsLine": 2.75
   },
   {
    "fixtureId": "fc-20261226-06",
@@ -1481,8 +1441,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878733/liverpool-hull-city",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-hull-city-vs-liverpool",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401878733/liverpool-hull-city",
@@ -1650,39 +1610,31 @@
     }
    ],
    "awayForm": "WWDLL",
-   "homeOdds": 6.0,
-   "drawOdds": 4.8,
-   "awayOdds": 1.48,
-   "marketFormat": "line-decimal",
+   "homeOdds": 5.53,
+   "drawOdds": 4.46,
+   "awayOdds": 1.515,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "1.5@2.25",
-     "goals": "2.5@1.57",
-     "side": "away",
-     "under": 2.3,
-     "other": 1.53
+     "homeHandicap": 1.0,
+     "goals": 3.0,
+     "homePrice": 1.961,
+     "awayPrice": 1.862
     },
-    "latest": {
-     "body": "1.5@2.20",
-     "goals": "3.5@2.20",
-     "side": "away",
-     "under": 1.67,
-     "other": 1.61
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "လီဗာပူးလ်",
-    "bodyOdds": "1.5@2.25",
-    "goalTotalOdds": "2.5@1.57",
-    "currentBodyOdds": "1.5@2.20",
-    "currentGoalTotalOdds": "3.5@2.20"
+    "bodyOdds": "1=",
+    "goalTotalOdds": "3=",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "လီဗာပူးလ်",
-   "bodyOdds": "1.5@2.25",
-   "goalTotalOdds": "2.5@1.57",
-   "currentBodyOdds": "1.5@2.20",
-   "currentGoalTotalOdds": "3.5@2.20",
+   "bodyOdds": "1=",
+   "goalTotalOdds": "3=",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "1-2",
    "tipPredictions": {
     "vipInternet": {
@@ -1749,9 +1701,9 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 2.2,
-   "underOdds": 1.67,
-   "totalGoalsLine": 3.5
+   "overOdds": 2.0,
+   "underOdds": 1.813,
+   "totalGoalsLine": 3.0
   },
   {
    "fixtureId": "fc-20261226-07",
@@ -1770,8 +1722,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-newcastle-united-vs-manchester-city",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united",
@@ -1940,39 +1892,31 @@
     }
    ],
    "awayForm": "WWDLD",
-   "homeOdds": 3.65,
-   "drawOdds": 4.0,
-   "awayOdds": 1.91,
-   "marketFormat": "line-decimal",
+   "homeOdds": 4.03,
+   "drawOdds": 4.03,
+   "awayOdds": 1.769,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.71",
-     "goals": "3.5@2.25",
-     "side": "away",
-     "under": 1.59,
-     "other": 1.91
+     "homeHandicap": 0.75,
+     "goals": 3.0,
+     "homePrice": 1.826,
+     "awayPrice": 1.98
     },
-    "latest": {
-     "body": "0.5@1.83",
-     "goals": "3.5@2.30",
-     "side": "away",
-     "under": 1.61,
-     "other": 1.87
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "မန်စီးတီး",
-    "bodyOdds": "0.5@1.71",
-    "goalTotalOdds": "3.5@2.25",
-    "currentBodyOdds": "0.5@1.83",
-    "currentGoalTotalOdds": "3.5@2.30"
+    "bodyOdds": "1+50",
+    "goalTotalOdds": "3=",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "မန်စီးတီး",
-   "bodyOdds": "0.5@1.71",
-   "goalTotalOdds": "3.5@2.25",
-   "currentBodyOdds": "0.5@1.83",
-   "currentGoalTotalOdds": "3.5@2.30",
+   "bodyOdds": "1+50",
+   "goalTotalOdds": "3=",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "2-2",
    "tipPredictions": {
     "vipInternet": {
@@ -2040,9 +1984,9 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 2.3,
-   "underOdds": 1.61,
-   "totalGoalsLine": 3.5
+   "overOdds": 1.806,
+   "underOdds": 2.009,
+   "totalGoalsLine": 3.0
   },
   {
    "fixtureId": "fc-20261226-08",
@@ -2061,8 +2005,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401880075/burnley-bolton-wanderers",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-bolton-wanderers-vs-burnley",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401880075/burnley-bolton-wanderers",
@@ -2229,39 +2173,31 @@
     }
    ],
    "awayForm": "DLDDW",
-   "homeOdds": 2.35,
-   "drawOdds": 3.75,
-   "awayOdds": 2.8,
-   "marketFormat": "line-decimal",
+   "homeOdds": 2.14,
+   "drawOdds": 3.62,
+   "awayOdds": 3.16,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@2.05",
-     "goals": "2.5@1.61",
-     "side": "home",
-     "under": 2.15,
-     "other": 1.62
+     "homeHandicap": -0.25,
+     "goals": 2.75,
+     "homePrice": 1.869,
+     "awayPrice": 1.943
     },
-    "latest": {
-     "body": "0.5@2.25",
-     "goals": "2.5@1.62",
-     "side": "home",
-     "under": 2.3,
-     "other": 1.57
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ဘော်တန်",
-    "bodyOdds": "0.5@2.05",
-    "goalTotalOdds": "2.5@1.61",
-    "currentBodyOdds": "0.5@2.25",
-    "currentGoalTotalOdds": "2.5@1.62"
+    "bodyOdds": "-50",
+    "goalTotalOdds": "3+50",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဘော်တန်",
-   "bodyOdds": "0.5@2.05",
-   "goalTotalOdds": "2.5@1.61",
-   "currentBodyOdds": "0.5@2.25",
-   "currentGoalTotalOdds": "2.5@1.62",
+   "bodyOdds": "-50",
+   "goalTotalOdds": "3+50",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "2-1",
    "tipPredictions": {
     "vipInternet": {
@@ -2327,9 +2263,9 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.62,
-   "underOdds": 2.3,
-   "totalGoalsLine": 2.5
+   "overOdds": 1.806,
+   "underOdds": 2.0,
+   "totalGoalsLine": 2.75
   },
   {
    "fixtureId": "fc-20261226-09",
@@ -2348,8 +2284,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879681/middlesbrough-sheffield-united",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-sheffield-united-vs-middlesbrough",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401879681/middlesbrough-sheffield-united",
@@ -2517,39 +2453,31 @@
     }
    ],
    "awayForm": "WWWDL",
-   "homeOdds": 3.25,
+   "homeOdds": 3.05,
    "drawOdds": 3.55,
-   "awayOdds": 2.2,
-   "marketFormat": "line-decimal",
+   "awayOdds": 2.23,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@2.05",
-     "goals": "2.5@1.80",
-     "side": "away",
-     "under": 1.91,
-     "other": 1.62
+     "homeHandicap": 0.25,
+     "goals": 2.5,
+     "homePrice": 1.877,
+     "awayPrice": 1.943
     },
-    "latest": {
-     "body": "0.5@2.10",
-     "goals": "2.5@1.87",
-     "side": "away",
-     "under": 1.91,
-     "other": 1.67
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "မစ်ဒယ်ဘရော့",
-    "bodyOdds": "0.5@2.05",
-    "goalTotalOdds": "2.5@1.80",
-    "currentBodyOdds": "0.5@2.10",
-    "currentGoalTotalOdds": "2.5@1.87"
+    "bodyOdds": "-50",
+    "goalTotalOdds": "3+100",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "မစ်ဒယ်ဘရော့",
-   "bodyOdds": "0.5@2.05",
-   "goalTotalOdds": "2.5@1.80",
-   "currentBodyOdds": "0.5@2.10",
-   "currentGoalTotalOdds": "2.5@1.87",
+   "bodyOdds": "-50",
+   "goalTotalOdds": "3+100",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "1-1",
    "tipPredictions": {
     "vipInternet": {
@@ -2616,8 +2544,8 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.87,
-   "underOdds": 1.91,
+   "overOdds": 1.84,
+   "underOdds": 1.961,
    "totalGoalsLine": 2.5
   },
   {
@@ -2637,8 +2565,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401880076/birmingham-city-blackburn-rovers",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-blackburn-rovers-vs-birmingham-city",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401880076/birmingham-city-blackburn-rovers",
@@ -2805,39 +2733,31 @@
     }
    ],
    "awayForm": "LWDLL",
-   "homeOdds": 3.3,
-   "drawOdds": 3.55,
-   "awayOdds": 2.15,
-   "marketFormat": "line-decimal",
+   "homeOdds": 3.09,
+   "drawOdds": 3.41,
+   "awayOdds": 2.27,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.91",
-     "goals": "2.5@1.80",
-     "side": "away",
-     "under": 1.91,
-     "other": 1.71
+     "homeHandicap": 0.25,
+     "goals": 2.5,
+     "homePrice": 1.862,
+     "awayPrice": 1.961
     },
-    "latest": {
-     "body": "0.5@2.05",
-     "goals": "2.5@1.83",
-     "side": "away",
-     "under": 1.95,
-     "other": 1.69
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ဘာမင်ဂမ်",
-    "bodyOdds": "0.5@1.91",
-    "goalTotalOdds": "2.5@1.80",
-    "currentBodyOdds": "0.5@2.05",
-    "currentGoalTotalOdds": "2.5@1.83"
+    "bodyOdds": "-50",
+    "goalTotalOdds": "3+100",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဘာမင်ဂမ်",
-   "bodyOdds": "0.5@1.91",
-   "goalTotalOdds": "2.5@1.80",
-   "currentBodyOdds": "0.5@2.05",
-   "currentGoalTotalOdds": "2.5@1.83",
+   "bodyOdds": "-50",
+   "goalTotalOdds": "3+100",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "1-2",
    "tipPredictions": {
     "vipInternet": {
@@ -2903,8 +2823,8 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.83,
-   "underOdds": 1.95,
+   "overOdds": 1.869,
+   "underOdds": 1.934,
    "totalGoalsLine": 2.5
   },
   {
@@ -2924,8 +2844,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401880074/millwall-cardiff-city",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-cardiff-city-vs-millwall",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401880074/millwall-cardiff-city",
@@ -3092,39 +3012,31 @@
     }
    ],
    "awayForm": "DDDWL",
-   "homeOdds": 2.1,
-   "drawOdds": 4.0,
-   "awayOdds": 3.1,
-   "marketFormat": "line-decimal",
+   "homeOdds": 2.09,
+   "drawOdds": 3.9,
+   "awayOdds": 3.08,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.87",
-     "goals": "3.5@2.05",
-     "side": "home",
-     "under": 1.69,
-     "other": 1.74
+     "homeHandicap": -0.25,
+     "goals": 3.25,
+     "homePrice": 1.847,
+     "awayPrice": 1.97
     },
-    "latest": {
-     "body": "0.5@2.00",
-     "goals": "3.5@2.00",
-     "side": "home",
-     "under": 1.77,
-     "other": 1.71
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ကာဒစ်",
-    "bodyOdds": "0.5@1.87",
-    "goalTotalOdds": "3.5@2.05",
-    "currentBodyOdds": "0.5@2.00",
-    "currentGoalTotalOdds": "3.5@2.00"
+    "bodyOdds": "-50",
+    "goalTotalOdds": "3-50",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ကာဒစ်",
-   "bodyOdds": "0.5@1.87",
-   "goalTotalOdds": "3.5@2.05",
-   "currentBodyOdds": "0.5@2.00",
-   "currentGoalTotalOdds": "3.5@2.00",
+   "bodyOdds": "-50",
+   "goalTotalOdds": "3-50",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "3-1",
    "tipPredictions": {
     "vipInternet": {
@@ -3202,9 +3114,9 @@
     "https://site.api.espn.com/apis/v2/sports/soccer/eng.2/standings",
     "https://footballpredictions.com/footballpredictions/championshippredictions/"
    ],
-   "overOdds": 2.0,
-   "underOdds": 1.77,
-   "totalGoalsLine": 3.5
+   "overOdds": 1.909,
+   "underOdds": 1.892,
+   "totalGoalsLine": 3.25
   },
   {
    "fixtureId": "fc-20261226-12",
@@ -3223,8 +3135,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401880073/southampton-charlton-athletic",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-charlton-athletic-vs-southampton",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401880073/southampton-charlton-athletic",
@@ -3391,39 +3303,31 @@
     }
    ],
    "awayForm": "WLDLW",
-   "homeOdds": 3.8,
-   "drawOdds": 3.85,
-   "awayOdds": 1.91,
-   "marketFormat": "line-decimal",
+   "homeOdds": 3.58,
+   "drawOdds": 3.59,
+   "awayOdds": 1.99,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.87",
-     "goals": "2.5@1.67",
-     "side": "away",
-     "under": 2.05,
-     "other": 1.77
+     "homeHandicap": 0.5,
+     "goals": 2.5,
+     "homePrice": 1.826,
+     "awayPrice": 2.0
     },
-    "latest": {
-     "body": "0.5@1.83",
-     "goals": "2.5@1.62",
-     "side": "away",
-     "under": 2.25,
-     "other": 1.87
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ဆောက်သမ်တန်",
-    "bodyOdds": "0.5@1.87",
-    "goalTotalOdds": "2.5@1.67",
-    "currentBodyOdds": "0.5@1.83",
-    "currentGoalTotalOdds": "2.5@1.62"
+    "bodyOdds": "1+100",
+    "goalTotalOdds": "3+100",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဆောက်သမ်တန်",
-   "bodyOdds": "0.5@1.87",
-   "goalTotalOdds": "2.5@1.67",
-   "currentBodyOdds": "0.5@1.83",
-   "currentGoalTotalOdds": "2.5@1.62",
+   "bodyOdds": "1+100",
+   "goalTotalOdds": "3+100",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "1-2",
    "tipPredictions": {
     "vipInternet": {
@@ -3489,8 +3393,8 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.62,
-   "underOdds": 2.25,
+   "overOdds": 1.806,
+   "underOdds": 2.01,
    "totalGoalsLine": 2.5
   },
   {
@@ -3510,8 +3414,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401880072/west-bromwich-albion-lincoln-city",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-lincoln-city-vs-west-bromwich-albion",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401880072/west-bromwich-albion-lincoln-city",
@@ -3678,39 +3582,31 @@
     }
    ],
    "awayForm": "WLDWW",
-   "homeOdds": 4.0,
-   "drawOdds": 3.45,
-   "awayOdds": 1.95,
-   "marketFormat": "line-decimal",
+   "homeOdds": 3.68,
+   "drawOdds": 3.48,
+   "awayOdds": 2.0,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.87",
-     "goals": "2.5@2.00",
-     "side": "away",
-     "under": 1.74,
-     "other": 1.77
+     "homeHandicap": 0.5,
+     "goals": 2.5,
+     "homePrice": 1.819,
+     "awayPrice": 2.0
     },
-    "latest": {
-     "body": "0.5@1.87",
-     "goals": "2.5@2.20",
-     "side": "away",
-     "under": 1.67,
-     "other": 1.83
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ဝက်ဘရွန်း",
-    "bodyOdds": "0.5@1.87",
-    "goalTotalOdds": "2.5@2.00",
-    "currentBodyOdds": "0.5@1.87",
-    "currentGoalTotalOdds": "2.5@2.20"
+    "bodyOdds": "1+100",
+    "goalTotalOdds": "3+100",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဝက်ဘရွန်း",
-   "bodyOdds": "0.5@1.87",
-   "goalTotalOdds": "2.5@2.00",
-   "currentBodyOdds": "0.5@1.87",
-   "currentGoalTotalOdds": "2.5@2.20",
+   "bodyOdds": "1+100",
+   "goalTotalOdds": "3+100",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "0-1",
    "tipPredictions": {
     "vipInternet": {
@@ -3776,8 +3672,8 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 2.2,
-   "underOdds": 1.67,
+   "overOdds": 1.943,
+   "underOdds": 1.862,
    "totalGoalsLine": 2.5
   },
   {
@@ -3797,8 +3693,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401880071/watford-portsmouth",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-portsmouth-vs-watford",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401880071/watford-portsmouth",
@@ -3965,39 +3861,31 @@
     }
    ],
    "awayForm": "WLDLD",
-   "homeOdds": 1.95,
-   "drawOdds": 3.55,
-   "awayOdds": 4.0,
-   "marketFormat": "line-decimal",
+   "homeOdds": 1.9,
+   "drawOdds": 3.65,
+   "awayOdds": 4.28,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.77",
-     "goals": "2.5@1.95",
-     "side": "home",
-     "under": 1.74,
-     "other": 1.83
+     "homeHandicap": -0.5,
+     "goals": 2.5,
+     "homePrice": 1.869,
+     "awayPrice": 1.952
     },
-    "latest": {
-     "body": "0.5@1.83",
-     "goals": "2.5@2.05",
-     "side": "home",
-     "under": 1.77,
-     "other": 1.83
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ပို့စ်မောက်",
-    "bodyOdds": "0.5@1.77",
-    "goalTotalOdds": "2.5@1.95",
-    "currentBodyOdds": "0.5@1.83",
-    "currentGoalTotalOdds": "2.5@2.05"
+    "bodyOdds": "1+100",
+    "goalTotalOdds": "3+100",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ပို့စ်မောက်",
-   "bodyOdds": "0.5@1.77",
-   "goalTotalOdds": "2.5@1.95",
-   "currentBodyOdds": "0.5@1.83",
-   "currentGoalTotalOdds": "2.5@2.05",
+   "bodyOdds": "1+100",
+   "goalTotalOdds": "3+100",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "1-1",
    "tipPredictions": {
     "vipInternet": {
@@ -4063,8 +3951,8 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 2.05,
-   "underOdds": 1.77,
+   "overOdds": 1.98,
+   "underOdds": 1.826,
    "totalGoalsLine": 2.5
   },
   {
@@ -4084,8 +3972,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401880070/derby-county-preston-north-end",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-preston-north-end-vs-derby-county",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401880070/derby-county-preston-north-end",
@@ -4252,39 +4140,31 @@
     }
    ],
    "awayForm": "DWWDD",
-   "homeOdds": 2.65,
-   "drawOdds": 3.4,
-   "awayOdds": 2.7,
-   "marketFormat": "line-decimal",
+   "homeOdds": 2.8,
+   "drawOdds": 3.37,
+   "awayOdds": 2.48,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@2.25",
-     "goals": "2.5@1.83",
-     "side": "home",
-     "under": 1.83,
-     "other": 1.51
+     "homeHandicap": 0.0,
+     "goals": 2.5,
+     "homePrice": 2.03,
+     "awayPrice": 1.8
     },
-    "latest": {
-     "body": "0.5@2.45",
-     "goals": "2.5@1.91",
-     "side": "home",
-     "under": 1.83,
-     "other": 1.48
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
-    "upperTeam": "ပရက်စ်တန်",
-    "bodyOdds": "0.5@2.25",
-    "goalTotalOdds": "2.5@1.83",
-    "currentBodyOdds": "0.5@2.45",
-    "currentGoalTotalOdds": "2.5@1.91"
+    "upperTeam": "ဒါဘီ",
+    "bodyOdds": "ဒဲ့",
+    "goalTotalOdds": "3+100",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
-   "upperTeam": "ပရက်စ်တန်",
-   "bodyOdds": "0.5@2.25",
-   "goalTotalOdds": "2.5@1.83",
-   "currentBodyOdds": "0.5@2.45",
-   "currentGoalTotalOdds": "2.5@1.91",
+   "upperTeam": "ဒါဘီ",
+   "bodyOdds": "ဒဲ့",
+   "goalTotalOdds": "3+100",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "0-1",
    "tipPredictions": {
     "vipInternet": {
@@ -4350,8 +4230,8 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.91,
-   "underOdds": 1.83,
+   "overOdds": 1.9,
+   "underOdds": 1.9,
    "totalGoalsLine": 2.5
   },
   {
@@ -4371,8 +4251,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401880069/bristol-city-queens-park-rangers",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-queens-park-rangers-vs-bristol-city",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401880069/bristol-city-queens-park-rangers",
@@ -4539,39 +4419,31 @@
     }
    ],
    "awayForm": "LLLLL",
-   "homeOdds": 1.67,
-   "drawOdds": 4.1,
-   "awayOdds": 4.9,
-   "marketFormat": "line-decimal",
+   "homeOdds": 1.769,
+   "drawOdds": 3.77,
+   "awayOdds": 4.33,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.57",
-     "goals": "2.5@1.67",
-     "side": "home",
-     "under": 2.1,
-     "other": 2.15
+     "homeHandicap": -0.75,
+     "goals": 2.5,
+     "homePrice": 2.0,
+     "awayPrice": 1.826
     },
-    "latest": {
-     "body": "0.5@1.59",
-     "goals": "2.5@1.71",
-     "side": "home",
-     "under": 2.1,
-     "other": 2.2
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ကျူပီအာ",
-    "bodyOdds": "0.5@1.57",
-    "goalTotalOdds": "2.5@1.67",
-    "currentBodyOdds": "0.5@1.59",
-    "currentGoalTotalOdds": "2.5@1.71"
+    "bodyOdds": "1+50",
+    "goalTotalOdds": "3+100",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ကျူပီအာ",
-   "bodyOdds": "0.5@1.57",
-   "goalTotalOdds": "2.5@1.67",
-   "currentBodyOdds": "0.5@1.59",
-   "currentGoalTotalOdds": "2.5@1.71",
+   "bodyOdds": "1+50",
+   "goalTotalOdds": "3+100",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "2-1",
    "tipPredictions": {
     "vipInternet": {
@@ -4637,8 +4509,8 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.71,
-   "underOdds": 2.1,
+   "overOdds": 1.8,
+   "underOdds": 2.01,
    "totalGoalsLine": 2.5
   },
   {
@@ -4658,8 +4530,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879680/wrexham-stoke-city",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-stoke-city-vs-wrexham",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401879680/wrexham-stoke-city",
@@ -4826,39 +4698,31 @@
     }
    ],
    "awayForm": "WLWDW",
-   "homeOdds": 2.25,
-   "drawOdds": 3.1,
-   "awayOdds": 3.55,
-   "marketFormat": "line-decimal",
+   "homeOdds": 2.62,
+   "drawOdds": 2.96,
+   "awayOdds": 2.97,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@2.05",
-     "goals": "2.5@2.30",
-     "side": "home",
-     "under": 1.54,
-     "other": 1.62
+     "homeHandicap": 0.0,
+     "goals": 2.0,
+     "homePrice": 1.793,
+     "awayPrice": 2.04
     },
-    "latest": {
-     "body": "0.5@2.15",
-     "goals": "2.5@2.45",
-     "side": "home",
-     "under": 1.54,
-     "other": 1.62
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "စတုတ်စီးတီး",
-    "bodyOdds": "0.5@2.05",
-    "goalTotalOdds": "2.5@2.30",
-    "currentBodyOdds": "0.5@2.15",
-    "currentGoalTotalOdds": "2.5@2.45"
+    "bodyOdds": "ဒဲ့",
+    "goalTotalOdds": "2=",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "စတုတ်စီးတီး",
-   "bodyOdds": "0.5@2.05",
-   "goalTotalOdds": "2.5@2.30",
-   "currentBodyOdds": "0.5@2.15",
-   "currentGoalTotalOdds": "2.5@2.45",
+   "bodyOdds": "ဒဲ့",
+   "goalTotalOdds": "2=",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "2-1",
    "tipPredictions": {
     "vipInternet": {
@@ -4924,9 +4788,9 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 2.45,
-   "underOdds": 1.54,
-   "totalGoalsLine": 2.5
+   "overOdds": 1.787,
+   "underOdds": 2.03,
+   "totalGoalsLine": 2.0
   },
   {
    "fixtureId": "fc-20261226-18",
@@ -4945,8 +4809,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879679/norwich-city-west-ham-united",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-west-ham-united-vs-norwich-city",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401879679/norwich-city-west-ham-united",
@@ -5114,39 +4978,31 @@
     }
    ],
    "awayForm": "WDDDD",
-   "homeOdds": 1.74,
-   "drawOdds": 4.1,
-   "awayOdds": 4.4,
-   "marketFormat": "line-decimal",
+   "homeOdds": 1.729,
+   "drawOdds": 3.92,
+   "awayOdds": 4.35,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "0.5@1.65",
-     "goals": "2.5@1.57",
-     "side": "home",
-     "under": 2.25,
-     "other": 2.0
+     "homeHandicap": -0.75,
+     "goals": 2.75,
+     "homePrice": 1.943,
+     "awayPrice": 1.877
     },
-    "latest": {
-     "body": "0.5@1.67",
-     "goals": "2.5@1.59",
-     "side": "home",
-     "under": 2.35,
-     "other": 2.05
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ဝက်စ်ဟမ်း",
-    "bodyOdds": "0.5@1.65",
-    "goalTotalOdds": "2.5@1.57",
-    "currentBodyOdds": "0.5@1.67",
-    "currentGoalTotalOdds": "2.5@1.59"
+    "bodyOdds": "1+50",
+    "goalTotalOdds": "3+50",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဝက်စ်ဟမ်း",
-   "bodyOdds": "0.5@1.65",
-   "goalTotalOdds": "2.5@1.57",
-   "currentBodyOdds": "0.5@1.67",
-   "currentGoalTotalOdds": "2.5@1.59",
+   "bodyOdds": "1+50",
+   "goalTotalOdds": "3+50",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "2-1",
    "tipPredictions": {
     "vipInternet": {
@@ -5213,9 +5069,9 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.59,
-   "underOdds": 2.35,
-   "totalGoalsLine": 2.5
+   "overOdds": 1.819,
+   "underOdds": 1.99,
+   "totalGoalsLine": 2.75
   },
   {
    "fixtureId": "fc-20261226-19",
@@ -5234,8 +5090,8 @@
    "status": "scheduled",
    "fixtureSourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879678/swansea-city-wolverhampton-wanderers",
    "eligibleForPreview": true,
-   "oddsSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=200",
-   "oddsProvider": "DraftKings via ESPN",
+   "oddsSourceUrl": "https://oddshistory.io/match/2026-12-26-wolverhampton-wanderers-vs-swansea-city",
+   "oddsProvider": "Pinnacle opening lines",
    "oddsVerifiedDate": "2026-12-26",
    "researchSources": [
     "https://www.espn.com/soccer/match/_/gameId/401879678/swansea-city-wolverhampton-wanderers",
@@ -5402,39 +5258,31 @@
     }
    ],
    "awayForm": "DDLWW",
-   "homeOdds": 1.56,
-   "drawOdds": 4.5,
-   "awayOdds": 5.5,
-   "marketFormat": "line-decimal",
+   "homeOdds": 1.497,
+   "drawOdds": 4.37,
+   "awayOdds": 5.91,
+   "marketFormat": "myanmar-line",
    "marketSnapshot": {
     "open": {
-     "body": "1.5@2.25",
-     "goals": "2.5@1.65",
-     "side": "home",
-     "under": 2.1,
-     "other": 1.51
+     "homeHandicap": -1.0,
+     "goals": 2.75,
+     "homePrice": 1.833,
+     "awayPrice": 1.99
     },
-    "latest": {
-     "body": "0.5@1.51",
-     "goals": "2.5@1.61",
-     "side": "home",
-     "under": 2.3,
-     "other": 2.4
-    },
-    "collectedAt": "2026-12-26T08:14:49+06:30"
+    "format": "Myanmar settlement line only; no decimal payout conversion"
    },
    "myanmarOdds": {
     "upperTeam": "ဝုဗ်",
-    "bodyOdds": "1.5@2.25",
-    "goalTotalOdds": "2.5@1.65",
-    "currentBodyOdds": "0.5@1.51",
-    "currentGoalTotalOdds": "2.5@1.61"
+    "bodyOdds": "1=",
+    "goalTotalOdds": "3+50",
+    "currentBodyOdds": "",
+    "currentGoalTotalOdds": ""
    },
    "upperTeam": "ဝုဗ်",
-   "bodyOdds": "1.5@2.25",
-   "goalTotalOdds": "2.5@1.65",
-   "currentBodyOdds": "0.5@1.51",
-   "currentGoalTotalOdds": "2.5@1.61",
+   "bodyOdds": "1=",
+   "goalTotalOdds": "3+50",
+   "currentBodyOdds": "",
+   "currentGoalTotalOdds": "",
    "internetPrediction": "2-1",
    "tipPredictions": {
     "vipInternet": {
@@ -5500,9 +5348,9 @@
    "researchGaps": [
     "Full squad availability not independently confirmed for every team."
    ],
-   "overOdds": 1.61,
-   "underOdds": 2.3,
-   "totalGoalsLine": 2.5
+   "overOdds": 1.847,
+   "underOdds": 1.952,
+   "totalGoalsLine": 2.75
   }
  ]
 }

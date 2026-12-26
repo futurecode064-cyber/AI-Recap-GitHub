@@ -137,7 +137,7 @@ function brandMobileOdds(matches){
  };
  const quote=(label,value)=>{
   const e=element("div","bmo-quote");
-  const text=String(value??"").trim(),amount=element("strong","",text||"—");
+  const text=String(value??"").trim(),amount=element("strong","",text||(label==="ယခု"&&matches[0]?.marketFormat==="myanmar-line"?"":"—"));
   if(!text)amount.setAttribute("aria-label",label+" မတင်ရသေးပါ");
   append(e,element("span","",label),amount);return e;
  };
@@ -168,8 +168,7 @@ function render(data){
  const root=document.getElementById("oddsList");root.replaceChildren();
  document.getElementById("oddsCount").textContent=String(data.matches.length);
  document.getElementById("oddsDate").textContent=data.reportDate.split("-").reverse().join("/")+" · မူလ (မနက်) / ယခု (နေ့ခင်း၊ ညနေ)";
- if(data.marketFormat==="line-decimal"){
-  document.getElementById("oddsDate").textContent=data.reportDate.split("-").reverse().join("/")+" · မူလ / ယခု";
+ if(data.marketFormat==="myanmar-line"){
   for(const el of document.querySelectorAll(".odds-note,.odds-subtitle,footer .footer-inner > p")){
    if(/မြန်မာကြေး|အိုင်ဘတ်/.test(el.textContent))el.hidden=true;
   }
@@ -240,10 +239,9 @@ function render(data){
 function mergeLatestOdds(morning,update){
  if(!morning||!Array.isArray(morning.matches))throw Error("Missing original odds");
  const validQuote=q=>typeof q==="string"&&/^(?:-\d+|\d+[+-]\d+|\d+=|ဒဲ့)$/.test(q.trim())?q.trim():"";
- const snapshotQuote=q=>morning.marketFormat==="line-decimal"&&typeof q==="string"&&/^\d+(?:\.\d+)?@\d+\.\d{2}$/.test(q)?q:validQuote(q);
  const baseline=morning.matches.map(m=>({...m,
-  currentBodyOdds:snapshotQuote(m.currentBodyOdds),
-  currentGoalTotalOdds:snapshotQuote(m.currentGoalTotalOdds)
+  currentBodyOdds:validQuote(m.currentBodyOdds),
+  currentGoalTotalOdds:validQuote(m.currentGoalTotalOdds)
  }));
  if(!update||update.reportDate!==morning.reportDate||!Array.isArray(update.matches))
   return {...morning,matches:baseline};

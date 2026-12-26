@@ -150,7 +150,7 @@ function renderMyanmarOdds(match){
            (has(gl.under)?"Under "+gl.under:"")].filter(Boolean).join(" · ");
  };
  const section=node("section","myanmar-market");
- section.appendChild(node("h4","myanmar-market-title",match.marketFormat==="line-decimal"?"ပေါက်ကြေး":"မြန်မာကြေး"));
+ section.appendChild(node("h4","myanmar-market-title","မြန်မာကြေး"));
  const content=node("div","myanmar-market-pairs");
  for(const [label,value] of [["ဘော်ဒီကြေး =",formatBody()],["ဂိုးပေါင်းကြေး =",formatGoals()]]){
    const row=node("div","myanmar-market-pair");
@@ -579,4 +579,3 @@ function init(){
  load();
 }
 document.addEventListener("DOMContentLoaded",init);
-
