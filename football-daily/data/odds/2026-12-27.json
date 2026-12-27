@@ -1269,7 +1269,7 @@
    "homeOdds": 2.93,
    "drawOdds": 3.49,
    "awayOdds": 2.34,
-   "homeCrestUrl": "",
+   "homeCrestUrl": "/assets/team-logos/2026-11-04/mechelen.png",
    "awayCrestUrl": "",
    "myanmarOdds": {
     "upperTeam": "ဇူတာဝါရန်ဂမ်",
@@ -2312,7 +2312,7 @@
    "drawOdds": 3.18,
    "awayOdds": 3.2,
    "homeCrestUrl": "/assets/team-logos/2026-11-15/felgueiras.png",
-   "awayCrestUrl": "",
+   "awayCrestUrl": "/assets/team-logos/2026-11-15/academica.png",
    "myanmarOdds": {
     "upperTeam": "ဖယ်ဂွါးစ်",
     "bodyOdds": "-70",
@@ -2352,9 +2352,7 @@
      "pdfRow": 20
     }
    },
-   "researchGaps": [
-    "One or more club crests not independently verified."
-   ]
+   "researchGaps": []
   },
   {
    "fixtureId": "fc-20261227-21",
@@ -2398,8 +2396,8 @@
    "homeOdds": 2.14,
    "drawOdds": 3.07,
    "awayOdds": 3.16,
-   "homeCrestUrl": "",
-   "awayCrestUrl": "",
+   "homeCrestUrl": "/assets/team-logos/2026-11-15/farense.png",
+   "awayCrestUrl": "/assets/team-logos/2026-11-15/portimonense.png",
    "myanmarOdds": {
     "upperTeam": "ဖာရန်စီ",
     "bodyOdds": "-45",
@@ -2439,9 +2437,7 @@
      "pdfRow": 21
     }
    },
-   "researchGaps": [
-    "One or more club crests not independently verified."
-   ]
+   "researchGaps": []
   }
  ]
 }
