@@ -70,8 +70,8 @@
    if(/^data:image\//i.test(src)||src.startsWith("blob:"))return src;
    const mapped=window.FutureCodeMainLogoAssets?.imageUrl(src)||window.FutureCodeBrandExportData?.imageUrl(src)||src;
    const u=new URL(mapped,document.baseURI);
-   if(u.hostname==="future-code-football-daily.pages.dev"&&/^\/(?:assets\/|api\/team-crest\/)/.test(u.pathname))return new URL(u.pathname+u.search,location.origin).href;
-   if(u.protocol!=="https:"&&u.origin!==location.origin)throw Error("Unsupported image URL");
+   if(u.hostname==="future-code-football-daily.pages.dev"&&/^\/(?:assets\/|api\/team-crest\/)/.test(u.pathname))return new URL(u.pathname+u.search,new URL(document.baseURI).origin).href;
+   if(u.protocol!=="https:"&&u.origin!==new URL(document.baseURI).origin)throw Error("Unsupported image URL");
    return u.href;
  }
  function decodeImage(src,ms=14000){
@@ -81,7 +81,7 @@
    const timer=setTimeout(()=>finish(Error("image timeout")),ms);
    im.onload=()=>finish(im.naturalWidth&&im.naturalHeight?null:Error("empty image"));
    im.onerror=()=>finish(Error("image decode failed"));
-   if(/^https?:/i.test(src)&&new URL(src).origin!==location.origin)im.crossOrigin="anonymous";
+   if(/^https?:/i.test(src)&&new URL(src).origin!==new URL(document.baseURI).origin)im.crossOrigin="anonymous";
    im.src=src;
   });
  }
@@ -91,7 +91,7 @@
   const task=(async()=>{
    try{return await decodeImage(url);}catch(first){
     if(/^data:|^blob:/i.test(url))throw first;
-    if(new URL(url).origin!==location.origin)return decodeImage(url,18000);
+    if(new URL(url).origin!==new URL(document.baseURI).origin)return decodeImage(url,18000);
     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
     let objectUrl;
     try{
@@ -107,9 +107,18 @@
   if(strictCache.size>=150)strictCache.delete(strictCache.keys().next().value);
   strictCache.set(url,task);return task;
  }
+ const OPTIONAL_REMOTE_PREVIEW_MS=950;
  function loadImage(src){
   if(typeof src!=="string"||!src.trim())return Promise.resolve(null);
-  return requiredImage(src).catch(()=>null);
+  const task=requiredImage(src).catch(()=>null);
+  // Optional remote preview photos must not block a local-asset export.
+  try{
+   const u=new URL(exportImageUrl(src));
+   if(/^https?:$/.test(u.protocol)&&u.origin!==new URL(document.baseURI).origin){
+    let timer;return Promise.race([task,new Promise(resolve=>{timer=setTimeout(()=>resolve(null),OPTIONAL_REMOTE_PREVIEW_MS);})]).finally(()=>clearTimeout(timer));
+   }
+  }catch(_){}
+  return task;
  }
  async function preload(urls){
   await Promise.all([...new Set(urls.filter(Boolean))].map(loadImage));
@@ -140,7 +149,7 @@
    // Refuse today's PNG when a locally bundled daily club crest did not load.
    if(/\/(?:assets\/(?:team-logos|league-logos)\/|api\/team-crest\/)/.test(String(url))&&(!im||!im.naturalWidth||!im.naturalHeight))missing.push(url);
   }));
-  if(missing.length){console.warn("PNG crest unavailable; text fallback used",missing);window.dispatchEvent(new CustomEvent("fc-png-crest-warning",{detail:{missing}}));}
+  if(missing.length){console.warn("PNG crest unavailable; text fallback used",missing);if(typeof CustomEvent==="function")window.dispatchEvent?.(new CustomEvent("fc-png-crest-warning",{detail:{missing}}));}
  }
 
  // Optional sourced photos are cropped to the visual hero area. Returns false when unavailable.
