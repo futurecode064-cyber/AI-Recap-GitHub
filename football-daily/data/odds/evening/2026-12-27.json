@@ -6,8 +6,8 @@
   "sourcePage": 1,
   "sourceRows": 21,
   "currentPricesAvailable": true,
-  "currentPricesCoveredRows": 20,
-  "currentPricesBlankRows": 1,
+  "currentPricesCoveredRows": 21,
+  "currentPricesBlankRows": 0,
   "matches": [
     {
       "row": 1,
@@ -500,8 +500,8 @@
       "kickoffDisplay": "1:00 AM",
       "morningBodyOdds": "-15",
       "morningGoalTotalOdds": "2-60",
-      "eveningBodyOdds": "",
-      "eveningGoalTotalOdds": "",
+      "eveningBodyOdds": "-10",
+      "eveningGoalTotalOdds": "2-50",
       "homeCrestUrl": "/assets/team-logos/2026-12-27/sampdoria.png",
       "awayCrestUrl": "/assets/team-logos/2026-11-20/119.png",
       "sourceKickoff": "01:00",
@@ -517,7 +517,11 @@
       "rawPdfMorningBodyOdds": "-15",
       "rawPdfMorningGoalTotalOdds": "2-60",
       "rawPdfEveningBodyOdds": "",
-      "rawPdfEveningGoalTotalOdds": ""
+      "rawPdfEveningGoalTotalOdds": "",
+      "currentPriceSourceType": "owner-correction-image",
+      "currentPriceSourceImage": "image(20261227-071445).webp",
+      "rawImageCurrentBodyOdds": "-10",
+      "rawImageCurrentGoalTotalOdds": "2-50"
     },
     {
       "row": 18,
@@ -639,5 +643,6 @@
       "rawPdfEveningBodyOdds": "-40",
       "rawPdfEveningGoalTotalOdds": "2-35"
     }
-  ]
+  ],
+  "currentPriceSupplementImage": "image(20261227-071445).webp"
 }

@@ -8,7 +8,7 @@
   "marketFormat": "myanmar-line",
   "publicationStatus": "partial",
   "publicationNotes": [
-    "Opening/current lines transcribed from owner PDF 27 စျေး.pdf; corrected Genk–Lommel opening body 1+80 to printed 1-80. Sampdoria–Hellas Verona current body and total are intentionally blank in PDF.",
+    "Opening/current lines transcribed from owner PDF 27 စျေး.pdf; corrected Genk–Lommel opening body 1+80 to printed 1-80. Owner's follow-up row image supplied Sampdoria–Hellas Verona current body -10 and total 2-50, supplementing the original blank PDF cells.",
     "Three Premier League V1/V2 previews; two Special Choices. All 42 club crests bundled locally; owner PDF Internet forecast used where independent external source unavailable."
   ],
   "matches": [
@@ -2084,8 +2084,8 @@
       "kickoffUtc": "2026-12-27T18:30:00.000Z",
       "bodyOdds": "-15",
       "goalTotalOdds": "2-60",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-10",
+      "currentGoalTotalOdds": "2-50",
       "fixtureSourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
       "eligibleForPreview": false,
       "pdfRow": 17,
@@ -2116,8 +2116,8 @@
         "upperTeam": "ဗီရိုနာ",
         "bodyOdds": "-15",
         "goalTotalOdds": "2-60",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-10",
+        "currentGoalTotalOdds": "2-50"
       },
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
@@ -2156,7 +2156,11 @@
       "currentPriceSourcePDF": "27 စျေး.pdf",
       "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
       "rawPdfCurrentBodyOdds": "",
-      "rawPdfCurrentGoalTotalOdds": ""
+      "rawPdfCurrentGoalTotalOdds": "",
+      "currentPriceSourceType": "owner-correction-image",
+      "currentPriceSourceImage": "image(20261227-071445).webp",
+      "rawImageCurrentBodyOdds": "-10",
+      "rawImageCurrentGoalTotalOdds": "2-50"
     },
     {
       "fixtureId": "fc-20261227-18",
@@ -2519,8 +2523,9 @@
       "rawPdfCurrentGoalTotalOdds": "2-35"
     }
   ],
-  "currentPricesCoveredRows": 20,
-  "currentPricesBlankRows": 1,
+  "currentPricesCoveredRows": 21,
+  "currentPricesBlankRows": 0,
   "currentPriceSourcePDF": "27 စျေး.pdf",
-  "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2"
+  "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+  "currentPriceSupplementImage": "image(20261227-071445).webp"
 }
