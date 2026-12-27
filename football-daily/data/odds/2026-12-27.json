@@ -4,11 +4,11 @@
   "sourcePDF": "27(4).pdf",
   "matchDateTimezone": "Asia/Yangon",
   "sourceRows": 21,
-  "currentPricesAvailable": false,
+  "currentPricesAvailable": true,
   "marketFormat": "myanmar-line",
   "publicationStatus": "partial",
   "publicationNotes": [
-    "Owner PDF opening lines preserved. Current prices intentionally blank.",
+    "Opening/current lines transcribed from owner PDF 27 စျေး.pdf; corrected Genk–Lommel opening body 1+80 to printed 1-80. Sampdoria–Hellas Verona current body and total are intentionally blank in PDF.",
     "Three Premier League V1/V2 previews; two Special Choices. All 42 club crests bundled locally; owner PDF Internet forecast used where independent external source unavailable."
   ],
   "matches": [
@@ -28,8 +28,8 @@
       "kickoffUtc": "2026-12-27T14:00:00.000Z",
       "bodyOdds": "1+40",
       "goalTotalOdds": "3=",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+35",
+      "currentGoalTotalOdds": "3+50",
       "fixtureSourceUrl": "https://www.premierleague.com/en/news/4675097",
       "eligibleForPreview": true,
       "pdfRow": 1,
@@ -65,8 +65,8 @@
         "upperTeam": "ချဲလ်ဆီး",
         "bodyOdds": "1+40",
         "goalTotalOdds": "3=",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+35",
+        "currentGoalTotalOdds": "3+50"
       },
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
@@ -297,7 +297,12 @@
           "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-chelsea-prediction-team-news-lineups_611808.html",
           "https://news.williamhill.com/football/premier-league-predictions-sunday-27th-december-2026/"
         ]
-      }
+      },
+      "eveningPdfRow": 1,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "1+35",
+      "rawPdfCurrentGoalTotalOdds": "3+50"
     },
     {
       "fixtureId": "fc-20261227-02",
@@ -315,8 +320,8 @@
       "kickoffUtc": "2026-12-27T16:30:00.000Z",
       "bodyOdds": "-80",
       "goalTotalOdds": "3=",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-75",
+      "currentGoalTotalOdds": "3+15",
       "fixtureSourceUrl": "https://www.premierleague.com/en/news/4675097",
       "eligibleForPreview": true,
       "pdfRow": 2,
@@ -352,8 +357,8 @@
         "upperTeam": "မန်ယူ",
         "bodyOdds": "-80",
         "goalTotalOdds": "3=",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-75",
+        "currentGoalTotalOdds": "3+15"
       },
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
@@ -587,7 +592,12 @@
         "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198",
         "https://www.sportsmole.co.uk/football/man-utd/preview/man-utd-vs-nottm-forest-prediction-team-news-lineups_611802.html",
         "https://news.williamhill.com/football/premier-league-predictions-sunday-27th-december-2026/"
-      ]
+      ],
+      "eveningPdfRow": 2,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-75",
+      "rawPdfCurrentGoalTotalOdds": "3+15"
     },
     {
       "fixtureId": "fc-20261227-03",
@@ -605,8 +615,8 @@
       "kickoffUtc": "2026-12-27T19:00:00.000Z",
       "bodyOdds": "1-60",
       "goalTotalOdds": "3+5",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-60",
+      "currentGoalTotalOdds": "3+15",
       "fixtureSourceUrl": "https://www.premierleague.com/en/news/4675097",
       "eligibleForPreview": true,
       "pdfRow": 3,
@@ -642,8 +652,8 @@
         "upperTeam": "အာဆင်နယ်",
         "bodyOdds": "1-60",
         "goalTotalOdds": "3+5",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-60",
+        "currentGoalTotalOdds": "3+15"
       },
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
@@ -877,7 +887,12 @@
         "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198",
         "https://www.tntsports.co.uk/betting/tips/crystal-palace-vs-arsenal-prediction-tips-and-odds-27-12-26/",
         "https://news.williamhill.com/football/premier-league-predictions-sunday-27th-december-2026/"
-      ]
+      ],
+      "eveningPdfRow": 3,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "1-60",
+      "rawPdfCurrentGoalTotalOdds": "3+15"
     },
     {
       "fixtureId": "fc-20261227-04",
@@ -895,8 +910,8 @@
       "kickoffUtc": "2026-12-27T12:00:00.000Z",
       "bodyOdds": "1-5",
       "goalTotalOdds": "3+10",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1=",
+      "currentGoalTotalOdds": "3+10",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-27/?tz=1",
       "eligibleForPreview": false,
       "pdfRow": 4,
@@ -927,8 +942,8 @@
         "upperTeam": "မစ်လိုသီရန်",
         "bodyOdds": "1-5",
         "goalTotalOdds": "3+10",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1=",
+        "currentGoalTotalOdds": "3+10"
       },
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
@@ -962,7 +977,12 @@
           "pdfRow": 4
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 4,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "1=",
+      "rawPdfCurrentGoalTotalOdds": "3+10"
     },
     {
       "fixtureId": "fc-20261227-05",
@@ -980,8 +1000,8 @@
       "kickoffUtc": "2026-12-27T12:30:00.000Z",
       "bodyOdds": "1+80",
       "goalTotalOdds": "3-10",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+80",
+      "currentGoalTotalOdds": "3-20",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-27/?tz=1",
       "eligibleForPreview": false,
       "pdfRow": 5,
@@ -1012,8 +1032,8 @@
         "upperTeam": "အန်ဒါလက်",
         "bodyOdds": "1+80",
         "goalTotalOdds": "3-10",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+80",
+        "currentGoalTotalOdds": "3-20"
       },
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
@@ -1047,7 +1067,12 @@
           "pdfRow": 5
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 5,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "1+80",
+      "rawPdfCurrentGoalTotalOdds": "3-20"
     },
     {
       "fixtureId": "fc-20261227-06",
@@ -1063,10 +1088,10 @@
       "kickoffCalendarDate": "2026-12-27",
       "kickoffDisplay": "9:30 PM",
       "kickoffUtc": "2026-12-27T15:00:00.000Z",
-      "bodyOdds": "1+80",
+      "bodyOdds": "1-80",
       "goalTotalOdds": "3-60",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-90",
+      "currentGoalTotalOdds": "3-70",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-27/?tz=1",
       "eligibleForPreview": false,
       "pdfRow": 6,
@@ -1095,10 +1120,10 @@
       "awayCrestUrl": "/assets/team-logos/2026-12-27/lommel.png",
       "myanmarOdds": {
         "upperTeam": "KRC ဂန့်",
-        "bodyOdds": "1+80",
+        "bodyOdds": "1-80",
         "goalTotalOdds": "3-60",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-90",
+        "currentGoalTotalOdds": "3-70"
       },
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
@@ -1132,7 +1157,16 @@
           "pdfRow": 6
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 6,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "1-90",
+      "rawPdfCurrentGoalTotalOdds": "3-70",
+      "openingPriceCorrectionSourcePDF": "27 စျေး.pdf",
+      "openingPriceCorrectionSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfBodyOdds": "1-80",
+      "rawPdfGoalTotalOdds": "3-60"
     },
     {
       "fixtureId": "fc-20261227-07",
@@ -1150,8 +1184,8 @@
       "kickoffUtc": "2026-12-27T17:30:00.000Z",
       "bodyOdds": "1+30",
       "goalTotalOdds": "3+45",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+20",
+      "currentGoalTotalOdds": "3+40",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-27/?tz=1",
       "eligibleForPreview": false,
       "pdfRow": 7,
@@ -1182,8 +1216,8 @@
         "upperTeam": "ကေအေအေဂန့်",
         "bodyOdds": "1+30",
         "goalTotalOdds": "3+45",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+20",
+        "currentGoalTotalOdds": "3+40"
       },
       "internetPrediction": "3-0",
       "pdfLastColumn": "3-0",
@@ -1217,7 +1251,12 @@
           "pdfRow": 7
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 7,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "1+20",
+      "rawPdfCurrentGoalTotalOdds": "3+40"
     },
     {
       "fixtureId": "fc-20261227-08",
@@ -1235,8 +1274,8 @@
       "kickoffUtc": "2026-12-27T18:15:00.000Z",
       "bodyOdds": "-30",
       "goalTotalOdds": "3+65",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-25",
+      "currentGoalTotalOdds": "3+90",
       "fixtureSourceUrl": "https://www.livescore.mobi/football/2026-12-27/?tz=1",
       "eligibleForPreview": false,
       "pdfRow": 8,
@@ -1267,8 +1306,8 @@
         "upperTeam": "ဇူတာဝါရန်ဂမ်",
         "bodyOdds": "-30",
         "goalTotalOdds": "3+65",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-25",
+        "currentGoalTotalOdds": "3+90"
       },
       "internetPrediction": "1-2",
       "pdfLastColumn": "1-2",
@@ -1302,7 +1341,12 @@
           "pdfRow": 8
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 8,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-25",
+      "rawPdfCurrentGoalTotalOdds": "3+90"
     },
     {
       "fixtureId": "fc-20261227-09",
@@ -1320,8 +1364,8 @@
       "kickoffUtc": "2026-12-27T11:30:00.000Z",
       "bodyOdds": "-35",
       "goalTotalOdds": "3+95",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-30",
+      "currentGoalTotalOdds": "3+90",
       "fixtureSourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
       "eligibleForPreview": false,
       "pdfRow": 9,
@@ -1352,8 +1396,8 @@
         "upperTeam": "မိုဒီနာ",
         "bodyOdds": "-35",
         "goalTotalOdds": "3+95",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-30",
+        "currentGoalTotalOdds": "3+90"
       },
       "internetPrediction": "1-1",
       "pdfLastColumn": "1-1",
@@ -1387,7 +1431,12 @@
           "pdfRow": 9
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 9,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-30",
+      "rawPdfCurrentGoalTotalOdds": "3+90"
     },
     {
       "fixtureId": "fc-20261227-10",
@@ -1405,8 +1454,8 @@
       "kickoffUtc": "2026-12-27T14:00:00.000Z",
       "bodyOdds": "-55",
       "goalTotalOdds": "2-45",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-70",
+      "currentGoalTotalOdds": "2-40",
       "fixtureSourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
       "eligibleForPreview": false,
       "pdfRow": 10,
@@ -1437,8 +1486,8 @@
         "upperTeam": "အရီဇို",
         "bodyOdds": "-55",
         "goalTotalOdds": "2-45",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-70",
+        "currentGoalTotalOdds": "2-40"
       },
       "internetPrediction": "2-0",
       "pdfLastColumn": "2-0",
@@ -1472,7 +1521,12 @@
           "pdfRow": 10
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 10,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-70",
+      "rawPdfCurrentGoalTotalOdds": "2-40"
     },
     {
       "fixtureId": "fc-20261227-11",
@@ -1490,8 +1544,8 @@
       "kickoffUtc": "2026-12-27T14:00:00.000Z",
       "bodyOdds": "1+75",
       "goalTotalOdds": "3+50",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1+70",
+      "currentGoalTotalOdds": "3+50",
       "fixtureSourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
       "eligibleForPreview": false,
       "pdfRow": 11,
@@ -1522,8 +1576,8 @@
         "upperTeam": "ကာတန်ဇာရို",
         "bodyOdds": "1+75",
         "goalTotalOdds": "3+50",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1+70",
+        "currentGoalTotalOdds": "3+50"
       },
       "internetPrediction": "2-0",
       "pdfLastColumn": "2-0",
@@ -1557,7 +1611,12 @@
           "pdfRow": 11
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 11,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "1+70",
+      "rawPdfCurrentGoalTotalOdds": "3+50"
     },
     {
       "fixtureId": "fc-20261227-12",
@@ -1575,8 +1634,8 @@
       "kickoffUtc": "2026-12-27T14:00:00.000Z",
       "bodyOdds": "-80",
       "goalTotalOdds": "3+55",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-80",
+      "currentGoalTotalOdds": "3+60",
       "fixtureSourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
       "eligibleForPreview": false,
       "pdfRow": 12,
@@ -1607,8 +1666,8 @@
         "upperTeam": "ခရီမိုနီစီ",
         "bodyOdds": "-80",
         "goalTotalOdds": "3+55",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-80",
+        "currentGoalTotalOdds": "3+60"
       },
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
@@ -1642,7 +1701,12 @@
           "pdfRow": 12
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 12,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-80",
+      "rawPdfCurrentGoalTotalOdds": "3+60"
     },
     {
       "fixtureId": "fc-20261227-13",
@@ -1660,8 +1724,8 @@
       "kickoffUtc": "2026-12-27T14:00:00.000Z",
       "bodyOdds": "-10",
       "goalTotalOdds": "2-40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-25",
+      "currentGoalTotalOdds": "2-30",
       "fixtureSourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
       "eligibleForPreview": false,
       "pdfRow": 13,
@@ -1692,8 +1756,8 @@
         "upperTeam": "ကာရာရေးစ်",
         "bodyOdds": "-10",
         "goalTotalOdds": "2-40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-25",
+        "currentGoalTotalOdds": "2-30"
       },
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
@@ -1727,7 +1791,12 @@
           "pdfRow": 13
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 13,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-25",
+      "rawPdfCurrentGoalTotalOdds": "2-30"
     },
     {
       "fixtureId": "fc-20261227-14",
@@ -1745,8 +1814,8 @@
       "kickoffUtc": "2026-12-27T14:00:00.000Z",
       "bodyOdds": "1-10",
       "goalTotalOdds": "3+40",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "1-15",
+      "currentGoalTotalOdds": "3+40",
       "fixtureSourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
       "eligibleForPreview": false,
       "pdfRow": 14,
@@ -1777,8 +1846,8 @@
         "upperTeam": "မန်တိုဗာ",
         "bodyOdds": "1-10",
         "goalTotalOdds": "3+40",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "1-15",
+        "currentGoalTotalOdds": "3+40"
       },
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
@@ -1812,7 +1881,12 @@
           "pdfRow": 14
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 14,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "1-15",
+      "rawPdfCurrentGoalTotalOdds": "3+40"
     },
     {
       "fixtureId": "fc-20261227-15",
@@ -1830,8 +1904,8 @@
       "kickoffUtc": "2026-12-27T14:00:00.000Z",
       "bodyOdds": "-65",
       "goalTotalOdds": "2-55",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-65",
+      "currentGoalTotalOdds": "2-65",
       "fixtureSourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
       "eligibleForPreview": false,
       "pdfRow": 15,
@@ -1862,8 +1936,8 @@
         "upperTeam": "ဘီနီဗန်တို",
         "bodyOdds": "-65",
         "goalTotalOdds": "2-55",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-65",
+        "currentGoalTotalOdds": "2-65"
       },
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
@@ -1897,7 +1971,12 @@
           "pdfRow": 15
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 15,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-65",
+      "rawPdfCurrentGoalTotalOdds": "2-65"
     },
     {
       "fixtureId": "fc-20261227-16",
@@ -1915,8 +1994,8 @@
       "kickoffUtc": "2026-12-27T16:15:00.000Z",
       "bodyOdds": "-55",
       "goalTotalOdds": "3+70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-60",
+      "currentGoalTotalOdds": "3+60",
       "fixtureSourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
       "eligibleForPreview": false,
       "pdfRow": 16,
@@ -1947,8 +2026,8 @@
         "upperTeam": "ပီဆာ",
         "bodyOdds": "-55",
         "goalTotalOdds": "3+70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-60",
+        "currentGoalTotalOdds": "3+60"
       },
       "internetPrediction": "0-1",
       "pdfLastColumn": "0-1",
@@ -1982,7 +2061,12 @@
           "pdfRow": 16
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 16,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-60",
+      "rawPdfCurrentGoalTotalOdds": "3+60"
     },
     {
       "fixtureId": "fc-20261227-17",
@@ -2067,7 +2151,12 @@
           "pdfRow": 17
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 17,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "",
+      "rawPdfCurrentGoalTotalOdds": ""
     },
     {
       "fixtureId": "fc-20261227-18",
@@ -2085,8 +2174,8 @@
       "kickoffUtc": "2026-12-27T11:00:00.000Z",
       "bodyOdds": "-20",
       "goalTotalOdds": "2-80",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-25",
+      "currentGoalTotalOdds": "2-80",
       "fixtureSourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_134_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Meu_Super_3ae5408fe3.pdf#page=1",
       "eligibleForPreview": false,
       "pdfRow": 18,
@@ -2117,8 +2206,8 @@
         "upperTeam": "ချာဗက်စ်",
         "bodyOdds": "-20",
         "goalTotalOdds": "2-80",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-25",
+        "currentGoalTotalOdds": "2-80"
       },
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
@@ -2152,7 +2241,12 @@
           "pdfRow": 18
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 18,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-25",
+      "rawPdfCurrentGoalTotalOdds": "2-80"
     },
     {
       "fixtureId": "fc-20261227-19",
@@ -2170,8 +2264,8 @@
       "kickoffUtc": "2026-12-27T14:00:00.000Z",
       "bodyOdds": "-35",
       "goalTotalOdds": "3+55",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-30",
+      "currentGoalTotalOdds": "3+60",
       "fixtureSourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_134_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Meu_Super_3ae5408fe3.pdf#page=1",
       "eligibleForPreview": false,
       "pdfRow": 19,
@@ -2202,8 +2296,8 @@
         "upperTeam": "အေဗီအက်စ်",
         "bodyOdds": "-35",
         "goalTotalOdds": "3+55",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-30",
+        "currentGoalTotalOdds": "3+60"
       },
       "internetPrediction": "1-0",
       "pdfLastColumn": "1-0",
@@ -2237,7 +2331,12 @@
           "pdfRow": 19
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 19,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-30",
+      "rawPdfCurrentGoalTotalOdds": "3+60"
     },
     {
       "fixtureId": "fc-20261227-20",
@@ -2255,8 +2354,8 @@
       "kickoffUtc": "2026-12-27T18:00:00.000Z",
       "bodyOdds": "-70",
       "goalTotalOdds": "2-70",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-65",
+      "currentGoalTotalOdds": "2-70",
       "fixtureSourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_134_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Meu_Super_3ae5408fe3.pdf#page=1",
       "eligibleForPreview": false,
       "pdfRow": 20,
@@ -2287,8 +2386,8 @@
         "upperTeam": "ဖယ်ဂွါးစ်",
         "bodyOdds": "-70",
         "goalTotalOdds": "2-70",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-65",
+        "currentGoalTotalOdds": "2-70"
       },
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
@@ -2322,7 +2421,12 @@
           "pdfRow": 20
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 20,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-65",
+      "rawPdfCurrentGoalTotalOdds": "2-70"
     },
     {
       "fixtureId": "fc-20261227-21",
@@ -2340,8 +2444,8 @@
       "kickoffUtc": "2026-12-27T20:30:00.000Z",
       "bodyOdds": "-45",
       "goalTotalOdds": "2-45",
-      "currentBodyOdds": "",
-      "currentGoalTotalOdds": "",
+      "currentBodyOdds": "-40",
+      "currentGoalTotalOdds": "2-35",
       "fixtureSourceUrl": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_134_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Meu_Super_3ae5408fe3.pdf#page=1",
       "eligibleForPreview": false,
       "pdfRow": 21,
@@ -2372,8 +2476,8 @@
         "upperTeam": "ဖာရန်စီ",
         "bodyOdds": "-45",
         "goalTotalOdds": "2-45",
-        "currentBodyOdds": "",
-        "currentGoalTotalOdds": ""
+        "currentBodyOdds": "-40",
+        "currentGoalTotalOdds": "2-35"
       },
       "internetPrediction": "2-1",
       "pdfLastColumn": "2-1",
@@ -2407,7 +2511,16 @@
           "pdfRow": 21
         }
       },
-      "researchGaps": []
+      "researchGaps": [],
+      "eveningPdfRow": 21,
+      "currentPriceSourcePDF": "27 စျေး.pdf",
+      "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2",
+      "rawPdfCurrentBodyOdds": "-40",
+      "rawPdfCurrentGoalTotalOdds": "2-35"
     }
-  ]
+  ],
+  "currentPricesCoveredRows": 20,
+  "currentPricesBlankRows": 1,
+  "currentPriceSourcePDF": "27 စျေး.pdf",
+  "currentPriceSourceSha256": "52d0884d65403e8fefa218eaaf384b1605c15af252b16bd4a927fd30ae354aa2"
 }
