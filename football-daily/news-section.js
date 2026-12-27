@@ -65,7 +65,8 @@
    });
   }
   // Wikimedia provides cross-origin canvas access; use the actual photo first, avoid a failing proxy delaying downloads.
-  return attempt(original).catch(error=>fallback?attempt(fallback):Promise.reject(error));
+  const load=window.FutureCodeCanvasKit?.requiredImage||attempt;
+  return load(original).catch(error=>fallback?load(fallback):Promise.reject(error));
  }
  async function newsPngMetadata(blob,items){
   const bytes=new Uint8Array(await blob.arrayBuffer()),enc=new TextEncoder();

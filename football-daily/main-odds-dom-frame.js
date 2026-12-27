@@ -23,6 +23,7 @@
   }
   const artworkCache=new Map();
   function localArtwork(url) {
+    if(window.FutureCodeCanvasKit?.requiredImage)return window.FutureCodeCanvasKit.requiredImage(url);
     if(!artworkCache.has(url))artworkCache.set(url,new Promise((resolve,reject)=>{
       const img=new Image();
       const timer=setTimeout(()=>reject(Error("Frame Banner တင်ချိန်ကြာနေပါသည်")),15000);
@@ -649,7 +650,7 @@
     if(u.origin!==location.origin||!(/^(?:\/assets\/(?:team-logos|league-logos)\/|\/api\/team-crest\/)/.test(u.pathname))||!u.pathname.endsWith(".png"))return null;
     if(!crestBytesCache.has(u.href)){
       const task=(async()=>{
-        const r=await fetch(u.href,{cache:"no-store"});
+        const r=await fetch(u.href,{cache:"force-cache"});
         if(!r.ok)throw Error("HTTP "+r.status);
         const b=await r.arrayBuffer(),v=new Uint8Array(b);
         if(v.length<24||![137,80,78,71,13,10,26,10].every((n,i)=>v[i]===n))throw Error("not a valid PNG response");
@@ -692,14 +693,14 @@
         try{
           // Do not let a temporary logo upstream failure abort a full matchday PNG.
           await limited((async()=>{
-            const embedded=await embeddedCrest(source);
+            const embedded=await embeddedCrest(source).catch(()=>null);
             if(embedded){img.removeAttribute("srcset");img.src=embedded;}
-            if(img.decode)await img.decode();
+            if(img.decode){try{await img.decode();}catch(error){const repaired=await window.FutureCodeCanvasKit.requiredImage(source);const layer=document.createElement('canvas');layer.width=repaired.naturalWidth;layer.height=repaired.naturalHeight;layer.getContext('2d').drawImage(repaired,0,0);img.src=layer.toDataURL('image/png');await img.decode();}}
             else if(!img.complete||!img.naturalWidth)await new Promise((ok,bad)=>{
               img.addEventListener("load",ok,{once:true});img.addEventListener("error",bad,{once:true});
             });
             if(!img.naturalWidth||!img.naturalHeight)throw Error("logo not decoded");
-          })(),7000,label);
+          })(),45000,label);
         }catch(err){
           if(!img.matches(".team-logo,.league-crest"))throw Error("PNG ပုံဖိုင်ဖတ်မရပါ — "+label+" ["+source+"] : "+(err?.message||err));
           const span=document.createElement("span");
@@ -774,7 +775,7 @@
                 label.style.setProperty("-webkit-text-fill-color","transparent","important");
               }
             }
-          }),25000,"Website HTML Screenshot");
+          }),65000,"Website HTML Screenshot");
           if(!canvas||!canvas.width||!canvas.height)
             throw Error("HTML Screenshot canvas အလွတ်ဖြစ်နေပါသည်");
           repaintLeagueLabels(canvas,root);
@@ -800,7 +801,7 @@
               transformOrigin:"top left"
             },
             imagePlaceholder:"data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
-          }),20000,"Website SVG Screenshot");
+          }),45000,"Website SVG Screenshot");
           if(!blob?.size)throw Error("SVG Screenshot ဖိုင်အလွတ်ဖြစ်နေပါသည်");
           const picture=await blobImage(blob);
           window.FutureCodeOddsDomFrame.lastCapture="svg-website-dom";

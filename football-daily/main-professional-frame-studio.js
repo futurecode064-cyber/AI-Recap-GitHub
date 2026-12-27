@@ -58,7 +58,7 @@ async function persist(){const snapshot=JSON.parse(JSON.stringify(state)),d=awai
 function save(){window.__fcFrameRevision=(window.__fcFrameRevision||0)+1;queue=queue.catch(()=>{}).then(persist);return queue;}
 const ready=load().then(v=>{if(v)state=validate(v);}).catch(e=>console.warn("Professional frames: browser storage",e));
 function shade(hex,scale){return "#"+hex.slice(1).match(/../g).map(v=>Math.round(parseInt(v,16)*scale).toString(16).padStart(2,"0")).join("");}
-function image(src){return new Promise((res,rej)=>{const im=new Image();im.onload=()=>res(im);im.onerror=()=>rej(Error("Banner ပုံ ဖတ်မရပါ"));im.src=src;});}
+function image(src){const load=window.FutureCodeCanvasKit?.requiredImage;if(load)return load(src).catch(e=>{throw Error('Banner ပုံ ဖတ်မရပါ — '+e.message);});return new Promise((res,rej)=>{const im=new Image();im.onload=()=>res(im);im.onerror=()=>rej(Error("Banner ပုံ ဖတ်မရပါ"));im.src=src;});}
 function artwork(ctx,img,w,h,y,fit){
 if(!img||h<=0)return;
 const iw=img.naturalWidth||img.width,ih=img.naturalHeight||img.height;

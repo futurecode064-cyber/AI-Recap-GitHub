@@ -64,6 +64,7 @@
     return [rows];
   }
   function loadAsset(src){
+    if(window.FutureCodeCanvasKit?.requiredImage)return window.FutureCodeCanvasKit.requiredImage(src);
     if(!imgCache.has(src)){
       imgCache.set(src,new Promise((resolve,reject)=>{
         const img=new Image();

@@ -63,26 +63,53 @@
   if(current.trim())lines.push(current.trim());
   return lines.length?lines:[""];
  }
+ // Shared, retryable image decoder for bundled crests, artwork and saved banners.
+ const strictCache=new Map();
+ function exportImageUrl(src){
+   if(typeof src!=="string"||!src.trim())throw Error("Missing image URL");
+   if(/^data:image\//i.test(src)||src.startsWith("blob:"))return src;
+   const mapped=window.FutureCodeMainLogoAssets?.imageUrl(src)||window.FutureCodeBrandExportData?.imageUrl(src)||src;
+   const u=new URL(mapped,document.baseURI);
+   if(u.hostname==="future-code-football-daily.pages.dev"&&/^\/(?:assets\/|api\/team-crest\/)/.test(u.pathname))return new URL(u.pathname+u.search,location.origin).href;
+   if(u.protocol!=="https:"&&u.origin!==location.origin)throw Error("Unsupported image URL");
+   return u.href;
+ }
+ function decodeImage(src,ms=14000){
+  return new Promise((ok,bad)=>{
+   const im=new Image();let done=false;
+   const finish=err=>{if(done)return;done=true;clearTimeout(timer);im.onload=im.onerror=null;err?bad(err):ok(im);};
+   const timer=setTimeout(()=>finish(Error("image timeout")),ms);
+   im.onload=()=>finish(im.naturalWidth&&im.naturalHeight?null:Error("empty image"));
+   im.onerror=()=>finish(Error("image decode failed"));
+   if(/^https?:/i.test(src)&&new URL(src).origin!==location.origin)im.crossOrigin="anonymous";
+   im.src=src;
+  });
+ }
+ function requiredImage(src){
+  let url;try{url=exportImageUrl(src);}catch(e){return Promise.reject(e);}
+  const cached=strictCache.get(url);if(cached)return cached;
+  const task=(async()=>{
+   try{return await decodeImage(url);}catch(first){
+    if(/^data:|^blob:/i.test(url))throw first;
+    if(new URL(url).origin!==location.origin)return decodeImage(url,18000);
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
+    let objectUrl;
+    try{
+     const response=await fetch(url,{cache:"reload",signal:controller.signal});
+     if(!response.ok)throw Error("HTTP "+response.status);
+     const blob=await response.blob();
+     if(!blob.size||!blob.type.startsWith("image/"))throw Error("Invalid image response");
+     objectUrl=URL.createObjectURL(blob);
+     return await decodeImage(objectUrl,14000);
+    }finally{clearTimeout(timer);if(objectUrl)URL.revokeObjectURL(objectUrl);}
+   }
+  })().catch(e=>{strictCache.delete(url);throw Error("Image unavailable: "+(url.startsWith("data:")?"saved banner":url)+" — "+e.message);});
+  if(strictCache.size>=150)strictCache.delete(strictCache.keys().next().value);
+  strictCache.set(url,task);return task;
+ }
  function loadImage(src){
   if(typeof src!=="string"||!src.trim())return Promise.resolve(null);
-  let resolvedUrl;
-  try{
-   const mapped=window.FutureCodeMainLogoAssets?.imageUrl(src)||window.FutureCodeBrandExportData?.imageUrl(src)||src;
-   const parsed=new URL(mapped,document.baseURI);
-   if(parsed.protocol!=="https:"&&parsed.origin!==location.origin)return Promise.resolve(null);
-   resolvedUrl=parsed.href;
-  }catch(_){return Promise.resolve(null)}
-  if(imageCache.has(resolvedUrl))return imageCache.get(resolvedUrl);
-  const task=new Promise(resolve=>{
-   const img=new Image();let done=false;
-   const finish=v=>{if(done)return;done=true;clearTimeout(timer);if(!v)imageCache.delete(resolvedUrl);resolve(v)};
-   const brandedExport=Boolean(document.documentElement?.dataset?.footballBrandName||window.FutureCodeMainLogoAssets);
-   const timer=setTimeout(()=>finish(null),brandedExport?6500:950);
-   if(resolvedUrl.startsWith("https://"))img.crossOrigin="anonymous";
-   img.onload=()=>finish(img);img.onerror=()=>finish(null);img.src=resolvedUrl;
-  });
-  imageCache.set(resolvedUrl,task);
-  return task;
+  return requiredImage(src).catch(()=>null);
  }
  async function preload(urls){
   await Promise.all([...new Set(urls.filter(Boolean))].map(loadImage));
@@ -163,5 +190,5 @@
   text(ctx,"မြန်မာစံတော်ချိန်  ·  "+day(date),28,164,18,C.muted);
   text(ctx,detail,W-28,164,19,C.orange,true,"right");
  }
- window.FutureCodeCanvasKit={C,create,fill,line,text,fit,wrap,fonts,preloadImages,crest,photoCover,brandArtwork,download,day,top};
+ window.FutureCodeCanvasKit={requiredImage,exportImageUrl,C,create,fill,line,text,fit,wrap,fonts,preloadImages,crest,photoCover,brandArtwork,download,day,top};
 })();

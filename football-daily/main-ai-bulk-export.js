@@ -67,6 +67,7 @@
   const src=safeHttps(window.FutureCodeMainLogoAssets?.imageUrl(url)||url);
   if(!src)return Promise.resolve(null);
   if(cache.has(src))return cache.get(src);
+  if(window.FutureCodeCanvasKit?.requiredImage){const task=window.FutureCodeCanvasKit.requiredImage(src).catch(()=>{cache.delete(src);return null;});cache.set(src,task);return task;}
   const request=new Promise(resolve=>{
    const img=new Image();let done=false;
    const finish=r=>{if(done)return;done=true;clearTimeout(timeout);resolve(r);};
