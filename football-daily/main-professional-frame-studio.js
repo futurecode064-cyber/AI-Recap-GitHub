@@ -56,6 +56,32 @@ r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);
 async function load(){const d=await openDB();return new Promise((res,rej)=>{const t=d.transaction("config"),r=t.objectStore("config").get("main");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);t.oncomplete=()=>d.close();});}
 async function persist(){const snapshot=JSON.parse(JSON.stringify(state)),d=await openDB();return new Promise((res,rej)=>{const t=d.transaction("config","readwrite");t.objectStore("config").put(snapshot,"main");t.oncomplete=()=>{d.close();res();};t.onerror=()=>rej(t.error);});}
 function save(){window.__fcFrameRevision=(window.__fcFrameRevision||0)+1;queue=queue.catch(()=>{}).then(persist);return queue;}
+// A selection-only change must not overwrite the full workspace from a stale
+// main/odds tab. Read the current record and update only the selected keys in
+// the same IndexedDB transaction; preserve frames, placements and artwork.
+function saveSelection(changes){
+ window.__fcFrameRevision=(window.__fcFrameRevision||0)+1;
+ queue=queue.catch(()=>{}).then(async()=>{
+  const d=await openDB();
+  return new Promise((res,rej)=>{
+   const t=d.transaction("config","readwrite"),store=t.objectStore("config"),r=store.get("main");
+   let latest;
+   r.onsuccess=()=>{
+    latest=r.result||JSON.parse(JSON.stringify(state));
+    if(latest.version!==2||!Array.isArray(latest.frames)||!latest.placements){t.abort();return;}
+    latest.selected=latest.selected||{};
+    for(const [key,id] of Object.entries(changes)){
+     if(!types.includes(key))continue;
+     if(id==="none"||latest.placements[key]?.includes(id)&&latest.frames.some(f=>f.id===id))latest.selected[key]=id;
+    }
+    store.put(latest,"main");
+   };
+   t.oncomplete=()=>{d.close();state=validate(latest);res();};
+   t.onabort=t.onerror=()=>{d.close();rej(t.error||Error("Frame selection save failed"));};
+  });
+ });
+ return queue;
+}
 const ready=load().then(v=>{if(v)state=validate(v);}).catch(e=>console.warn("Professional frames: browser storage",e));
 function shade(hex,scale){return "#"+hex.slice(1).match(/../g).map(v=>Math.round(parseInt(v,16)*scale).toString(16).padStart(2,"0")).join("");}
 function image(src){const load=window.FutureCodeCanvasKit?.requiredImage;if(load)return load(src).catch(e=>{throw Error('Banner ပုံ ဖတ်မရပါ — '+e.message);});return new Promise((res,rej)=>{const im=new Image();im.onload=()=>res(im);im.onerror=()=>rej(Error("Banner ပုံ ဖတ်မရပါ"));im.src=src;});}
@@ -165,8 +191,8 @@ function attach(section,select){
  select.addEventListener("change",event=>{
   if(!event.isTrusted)return;
   const chosen=nativeId(select),scopes=attached.get(select);
-  for(const key of scopes)state.selected[key]=chosen&&state.placements[key].includes(chosen)?chosen:"none";
-  save().then(()=>{syncMini();status("Download Frame ရွေးပြီးပါပြီ");}).catch(e=>status(e.message,true));
+  const changes=Object.fromEntries([...scopes].map(key=>[key,chosen||"none"]));
+  saveSelection(changes).then(()=>{syncMini();status("Download Frame ရွေးပြီးပါပြီ");}).catch(e=>status(e.message,true));
  });
  let refreshTimer=0;
  const watcher=new MutationObserver(()=>{if(refreshing||refreshTimer)return;refreshTimer=setTimeout(()=>{refreshTimer=0;syncNative();},100);});
@@ -218,9 +244,8 @@ select.add(new Option("မူရင်းအတိုင်း (Frame မထည�
 available(key).forEach(f=>select.add(new Option(f.name,f.id)));
 select.value=state.selected[key];
 select.onchange=async()=>{
- const previous=state.selected[key];state.selected[key]=select.value;
- try{await save();refresh();status(labels[key]+" Download Frame ရွေးပြီး");}
- catch(e){state.selected[key]=previous;status(e.message,true);}
+ try{await saveSelection({[key]:select.value});refresh();status(labels[key]+" Download Frame ရွေးပြီး");}
+ catch(e){select.value=state.selected[key];status(e.message,true);}
 };
 label.append(select);host.append(label);
 }
@@ -240,8 +265,8 @@ const row=document.createElement("div");row.className="fcp-mini";
 const label=document.createElement("label"),select=document.createElement("select"),link=document.createElement("a");
 label.textContent="Professional Frame";select.dataset.section=key;label.append(select);
 link.href="#fcProfessionalFrameStudio";link.textContent="Frame / Banner ပြင်မယ်";
-select.onchange=async()=>{state.selected[key]=select.value;
- try{await save();const master=el("fcpAssignments")?.querySelector('select[data-section="'+key+'"]');if(master)master.value=select.value;syncNative();status(labels[key]+" Frame သိမ်းပြီး");}
+select.onchange=async()=>{
+ try{await saveSelection({[key]:select.value});const master=el("fcpAssignments")?.querySelector('select[data-section="'+key+'"]');if(master)master.value=select.value;syncNative();status(labels[key]+" Frame သိမ်းပြီး");}
  catch(e){status(e.message,true);}};
 
 row.append(label,link);target.prepend(row);created=true;

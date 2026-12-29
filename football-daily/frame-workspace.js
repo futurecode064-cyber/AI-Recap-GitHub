@@ -66,9 +66,11 @@ function clearExportPreview(){
 async function waitFor(check,timeout=60000){const start=Date.now();for(;;){try{const x=check();if(x)return x;}catch{}if(Date.now()-start>timeout)throw Error("Frame Export Engine မဖွင့်နိုင်ပါ။ Internet ပြန်စစ်ပြီး Refresh လုပ်ပါ။");await new Promise(r=>setTimeout(r,200));}}
 const dbOpen=()=>new Promise((ok,bad)=>{const r=indexedDB.open(DB,1);r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains("config"))r.result.createObjectStore("config");};r.onsuccess=()=>ok(r.result);r.onerror=()=>bad(r.error);});
 async function dbRead(){const d=await dbOpen();return new Promise((ok,bad)=>{const t=d.transaction("config"),r=t.objectStore("config").get("main");r.onsuccess=()=>ok(r.result||null);r.onerror=()=>bad(r.error);t.oncomplete=()=>d.close();});}
-async function dbWrite(value){const d=await dbOpen();return new Promise((ok,bad)=>{const t=d.transaction("config","readwrite");t.objectStore("config").put(copy(value),"main");t.oncomplete=()=>{d.close();ok();};t.onerror=()=>bad(t.error);});}
+async function dbWrite(value,backup=null){const d=await dbOpen();return new Promise((ok,bad)=>{const t=d.transaction("config","readwrite");const store=t.objectStore("config");if(backup){const r=store.get("pre-assignment-repair-20261229");r.onsuccess=()=>{if(!r.result)store.put(copy(backup),"pre-assignment-repair-20261229");};}store.put(copy(value),"main");t.oncomplete=()=>{d.close();ok();};t.onerror=()=>bad(t.error);});}
 function normalize(){
  if(!state||state.version!==2||!Array.isArray(state.frames))state={version:2,frames:[],selected:{},placements:{}};
+ state.placements=state.placements&&typeof state.placements==="object"?state.placements:{};
+ state.selected=state.selected&&typeof state.selected==="object"?state.selected:{};
  const w=home.contentWindow;
  for(const id of IDS)if(!frame(id)){const original=w.FutureCodeProfessionalFrames.getFrame(id);if(original)state.frames.push(original);}
  for(const f of state.frames){
@@ -79,40 +81,51 @@ function normalize(){
  for(const k of TYPES){state.placements[k]=[...new Set((Array.isArray(state.placements[k])?state.placements[k]:[]).filter(id=>!!frame(id)))];
   if(!assigned(state.selected[k],k))state.selected[k]="none";}
 }
-// One-time non-destructive section restoration from saved frames and download preferences.
- function restoreMissingPlacements(){
-  const key="fc-frame-recover-assignments-20261110-v2";
-  if(localStorage.getItem(key))return false;
-  let chosen={};try{chosen=JSON.parse(localStorage.getItem("fc-frame-download-multi-v1")||"{}")||{};}catch{}
-  const defaults={
-   odds:frames().filter(f=>f.builtin&&f.id.startsWith("odds-")&&f.id!=="odds-v2-classic").map(f=>f.id),
-   oddsCards:frames().filter(f=>f.builtin&&f.id.startsWith("odds-")&&f.id!=="odds-v2-classic").map(f=>f.id),
-   previews:frames().filter(f=>f.builtin&&f.id.startsWith("preview-")&&f.id!=="preview-v2-blue").map(f=>f.id),
-   previewsV2:["preview-v2-blue"],previewsV3:["preview-v3-gold"],previewsV4:["preview-v4-red-gold"],resultsV2:["results-v2-classic"],oddsV2:["odds-v2-classic"],
-   results:frames().filter(f=>f.builtin&&f.id.startsWith("results-")&&f.id!=="results-v2-classic").map(f=>f.id),
-   ai:frames().filter(f=>f.builtin&&f.id.startsWith("ai-")).map(f=>f.id),
-   news:["news-journal"],specials:["special-choice"]
-  };
-  let changed=false;
-  for(const k of TYPES){
-   const listed=Array.isArray(chosen[k]?.frames)?chosen[k].frames:[];
-   for(const id of [...(defaults[k]||[]),...listed])if(frame(id)&&!state.placements[k].includes(id)){
-    state.placements[k].push(id);changed=true;
-   }
-   if(state.selected[k]==="none"&&state.placements[k].length){
-    state.selected[k]=state.placements[k][0];changed=true;
-   }
+// Recover missing section links without ever replacing frame artwork, names or settings.
+// Older migration flags may survive a stale/empty IndexedDB workspace.
+const assignmentRepairKey="fc-frame-recover-assignments-20261229-v3";
+function defaultAssignments(){
+ const oddsIds=frames().filter(f=>f.builtin&&f.id.startsWith("odds-")&&f.id!=="odds-v2-classic").map(f=>f.id);
+ return {
+  odds:oddsIds,oddsCards:oddsIds,
+  previews:frames().filter(f=>f.builtin&&f.id.startsWith("preview-")&&!["preview-v2-blue","preview-v3-gold","preview-v4-red-gold"].includes(f.id)).map(f=>f.id),
+  previewsV2:["preview-v2-blue"],results:frames().filter(f=>f.builtin&&f.id.startsWith("results-")&&f.id!=="results-v2-classic").map(f=>f.id),
+  ai:frames().filter(f=>f.builtin&&f.id.startsWith("ai-")).map(f=>f.id),
+  news:["news-journal"],specials:["special-choice"]
+ };
+}
+function restoreMissingPlacements(force=false){
+ let chosen={};try{chosen=JSON.parse(localStorage.getItem("fc-frame-download-multi-v1")||"{}")||{};}catch{}
+ const defaults=defaultAssignments();
+ const missing=ACTIVE_TYPES.filter(k=>defaults[k]?.some(id=>frame(id))&&!defaults[k].some(id=>assigned(id,k)));
+ // Automatic repair only for widespread assignment loss. A single intentionally
+ // emptied section remains unchanged; the owner can use the explicit repair button.
+ if(!force&&(localStorage.getItem(assignmentRepairKey)||missing.length<2))return 0;
+ let count=0;
+ for(const k of ACTIVE_TYPES){
+  const listed=Array.isArray(chosen[k]?.frames)?chosen[k].frames:[];
+  // Restore original links in broken sections, plus specifically remembered custom links.
+  const original=force||missing.includes(k)?defaults[k]||[]:[];
+  for(const id of [...original,...listed])if(frame(id)&&!assigned(id,k)){
+   state.placements[k].push(id);count++;
   }
-  const hints={odds:/ပေါက်ကြေး|odds/i,previews:/ပွဲကြို|preview/i,results:/ဂိုးရလဒ်|result/i,
-   ai:/AI\s*(?:tips|score)|ခန့်မှန်း/i,specials:/special\s*choice|အထူးရွေးချယ်/i,news:/ဘောလုံးသတင်း|journal|news/i};
-  for(const f of frames())if(!f.builtin&&!TYPES.some(k=>assigned(f.id,k))){
-   for(const [k,re] of Object.entries(hints))if(re.test(f.name||"")||re.test(f.downloadName||"")){
-    state.placements[k].push(f.id);changed=true;
-   }
-  }
-  try{localStorage.setItem(key,"1");}catch{}
-  return changed;
+  if(state.selected[k]==="none"&&state.placements[k].length&&(force||missing.includes(k)))state.selected[k]=state.placements[k][0];
  }
+ return count;
+}
+async function repairAssignments(){
+ if(working||!state)return;
+ const latest=await dbRead();if(latest){state=latest;normalize();}
+ // The owner explicitly requests recovery; preserve a pre-repair snapshot once.
+ const before=copy(state),count=restoreMissingPlacements(true);
+ if(!count){status("မူရင်း Frame ချိတ်ဆက်မှုများ ရှိပြီးသားပါ။");return;}
+ await dbWrite(state,before);
+ localStorage.setItem(assignmentRepairKey,"1");
+ await Promise.all([home.contentWindow.FutureCodeProfessionalFrames.reloadWorkspace(),
+                    odds.contentWindow.FutureCodeProfessionalFrames.reloadWorkspace()]);
+ state=await dbRead();normalize();renderList();renderEditor();renderExportControls();
+ status("Frame ချိတ်ဆက်မှု "+count+" ခု ပြန်ရပါပြီ။ မူရင်း Banner / Logo / Watermark မပြောင်းပါ။");
+}
  async function restoreCustomerFrames(){
   const k=$("restoreSection").value,all=frames().filter(f=>!f.builtin&&(f.topImage||f.bottomImage));
   if(!all.length){status("Browser ထဲမှာ ပြန်ချိတ်နိုင်သည့် Custom Banner Frame မတွေ့ပါ။ Backup Import ရှိလျှင် သုံးပါ။",true);return;}
@@ -542,6 +555,7 @@ $("unassignFrame").onclick=async()=>{if(!currentId)return;try{for(const k of TYP
 $("deleteFrame").onclick=async()=>{const f=frame(currentId);if(!f||f.builtin||!confirm(f.name+" ကို အပြီးဖျက်မလား?"))return;
  try{state.frames=state.frames.filter(x=>x.id!==f.id);for(const k of TYPES){state.placements[k]=state.placements[k].filter(x=>x!==f.id);if(state.selected[k]===f.id)state.selected[k]="none";}currentId=state.frames[0]?.id||"";await save("ကိုယ်ပိုင် Frame ဖျက်ပြီး");}catch(e){status(e.message,true);}};
 $("removeTop").onclick=()=>resetBanner("topImage");$("removeBottom").onclick=()=>resetBanner("bottomImage");
+$("restoreFrameAssignments").onclick=async()=>{try{await repairAssignments();}catch(e){status("Frame ပြန်ချိတ်မရပါ — "+e.message,true);}};
 $("restoreCustomerFrames").onclick=async()=>{try{await restoreCustomerFrames();}catch(e){status("Frame ပြန်ချိတ်မရပါ — "+e.message,true);}};
  $("backup").onclick=exportState;$("importBackup").onchange=async e=>{try{await importState(e.target.files[0]);}catch(x){status(x.message,true);}e.target.value="";};
 $("downSection").onchange=()=>{$("oddsModeWrap").hidden=!("all"===$("downSection").value||"odds"===$("downSection").value||"oddsCards"===$("downSection").value);renderExportControls();};$("oddsMode").onchange=clearExportPreview;$("leagueFilter").onchange=renderMatchFilter;
@@ -550,12 +564,13 @@ $("refreshData").onclick=async()=>{try{await loadData();renderExportControls();s
 (async()=>{try{
  initSectionLayouts();
  status("မူလ Website Export Engine နှစ်ခု ဖွင့်နေသည်…");await readyEngines();
- state=await dbRead();normalize();
+ state=await dbRead();const beforeRepair=state?copy(state):null;normalize();
  const migrated=migrateAssignments(),added=assignReferenceRed(),cardUpgrade=migrateOddsCardsAssignment(),
  bannerUpgrade=upgradeOddsBanners(),previewV2Added=assignPreviewV2(),previewV3Added=assignPreviewV3(),previewV4Added=assignPreviewV4(),newV2Added=assignNewV2(),
  recovered=restoreMissingPlacements();
  if(migrated||added||cardUpgrade||bannerUpgrade||previewV2Added||previewV3Added||previewV4Added||newV2Added||recovered){
-  await dbWrite(state);
+  await dbWrite(state,recovered?beforeRepair:null);
+  if(recovered)localStorage.setItem(assignmentRepairKey,"1");
   await Promise.all([home.contentWindow.FutureCodeProfessionalFrames.reloadWorkspace(),
                      odds.contentWindow.FutureCodeProfessionalFrames.reloadWorkspace()]);
  }
