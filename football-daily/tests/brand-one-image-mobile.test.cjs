@@ -17,7 +17,7 @@ test("four mirror home and odds pages are mobile viewport sites; main remains un
  assert.doesNotMatch(read("index.html"),/brand-mobile\.css/);
  assert.doesNotMatch(read("odds.html"),/brand-mobile\.css/);
 });
-test("All six branded websites use one screenshot layout for 1, 2 and 3-page league downloads",()=>{
+test("All five active branded websites use one screenshot layout for 1, 2 and 3-page league downloads",()=>{
  const odds=read("odds.js"),exporter=read("daily-image-export.js"),css=read("odds-sheet-theme.css");
  assert.match(odds,/splitOddsIntoParts\(matches,wanted\)/);
  assert.match(odds,/selectedImageCount=2/);
@@ -32,8 +32,13 @@ test("All six branded websites use one screenshot layout for 1, 2 and 3-page lea
  assert.match(read("brand-mobile.css"),/\.fc-odds-direct-export/);
  for(const brand of ["bw-sport","ykz-family","ko-thet-family","future-code-journal","kmm-sport-hub","bet-city-family"]){
   const html=read(brand+"/odds.html");
-  assert.match(html,/odds\.js\?v=20261031-brand-unified-png-v1/);
-  assert.match(html,/daily-image-export\.js\?v=20261031-brand-unified-png-v1/);
+  if(brand==="bet-city-family"){
+   assert.match(html,/ရပ်ဆိုင်း/);
+   assert.doesNotMatch(html,/<script|odds\.js/);
+   continue;
+  }
+  assert.match(html,/odds\.js\?v=20261124-crest-repair-v4/);
+  assert.match(html,/daily-image-export\.js\?v=20261203-results/);
  }
  assert.doesNotMatch(read("odds.html"),/brand-odds-modes/);
 });

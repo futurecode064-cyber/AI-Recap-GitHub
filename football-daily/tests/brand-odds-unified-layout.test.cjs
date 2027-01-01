@@ -23,12 +23,17 @@ test("1, 2 and 3 PNG splits preserve ordered original fixtures, without gaps or 
  assert.equal(split(fixtures.slice(0,1),3).length,1);
  assert.equal(split([],2).length,0);
 });
-test("All six brand odds websites use one shared renderer, and Main is not forced into brand controls",()=>{
+test("All five active brand odds websites use one shared renderer, and Main is not forced into brand controls",()=>{
  const main=read("odds.html");
  for(const site of sites){
   const html=read(site+"/odds.html");
-  assert.match(html,/odds\.js\?v=20261031-brand-unified-png-v1/);
-  assert.match(html,/daily-image-export\.js\?v=20261031-brand-unified-png-v1/);
+  if(site==="bet-city-family"){
+   assert.match(html,/ရပ်ဆိုင်း/);
+   assert.doesNotMatch(html,/<script|odds\.js/);
+   continue;
+  }
+  assert.match(html,/odds\.js\?v=20261124-crest-repair-v4/);
+  assert.match(html,/daily-image-export\.js\?v=20261203-results/);
   assert.match(html,/main-odds-dom-frame\.js\?/);
   assert.match(html,/odds-sheet-theme\.css\?v=20261031-brand-unified-png-v1/);
  }

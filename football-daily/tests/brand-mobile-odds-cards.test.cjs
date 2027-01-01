@@ -13,7 +13,7 @@ test("branded phone odds cards never modify main site or desktop PNG capture",()
  assert.doesNotMatch(read("odds.html"),/brand-mobile\.css/);
  for(const brand of ["bw-sport","ykz-family","ko-thet-family","future-code-journal"]){
   const html=read(brand+"/odds.html");
-  assert.match(html,/odds\.js\?v=mobile-odds-cards-20261021-v2/);
+  assert.match(html,/odds\.js\?v=20261124-crest-repair-v4/);
   assert.match(html,/brand-mobile\.css\?v=mobile-odds-cards-20261021-v2/);
  }
 });

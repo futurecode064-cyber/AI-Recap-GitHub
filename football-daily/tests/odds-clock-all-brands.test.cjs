@@ -13,21 +13,25 @@ test("Every brand displays Myanmar fixture time in 12-hour AM/PM, without losing
  ]){assert.equal(time.clock(input),expected);assert.ok(!/20\d\d|MMT/.test(time.clock(input)));}
  assert.equal(time.full({kickoffCalendarDate:"2026-11-01",kickoff:"01:30"}),"2026-11-01 1:30 AM MMT");
 });
-test("Seven odds websites reference the shared 12-hour clock, exports and local Burmese fonts",()=>{
- for(const name of ["","bw-sport/","future-code-journal/","kmm-sport-hub/","ko-thet-family/","ykz-family/","bet-city-family/"]){
+test("Six active odds websites reference the shared 12-hour clock, exports and local Burmese fonts",()=>{
+ for(const name of ["","bw-sport/","future-code-journal/","kmm-sport-hub/","ko-thet-family/","ykz-family/"]){
   const h=fs.readFileSync(path.join(root,name,"odds.html"),"utf8");
   assert.match(h,/football-data-client\.js\?v=20261031-time-12h-v1/);
-  assert.match(h,/odds\.js\?v=20261031-time-12h-v1/);
-  assert.match(h,/main-odds-dom-frame\.js\?v=20261031-time-12h-v1/);
-  assert.match(h,/odds-sheet-theme\.css\?v=20261027-local-burmese-v2/);
+  assert.ok(h.includes(name?'odds.js?v=20261124-crest-repair-v4':'odds.js?v=20261211-eager-crests'));
+  assert.match(h,/main-odds-dom-frame\.js\?v=20261216-png-repair-20261227-asset-repair-v2/);
+  assert.match(h,/odds-sheet-theme\.css\?v=20261031-brand-unified-png-v1/);
  }
  const d=fs.readFileSync(path.join(root,"main-odds-dom-frame.js"),"utf8");
  assert.match(d,/window\.FutureCodeOddsClock\?\.short\(fixture\)/);
- assert.match(d,/repaintBcfLeagues/);
+ assert.match(src,/FutureCodeOddsClock/);
  assert.match(fs.readFileSync(path.join(root,"odds-sheet-theme.css"),"utf8"),/NotoSansMyanmar-Variable\.ttf/);
 });
-test("BCF photo really changed URL and new cache versions",()=>{
- for(const f of ["index.html","odds.html"])assert.match(fs.readFileSync(path.join(root,"bet-city-family",f),"utf8"),/20261027-electric-blue-v3/);
+test("BCF suspended routes do not load odds scripts and retain the updated original artwork",()=>{
+ for(const f of ["index.html","odds.html"]){
+  const html=fs.readFileSync(path.join(root,"bet-city-family",f),"utf8");
+  assert.match(html,/ရပ်ဆိုင်း/);
+  assert.doesNotMatch(html,/odds\.js|<script/);
+ }
  for(const f of ["brand.css","brand.js"]){
   const c=fs.readFileSync(path.join(root,"bet-city-family",f),"utf8");
   assert.match(c,/football-electric-blue-v3\.webp/);

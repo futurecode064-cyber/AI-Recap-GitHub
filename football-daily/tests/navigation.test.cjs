@@ -165,8 +165,14 @@ test('every featured match has correctly linked home/away crests and native Burm
  const today=JSON.parse(fs.readFileSync(path.join(root,'data/today.json'),'utf8'));
  for(const m of today.matches){
   assert.ok(m.homeDisplay && m.awayDisplay,'Burmese team label missing: '+m.home);
-  if(m.homeCrestUrl!==null)assert.match(m.homeCrestUrl,/^https:\/\//,'Invalid home crest '+m.home);
-  if(m.awayCrestUrl!==null)assert.match(m.awayCrestUrl,/^https:\/\//,'Invalid away crest '+m.away);
+  for(const key of ['homeCrestUrl','awayCrestUrl']){
+   const url=m[key];
+   if(url===null)continue;
+   if(/^\/assets\/(team-logos|brand-export-teams|main-export-teams)\/[\w/-]+\.png$/.test(url)){
+    const png=fs.readFileSync(path.join(root,url));
+    assert.ok(png.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])));
+   }else assert.match(url,/^https:\/\//,'Invalid '+key+' '+m.home);
+  }
   for(const g of m.headToHead||[]){
    assert.ok(g.homeCrestUrl && g.awayCrestUrl,'H2H crests missing '+m.home+' / '+m.away);
   }
