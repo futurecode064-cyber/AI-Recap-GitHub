@@ -36,7 +36,8 @@ jobs:
           if(!/^\d{4}-\d{2}-\d{2}$/.test(report.reportDate)||!report.matches?.length)throw Error('Missing dated current fixture set');
           const odds=JSON.parse(readFileSync('football-daily/data/odds/'+report.reportDate+'.json','utf8'));
           const eligible=odds.matches.filter(m=>m.eligibleForPreview).map(m=>m.fixtureId).sort();
-          if(JSON.stringify(report.matches.map(m=>m.fixtureId).sort())!==JSON.stringify(eligible))throw Error('Current preview coverage differs from eligible PDF rows');
+          const published=report.matches.filter(m=>m.dailyPreviewText?.trim() || m.previewV2Summary?.trim());
+          if(new Set(eligible).size!==eligible.length || JSON.stringify(published.map(m=>m.fixtureId).sort())!==JSON.stringify(eligible))throw Error('Current preview coverage differs from eligible PDF rows');
           const urls=[...new Set(report.matches.flatMap(m=>[m.homeCrestUrl,m.awayCrestUrl]))];
           if(urls.length<2||report.matches.some(m=>!m.homeCrestUrl||!m.awayCrestUrl))throw Error('Missing current team crest identities');
           const origin='https://future-code-football-daily.pages.dev';
@@ -67,7 +68,7 @@ jobs:
                     }
                     const urls=[...new Set(rows.flatMap(m=>[m.homeCrestUrl,m.awayCrestUrl]))];
                     const local=urls.map(u=>mapper.imageUrl(u));
-                    for(let i=0;i<local.length;i++)if(!local[i].startsWith(location.origin+'/assets/brand-export-teams/'))
+                    for(let i=0;i<local.length;i++)if(!['brand-export-teams','team-logos'].some(dir=>local[i].startsWith(location.origin+'/assets/'+dir+'/')))
                       throw Error('Not same-origin: '+urls[i]+' => '+local[i]);
                     await Promise.all(local.map(image));
                     const first=rows[0];
