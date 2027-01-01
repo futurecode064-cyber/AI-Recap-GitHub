@@ -54,6 +54,13 @@ jobs:
               for(let attempt=0;attempt<8;attempt++){
                 try{
                   await page.goto(origin+route+'?logoqa='+report.reportDate+'-'+attempt,{waitUntil:'domcontentloaded',timeout:30000});
+                  if(route==='/bet-city-family/'){
+                    const body=await page.locator('body').innerText();
+                    if(!body.includes('ရပ်ဆိုင်း') || !body.includes('ပြန်လည်ရယူရန်') || await page.locator('script[src*="app.js"],[data-football-data-url]').count())
+                      throw Error('BCF suspension page missing or journal is active');
+                    last={suspensionVerified:true};
+                    break;
+                  }
                   await page.waitForFunction(()=>!!window.FutureCodeFramePreview&&!!(window.FutureCodeMainLogoAssets||window.FutureCodeBrandExportData),null,{timeout:15000});
                   last=await page.evaluate(async rows=>{
                     const mapper=window.FutureCodeMainLogoAssets||window.FutureCodeBrandExportData;
@@ -100,5 +107,5 @@ jobs:
           }catch(e){failed.push(String(e?.stack||e));}
           finally{await browser.close();}
           if(failed.length)throw Error(failed.join('\n'));
-          console.log('ALL SEVEN LIVE SITE PNG CREST PIXEL TESTS: PASS');
+          console.log('SIX ACTIVE PNG CREST PIXEL TESTS AND BCF SUSPENSION: PASS');
           NODE
