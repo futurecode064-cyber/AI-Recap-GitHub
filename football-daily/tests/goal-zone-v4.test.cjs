@@ -9,7 +9,7 @@ function boot(route='/future-code-journal/',missingBanner=false){
  for(const file of ['main-preview-v4.js','main-results-v2.js'])vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),sandbox);
  return {win,draws,texts};
 }
-const m={fixtureId:'fixture',homeDisplay:'Home',awayDisplay:'Away',previewV2Selection:'Away',previewV2Summary:'The identical approved V2 paragraph.',dailyPreviewText:'Original long preview',status:'finished',finalScore:'1-2'};
+const m={eligibleForPreview:true,fixtureId:'fixture',homeDisplay:'Home',awayDisplay:'Away',previewV2Selection:'Away',previewV2Summary:'The identical approved V2 paragraph.',dailyPreviewText:'Original long preview',status:'finished',finalScore:'1-2'};
 test('Goal Zone reuses V4 editorial and adds its actual banner once at the original aspect ratio',async()=>{
  const {win,texts,draws}=boot(),api=win.FutureCodePreviewV4,plain=await api.render(m,{includeBrandBanner:false}),branded=await api.render(m);
  assert.equal(branded.width,1080);assert.equal(branded.height,plain.height+360);assert(texts.includes(m.previewV2Summary));
