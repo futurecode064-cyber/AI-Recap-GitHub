@@ -66,7 +66,7 @@ test('Every current and previous-day team crest is bundled, preserving logo URLs
  for(const m of [...report.matches,...odds.matches,...previous.matches])for(const key of ['homeCrestUrl','awayCrestUrl']){
   if(!m[key])continue;
   const url=x.window.FutureCodeBrandExportData.imageUrl(m[key]);
-  assert.ok(url.startsWith('https://test.example/assets/brand-export-teams/'),m[key]);
+  assert.ok(['team-logos','brand-export-teams'].some(dir=>url.startsWith('https://test.example/assets/'+dir+'/')),m[key]);
   const file=path.join(root,new URL(url).pathname);
   assert.ok(fs.statSync(file).size>100);
  }

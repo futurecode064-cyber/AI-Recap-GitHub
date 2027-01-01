@@ -1,7 +1,18 @@
 "use strict";
 const test=require("node:test"),assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path");
 const dir=path.join(__dirname,"..","bet-city-family");
-test("BCF independent site keeps original shared daily data",()=>{
+const held=fs.readFileSync(path.join(__dirname,"..","_worker.js"),"utf8").includes('return suspendedBetCity(request)');
+function checkHold(){
+ for(const file of ["index.html","odds.html"]){
+  const s=fs.readFileSync(path.join(dir,file),"utf8");
+  assert.match(s,/noindex,nofollow/);
+  assert.match(s,/ရပ်ဆိုင်း/);
+  assert.match(s,/class="renew" href="https:\/\/[^"]+#packages"/);
+  assert.doesNotMatch(s,/<script|data-football-data-url|data-football-odds-data-url/i);
+ }
+}
+test("BCF matches the current publication state on both routes",()=>{
+ if(held)return checkHold();
  for(const file of ["index.html","odds.html"]){
   const html=fs.readFileSync(path.join(dir,file),"utf8");
   assert.match(html,/Bet City Family ဘောလုံးဂျာနယ်/);
@@ -27,7 +38,8 @@ test("BCF clean journal does not render cartoon preview or double hero masthead"
  const brand=fs.readFileSync(path.join(dir,"brand.js"),"utf8");
  for(const page of [html,odds]){
   assert.doesNotMatch(page,/bcf-stadium-banner|bcf-banner-gallery|id="bcf-banners"/);
-  assert.match(page,/brand-export-banners\.js/);
+  if(held)assert.doesNotMatch(page,/brand-export-banners\.js/);
+  else assert.match(page,/brand-export-banners\.js/);
  }
  assert.doesNotMatch(html,/SPORT HUB/);
  assert.doesNotMatch(css,/footballers\.svg/);

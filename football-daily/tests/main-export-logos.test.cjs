@@ -12,7 +12,7 @@ function harness(){
  const canvas={width:0,height:0,toBlob(cb){cb(new Blob(['png']));}};
  const ctx={fillRect(){},beginPath(){},roundRect(){},fill(){},save(){},restore(){},rect(){},clip(){},scale(){},measureText(s){return {width:String(s).length*11}},fillText(){},createLinearGradient(){return {addColorStop(){}}},createRadialGradient(){return {addColorStop(){}}},drawImage(im){painted.push(im.srcValue)}};canvas.getContext=()=>ctx;return canvas;}};
  class Image{constructor(){this.naturalWidth=100;this.naturalHeight=100;}set src(value){this.srcValue=value;requested.push(value);queueMicrotask(()=>value.startsWith('https://test.example/assets/')?this.onload():this.onerror());}}
- const context={window,document,Image,URL,Blob,queueMicrotask,setTimeout,clearTimeout,console};
+ const context={window,document,location:new URL(document.baseURI),Image,URL,Blob,queueMicrotask,setTimeout,clearTimeout,console};
  for(const file of ['main-export-logos.js','canvas-image-kit.js','card-export.js','daily-image-export.js'])vm.runInNewContext(read(file),context);
  return {window,document,painted,requested};
 }
